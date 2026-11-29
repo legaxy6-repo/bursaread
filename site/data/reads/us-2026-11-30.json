@@ -1,0 +1,183 @@
+{
+  "area": "us",
+  "calendar": [],
+  "corrections": [],
+  "covers": "NYSE Fri 27 Nov close (half-day session after Thanksgiving)",
+  "date": "2026-11-30",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Bernama (via The Star)",
+      "status": "building",
+      "text": "Futures price a December hike as near-certain; Kenanga expects it to be the final hike, followed by an extended pause.",
+      "title": "Fed back in hiking mode",
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/29/ringgit-seen-remaining-soft-against-us-dollar-next-week"
+    },
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "status": "building",
+      "text": "After the bounce, Nvidia CEO Jensen Huang faces closed-door questioning by three House committees on Tuesday 1 Dec and a public Senate Banking hearing on Thursday over his reinstatement and chip diversion to China.",
+      "title": "AI sell-off, rebound and Nvidia scrutiny",
+      "url": "https://www.channelnewsasia.com/world/jensen-huang-nvidia-us-congress-scrutiny-6590496"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "status": "fading",
+      "text": "No new US move on the proposed tariffs this session; the reaction is now playing out in partner capitals rather than on Wall Street.",
+      "title": "US Section 301 'overcapacity' tariffs",
+      "url": null
+    }
+  ],
+  "for_malaysia": "Rates and currency channel: a 9bp jump in the US 10-year with a December Fed hike almost fully priced keeps the dollar firm and puts upward pressure on MGS yields and the ringgit. Sentiment channel: the AI rebound helps Bursa tech names, but the Nvidia scrutiny and chip curbs are a live risk for Malaysia's data-centre and semiconductor plays.",
+  "gaps": [
+    "Dollar index (DXY) close not confirmed"
+  ],
+  "headline": "Wall Street capped its best week since April 2025 with a chip-led rally, while Treasury yields jumped and markets held near-certain bets on a December Fed hike.",
+  "numbers": [
+    {
+      "as_of": "Fri 27 Nov close (half-day session)",
+      "chg": 114.71,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7297.49,
+      "pct": 1.6,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-higher-as-battered-ai-stocks-gain-in-volatile-week"
+    },
+    {
+      "as_of": "Fri 27 Nov close (half-day session)",
+      "chg": 543.7,
+      "key": "nasdaq",
+      "label": "Nasdaq",
+      "level": 24129.5,
+      "pct": 2.31,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-higher-as-battered-ai-stocks-gain-in-volatile-week"
+    },
+    {
+      "as_of": "Fri 27 Nov close (half-day session)",
+      "chg": 591.99,
+      "key": "dow",
+      "label": "Dow",
+      "level": 50774.94,
+      "pct": 1.18,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-higher-as-battered-ai-stocks-gain-in-volatile-week"
+    },
+    {
+      "as_of": "Fri 27 Nov close (vs Wed 25 Nov 4.61%)",
+      "chg_bp": 8,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.69,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+    },
+    {
+      "as_of": "Fri 27 Nov close (vs Wed 25 Nov 4.85%)",
+      "chg_bp": 9,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 4.94,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+    },
+    {
+      "as_of": "Range 3.75–4.00% since 17 Sep 2026",
+      "chg_bp": 0,
+      "key": "fedfunds",
+      "label": "Fed funds target, upper bound",
+      "level": 4,
+      "source": "Federal Reserve",
+      "unit": "%",
+      "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
+    },
+    {
+      "as_of": "Fri 27 Nov settle (vs Wed 25 Nov; no Thu settle)",
+      "chg": -0.6,
+      "key": "wti",
+      "label": "WTI (US$/bbl)",
+      "level": 83.08,
+      "pct": -0.7,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/oil-notches-first-weekly-gain-in-november-supply-fears-6586546"
+    }
+  ],
+  "numbers_note": "All three stock indices passed the 1% filter and the 10-year yield's 9bp rise passed the 5–6bp filter; WTI's 0.7% dip did not. Stocks and yields rising together says the rally was about AI positioning, not hopes of easier Fed policy.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Straits Times)",
+      "text": "The S&P 500 rose 1.60% to 7,297.49, the Nasdaq 2.31% to 24,129.50 and the Dow 1.18% to 50,774.94 in a half-day session; the S&P gained 5.6% on the week, its biggest weekly rise since April 2025, as investors bought hard-hit AI stocks (chip index +4.7%, Micron +7.6%, Nvidia only +0.8%).",
+      "url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-higher-as-battered-ai-stocks-gain-in-volatile-week"
+    },
+    {
+      "kind": "reported",
+      "source": "US Treasury",
+      "text": "Treasury yields rose sharply: the 10-year closed at 4.94%, up 9bp from Wednesday, and the 2-year at 4.69%, up 8bp.",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via FMT)",
+      "text": "Reuters said Treasuries were on the back foot as stocks rallied, and futures implied a 99% chance of a Fed rate hike in December, though talk of a half-point move had faded.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/27/global-stocks-rally-on-ai-rebound-after-bruising-month-while-treasuries-dip"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "One strong week does not undo a weak month, and stocks and yields rising together means the pressure from higher rates has not eased; treat the bounce as positioning, not a change in the story.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-11-30T06:54:34+08:00",
+  "sources": [
+    {
+      "outlet": "CNA",
+      "time_myt": "Sun 29 Nov, 14:42",
+      "title": "Huang to face Congress questioning from Tuesday",
+      "url": "https://www.channelnewsasia.com/world/jensen-huang-nvidia-us-congress-scrutiny-6590496"
+    },
+    {
+      "outlet": "The Star (Bernama)",
+      "time_myt": "Sun 29 Nov, 12:04",
+      "title": "Ringgit seen soft next week on Fed hike bets",
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/29/ringgit-seen-remaining-soft-against-us-dollar-next-week"
+    },
+    {
+      "outlet": "CNA (Reuters)",
+      "time_myt": "Sat 28 Nov, 04:12",
+      "title": "Oil posts first weekly gain in November; WTI settles at US$83.08",
+      "url": "https://www.channelnewsasia.com/business/oil-notches-first-weekly-gain-in-november-supply-fears-6586546"
+    },
+    {
+      "outlet": "The Straits Times (Reuters)",
+      "time_myt": "Sat 28 Nov, 03:35",
+      "title": "Wall Street ends higher as AI stocks recover; best week since April 2025",
+      "url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-higher-as-battered-ai-stocks-gain-in-volatile-week"
+    },
+    {
+      "outlet": "FMT (Reuters)",
+      "time_myt": "Fri 27 Nov, 17:41",
+      "title": "Global stocks rally, Treasuries dip, Fed hike priced at 99%",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/27/global-stocks-rally-on-ai-rebound-after-bruising-month-while-treasuries-dip"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Sat 28 Nov",
+      "title": "Daily par yield curve, 27 Nov 2026",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "Sun 29 Nov",
+      "title": "Open market operations: target range history",
+      "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
+    }
+  ],
+  "v": 1
+}

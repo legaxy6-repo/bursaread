@@ -1,0 +1,95 @@
+{
+  "area": "sg",
+  "calendar": [],
+  "corrections": [],
+  "covers": "SGX Fri 27 Nov close",
+  "date": "2026-11-30",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "status": "building",
+      "text": "Singapore's trade ministry objected to the probe's findings, and Washington signalled 10% is possible with a trade deal.",
+      "title": "US tariff of up to 20% on Singapore",
+      "url": "https://www.straitstimes.com/business/companies-markets/tech-rebounds-seatrium-retrenches-over-200-staff-starhub-m1-to-merge-markets-this-week"
+    },
+    {
+      "kind": "reported",
+      "source": "Financial Times (via The Straits Times)",
+      "status": "new",
+      "text": "New US export controls on advanced AI chips to some South-east Asian countries reportedly led Nvidia to halt server shipments to the region; Singapore is seeking continued secure access.",
+      "title": "US chip curbs on South-east Asia",
+      "url": "https://www.straitstimes.com/business/companies-markets/tech-rebounds-seatrium-retrenches-over-200-staff-starhub-m1-to-merge-markets-this-week"
+    }
+  ],
+  "for_malaysia": "Trade and investment channel: Malaysia is named alongside Singapore in the reported Nvidia server halt, so this is a direct risk to Johor's data-centre pipeline and Bursa's data-centre and construction plays. Singapore's tariff talks (10% with a deal versus 20% without) are a guide to what Malaysia may face.",
+  "gaps": [
+    "USD/SGD close not confirmed"
+  ],
+  "headline": "The STI gained 0.7% to just under 5,000 on bank gains, while reports that Nvidia halted server shipments to Singapore and Malaysia hung over the tech trade.",
+  "numbers": [
+    {
+      "as_of": "Fri 27 Nov close",
+      "chg": 32.59,
+      "key": "sti",
+      "label": "Straits Times Index",
+      "level": 4995.23,
+      "pct": 0.7,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-continue-gains-thursday-sti-0-7"
+    },
+    {
+      "as_of": "Value date Thu 26 Nov (published Fri 27 Nov)",
+      "chg_bp": -17.8,
+      "key": "sora",
+      "label": "SORA",
+      "level": 1.4628,
+      "source": "MAS",
+      "unit": "%",
+      "url": "https://eservices.mas.gov.sg/statistics/dir/DomesticInterestRates.aspx"
+    }
+  ],
+  "numbers_note": "Nothing passed the filter: the STI's 0.7% gain is a steady bank-led drift, and the SORA drop is normal overnight-rate noise.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The Straits Times Index rose 0.7% (32.59 points) to 4,995.23, its second straight gain, with all three local banks higher and UOL the top gainer.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-continue-gains-thursday-sti-0-7"
+    },
+    {
+      "kind": "reported",
+      "source": "Financial Times (via The Straits Times)",
+      "text": "The FT reported Nvidia told manufacturing partners to stop shipping servers with its chips to Malaysia, Singapore, Thailand and Indonesia after new US export controls; Deputy PM Gan Kim Yong said Singapore has not confirmed this and is engaging firms on the impact.",
+      "url": "https://www.straitstimes.com/business/companies-markets/tech-rebounds-seatrium-retrenches-over-200-staff-starhub-m1-to-merge-markets-this-week"
+    },
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "text": "US Trade Representative Jamieson Greer offered to consider cutting the proposed tariff on Singapore from up to 20% to 10% if it reaches a reciprocal trade agreement; duties could take effect in early 2027.",
+      "url": "https://www.straitstimes.com/business/companies-markets/tech-rebounds-seatrium-retrenches-over-200-staff-starhub-m1-to-merge-markets-this-week"
+    }
+  ],
+  "published_at": "2026-11-30T06:54:34+08:00",
+  "sources": [
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Sat 28 Nov, 12:00",
+      "title": "Markets this week: tech rebound, chip curbs, tariff talks",
+      "url": "https://www.straitstimes.com/business/companies-markets/tech-rebounds-seatrium-retrenches-over-200-staff-starhub-m1-to-merge-markets-this-week"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Fri 27 Nov, 17:51",
+      "title": "STI up 0.7% to 4,995.23",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-continue-gains-thursday-sti-0-7"
+    },
+    {
+      "outlet": "MAS",
+      "time_myt": "Fri 27 Nov",
+      "title": "Domestic interest rates: SORA",
+      "url": "https://eservices.mas.gov.sg/statistics/dir/DomesticInterestRates.aspx"
+    }
+  ],
+  "v": 1
+}

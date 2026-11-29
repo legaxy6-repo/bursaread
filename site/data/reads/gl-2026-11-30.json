@@ -1,0 +1,206 @@
+{
+  "area": "gl",
+  "calendar": [
+    {
+      "event": "China official November PMIs",
+      "region": "CN",
+      "source": "National Bureau of Statistics",
+      "time_myt": "Mon 30 Nov, 09:30",
+      "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html",
+      "why": "A weak factory reading would test whether Friday's policy-driven rally can hold."
+    }
+  ],
+  "corrections": [],
+  "covers": "All areas: US, Europe and Asia Fri 27 Nov close; Spain election Sun 29 Nov",
+  "date": "2026-11-30",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "status": "building",
+      "text": "Most analysts polled by Reuters expect the BoJ to hike to 1.5% in December, and a former BoJ executive says that is likely unless the market rout deepens; the Fed is also expected to hike (see US read).",
+      "title": "Central banks still hiking",
+      "url": "https://www.channelnewsasia.com/business/boj-likely-raise-rates-in-december-may-reach-225-next-year-maeda-says-6591256"
+    },
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "status": "building",
+      "text": "AI and chip stocks led a global rebound, but Nvidia's Jensen Huang faces US congressional questioning from Tuesday 1 Dec over chip diversion to China.",
+      "title": "AI sell-off, rebound and Nvidia scrutiny",
+      "url": "https://www.channelnewsasia.com/world/jensen-huang-nvidia-us-congress-scrutiny-6590496"
+    },
+    {
+      "kind": "reported",
+      "source": "AP (via The Business Times)",
+      "status": "building",
+      "text": "OPEC+'s seven-member subgroup warned on Sunday of attacks on energy infrastructure and shipping routes, without announcing 2027 output plans.",
+      "title": "Middle East oil supply risk",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/major-opec-members-end-meeting-without-disclosing-2027-production-targets"
+    },
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "status": "building",
+      "text": "Partners are negotiating: Washington signalled Singapore's proposed rate could fall from up to 20% to 10% with a trade deal.",
+      "title": "US Section 301 'overcapacity' tariffs",
+      "url": "https://www.straitstimes.com/business/companies-markets/tech-rebounds-seatrium-retrenches-over-200-staff-starhub-m1-to-merge-markets-this-week"
+    }
+  ],
+  "for_malaysia": "Rates and currency: rising US yields and a near-certain Fed hike keep the dollar firm and the ringgit and MGS yields under pressure. Sentiment and trade: Beijing's support and the AI rebound lift Bursa, but the reported Nvidia server halt to Malaysia is the most direct risk on the board for local data-centre and tech names.",
+  "gaps": [
+    "Nikkei and Hang Seng closing levels not confirmed",
+    "Dollar index (DXY) close not confirmed",
+    "Gold price not confirmed from a named source"
+  ],
+  "headline": "China's stocks had their biggest day in two years on state support and Wall Street capped its best week since April 2025, while US yields jumped on near-certain bets on a December Fed hike.",
+  "numbers": [
+    {
+      "as_of": "Fri 27 Nov close (half-day session)",
+      "chg": 114.71,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7297.49,
+      "pct": 1.6,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-higher-as-battered-ai-stocks-gain-in-volatile-week"
+    },
+    {
+      "as_of": "Fri 27 Nov close",
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 643.85,
+      "pct": 1,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-shares-log-strong-weekly-gains-markets-await-spanish-election"
+    },
+    {
+      "as_of": "Fri 27 Nov close (vs Wed 25 Nov 4.85%)",
+      "chg_bp": 9,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 4.94,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+    },
+    {
+      "as_of": "Fri 27 Nov settle (AP reports US$90.84)",
+      "chg": -1.13,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": 95.44,
+      "pct": -1.2,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/oil-notches-first-weekly-gain-in-november-supply-fears-6586546"
+    }
+  ],
+  "numbers_note": "Stocks cleared the 1% filter almost everywhere and the US 10-year's 9bp rise passed its filter; sources disagree on Brent's Friday settle, US$95.44 (Reuters via CNA) or US$90.84 (AP via The Business Times), so treat the level with care.",
+  "points": [
+    {
+      "area": "cn",
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "China's Shanghai Composite jumped 4.2% and the CSI 300 3.7% after the State Council called for state-backed 'national team' buying to stabilise the market.",
+      "url": "https://www.channelnewsasia.com/business/china-stocks-rally-beijing-stronger-market-support-6586971"
+    },
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "Reuters (via The Straits Times)",
+      "text": "The S&P 500 rose 1.60% to 7,297.49 in a half-day session, ending up 5.6% on the week, its best week since April 2025, as AI and chip stocks recovered.",
+      "url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-higher-as-battered-ai-stocks-gain-in-volatile-week"
+    },
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "US Treasury",
+      "text": "The US 10-year Treasury yield closed at 4.94%, up 9bp from Wednesday, and the 2-year at 4.69%, up 8bp.",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+    },
+    {
+      "area": "sg",
+      "kind": "reported",
+      "source": "Financial Times (via The Straits Times)",
+      "text": "The FT reported Nvidia told partners to stop shipping servers with its chips to Malaysia, Singapore, Thailand and Indonesia after new US export controls; Singapore said it has not confirmed this.",
+      "url": "https://www.straitstimes.com/business/companies-markets/tech-rebounds-seatrium-retrenches-over-200-staff-starhub-m1-to-merge-markets-this-week"
+    },
+    {
+      "area": "jp",
+      "kind": "reported",
+      "source": "Bloomberg (via The Japan Times)",
+      "text": "Tokyo core inflation hit 2.9% in November, the fastest this year, backing the case for a December Bank of Japan hike.",
+      "url": "https://www.japantimes.co.jp/business/2026/11/27/economy/tokyo-inflation-november/"
+    }
+  ],
+  "published_at": "2026-11-30T06:54:34+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times (AP)",
+      "time_myt": "Mon 30 Nov, 06:24",
+      "title": "OPEC+ subgroup warns on supply attacks, no 2027 targets",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/major-opec-members-end-meeting-without-disclosing-2027-production-targets"
+    },
+    {
+      "outlet": "CNA (Reuters)",
+      "time_myt": "Mon 30 Nov, 06:04",
+      "title": "Ex-BoJ official sees December hike",
+      "url": "https://www.channelnewsasia.com/business/boj-likely-raise-rates-in-december-may-reach-225-next-year-maeda-says-6591256"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Sun 29 Nov, 14:42",
+      "title": "Huang faces Congress questioning",
+      "url": "https://www.channelnewsasia.com/world/jensen-huang-nvidia-us-congress-scrutiny-6590496"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Sat 28 Nov, 12:00",
+      "title": "Markets this week: chip curbs and tariff talks",
+      "url": "https://www.straitstimes.com/business/companies-markets/tech-rebounds-seatrium-retrenches-over-200-staff-starhub-m1-to-merge-markets-this-week"
+    },
+    {
+      "outlet": "The Business Times (Reuters)",
+      "time_myt": "Sat 28 Nov, 08:28",
+      "title": "European shares log strong weekly gains",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-shares-log-strong-weekly-gains-markets-await-spanish-election"
+    },
+    {
+      "outlet": "CNA (Reuters)",
+      "time_myt": "Sat 28 Nov, 04:12",
+      "title": "Brent posts first weekly gain in November",
+      "url": "https://www.channelnewsasia.com/business/oil-notches-first-weekly-gain-in-november-supply-fears-6586546"
+    },
+    {
+      "outlet": "The Straits Times (Reuters)",
+      "time_myt": "Sat 28 Nov, 03:35",
+      "title": "Wall Street's best week since April 2025",
+      "url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-higher-as-battered-ai-stocks-gain-in-volatile-week"
+    },
+    {
+      "outlet": "CNA (Reuters)",
+      "time_myt": "Fri 27 Nov, 16:31",
+      "title": "China stocks post biggest gain in two years",
+      "url": "https://www.channelnewsasia.com/business/china-stocks-rally-beijing-stronger-market-support-6586971"
+    },
+    {
+      "outlet": "The Japan Times (Bloomberg)",
+      "time_myt": "Fri 27 Nov, 10:38",
+      "title": "Tokyo core inflation 2.9%",
+      "url": "https://www.japantimes.co.jp/business/2026/11/27/economy/tokyo-inflation-november/"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Sat 28 Nov",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+    },
+    {
+      "outlet": "National Bureau of Statistics",
+      "time_myt": "Dec 2025",
+      "title": "2026 release calendar",
+      "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
+    }
+  ],
+  "v": 1
+}

@@ -1,0 +1,155 @@
+{
+  "area": "eu",
+  "calendar": [],
+  "corrections": [],
+  "covers": "Europe Fri 27 Nov close; Spain election Sun 29 Nov",
+  "date": "2026-11-30",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Japan Times)",
+      "status": "new",
+      "text": "Spain is the first of a run of elections, with France next spring, that could bring nationalist parties into government at a time when investors are sensitive to high public debt.",
+      "title": "Europe's election season",
+      "url": "https://www.japantimes.co.jp/news/2026/11/29/world/politics/spain-eu-elections-far-right/"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "building",
+      "text": "European tech rose another 2% on Friday, ending the week 1% higher after November's AI-driven losses.",
+      "title": "European tech rebound",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-shares-log-strong-weekly-gains-markets-await-spanish-election"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "status": "fading",
+      "text": "Markets largely ignored the proposed US tariffs on EU goods for a second day.",
+      "title": "US Section 301 'overcapacity' tariffs",
+      "url": null
+    }
+  ],
+  "for_malaysia": "Currency channel: with the ECB on hold at 2.50% and the Fed about to hike, the euro stays soft against the dollar, which supports the dollar's broad strength that weighs on the ringgit. Europe's political risk is a slow-burning sentiment factor for Bursa, not a direct trade shock.",
+  "gaps": [
+    "DAX and FTSE 100 closes not confirmed",
+    "GBP/USD close not confirmed",
+    "Bund and gilt 10-year yields not confirmed",
+    "Spain's final election result not confirmed"
+  ],
+  "headline": "European stocks closed at a one-week high and their best week since mid-May, while Spain's snap election pointed to a right-wing turn.",
+  "numbers": [
+    {
+      "as_of": "Fri 27 Nov close",
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 643.85,
+      "pct": 1,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-shares-log-strong-weekly-gains-markets-await-spanish-election"
+    },
+    {
+      "as_of": "ECB reference rate, Fri 27 Nov (14:15 CET)",
+      "chg": -0.0018,
+      "key": "eurusd",
+      "label": "EUR/USD",
+      "level": 1.0957,
+      "pct": -0.16,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Since 16 Sep 2026",
+      "chg_bp": 0,
+      "key": "ecb",
+      "label": "ECB deposit rate",
+      "level": 2.5,
+      "source": "ECB",
+      "unit": "%",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Since 5 Nov 2026",
+      "chg_bp": 0,
+      "key": "boe",
+      "label": "BoE Bank Rate",
+      "level": 4,
+      "source": "Bank of England",
+      "unit": "%",
+      "url": "https://www.bankofengland.co.uk/boeapps/database/Bank-Rate.asp"
+    }
+  ],
+  "numbers_note": "Only the Stoxx 600's 1% gain reached the filter, and only just; the euro barely moved. Reuters says the bounce had no firm catalyst, so treat it as a rebound from oversold levels.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The Stoxx 600 rose 1% to 643.85, gaining nearly 3% on the week, its sharpest weekly rise since mid-May; tech added 2% (ASML, ASM International, Infineon) and miners over 3.5%. StoneX's Fiona Cincotta said there was no firm catalyst, just dip buyers after a bruising month.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-shares-log-strong-weekly-gains-markets-await-spanish-election"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via FMT)",
+      "text": "Spain's Pablo Hernández de Cos was named the next ECB president, a well-telegraphed move that Reuters said suggested policy continuity; the euro was little changed.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/27/global-stocks-rally-on-ai-rebound-after-bruising-month-while-treasuries-dip"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Japan Times)",
+      "text": "Polls before Sunday's Spanish snap election showed the conservative People's Party on track to oust Pedro Sánchez's Socialists and govern with far-right Vox as a junior partner.",
+      "url": "https://www.japantimes.co.jp/news/2026/11/29/world/politics/spain-eu-elections-far-right/"
+    },
+    {
+      "kind": "reported",
+      "source": "FMT",
+      "text": "France's economy shrank 0.2% in the third quarter on weaker business investment and flat consumer spending, Insee said.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/27/french-gdp-shrank-0-2-in-third-quarter"
+    }
+  ],
+  "published_at": "2026-11-30T06:54:34+08:00",
+  "sources": [
+    {
+      "outlet": "The Japan Times (Bloomberg)",
+      "time_myt": "Sun 29 Nov, 17:00",
+      "title": "Spain votes in first of elections that could reshape the EU",
+      "url": "https://www.japantimes.co.jp/news/2026/11/29/world/politics/spain-eu-elections-far-right/"
+    },
+    {
+      "outlet": "The Business Times (Reuters)",
+      "time_myt": "Sat 28 Nov, 08:28",
+      "title": "European shares log strong weekly gains before Spanish vote",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-shares-log-strong-weekly-gains-markets-await-spanish-election"
+    },
+    {
+      "outlet": "FMT (Reuters)",
+      "time_myt": "Fri 27 Nov, 17:41",
+      "title": "Global stocks rally; De Cos to lead ECB",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/27/global-stocks-rally-on-ai-rebound-after-bruising-month-while-treasuries-dip"
+    },
+    {
+      "outlet": "FMT",
+      "time_myt": "Fri 27 Nov, 16:40",
+      "title": "French GDP shrank 0.2% in Q3",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/27/french-gdp-shrank-0-2-in-third-quarter"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Fri 27 Nov",
+      "title": "Euro foreign exchange reference rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Fri 27 Nov",
+      "title": "Key ECB interest rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "outlet": "Bank of England",
+      "time_myt": "Fri 27 Nov",
+      "title": "Bank Rate history",
+      "url": "https://www.bankofengland.co.uk/boeapps/database/Bank-Rate.asp"
+    }
+  ],
+  "v": 1
+}

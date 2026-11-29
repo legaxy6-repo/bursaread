@@ -1,0 +1,99 @@
+{
+  "area": "cn",
+  "calendar": [
+    {
+      "event": "Official November PMIs (NBS)",
+      "region": "CN",
+      "source": "National Bureau of Statistics",
+      "time_myt": "Mon 30 Nov, 09:30",
+      "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html",
+      "why": "A manufacturing PMI still below 50 would show the stock rally is running ahead of the economy; a jump above 50 would support it."
+    }
+  ],
+  "corrections": [],
+  "covers": "Shanghai and Hong Kong Fri 27 Nov close",
+  "date": "2026-11-30",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "status": "new",
+      "text": "The Cabinet's rare statement followed weekend margin-lending relaxation and fee cuts; regulators also plan tighter rules on share sales by controlling shareholders. Saxo's Charu Chanana said a policy bounce must become a fundamentals-driven recovery before calling a bottom.",
+      "title": "Beijing's market support push",
+      "url": "https://www.channelnewsasia.com/business/china-stocks-rally-beijing-stronger-market-support-6586971"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "status": "fading",
+      "text": "No new move from Washington or Beijing on the tariff proposal this session; it was overshadowed by the support package.",
+      "title": "US 20% tariff proposal on China",
+      "url": null
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "status": "new",
+      "text": "Hong Kong tech stocks bounced with the mainland on Friday; whether it lasts depends on Nvidia-related chip curbs as much as on Beijing.",
+      "title": "Hong Kong tech rebound",
+      "url": null
+    }
+  ],
+  "for_malaysia": "Sentiment and trade channel: Beijing signalling it will defend its stock market lifts regional risk appetite, and Bursa rose with the region on Friday. But Monday's PMI matters more for Malaysian exporters than one policy-driven rally.",
+  "gaps": [
+    "Shanghai, CSI 300 and Hang Seng closing levels not confirmed",
+    "USD/CNY onshore close not confirmed",
+    "1-year loan prime rate not confirmed"
+  ],
+  "headline": "Mainland stocks had their biggest one-day gain since October 2024 after China's Cabinet called for state-backed 'national team' buying to steady the market.",
+  "numbers": [],
+  "numbers_note": "Mainland and Hong Kong indices all cleared the 1% filter by a wide margin; this was the biggest China equity day in two years, driven by policy, not data.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "The Shanghai Composite closed up 4.2% and the CSI 300 up 3.7%, their biggest daily gains since October 2024, after a State Council meeting chaired by Premier Li Qiang called for a bigger role for 'national team' investors and said Central Huijin would act as a quasi-stabilisation fund; the STAR 50 tech index jumped 15%.",
+      "url": "https://www.channelnewsasia.com/business/china-stocks-rally-beijing-stronger-market-support-6586971"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times; Reuters (via CNA)",
+      "text": "Hong Kong's Hang Seng rose 2.1% (The Business Times) or 1.9% (Reuters via CNA).",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-continue-gains-thursday-sti-0-7"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "SPI Asset Management's Stephen Innes called Beijing's mid-session support message unusual, but said with weak fundamentals and tighter US chip curbs investors must decide whether this is a real turning point.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-continue-gains-thursday-sti-0-7"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "A policy-driven jump from a 16-month low is a sentiment reset, not yet evidence that demand or earnings have turned.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-11-30T06:54:34+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Fri 27 Nov, 17:51",
+      "title": "Singapore shares rise; regional indices including Hang Seng +2.1%",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-continue-gains-thursday-sti-0-7"
+    },
+    {
+      "outlet": "CNA (Reuters)",
+      "time_myt": "Fri 27 Nov, 16:31",
+      "title": "China stocks post biggest gain in two years on Cabinet market support",
+      "url": "https://www.channelnewsasia.com/business/china-stocks-rally-beijing-stronger-market-support-6586971"
+    },
+    {
+      "outlet": "National Bureau of Statistics",
+      "time_myt": "Dec 2025",
+      "title": "2026 regular press release calendar",
+      "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
+    }
+  ],
+  "v": 1
+}

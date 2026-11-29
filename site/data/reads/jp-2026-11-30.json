@@ -1,0 +1,107 @@
+{
+  "area": "jp",
+  "calendar": [],
+  "corrections": [
+    {
+      "now": "That Japan Times story is dated 10 Nov 2026, so it was not news from that session; the December hike case is carried today from fresh 27–30 Nov reports.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/11/10/economy/boj-summary-opinions-october/",
+      "was": "The BoJ's October summary of opinions was presented as a new development for the 26 Nov session.",
+      "where": "Japan read, 27 Nov"
+    }
+  ],
+  "covers": "Tokyo Fri 27 Nov close",
+  "date": "2026-11-30",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "status": "building",
+      "text": "Friday's Tokyo CPI backed the case for a December hike, and a former BoJ executive now calls it likely barring a deeper market rout.",
+      "title": "BoJ December hike watch",
+      "url": "https://www.channelnewsasia.com/business/boj-likely-raise-rates-in-december-may-reach-225-next-year-maeda-says-6591256"
+    },
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "status": "building",
+      "text": "Tokyo has moved from protest to warning of a significant impact on exporters.",
+      "title": "US 15% tariff on Japan",
+      "url": "https://www.japantimes.co.jp/business/2026/11/27/trump-tariff-japan/"
+    }
+  ],
+  "for_malaysia": "Currency and rates channel: a BoJ that keeps hiking while the Fed also hikes narrows the gap for yen-funded carry trades, which can unsettle Asian currencies, including the ringgit, when it unwinds. For Bursa, Japan matters mainly through electronics supply chains exposed to the same US tariff push.",
+  "gaps": [
+    "Nikkei 225 and TOPIX closing levels not confirmed",
+    "USD/JPY close not confirmed",
+    "JGB 10Y yield for Friday not yet published"
+  ],
+  "headline": "The Nikkei rose 2.1% as AI shares rebounded, and Tokyo inflation at its fastest this year kept a December BoJ rate hike in view.",
+  "numbers": [
+    {
+      "as_of": "Since September 2026 hike",
+      "chg_bp": 0,
+      "key": "boj",
+      "label": "BoJ policy rate",
+      "level": 1.25,
+      "source": "Reuters (via CNA)",
+      "unit": "%",
+      "url": "https://www.channelnewsasia.com/business/boj-likely-raise-rates-in-december-may-reach-225-next-year-maeda-says-6591256"
+    }
+  ],
+  "numbers_note": "Only the Nikkei's 2.1% gain passed the filter, a rebound with the rest of Asia; the data point that matters is Tokyo inflation matching forecasts, which keeps the BoJ on course rather than adding a surprise.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "Japan's Nikkei 225 rose 2.1% on Friday, alongside gains across the region.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-continue-gains-thursday-sti-0-7"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Japan Times)",
+      "text": "Tokyo's core CPI (excluding fresh food) rose 2.9% year on year in November, the highest since July 2025 and in line with forecasts; the core-core gauge the BoJ watches rose 2.5%.",
+      "url": "https://www.japantimes.co.jp/business/2026/11/27/economy/tokyo-inflation-november/"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "Former BoJ executive Eiji Maeda told Reuters a December hike to 1.5% is likely unless the stock correction deepens sharply, and that rates could reach 2.0–2.25% next year; most analysts in a Reuters poll expect 1.5% in December.",
+      "url": "https://www.channelnewsasia.com/business/boj-likely-raise-rates-in-december-may-reach-225-next-year-maeda-says-6591256"
+    },
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "text": "Trade minister Ryosei Akazawa said the planned 15% US tariff on most Japanese imports, possibly rising to 20%, could have a significant impact.",
+      "url": "https://www.japantimes.co.jp/business/2026/11/27/trump-tariff-japan/"
+    }
+  ],
+  "published_at": "2026-11-30T06:54:34+08:00",
+  "sources": [
+    {
+      "outlet": "CNA (Reuters)",
+      "time_myt": "Mon 30 Nov, 06:04",
+      "title": "Ex-BoJ official Maeda sees December hike, up to 2.25% next year",
+      "url": "https://www.channelnewsasia.com/business/boj-likely-raise-rates-in-december-may-reach-225-next-year-maeda-says-6591256"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Fri 27 Nov, 17:51",
+      "title": "Regional indices: Nikkei up 2.1%",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-continue-gains-thursday-sti-0-7"
+    },
+    {
+      "outlet": "The Japan Times",
+      "time_myt": "Fri 27 Nov, 15:17",
+      "title": "Akazawa warns of impact from US tariff plan",
+      "url": "https://www.japantimes.co.jp/business/2026/11/27/trump-tariff-japan/"
+    },
+    {
+      "outlet": "The Japan Times (Bloomberg)",
+      "time_myt": "Fri 27 Nov, 10:38",
+      "title": "Tokyo core inflation hits 2.9%, fastest this year",
+      "url": "https://www.japantimes.co.jp/business/2026/11/27/economy/tokyo-inflation-november/"
+    }
+  ],
+  "v": 1
+}
