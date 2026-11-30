@@ -1,6 +1,6 @@
 # Daily Desk website
 
-Plain HTML pages built from the daily reads, served at https://www.dailydesk.win (the bare domain redirects there).
+Plain HTML pages built from the daily reads, served at https://dailydesk.win.
 
 - `site/data/` holds the reads exported from the Daily Desk app (editions, reads, closes).
 - `python3 site/build.py` writes the site to `docs/` (no dependencies).
