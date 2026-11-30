@@ -1,0 +1,647 @@
+{
+  "bursa_date": "2026-11-27",
+  "calendar": [
+    {
+      "event": "China manufacturing PMI, November",
+      "region": "CN",
+      "source": "Bernama",
+      "time_myt": "Mon 30 Nov, time not stated",
+      "url": "https://www.bernama.com/tv/news.php?id=2640663",
+      "why": "First data test of Friday's support-driven rally; a weak print would cool China stocks and the yuan, which has been firming against the ringgit."
+    },
+    {
+      "event": "DOSM: Business Tendency Statistics, Q4 2026",
+      "region": "MY",
+      "source": "DOSM",
+      "time_myt": "Mon 30 Nov, time not stated",
+      "url": "https://dosm.gov.my/portal-main/arc",
+      "why": "First business-sentiment survey since the US tariff proposal; a sharp fall would weigh on Bursa domestic plays."
+    },
+    {
+      "event": "Nvidia CEO Jensen Huang faces closed-door questioning by three House committees",
+      "region": "US",
+      "source": "CNA",
+      "time_myt": "Tue 1 Dec, time not stated",
+      "url": "https://www.channelnewsasia.com/world/jensen-huang-nvidia-us-congress-scrutiny-6590496",
+      "why": "Any move toward tighter chip curbs would hit the AI rebound that lifted Bursa tech on Friday and Malaysia's data-centre plays."
+    },
+    {
+      "event": "Public Senate Banking hearing on Nvidia, chip diversion to China",
+      "region": "US",
+      "source": "CNA",
+      "time_myt": "Thu 3 Dec, time not stated",
+      "url": "https://www.channelnewsasia.com/world/jensen-huang-nvidia-us-congress-scrutiny-6590496",
+      "why": "Same channel: export-control risk for Penang E&E and Johor data centres."
+    },
+    {
+      "event": "US employment data, November",
+      "region": "US",
+      "source": "Bernama",
+      "time_myt": "Fri 4 Dec, 21:30",
+      "url": "https://www.bernama.com/tv/news.php?id=2640663",
+      "why": "Kenanga says softer payrolls could push the ringgit below 4.10; a strong print keeps the December hike locked in and US yields high."
+    },
+    {
+      "event": "FOMC meeting (8–9 Dec ET)",
+      "region": "US",
+      "source": "Bernama",
+      "time_myt": "Wed 9 – Thu 10 Dec",
+      "url": "https://bernama.com/en/market/news.php?id=2636293",
+      "why": "A hike with BNM on hold widens the US–Malaysia rate gap; guidance that it is the last one is what Kenanga says the ringgit needs."
+    },
+    {
+      "event": "BNM Monetary Policy Committee meeting",
+      "region": "MY",
+      "source": "BNM",
+      "time_myt": "Thu 21 Jan 2027",
+      "url": "https://www.bnm.gov.my/-/monetary-policy-statement-05112026",
+      "why": "BNM flagged energy-driven inflation in November; any hint of a hike would lift MGS yields and narrow the gap."
+    }
+  ],
+  "corrections": [
+    {
+      "now": "4.1160, -0.0015 (BNM 5pm middle)",
+      "source": "BNM",
+      "url": "https://data.bnm.gov.my/data-catalogue/exchangerates_daily_1700",
+      "was": "4.1135, -0.0035 (Bernama 6pm)",
+      "where": "Morning Read 27 Nov board, USD/MYR (26 Nov)"
+    },
+    {
+      "now": "3.1905, +0.0030 (BNM 5pm middle)",
+      "source": "BNM",
+      "url": "https://data.bnm.gov.my/data-catalogue/exchangerates_daily_1700",
+      "was": "3.1878, +0.0020 (Bernama 6pm)",
+      "where": "Morning Read 27 Nov board, SGD/MYR (26 Nov)"
+    },
+    {
+      "now": "0.6180, +0.0011 (BNM 5pm middle)",
+      "source": "BNM",
+      "url": "https://data.bnm.gov.my/data-catalogue/exchangerates_daily_1700",
+      "was": "0.6166, -0.0001 (BNM 9am)",
+      "where": "Morning Read 27 Nov board, CNY/MYR (26 Nov)"
+    },
+    {
+      "now": "2.7328, +0.0257 (BNM 5pm middle)",
+      "source": "BNM",
+      "url": "https://data.bnm.gov.my/data-catalogue/exchangerates_daily_1700",
+      "was": "2.7329, -0.0023 (BNM 9am)",
+      "where": "Morning Read 27 Nov board, AUD/MYR (26 Nov)"
+    },
+    {
+      "now": "4.5153, +0.0091 (BNM 5pm middle)",
+      "source": "BNM",
+      "url": "https://data.bnm.gov.my/data-catalogue/exchangerates_daily_1700",
+      "was": "4.5133, +0.0097 (Bernama 6pm)",
+      "where": "Morning Read 27 Nov board, EUR/MYR (26 Nov)"
+    },
+    {
+      "now": "5.3950, +0.0091 (BNM 5pm middle)",
+      "source": "BNM",
+      "url": "https://data.bnm.gov.my/data-catalogue/exchangerates_daily_1700",
+      "was": "5.3924, +0.0168 (Bernama 6pm)",
+      "where": "Morning Read 27 Nov board, GBP/MYR (26 Nov)"
+    },
+    {
+      "now": "2.5864, +0.0033 (BNM 5pm middle)",
+      "source": "BNM",
+      "url": "https://data.bnm.gov.my/data-catalogue/exchangerates_daily_1700",
+      "was": "2.5834, +0.0014 (Bernama 6pm)",
+      "where": "Morning Read 27 Nov board, JPY/MYR (per 100) (26 Nov)"
+    },
+    {
+      "now": "4.85%, -6bp (US Treasury par yield, 25 Nov vs 24 Nov); MGS–UST spread -107bp, not -109bp",
+      "source": "US Treasury",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611",
+      "was": "4.87%, -4bp (AP)",
+      "where": "History 26 Nov, UST 10Y"
+    }
+  ],
+  "covers": "Bursa Fri 27 Nov close · Europe Fri 27 Nov (close not confirmed) · US Fri 27 Nov close (half-day after Thanksgiving)",
+  "date": "2026-11-30",
+  "desk": {
+    "check": [
+      "The bank's own board rates for USD and ringgit fixed deposits and the buy/sell spread on conversion",
+      "BNM's latest middle rate, not Friday's 6pm Bernama close",
+      "US payrolls on Fri 4 Dec, 21:30 MYT, and the FOMC on 8–9 Dec ET",
+      "Whether the customer needs US dollars later (education, travel, imports) or would convert back"
+    ],
+    "explain": "The rate gap is real: the Fed's target range is 3.75–4.00% and markets have fully priced another 25bp hike in December, while BNM held the OPR at 2.75% on 5 November. That gap shows up in bonds too, with the US 10-year at 4.94% against 3.79% on Malaysia's 10-year. But a foreign-currency deposit pays two things, the interest and the currency move, and the currency part can go either way: BNM's 5pm rate went from 4.1160 to 4.1225 on Friday, and Kenanga expects 4.10 to 4.13 this week, with softer US jobs data able to push it below 4.10. With policy rates about 1.25 percentage points apart, a 1% move in USD/MYR is close to a year's worth of the extra interest, so the currency matters as much as the rate. This is how the pieces fit, not a view on which to choose.",
+    "question": "The Fed is about to raise rates again and Malaysia is holding, so is a US dollar fixed deposit now paying more than a ringgit one, and what could go wrong?"
+  },
+  "fx": [
+    {
+      "as_of": "27 Nov, BNM 5pm middle",
+      "chg": 0.0065,
+      "key": "usdmyr",
+      "label": "USD/MYR",
+      "level": 4.1225,
+      "pct": 0.16,
+      "source": "BNM",
+      "url": "https://data.bnm.gov.my/data-catalogue/exchangerates_daily_1700"
+    },
+    {
+      "as_of": "27 Nov, BNM 5pm middle",
+      "chg": 0.0068,
+      "key": "sgdmyr",
+      "label": "SGD/MYR",
+      "level": 3.1973,
+      "pct": 0.21,
+      "source": "BNM",
+      "url": "https://data.bnm.gov.my/data-catalogue/exchangerates_daily_1700"
+    },
+    {
+      "as_of": "27 Nov, BNM 5pm middle",
+      "chg": 0.0015,
+      "key": "cnymyr",
+      "label": "CNY/MYR",
+      "level": 0.6195,
+      "pct": 0.24,
+      "source": "BNM",
+      "url": "https://data.bnm.gov.my/data-catalogue/exchangerates_daily_1700"
+    },
+    {
+      "as_of": "27 Nov, BNM 5pm middle",
+      "chg": 0.0198,
+      "key": "audmyr",
+      "label": "AUD/MYR",
+      "level": 2.7526,
+      "pct": 0.72,
+      "source": "BNM",
+      "url": "https://data.bnm.gov.my/data-catalogue/exchangerates_daily_1700"
+    },
+    {
+      "as_of": "27 Nov, BNM 5pm middle",
+      "chg": 0.0046,
+      "key": "eurmyr",
+      "label": "EUR/MYR",
+      "level": 4.5199,
+      "pct": 0.1,
+      "source": "BNM",
+      "url": "https://data.bnm.gov.my/data-catalogue/exchangerates_daily_1700"
+    },
+    {
+      "as_of": "27 Nov, BNM 5pm middle",
+      "chg": 0.016,
+      "key": "gbpmyr",
+      "label": "GBP/MYR",
+      "level": 5.411,
+      "pct": 0.3,
+      "source": "BNM",
+      "url": "https://data.bnm.gov.my/data-catalogue/exchangerates_daily_1700"
+    },
+    {
+      "as_of": "27 Nov, BNM 5pm middle",
+      "chg": -0.0009,
+      "key": "jpymyr100",
+      "label": "JPY/MYR (per 100)",
+      "level": 2.5855,
+      "pct": -0.03,
+      "source": "BNM",
+      "url": "https://data.bnm.gov.my/data-catalogue/exchangerates_daily_1700"
+    },
+    {
+      "as_of": "US Fri 27 Nov close",
+      "chg": null,
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": null,
+      "pct": null,
+      "source": null,
+      "url": null
+    }
+  ],
+  "gaps": [
+    "Dollar index (DXY) close not confirmed",
+    "European closing levels for Friday not confirmed",
+    "MYOR for 27 Nov not yet published by BNM",
+    "Gold has no confirmed end-of-session price"
+  ],
+  "headline": "China's market-support pledge sparked an Asia rally that lifted the KLCI 1.16% to 1,589.24, then Wall Street's chip-led half-day and a 9bp jump in the US 10-year left Monday's set-up split: risk-on for stocks, pressure on the ringgit (BNM 5pm 4.1225).",
+  "learn": {
+    "answer": "The gap widens to about -125bp (3.79% minus 5.04%). A wider gap in favour of the US usually means more pressure for USD/MYR to rise, that is, a weaker ringgit, unless something else, such as foreign buying of Bursa or higher oil revenue, offsets it.",
+    "body": "Money tends to flow toward the currency that pays more, other things equal. On Friday the US 10-year paid 4.94% and Malaysia's 10-year 3.79%, a gap of -115bp, wider than the -109bp on Thursday's board because US yields jumped 9bp while MGS moved 1bp. A wider negative gap makes holding ringgit bonds less attractive to foreign investors relative to Treasuries, which is one reason USD/MYR at BNM's 5pm fix rose to 4.1225 from 4.1160 even on a day Bursa rallied. The gap can narrow in two ways: US yields fall (a softer payrolls print, or a Fed signal that December is the last hike) or Malaysian yields rise (BNM turning hawkish). That is why Kenanga links the ringgit to payrolls and the FOMC rather than to Bursa.",
+    "concept": "The rate differential: how US yields reach the ringgit",
+    "question": "If the Fed hikes 25bp in December, BNM stays at 2.75% and MGS 10Y holds at 3.79%, what happens to the 10-year gap if US 10-year yields rise 10bp, and which way does that usually push USD/MYR?"
+  },
+  "markets": [
+    {
+      "as_of": "27 Nov 5pm close (range 1,564.52–1,592.45)",
+      "chg": 18.26,
+      "key": "klci",
+      "label": "FBM KLCI",
+      "level": 1589.24,
+      "pct": 1.16,
+      "source": "Bernama (via Malay Mail)",
+      "url": "https://www.malaymail.com/news/money/2026/11/27/bursa-malaysia-climbs-116pc-to-1589-as-regional-markets-rally/245026"
+    },
+    {
+      "as_of": "Fri 27 Nov close (half-day session)",
+      "chg": 114.71,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7297.49,
+      "pct": 1.6,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-higher-as-battered-ai-stocks-gain-in-volatile-week"
+    },
+    {
+      "as_of": "Fri 27 Nov settle",
+      "chg": -1.13,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": 95.44,
+      "pct": -1.17,
+      "source": "Reuters (via The Star)",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/28/the-middle-east-war---oil-notches-first-weekly-gain-in-november-on-supply-fears"
+    },
+    {
+      "as_of": "27 Nov close, Feb 2027 contract",
+      "chg": 16,
+      "key": "cpo_3m",
+      "label": "CPO 3rd month (RM/t)",
+      "level": 4308,
+      "pct": 0.37,
+      "source": "Bernama",
+      "url": "https://www.bernama.com/en/market/news.php?id=2640519"
+    },
+    {
+      "as_of": "27 Nov daily price vs 26 Nov (Alpha Vantage; time of day not stated)",
+      "chg": 86.24,
+      "key": "gold",
+      "label": "Gold (US$/oz)",
+      "level": 3653.96,
+      "pct": 2.42,
+      "source": "Alpha Vantage",
+      "url": null
+    }
+  ],
+  "numbers_note": "Only the US 10-year (+9bp) and the KLCI (+1.16%) cleared their filters; USD/MYR's 0.16% slip is small, and the 0.72% rise in AUD/MYR and the 2.4% bounce in gold are the moves customers will notice, while MGS 10Y +1bp, CPO +0.37% and Brent -1.17% are noise.",
+  "one_thing": {
+    "steps": [
+      {
+        "fact": "China's Shanghai Composite jumped 4.2%, its biggest daily gain since October 2024, after a State Council meeting chaired by Premier Li Qiang called for 'national team' investors and Central Huijin to do more to stabilise the market.",
+        "kind": "reported",
+        "node": "Asia Fri",
+        "source": "Reuters (via The Star)",
+        "url": "https://www.thestar.com.my/business/business-news/2026/11/27/china-stocks-surge-most-in-two-years-as-beijing-vows-stronger-market-support"
+      },
+      {
+        "fact": "The FBM KLCI rose 18.26 points to 1,589.24 after dipping to 1,564.52 in the morning and touching 1,592.45, with Rakuten Trade's Thong Pak Leng crediting bargain hunting, stronger US equity futures and China's new market support measures.",
+        "kind": "reported",
+        "node": "Bursa Fri",
+        "source": "Bernama (via Malay Mail)",
+        "url": "https://www.malaymail.com/news/money/2026/11/27/bursa-malaysia-climbs-116pc-to-1589-as-regional-markets-rally/245026"
+      },
+      {
+        "fact": "The ringgit eased to 4.1190/1230 per US dollar at 6pm from 4.1135/1170, which Bank Muamalat's Mohd Afzanizam Abdul Rashid put down to West Asia caution, the attack on Saudi Arabia's Jazan refinery, Washington's hawkish stance on China and a fully priced 25bp Fed hike in December.",
+        "kind": "reported",
+        "node": "Ringgit",
+        "source": "Bernama",
+        "url": "https://www.bernama.com/en/market/news.php?id=2640459"
+      },
+      {
+        "fact": "In a half-day session the S&P 500 rose 1.60% to 7,297.49 and the chip index 4.7%, capping the S&P's biggest weekly gain since April 2025 as investors bought back battered AI stocks.",
+        "kind": "reported",
+        "node": "US Fri",
+        "source": "Reuters (via The Straits Times)",
+        "url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-higher-as-battered-ai-stocks-gain-in-volatile-week"
+      },
+      {
+        "fact": "Treasury yields rose sharply anyway: the 10-year closed at 4.94%, up 9bp from Wednesday's 4.85%, and the 2-year at 4.69%, up 8bp.",
+        "kind": "reported",
+        "node": "US Fri",
+        "source": "US Treasury",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+      },
+      {
+        "fact": "Malaysia's 10-year MGS closed Friday at 3.79%, up just 1bp, so the MGS–UST 10-year gap widened to -115bp from -109bp on Thursday's board.",
+        "kind": "reported",
+        "node": "MGS",
+        "source": "BNM",
+        "url": "https://data.bnm.gov.my/data-catalogue/benchmark_yields_daily"
+      },
+      {
+        "fact": "When stocks and US yields rise together, the rally is about positioning, not easier Fed policy; the yield gap is what drives USD/MYR, so Monday can bring a firmer Bursa and a softer ringgit at the same time, and the swing factor this week is Friday's US payrolls ahead of the 8–9 Dec FOMC.",
+        "kind": "inference",
+        "node": "So what",
+        "source": "Desk inference",
+        "url": null
+      }
+    ],
+    "title": "Stocks and yields rose together, and the ringgit paid for the yields"
+  },
+  "published_at": "2026-11-30T07:23:24+08:00",
+  "rates": [
+    {
+      "as_of": "MPC 5 Nov 2026 (held)",
+      "chg_bp": 0,
+      "key": "opr",
+      "label": "OPR",
+      "level": 2.75,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://www.bnm.gov.my/-/monetary-policy-statement-05112026"
+    },
+    {
+      "as_of": "27 Nov",
+      "chg_bp": null,
+      "key": "myor",
+      "label": "MYOR (overnight)",
+      "level": null,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/data-catalogue/myor_daily"
+    },
+    {
+      "as_of": "27 Nov",
+      "chg_bp": 1,
+      "key": "klibor3m",
+      "label": "KLIBOR 3M (legacy)",
+      "level": 3.69,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/data-catalogue/klibor_daily"
+    },
+    {
+      "as_of": "27 Nov close",
+      "chg_bp": 4,
+      "key": "mgs3",
+      "label": "MGS 3Y",
+      "level": 3.36,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/data-catalogue/benchmark_yields_daily"
+    },
+    {
+      "as_of": "27 Nov close",
+      "chg_bp": -1,
+      "key": "mgs5",
+      "label": "MGS 5Y",
+      "level": 3.55,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/data-catalogue/benchmark_yields_daily"
+    },
+    {
+      "as_of": "27 Nov close",
+      "chg_bp": 1,
+      "key": "mgs10",
+      "label": "MGS 10Y",
+      "level": 3.79,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/data-catalogue/benchmark_yields_daily"
+    },
+    {
+      "as_of": "Fri 27 Nov close (vs Wed 25 Nov 4.61%)",
+      "chg_bp": 8,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.69,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+    },
+    {
+      "as_of": "Fri 27 Nov close (vs Wed 25 Nov 4.85%)",
+      "chg_bp": 9,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 4.94,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+    },
+    {
+      "as_of": "MGS 27 Nov vs UST 27 Nov (prior: MGS 26 Nov vs UST 25 Nov, -109)",
+      "chg_bp": -6,
+      "key": "spread_bp",
+      "label": "MGS–UST 10Y spread",
+      "level": -115,
+      "source": "Desk calc",
+      "unit": "bp",
+      "url": null
+    }
+  ],
+  "sections": [
+    {
+      "headline": "US yields jumped 9bp while MGS barely moved, widening the 10-year gap to -115bp ahead of a December Fed hike markets fully price.",
+      "key": "rates_ringgit",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "Bernama",
+          "text": "Bank Muamalat's Mohd Afzanizam Abdul Rashid said the market had fully priced in a 25bp rise in the Fed funds rate at the December meeting.",
+          "url": "https://www.bernama.com/en/market/news.php?id=2640459"
+        },
+        {
+          "kind": "reported",
+          "source": "Bernama (via The Star)",
+          "text": "Kenanga expects December to be the Fed's final hike, followed by an extended pause, and sees the ringgit at RM4.10–4.13 this week, saying investors will fade ringgit rallies until payroll data and the FOMC confirm the hiking cycle has ended.",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/29/ringgit-seen-remaining-soft-against-us-dollar-next-week"
+        },
+        {
+          "kind": "reported",
+          "source": "Bernama (via The Star)",
+          "text": "Week on week the ringgit weakened to 4.1190/1230 per US dollar from 4.1105/1150 at the 6pm close, and also against the pound, euro and Singapore dollar, while it gained on the yen.",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/29/ringgit-seen-remaining-soft-against-us-dollar-next-week"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "With the OPR at 2.75% and MGS 10Y at 3.79% against 4.94% in the US, a Fed hike with BNM on hold widens the gap further; the ringgit's way out is a 'last hike' message, not Malaysian yields catching up.",
+          "url": null
+        }
+      ],
+      "title": "Fed & BNM",
+      "trigger": "UST 10Y +9bp; December hike fully priced"
+    },
+    {
+      "headline": "Chip stocks led Friday's rebound in New York, Shanghai and KL, but Nvidia's week in Congress is the test.",
+      "key": "chips_dc",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "Reuters (via The Straits Times)",
+          "text": "The US chip index rose 4.7% and Micron 7.6%, while Nvidia gained only 0.8%.",
+          "url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-higher-as-battered-ai-stocks-gain-in-volatile-week"
+        },
+        {
+          "kind": "reported",
+          "source": "Reuters (via The Star)",
+          "text": "In Shanghai the CSI Semiconductor and STAR Chip indices each rose more than 17% after Beijing's support pledge.",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/27/china-stocks-surge-most-in-two-years-as-beijing-vows-stronger-market-support"
+        },
+        {
+          "kind": "reported",
+          "source": "The Star",
+          "text": "On Bursa, Kelington rose 48 sen to RM7.10 and ViTrox 45 sen to RM9.30, among the day's top gainers.",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/27/bursa-malaysia-ends-week-on-strong-note-as-klci-rallies-18-points"
+        },
+        {
+          "kind": "reported",
+          "source": "Bernama (via The Star)",
+          "text": "Kenanga named the Fed's guidance and Nvidia's shipment halt as the key swing factors for the ringgit, and said tariff exemptions are shielding the E&E sector.",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/29/ringgit-seen-remaining-soft-against-us-dollar-next-week"
+        }
+      ],
+      "title": "Chips & data centres",
+      "trigger": "US chip index +4.7%; China STAR Chip Index +17%"
+    },
+    {
+      "headline": "Brent slipped Friday but logged its first weekly gain of November on Gulf attacks; CPO edged up while record stocks keep traders bearish.",
+      "key": "oil_palm",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "Reuters (via The Star)",
+          "text": "Brent fell US$1.13 to settle at US$95.44 on Friday but rose about 3% on the week after a projectile hit Saudi Aramco's Jazan refinery and tankers were attacked in the Strait of Hormuz; three sources said OPEC+ was set to keep Q1 2027 targets unchanged at its Sunday meeting.",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/28/the-middle-east-war---oil-notches-first-weekly-gain-in-november-on-supply-fears"
+        },
+        {
+          "kind": "reported",
+          "source": "Bernama",
+          "text": "The February 2027 CPO contract rose RM16 to RM4,308 a tonne on Friday, helped by bargain buying, firmer crude and rival oils, and details of Indonesia's B50 biodiesel plan.",
+          "url": "https://www.bernama.com/en/market/news.php?id=2640519"
+        },
+        {
+          "kind": "reported",
+          "source": "Bernama",
+          "text": "Traders see a bearish bias this week after MPOB put end-October stocks at a record 3.62 million tonnes; Interband's Jim Teh sees RM3,800–3,900 and Iceberg X's David Ng RM4,100–4,400.",
+          "url": "https://www.bernama.com/en/market/news.php?id=2640666"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "Oil near US$95 helps Malaysia's petroleum revenue but is the energy cost BNM cites for higher inflation, so it is a reason for MGS yields not to fall, not a ringgit tailwind on its own.",
+          "url": null
+        }
+      ],
+      "title": "Oil & palm",
+      "trigger": "OPEC+ meeting Sun 29 Nov; Brent about +3% on the week"
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "CNA",
+      "time_myt": "29 Nov, 14:42",
+      "title": "Huang to face Congress questioning from Tuesday",
+      "url": "https://www.channelnewsasia.com/world/jensen-huang-nvidia-us-congress-scrutiny-6590496"
+    },
+    {
+      "outlet": "The Star (Bernama)",
+      "time_myt": "29 Nov, 12:04",
+      "title": "Ringgit seen soft next week; Kenanga eyes RM4.10–4.13",
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/29/ringgit-seen-remaining-soft-against-us-dollar-next-week"
+    },
+    {
+      "outlet": "The Star (Reuters)",
+      "time_myt": "28 Nov, 21:31",
+      "title": "Oil notches first weekly gain in November; Brent settles at US$95.44",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/28/the-middle-east-war---oil-notches-first-weekly-gain-in-november-on-supply-fears"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "28 Nov, 11:04",
+      "title": "CPO futures seen with bearish bias next week",
+      "url": "https://www.bernama.com/en/market/news.php?id=2640666"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "28 Nov, 11:00",
+      "title": "Bursa seen cautious next week ahead of China PMI, US jobs data",
+      "url": "https://www.bernama.com/tv/news.php?id=2640663"
+    },
+    {
+      "outlet": "The Straits Times (Reuters)",
+      "time_myt": "28 Nov, 03:35",
+      "title": "Wall Street ends higher as AI stocks recover; best week since April 2025",
+      "url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-higher-as-battered-ai-stocks-gain-in-volatile-week"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "28 Nov",
+      "title": "Daily par yield curve, 27 Nov 2026",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "27 Nov, 21:12",
+      "title": "CPO futures end higher on bargain buying, firmer rival oils",
+      "url": "https://www.bernama.com/en/market/news.php?id=2640519"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "27 Nov, 18:48",
+      "title": "Ringgit ends lower against US dollar on caution, geopolitical risks",
+      "url": "https://www.bernama.com/en/market/news.php?id=2640459"
+    },
+    {
+      "outlet": "Malay Mail (Bernama)",
+      "time_myt": "27 Nov, 18:11",
+      "title": "Bursa climbs 1.16% to 1,589 as regional markets rally",
+      "url": "https://www.malaymail.com/news/money/2026/11/27/bursa-malaysia-climbs-116pc-to-1589-as-regional-markets-rally/245026"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "27 Nov, 17:24",
+      "title": "Bursa ends week strong as KLCI rallies 18 points",
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/27/bursa-malaysia-ends-week-on-strong-note-as-klci-rallies-18-points"
+    },
+    {
+      "outlet": "The Star (Reuters)",
+      "time_myt": "27 Nov, 16:26",
+      "title": "China stocks surge most in two years on Beijing support pledge",
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/27/china-stocks-surge-most-in-two-years-as-beijing-vows-stronger-market-support"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "27 Nov, 17:00",
+      "title": "Daily exchange rates at 1700, 26 and 27 Nov",
+      "url": "https://data.bnm.gov.my/data-catalogue/exchangerates_daily_1700"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "27 Nov, close",
+      "title": "MGS benchmark yields, 27 Nov",
+      "url": "https://data.bnm.gov.my/data-catalogue/benchmark_yields_daily"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "27 Nov",
+      "title": "Daily KLIBOR, 27 Nov",
+      "url": "https://data.bnm.gov.my/data-catalogue/klibor_daily"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "27 Nov",
+      "title": "Daily overnight rate (MYOR), latest 26 Nov",
+      "url": "https://data.bnm.gov.my/data-catalogue/myor_daily"
+    },
+    {
+      "outlet": "DOSM",
+      "time_myt": "30 Nov",
+      "title": "Advance release calendar",
+      "url": "https://dosm.gov.my/portal-main/arc"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "18 Nov, 19:05",
+      "title": "Ringgit weaker on hawkish US outlook; FOMC on 8–9 Dec",
+      "url": "https://bernama.com/en/market/news.php?id=2636293"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "5 Nov, 15:00",
+      "title": "Monetary Policy Statement: OPR held at 2.75%",
+      "url": "https://www.bnm.gov.my/-/monetary-policy-statement-05112026"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "17 Sep",
+      "title": "Open market operations: target range history",
+      "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
+    }
+  ],
+  "v": 1
+}
