@@ -1,0 +1,141 @@
+{
+  "area": "cn",
+  "calendar": [],
+  "corrections": [
+    {
+      "now": "The Business Times page gives only the 2.1% rise; the 1.9% figure is on the Reuters story on CNA",
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-continue-gains-thursday-sti-0-7",
+      "was": "Hong Kong's Hang Seng rose 2.1% (The Business Times) or 1.9% (Reuters via CNA), both linked to The Business Times page",
+      "where": "China & Hong Kong read, 30 Nov"
+    }
+  ],
+  "covers": "Shanghai and Hong Kong Mon 30 Nov close",
+  "date": "2026-12-01",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Star)",
+      "status": "building",
+      "text": "Mainland shares gained US$700 billion in value last week after Beijing pledged a bigger role for the state-backed 'national team' to stabilise the market.",
+      "title": "Beijing's market support push",
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/30/asia-shares-build-a-bounce-nvidia-in-focus"
+    },
+    {
+      "kind": "reported",
+      "source": "AFP (via FMT)",
+      "status": "new",
+      "text": "Washington told companies that six Chinese rules on supply chains, foreign laws and outbound investment create 'heightened risks', as it monitors Beijing's compliance with the trade truce.",
+      "title": "US warning on China business risk",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/01/us-warns-recent-beijing-rules-make-china-riskier-for-firms"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "status": "fading",
+      "text": "Hong Kong rose less than half as much as the mainland on Monday; the bounce is now a mainland story.",
+      "title": "Hong Kong tech rebound",
+      "url": null
+    }
+  ],
+  "for_malaysia": "Sentiment and trade channel: a policy-driven rally in the face of shrinking factory activity says Beijing is propping up markets, not demand, so Malaysian exporters to China (electronics, palm oil, petrochemicals) should not expect a demand lift yet. A firmer yuan helps keep the ringgit steady through the regional currency channel.",
+  "gaps": [
+    "Shanghai Composite closing level not confirmed",
+    "Onshore yuan close not confirmed",
+    "1-year loan prime rate not confirmed"
+  ],
+  "headline": "Mainland stocks extended their policy-driven rally led by chip and tech shares, shrugging off a second month of factory contraction; Hong Kong lagged.",
+  "numbers": [
+    {
+      "as_of": "Mon 30 Nov close",
+      "key": "csi300",
+      "label": "CSI 300",
+      "level": 4114.32,
+      "pct": 1.26,
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/30/fbm-klci-reclaims-1600-mark-as-ai-rally-lifts-asian-markets"
+    },
+    {
+      "as_of": "Mon 30 Nov close",
+      "key": "hsi",
+      "label": "Hang Seng",
+      "level": 22902.43,
+      "pct": 0.92,
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/30/fbm-klci-reclaims-1600-mark-as-ai-rally-lifts-asian-markets"
+    }
+  ],
+  "numbers_note": "The CSI 300's 1.26% gain passed the filter and came after a morning dip, an intraday reversal of more than 1 point; Hong Kong's 0.9% did not.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Caixin Global",
+      "text": "The Shanghai Composite rose 1.9%, the ChiNext 4% and the STAR 50 5.6%, with lithography equipment, semiconductors and humanoid robots leading on turnover of 2.35 trillion yuan.",
+      "url": "https://www.caixinglobal.com/2026-11-30/china-stocks-extend-rally-as-technology-shares-lead-gains-102510095.html"
+    },
+    {
+      "kind": "reported",
+      "source": "The Star",
+      "text": "The CSI 300 closed up 1.26% at 4,114.32 and Hong Kong's Hang Seng rose 0.92% to 22,902.43.",
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/30/fbm-klci-reclaims-1600-mark-as-ai-rally-lifts-asian-markets"
+    },
+    {
+      "kind": "reported",
+      "source": "AFP (via FMT)",
+      "text": "Official manufacturing PMI was 49.4 in November (49.3 in October), a second month below 50; the non-manufacturing PMI stayed at 49.7.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/30/china-sees-second-month-of-contraction-in-factory-activity"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Star)",
+      "text": "Chinese blue chips were down 0.5% in the morning after the PMI showed factories stuck in contraction.",
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/30/asia-shares-build-a-bounce-nvidia-in-focus"
+    },
+    {
+      "kind": "reported",
+      "source": "AFP (via FMT)",
+      "text": "The US State Department, Homeland Security and USTR issued a joint advisory saying Beijing's new rules make China 'a riskier place to do business', about two weeks before Trump and Xi are expected to meet at the G20 in Miami.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/01/us-warns-recent-beijing-rules-make-china-riskier-for-firms"
+    }
+  ],
+  "published_at": "2026-12-01T06:55:00+08:00",
+  "sources": [
+    {
+      "outlet": "FMT (AFP)",
+      "time_myt": "Tue 1 Dec, 06:34",
+      "title": "US says Beijing's new rules make China riskier for firms",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/01/us-warns-recent-beijing-rules-make-china-riskier-for-firms"
+    },
+    {
+      "outlet": "The Star (Reuters)",
+      "time_myt": "Mon 30 Nov, 19:31",
+      "title": "Asia shares build a bounce, Nvidia in focus",
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/30/asia-shares-build-a-bounce-nvidia-in-focus"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "Mon 30 Nov, 17:25",
+      "title": "KLCI back above 1,600 as AI rally lifts Asian markets",
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/30/fbm-klci-reclaims-1600-mark-as-ai-rally-lifts-asian-markets"
+    },
+    {
+      "outlet": "Caixin Global",
+      "time_myt": "Mon 30 Nov, 17:07",
+      "title": "China stocks extend rally as tech shares lead",
+      "url": "https://www.caixinglobal.com/2026-11-30/china-stocks-extend-rally-as-technology-shares-lead-gains-102510095.html"
+    },
+    {
+      "outlet": "FMT (AFP)",
+      "time_myt": "Mon 30 Nov, 11:44",
+      "title": "China factory activity contracts for a second month",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/30/china-sees-second-month-of-contraction-in-factory-activity"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "",
+      "title": "Singapore shares gain Thursday (Hang Seng figure)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-continue-gains-thursday-sti-0-7"
+    }
+  ],
+  "v": 1
+}

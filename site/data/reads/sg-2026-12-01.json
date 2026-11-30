@@ -1,0 +1,101 @@
+{
+  "area": "sg",
+  "calendar": [],
+  "corrections": [],
+  "covers": "SGX Mon 30 Nov close",
+  "date": "2026-12-01",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "status": "building",
+      "text": "PM Wong called the proposal 'disappointing and unjustified' given the two-decade US–Singapore free trade agreement, and said Singapore must adjust to a new trade reality.",
+      "title": "US tariff of up to 20% on Singapore",
+      "url": "https://www.channelnewsasia.com/singapore/us-tariffs-singapore-rejects-claims-lawrence-wong-6592371"
+    },
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "status": "building",
+      "text": "Gigabyte traced AI servers with banned Nvidia chips found in Shanghai to shipments to a Malaysian customer, adding to scrutiny of chip diversion through the region.",
+      "title": "US chip curbs on South-east Asia",
+      "url": "https://www.channelnewsasia.com/east-asia/taiwan-gigabyte-nvidia-chips-china-malaysian-customer-6591546"
+    }
+  ],
+  "for_malaysia": "Trade channel: Singapore contesting a 20% US tariff on 'overcapacity' grounds is the template Malaysia may face; how Washington responds is a guide for Malaysian exporters. Tech channel: AEM's drop shows US legal and export-control risk now hits regional semiconductor test firms directly.",
+  "gaps": [
+    "SORA for Monday not confirmed"
+  ],
+  "headline": "The STI slipped 0.1% while the region rallied, and PM Wong said Singapore will vigorously contest the proposed US tariff of up to 20%.",
+  "numbers": [
+    {
+      "as_of": "Mon 30 Nov close",
+      "chg": -6.67,
+      "key": "sti",
+      "label": "Straits Times Index",
+      "level": 4988.56,
+      "pct": -0.1,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sti-falls-0-1-bucking-regional-trend"
+    },
+    {
+      "as_of": "Mon 30 Nov, cross of ECB reference rates (14:15 CET), vs Fri 27 Nov 1.2898",
+      "chg": 0.0018,
+      "key": "usdsgd",
+      "label": "USD/SGD",
+      "level": 1.2916,
+      "pct": 0.14,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    }
+  ],
+  "numbers_note": "Nothing passed the filter: the STI moved 0.1% and the Singapore dollar 0.1%.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The STI fell 0.1% to 4,988.56, bucking regional gains; Seatrium fell 3.9% and AEM dropped 10.8% after being named in a US trade-secrets complaint, which it says is without merit.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sti-falls-0-1-bucking-regional-trend"
+    },
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "text": "PM Lawrence Wong said Singapore will vigorously contest Washington's proposal to raise tariffs on its goods to as high as 20%, calling US claims of excess manufacturing capacity 'misguided and wrong', and pledged help for businesses and workers.",
+      "url": "https://www.channelnewsasia.com/singapore/us-tariffs-singapore-rejects-claims-lawrence-wong-6592371"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "A flat STI on a strong Asian day is not a warning sign by itself: the index has few chip stocks, so it missed the tech rebound that drove Seoul, Taipei and Tokyo.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-01T06:55:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Mon 30 Nov, 19:05",
+      "title": "STI falls 0.1%, bucking regional trend",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sti-falls-0-1-bucking-regional-trend"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Mon 30 Nov, 17:30",
+      "title": "Singapore to contest US tariff hike, PM Wong says",
+      "url": "https://www.channelnewsasia.com/singapore/us-tariffs-singapore-rejects-claims-lawrence-wong-6592371"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Mon 30 Nov, 12:58",
+      "title": "Gigabyte traces AI servers in China to Malaysian customer",
+      "url": "https://www.channelnewsasia.com/east-asia/taiwan-gigabyte-nvidia-chips-china-malaysian-customer-6591546"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Mon 30 Nov",
+      "title": "Euro reference rates (USD, SGD)",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    }
+  ],
+  "v": 1
+}

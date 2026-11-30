@@ -1,0 +1,137 @@
+{
+  "area": "jp",
+  "calendar": [],
+  "corrections": [
+    {
+      "now": "The Reuters story on CNA carries Eiji Maeda's view that a December hike is likely but does not mention Tokyo CPI; the Tokyo CPI is on The Japan Times story",
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/boj-likely-raise-rates-in-december-may-reach-225-next-year-maeda-says-6591256",
+      "was": "Friday's Tokyo CPI backed the case for a December hike, and a former BoJ executive now calls it likely, linked to the Reuters story on CNA",
+      "where": "Japan read, 30 Nov"
+    }
+  ],
+  "covers": "Tokyo Mon 30 Nov close",
+  "date": "2026-12-01",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via FMT)",
+      "status": "building",
+      "text": "Ueda said the BoJ will keep raising rates and named the 17–18 December meeting as one where it will guide policy appropriately.",
+      "title": "BoJ December hike watch",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/30/dollar-hovers-near-20-month-high-on-ai-rally-hawkish-fed-bets"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "status": "fading",
+      "text": "No new development on the proposed tariff this session.",
+      "title": "US 15% tariff on Japan",
+      "url": null
+    }
+  ],
+  "for_malaysia": "Currency channel: a BoJ hike while the Fed also hikes keeps the yen weak near 160, so Japanese buyers' purchasing power for Malaysian exports stays squeezed. Sentiment channel: the Nikkei's chip rally helps Bursa tech names, but it is a rebound, not a new trend.",
+  "gaps": [
+    "TOPIX close not confirmed",
+    "JGB 10-year yield for Monday not yet published"
+  ],
+  "headline": "The Nikkei rose 2.3% back above 60,000 on chip buying, and Governor Ueda's speech made a December BoJ hike look likely.",
+  "numbers": [
+    {
+      "as_of": "Mon 30 Nov close",
+      "key": "nikkei",
+      "label": "Nikkei 225",
+      "level": 60070.75,
+      "pct": 2.32,
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/30/fbm-klci-reclaims-1600-mark-as-ai-rally-lifts-asian-markets"
+    },
+    {
+      "as_of": "Mon 30 Nov, cross of ECB reference rates (14:15 CET), vs Fri 27 Nov 159.54",
+      "chg": 0.1,
+      "key": "usdjpy",
+      "label": "USD/JPY",
+      "level": 159.64,
+      "pct": 0.06,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Since September 2026 hike",
+      "chg_bp": 0,
+      "key": "boj",
+      "label": "BoJ policy rate",
+      "level": 1.25,
+      "source": "Reuters (via CNA)",
+      "unit": "%",
+      "url": "https://www.channelnewsasia.com/business/boj-likely-raise-rates-in-december-may-reach-225-next-year-maeda-says-6591256"
+    }
+  ],
+  "numbers_note": "The Nikkei's 2.3% gain passed the filter; the yen barely moved on the day despite Ueda, so the hike is largely priced.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Star",
+      "text": "The Nikkei 225 closed up 2.32% at 60,070.75 as Asian investors bought beaten-down chipmakers.",
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/30/fbm-klci-reclaims-1600-mark-as-ai-rally-lifts-asian-markets"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via FMT)",
+      "text": "BoJ Governor Ueda said the bank 'will continue to raise interest rates' and will guide policy appropriately at upcoming meetings, 'including at the next meeting' on 17–18 December; the yen firmed, with the dollar at 159.44 yen, away from the 160 level traders see as a possible trigger for intervention.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/30/dollar-hovers-near-20-month-high-on-ai-rally-hawkish-fed-bets"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via FMT)",
+      "text": "Markets see a 70% chance the BoJ hikes when it meets on 18 December.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/30/asia-shares-extend-rally-nvidia-remains-a-risk"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "text": "Matsui Securities' Noriyuki Oyama said valuations had come down significantly, giving investors a reason to buy back in, but warned against firm conclusions given thin US trading.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asian-stocks-nasdaq-futures-rise-ai-rebounds"
+    }
+  ],
+  "published_at": "2026-12-01T06:55:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Star",
+      "time_myt": "Mon 30 Nov, 17:25",
+      "title": "Nikkei, Hang Seng and CSI 300 closes",
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/30/fbm-klci-reclaims-1600-mark-as-ai-rally-lifts-asian-markets"
+    },
+    {
+      "outlet": "The Business Times (Bloomberg)",
+      "time_myt": "Mon 30 Nov, 10:08",
+      "title": "Asian stocks rise as AI rebounds",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asian-stocks-nasdaq-futures-rise-ai-rebounds"
+    },
+    {
+      "outlet": "FMT (Reuters)",
+      "time_myt": "Mon 30 Nov, 10:00",
+      "title": "Dollar near 20-month high; Ueda's speech",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/30/dollar-hovers-near-20-month-high-on-ai-rally-hawkish-fed-bets"
+    },
+    {
+      "outlet": "FMT (Reuters)",
+      "time_myt": "Mon 30 Nov, 09:29",
+      "title": "Asia shares extend rally; BoJ odds",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/30/asia-shares-extend-rally-nvidia-remains-a-risk"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Mon 30 Nov",
+      "title": "Euro reference rates (USD, JPY)",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "outlet": "CNA (Reuters)",
+      "time_myt": "",
+      "title": "Ex-BoJ executive Maeda says December hike likely",
+      "url": "https://www.channelnewsasia.com/business/boj-likely-raise-rates-in-december-may-reach-225-next-year-maeda-says-6591256"
+    }
+  ],
+  "v": 1
+}

@@ -1,0 +1,249 @@
+{
+  "area": "gl",
+  "calendar": [
+    {
+      "event": "Jensen Huang's closed-door interview with House committees, under oath",
+      "region": "US",
+      "source": "Reuters (via CNA)",
+      "time_myt": "Tue 1 Dec, from about 22:00",
+      "url": "https://www.channelnewsasia.com/business/nvidia-ceo-jensen-huangs-congressional-interview-be-under-oath-6594001",
+      "why": "Any finding on chip diversion via South-east Asia would revive the AI sell-off and hit regional server and chip supply chains."
+    },
+    {
+      "event": "ISM manufacturing (November) and JOLTS job openings (October)",
+      "region": "US",
+      "source": "Reuters (via FMT)",
+      "time_myt": "Tue 1 Dec, 23:00",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/30/dollar-hovers-near-20-month-high-on-ai-rally-hawkish-fed-bets",
+      "why": "Strong numbers would cement next week's hike and push bets on more in 2027; weak ones would revive talk of a pause."
+    }
+  ],
+  "corrections": [
+    {
+      "now": "The CNA (AFP) story confirms the questioning from 1 Dec and the chip-diversion concerns but not the rebound; the rebound is in the Reuters story on The Straits Times",
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-higher-as-battered-ai-stocks-gain-in-volatile-week",
+      "was": "AI and chip stocks led a global rebound, but Nvidia's Jensen Huang faces US congressional questioning from Tuesday 1 Dec, linked to the CNA (AFP) story",
+      "where": "Global read, 30 Nov"
+    }
+  ],
+  "covers": "All areas: US Mon 30 Nov close, Europe and Asia Mon 30 Nov",
+  "date": "2026-12-01",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via FMT)",
+      "status": "building",
+      "text": "Markets imply a 99% chance of a Fed hike next week, a 70% chance of a BoJ hike on 18 December and a 95% chance of an ECB hike next month.",
+      "title": "Central banks still hiking",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/30/asia-shares-extend-rally-nvidia-remains-a-risk"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Straits Times)",
+      "status": "building",
+      "text": "AI stocks extended their recovery on Wall Street, while Huang's congressional interview on Tuesday will be under oath.",
+      "title": "AI rebound and Nvidia scrutiny",
+      "url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks"
+    },
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "status": "building",
+      "text": "Singapore said it will vigorously contest a proposed US tariff of up to 20%, and Washington warned firms that new Chinese rules raise the risk of doing business in China.",
+      "title": "US tariff and trade pressure on partners",
+      "url": "https://www.channelnewsasia.com/singapore/us-tariffs-singapore-rejects-claims-lawrence-wong-6592371"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "status": "new",
+      "text": "Oil had its first monthly fall since June as Middle East exports recovered and OPEC+ deferred decisions.",
+      "title": "Oil's war premium draining",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-posts-first-monthly-decline-june-rising-supply"
+    }
+  ],
+  "for_malaysia": "Rates and currency: three major central banks leaning toward hikes, led by a near-certain Fed move, keep the dollar firm and limit room for the ringgit to gain or for MGS yields to fall. Bursa: the chip rebound supports tech names, but the Gigabyte case puts Malaysia at the centre of US chip-diversion scrutiny, a risk for the data-centre and server supply chain.",
+  "gaps": [
+    "Brent settlement not confirmed",
+    "Gold price not confirmed",
+    "Dollar index close not confirmed"
+  ],
+  "headline": "AI and chip stocks led gains from Tokyo to New York while Europe stalled, and markets now price rate hikes from the Fed, the BoJ and the ECB.",
+  "numbers": [
+    {
+      "as_of": "Mon 30 Nov close (preliminary)",
+      "chg": 46.27,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7343.76,
+      "pct": 0.63,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks"
+    },
+    {
+      "as_of": "Mon 30 Nov close",
+      "key": "nikkei",
+      "label": "Nikkei 225",
+      "level": 60070.75,
+      "pct": 2.32,
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/30/fbm-klci-reclaims-1600-mark-as-ai-rally-lifts-asian-markets"
+    },
+    {
+      "as_of": "Mon 30 Nov close",
+      "key": "hsi",
+      "label": "Hang Seng",
+      "level": 22902.43,
+      "pct": 0.92,
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/30/fbm-klci-reclaims-1600-mark-as-ai-rally-lifts-asian-markets"
+    },
+    {
+      "as_of": "Mon 30 Nov close (vs Fri 643.85)",
+      "chg": 0.07,
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 643.92,
+      "pct": 0.01,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-log-modest-november-loss-ai-concerns-spanish-elections-focus"
+    },
+    {
+      "as_of": "Mon 30 Nov close (vs Fri 27 Nov 4.94%)",
+      "chg_bp": -1,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 4.93,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+    }
+  ],
+  "numbers_note": "The Nasdaq (+1.3%) and Nikkei (+2.3%) passed the 1% filter; the euro's 0.6% drop was the main currency move; the US 10-year was flat.",
+  "points": [
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "Reuters (via The Straits Times)",
+      "text": "The S&P 500 rose 0.63% and the Nasdaq 1.32% on an Alphabet-led AI rebound, but the S&P 500 still lost about 3% in November; traders fully price a quarter-point Fed hike next week.",
+      "url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks"
+    },
+    {
+      "area": "jp",
+      "kind": "reported",
+      "source": "Reuters (via FMT)",
+      "text": "BoJ Governor Ueda said the bank will keep raising rates and will guide policy appropriately 'including at the next meeting' on 17–18 December.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/30/dollar-hovers-near-20-month-high-on-ai-rally-hawkish-fed-bets"
+    },
+    {
+      "area": "cn",
+      "kind": "reported",
+      "source": "Caixin Global",
+      "text": "Mainland Chinese stocks extended their rally, the Shanghai Composite up 1.9% led by chip and tech shares.",
+      "url": "https://www.caixinglobal.com/2026-11-30/china-stocks-extend-rally-as-technology-shares-lead-gains-102510095.html"
+    },
+    {
+      "area": "eu",
+      "kind": "reported",
+      "source": "Reuters (via FMT)",
+      "text": "Futures imply a 95% chance the ECB hikes by 25bp next month.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/30/asia-shares-extend-rally-nvidia-remains-a-risk"
+    },
+    {
+      "area": "my",
+      "kind": "reported",
+      "source": "CNA",
+      "text": "Gigabyte traced AI servers with banned Nvidia chips found in Shanghai to shipments made to a Malaysian customer in late 2025.",
+      "url": "https://www.channelnewsasia.com/east-asia/taiwan-gigabyte-nvidia-chips-china-malaysian-customer-6591546"
+    }
+  ],
+  "published_at": "2026-12-01T06:55:00+08:00",
+  "sources": [
+    {
+      "outlet": "FMT (AFP)",
+      "time_myt": "Tue 1 Dec, 06:34",
+      "title": "US says Beijing's new rules make China riskier for firms",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/01/us-warns-recent-beijing-rules-make-china-riskier-for-firms"
+    },
+    {
+      "outlet": "The Business Times (Bloomberg)",
+      "time_myt": "Tue 1 Dec, 06:23",
+      "title": "Oil marks first monthly fall since June",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-posts-first-monthly-decline-june-rising-supply"
+    },
+    {
+      "outlet": "CNA (Reuters)",
+      "time_myt": "Tue 1 Dec, 06:17",
+      "title": "Huang's congressional interview to be under oath",
+      "url": "https://www.channelnewsasia.com/business/nvidia-ceo-jensen-huangs-congressional-interview-be-under-oath-6594001"
+    },
+    {
+      "outlet": "The Business Times (Reuters)",
+      "time_myt": "Tue 1 Dec, 06:14",
+      "title": "European shares log modest November loss",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-log-modest-november-loss-ai-concerns-spanish-elections-focus"
+    },
+    {
+      "outlet": "The Straits Times (Reuters)",
+      "time_myt": "Tue 1 Dec, 05:35",
+      "title": "Wall Street closes higher on AI rebound",
+      "url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Mon 30 Nov, 17:30",
+      "title": "Singapore to contest US tariff hike",
+      "url": "https://www.channelnewsasia.com/singapore/us-tariffs-singapore-rejects-claims-lawrence-wong-6592371"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "Mon 30 Nov, 17:25",
+      "title": "Asian market closes",
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/30/fbm-klci-reclaims-1600-mark-as-ai-rally-lifts-asian-markets"
+    },
+    {
+      "outlet": "Caixin Global",
+      "time_myt": "Mon 30 Nov, 17:07",
+      "title": "China stocks extend rally",
+      "url": "https://www.caixinglobal.com/2026-11-30/china-stocks-extend-rally-as-technology-shares-lead-gains-102510095.html"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Mon 30 Nov, 12:58",
+      "title": "Gigabyte traces AI servers in China to Malaysian customer",
+      "url": "https://www.channelnewsasia.com/east-asia/taiwan-gigabyte-nvidia-chips-china-malaysian-customer-6591546"
+    },
+    {
+      "outlet": "FMT (Reuters)",
+      "time_myt": "Mon 30 Nov, 10:00",
+      "title": "Dollar near 20-month high; Ueda speech",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/30/dollar-hovers-near-20-month-high-on-ai-rally-hawkish-fed-bets"
+    },
+    {
+      "outlet": "FMT (Reuters)",
+      "time_myt": "Mon 30 Nov, 09:29",
+      "title": "Asia shares extend rally; BoJ and ECB odds",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/30/asia-shares-extend-rally-nvidia-remains-a-risk"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Mon 30 Nov",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+    },
+    {
+      "outlet": "CNA (AFP)",
+      "time_myt": "",
+      "title": "Huang faces congressional scrutiny",
+      "url": "https://www.channelnewsasia.com/world/jensen-huang-nvidia-us-congress-scrutiny-6590496"
+    },
+    {
+      "outlet": "The Straits Times (Reuters)",
+      "time_myt": "",
+      "title": "Wall Street ends higher in volatile week (Fri 27 Nov)",
+      "url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-higher-as-battered-ai-stocks-gain-in-volatile-week"
+    }
+  ],
+  "v": 1
+}

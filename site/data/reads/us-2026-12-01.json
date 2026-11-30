@@ -1,0 +1,191 @@
+{
+  "area": "us",
+  "calendar": [
+    {
+      "event": "Jensen Huang's closed-door interview with House committees, under oath",
+      "region": "US",
+      "source": "Reuters (via CNA)",
+      "time_myt": "Tue 1 Dec, from about 22:00",
+      "url": "https://www.channelnewsasia.com/business/nvidia-ceo-jensen-huangs-congressional-interview-be-under-oath-6594001",
+      "why": "Any finding on chip diversion via South-east Asia would revive the AI sell-off and hit regional server and chip supply chains."
+    },
+    {
+      "event": "ISM manufacturing (November) and JOLTS job openings (October)",
+      "region": "US",
+      "source": "Reuters (via FMT)",
+      "time_myt": "Tue 1 Dec, 23:00",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/30/dollar-hovers-near-20-month-high-on-ai-rally-hawkish-fed-bets",
+      "why": "Strong numbers would cement next week's hike and push bets on more in 2027; weak ones would revive talk of a pause."
+    }
+  ],
+  "corrections": [],
+  "covers": "NYSE Mon 30 Nov close",
+  "date": "2026-12-01",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Straits Times)",
+      "status": "building",
+      "text": "Money markets now fully price a quarter-point hike at next week's meeting; Friday's November payrolls (4 Dec) is the last big test.",
+      "title": "Fed back in hiking mode",
+      "url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "status": "building",
+      "text": "Huang's congressional interview on Tuesday will be under oath, a House Foreign Affairs Committee spokesperson said.",
+      "title": "AI sell-off, rebound and Nvidia scrutiny",
+      "url": "https://www.channelnewsasia.com/business/nvidia-ceo-jensen-huangs-congressional-interview-be-under-oath-6594001"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "status": "new",
+      "text": "Oil posted its first monthly drop since June as Middle East flows recover, and a growing number of analysts forecast a return to a global surplus.",
+      "title": "Oil's war premium draining",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-posts-first-monthly-decline-june-rising-supply"
+    }
+  ],
+  "for_malaysia": "Rates channel: a near-certain Fed hike keeps US short yields rising, which leans against the ringgit and caps how far MGS yields can fall. Commodities channel: softer oil eases Malaysia's fuel-subsidy bill but trims Petronas-linked revenue.",
+  "gaps": [
+    "Dollar index close not confirmed",
+    "WTI exact settlement price not confirmed"
+  ],
+  "headline": "AI stocks led a second day of gains on Wall Street, but November still ended as the S&P 500's worst month since March, with a Fed hike next week fully priced.",
+  "numbers": [
+    {
+      "as_of": "Mon 30 Nov close (preliminary)",
+      "chg": 46.27,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7343.76,
+      "pct": 0.63,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks"
+    },
+    {
+      "as_of": "Mon 30 Nov close (preliminary)",
+      "chg": 318.46,
+      "key": "nasdaq",
+      "label": "Nasdaq",
+      "level": 24447.96,
+      "pct": 1.32,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks"
+    },
+    {
+      "as_of": "Mon 30 Nov close (preliminary)",
+      "chg": 20.52,
+      "key": "dow",
+      "label": "Dow",
+      "level": 50795.46,
+      "pct": 0.04,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks"
+    },
+    {
+      "as_of": "Mon 30 Nov close (vs Fri 27 Nov 4.69%)",
+      "chg_bp": 5,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.74,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+    },
+    {
+      "as_of": "Mon 30 Nov close (vs Fri 27 Nov 4.94%)",
+      "chg_bp": -1,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 4.93,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+    },
+    {
+      "as_of": "Range 3.75–4.00% since 17 Sep 2026",
+      "chg_bp": 0,
+      "key": "fedfunds",
+      "label": "Fed funds target, upper bound",
+      "level": 4,
+      "source": "Federal Reserve",
+      "unit": "%",
+      "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
+    }
+  ],
+  "numbers_note": "Only the Nasdaq's 1.3% passed the 1% filter; the 2-year's 5bp rise against a flat 10-year shows the move is about the Fed, not growth.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Straits Times)",
+      "text": "The S&P 500 rose 0.63% and the Nasdaq 1.32% as Alphabet and other AI stocks extended their recovery; even so the S&P 500 lost about 3% in November, its biggest monthly fall since March, and traders are fully pricing a quarter-point Fed hike next week.",
+      "url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks"
+    },
+    {
+      "kind": "reported",
+      "source": "US Treasury",
+      "text": "Treasury yields: the 2-year rose 5bp to 4.74% while the 10-year slipped 1bp to 4.93%, so the curve flattened.",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "text": "WTI settled near US$82 in thin post-Thanksgiving trade, marking oil's first monthly drop since June as Middle East exports recover and OPEC+ deferred its quota decisions.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-posts-first-monthly-decline-june-rising-supply"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "Nvidia CEO Jensen Huang's interview with congressional committees on Tuesday will be under oath, a House Foreign Affairs Committee spokesperson said.",
+      "url": "https://www.channelnewsasia.com/business/nvidia-ceo-jensen-huangs-congressional-interview-be-under-oath-6594001"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "A 5bp rise in the 2-year against a flat 10-year is the rate-hike bet doing the work: short yields price the Fed, while the AI bounce is not yet moving long-term growth views.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-01T06:55:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times (Bloomberg)",
+      "time_myt": "Tue 1 Dec, 06:23",
+      "title": "Oil marks first monthly fall since June on rising supply",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-posts-first-monthly-decline-june-rising-supply"
+    },
+    {
+      "outlet": "CNA (Reuters)",
+      "time_myt": "Tue 1 Dec, 06:17",
+      "title": "Huang's congressional interview to be under oath",
+      "url": "https://www.channelnewsasia.com/business/nvidia-ceo-jensen-huangs-congressional-interview-be-under-oath-6594001"
+    },
+    {
+      "outlet": "The Straits Times (Reuters)",
+      "time_myt": "Tue 1 Dec, 05:35",
+      "title": "Wall Street closes higher on Alphabet and AI rebound",
+      "url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Tue 1 Dec",
+      "title": "Daily par yield curve, November 2026",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+    },
+    {
+      "outlet": "FMT (Reuters)",
+      "time_myt": "Mon 30 Nov, 10:00",
+      "title": "Dollar near 20-month high on AI rally and Fed bets",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/30/dollar-hovers-near-20-month-high-on-ai-rally-hawkish-fed-bets"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "",
+      "title": "Policy rate target range",
+      "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
+    }
+  ],
+  "v": 1
+}
