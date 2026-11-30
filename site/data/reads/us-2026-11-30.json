@@ -179,5 +179,114 @@
       "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
     }
   ],
+  "us_open": {
+    "as_of": "09:45 ET / 22:45 MYT (cash-open index levels not yet confirmed; futures as of 08:24 ET)",
+    "board": [
+      {
+        "as_of": "08:24 ET",
+        "chg": 29.75,
+        "key": "sp500",
+        "label": "S&P 500 (E-mini futures)",
+        "level": null,
+        "pct": 0.41,
+        "source": "Reuters (via Kitco)",
+        "url": "https://www.kitco.com/news/off-the-wire/2026-11-30/us-stocks-set-higher-open-ai-trade-steadies-after-volatile-run"
+      },
+      {
+        "as_of": "08:24 ET",
+        "chg": 214,
+        "key": "nasdaq",
+        "label": "Nasdaq 100 (E-mini futures)",
+        "level": null,
+        "pct": 0.8,
+        "source": "Reuters (via Kitco)",
+        "url": "https://www.kitco.com/news/off-the-wire/2026-11-30/us-stocks-set-higher-open-ai-trade-steadies-after-volatile-run"
+      },
+      {
+        "as_of": "08:24 ET",
+        "chg": 106,
+        "key": "dow",
+        "label": "Dow (E-mini futures)",
+        "level": null,
+        "pct": 0.21,
+        "source": "Reuters (via Kitco)",
+        "url": "https://www.kitco.com/news/off-the-wire/2026-11-30/us-stocks-set-higher-open-ai-trade-steadies-after-volatile-run"
+      },
+      {
+        "as_of": "06:20 ET",
+        "chg": null,
+        "key": "brent",
+        "label": "Brent (US$/bbl)",
+        "level": 91.77,
+        "pct": 1,
+        "source": "AP (via CP24)",
+        "url": "https://www.cp24.com/news/money/2026/11/30/world-stocks-advance-following-last-weeks-recovery-on-wall-street/"
+      },
+      {
+        "as_of": "09:47 ET (spot)",
+        "chg": null,
+        "key": "gold",
+        "label": "Gold (US$/oz)",
+        "level": 3620.96,
+        "pct": null,
+        "source": "Alpha Vantage",
+        "url": null
+      }
+    ],
+    "drivers": [
+      {
+        "kind": "reported",
+        "source": "Reuters (via Kitco)",
+        "text": "AI rebound carried into Monday: at 08:24 ET Nasdaq 100 E-minis were up 0.8%, S&P 500 E-minis 0.41% and Dow E-minis 0.21%. Premarket, Micron rose 4.5%, AMD and Broadcom more than 2.2%, and Anthropic 6.4% after falling below its $83 IPO price last week; Nvidia fell 2.4% amid its leadership turmoil. Reuters said investors were weighing bargain hunting against worries that heavy AI spending has yet to show solid returns.",
+        "url": "https://www.kitco.com/news/off-the-wire/2026-11-30/us-stocks-set-higher-open-ai-trade-steadies-after-volatile-run"
+      },
+      {
+        "kind": "reported",
+        "source": "AP (via CP24)",
+        "text": "Asia led the way: Kospi +6.2% to 5,221.17, Taiex +4.6%, Nikkei 225 +2.3% to 60,070.75 on tech buying. Brent rose 1% to US$91.77 after major OPEC+ members ended a meeting without disclosing 2027 production targets; China's factory activity contracted for a second month.",
+        "url": "https://www.cp24.com/news/money/2026/11/30/world-stocks-advance-following-last-weeks-recovery-on-wall-street/"
+      },
+      {
+        "kind": "reported",
+        "source": "Reuters (via Kitco)",
+        "text": "Rates backdrop unchanged: money markets fully price a quarter-point Fed hike at next week's meeting, with November payrolls due Friday; Reuters noted higher borrowing costs add to worries over financing the AI build-out.",
+        "url": "https://www.kitco.com/news/off-the-wire/2026-11-30/us-stocks-set-higher-open-ai-trade-steadies-after-volatile-run"
+      },
+      {
+        "kind": "inference",
+        "source": "Desk inference",
+        "text": "Opening shape: futures pointed to a gap up versus Friday's close, led by tech; whether the first 15 minutes extended or faded it is not confirmed. With a Fed hike fully priced and oil firmer, this is a positioning bounce in AI names, not a change in the rates story.",
+        "url": null
+      }
+    ],
+    "for_tomorrow": "Asia already front-ran this move (Kospi +6.2%, Taiex +4.6%), so a modest tech-led US gain that holds is confirmation, not fresh news: expect a steady-to-firmer Asian open and support for Bursa's tech and data-centre names. With a Fed hike fully priced and Brent above US$90, the ringgit stays on the soft side against a firm dollar; oil helps energy counters more than the currency.",
+    "gaps": [
+      "Cash-open levels for the S&P 500, Nasdaq and Dow not confirmed",
+      "UST 10Y and dollar index (DXY) intraday levels not confirmed",
+      "Gold change vs prior close not confirmed"
+    ],
+    "published_at": "2026-11-30T22:55:00+08:00",
+    "setup": "US stocks were set for a tech-led gap higher, with Nasdaq 100 futures up 0.8% before the bell, as beaten-down AI and chip shares extended last week's rebound.",
+    "watch": [
+      {
+        "event": "Nvidia CEO Jensen Huang meets House committees behind closed doors",
+        "region": "US",
+        "time_myt": "Tue 1 Dec (US daytime; time not confirmed)",
+        "why": "Any hint of tighter chip-export or governance action would undercut the AI rebound driving today's open; a quiet session lets it run."
+      },
+      {
+        "event": "Huang's public Senate Banking Committee hearing",
+        "region": "US",
+        "time_myt": "Thu 3 Dec (US daytime; time not confirmed)",
+        "why": "Public testimony is the bigger headline risk for Nvidia and the chip complex Bursa's tech names track."
+      },
+      {
+        "event": "November nonfarm payrolls",
+        "region": "US",
+        "time_myt": "Fri 4 Dec, 21:30",
+        "why": "A hot print hardens the December hike and pushes yields up, which reversed rallies all month; a soft one would let the tech bounce extend."
+      }
+    ]
+  },
   "v": 1
 }
