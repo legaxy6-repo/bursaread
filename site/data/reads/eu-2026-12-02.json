@@ -1,0 +1,183 @@
+{
+  "area": "eu",
+  "calendar": [],
+  "corrections": [
+    {
+      "now": "The source gives the 643.92 close and says European shares 'ended flat'; it does not give Friday's close or a +0.07 change",
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-log-modest-november-loss-ai-concerns-spanish-elections-focus",
+      "was": "Stoxx 600 643.92, +0.07 (+0.01%) vs Friday's 643.85",
+      "where": "Europe read, 1 Dec"
+    }
+  ],
+  "covers": "Europe Tue 1 Dec close",
+  "date": "2026-12-02",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "building",
+      "text": "Traders price a 99% chance of a 25bp hike, according to LSEG data, even after the softer inflation reading.",
+      "title": "ECB hike on 17 December",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/banks-commodity-shares-lift-europes-stoxx-600-inflation-data-focus"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "status": "fading",
+      "text": "No new market reaction to Spain's election was reported this session.",
+      "title": "Europe's election season",
+      "url": null
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "status": "fading",
+      "text": "No further tech-led gains this session; the rise came from miners, energy and banks.",
+      "title": "European tech rebound",
+      "url": null
+    }
+  ],
+  "for_malaysia": "Rates channel: Europe slowing inflation is a small offset to the US yield jump, but not enough to stop global yields rising. Trade channel: steady European demand matters for Malaysian electronics and palm oil exports, and nothing in this session changed that.",
+  "gaps": [
+    "DAX and FTSE 100 closes not confirmed",
+    "Bund and gilt 10-year yields not confirmed"
+  ],
+  "headline": "European stocks rose 0.7% for a fourth straight day as eurozone inflation slowed more than expected to 3.7%, but a 17 December ECB hike is still almost fully priced.",
+  "numbers": [
+    {
+      "as_of": "Tue 1 Dec close",
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 648.76,
+      "pct": 0.7,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/banks-commodity-shares-lift-europes-stoxx-600-inflation-data-focus"
+    },
+    {
+      "as_of": "ECB reference rate, Tue 1 Dec (14:15 CET), vs Mon 30 Nov 1.0894",
+      "chg": 0.0013,
+      "key": "eurusd",
+      "label": "EUR/USD",
+      "level": 1.0907,
+      "pct": 0.12,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Tue 1 Dec, cross of ECB reference rates (14:15 CET), vs Mon 30 Nov 1.3048",
+      "chg": 0.0008,
+      "key": "gbpusd",
+      "label": "GBP/USD",
+      "level": 1.3056,
+      "pct": 0.06,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Since 16 Sep 2026; next decision 17 Dec",
+      "chg_bp": 0,
+      "key": "ecb",
+      "label": "ECB deposit rate",
+      "level": 2.5,
+      "source": "ECB",
+      "unit": "%",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Since 5 Nov 2026",
+      "chg_bp": 0,
+      "key": "boe",
+      "label": "BoE Bank Rate",
+      "level": 4,
+      "source": "Bank of England",
+      "unit": "%",
+      "url": "https://www.bankofengland.co.uk/boeapps/database/Bank-Rate.asp"
+    }
+  ],
+  "numbers_note": "Nothing passed the filter; a steady up day, with the data surprise in inflation rather than prices.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The Stoxx 600 rose 0.7% to 648.76, a fourth straight gain, led by miners (+1.6%), energy (+2.1%) and eurozone banks (+1.4%); Vestas jumped 8.3% on a BofA upgrade.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/banks-commodity-shares-lift-europes-stoxx-600-inflation-data-focus"
+    },
+    {
+      "kind": "reported",
+      "source": "Eurostat",
+      "text": "Eurozone inflation eased to 3.7% in November from 4.0% in October; energy inflation slowed to 18.1% from 21.0% and services to 3.1% from 3.3%.",
+      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "Inflation came in below the 3.9% expected in a Reuters poll and core inflation eased to 2.4%, but it is still close to twice the ECB's target, and policymakers have all but promised a hike on 17 December.",
+      "url": "https://www.businesstimes.com.sg/international/eurozone-inflation-eases-december-rate-hike-still-likely"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "The euro rose to US$1.0925 after the data, then fell back to US$1.0859, down 0.2%, as the dollar rallied on US data and the oil jump.",
+      "url": "https://www.channelnewsasia.com/business/dollar-rises-fourth-day-data-oil-prices-jump-6594626"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "Softer inflation did not change ECB pricing, and the euro's swing came from the dollar side, not Europe. For Europe the bigger question is whether the ECB stops after December, which this data supports.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-02T06:51:35+08:00",
+  "sources": [
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Wed 2 Dec, 06:16",
+      "title": "Banks and miners lift Stoxx 600 for a fourth day",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/banks-commodity-shares-lift-europes-stoxx-600-inflation-data-focus"
+    },
+    {
+      "outlet": "Reuters (via CNA)",
+      "time_myt": "Wed 2 Dec, 04:17",
+      "title": "Dollar up a fourth day on US data and oil",
+      "url": "https://www.channelnewsasia.com/business/dollar-rises-fourth-day-data-oil-prices-jump-6594626"
+    },
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Tue 1 Dec, 18:46",
+      "title": "Eurozone inflation eases; December hike still likely",
+      "url": "https://www.businesstimes.com.sg/international/eurozone-inflation-eases-december-rate-hike-still-likely"
+    },
+    {
+      "outlet": "Eurostat",
+      "time_myt": "Tue 1 Dec, 18:00",
+      "title": "Flash estimate: euro area inflation 3.7% in November",
+      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Tue 1 Dec",
+      "title": "Euro reference rates, 1 Dec",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Tue 1 Dec",
+      "title": "Key ECB interest rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "outlet": "Bank of England",
+      "time_myt": "Tue 1 Dec",
+      "title": "Bank Rate history",
+      "url": "https://www.bankofengland.co.uk/boeapps/database/Bank-Rate.asp"
+    },
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Mon 30 Nov, 06:14",
+      "title": "European shares end flat, small November loss",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-log-modest-november-loss-ai-concerns-spanish-elections-focus"
+    }
+  ],
+  "v": 1
+}

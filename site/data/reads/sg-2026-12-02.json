@@ -1,0 +1,107 @@
+{
+  "area": "sg",
+  "calendar": [],
+  "corrections": [],
+  "covers": "SGX Tue 1 Dec close",
+  "date": "2026-12-02",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "status": "building",
+      "text": "A day after PM Wong vowed to contest the US claims, Balakrishnan said Singapore will negotiate but not 'surrender' its long-term interests.",
+      "title": "US tariff of up to 20% on Singapore",
+      "url": "https://www.channelnewsasia.com/singapore/singapore-us-tariffs-vivian-balakrishnan-national-interests-negotiations-6592261"
+    },
+    {
+      "kind": "reported",
+      "source": "AFP (via The Straits Times)",
+      "status": "building",
+      "text": "Huang told US lawmakers that Singapore-based Megaspeed had not diverted chips to China 'to the best of my knowledge'.",
+      "title": "US chip curbs on South-east Asia",
+      "url": "https://www.straitstimes.com/world/united-states/nvidias-jensen-huang-says-he-did-not-believe-alice-huang-was-a-chinese-intelligence-operative"
+    }
+  ],
+  "for_malaysia": "Trade channel: Malaysia faces the same US pressure on tariffs and chip routing as Singapore, so Singapore's talks are a preview of what Malaysia may face. Currency: the Singapore dollar barely moved, while the ringgit weakened to 3.2013 per Singapore dollar on Tuesday (The Star).",
+  "gaps": [
+    "SORA for 1 Dec not confirmed"
+  ],
+  "headline": "The STI rose 0.2% to 4,998.69, just short of 5,000, while the foreign minister said Singapore will negotiate on US tariffs but will not compromise its national interests.",
+  "numbers": [
+    {
+      "as_of": "Tue 1 Dec close",
+      "chg": 10.13,
+      "key": "sti",
+      "label": "Straits Times Index",
+      "level": 4998.69,
+      "pct": 0.2,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sti-0-2-against-mixed-regional-showing"
+    },
+    {
+      "as_of": "Tue 1 Dec, cross of ECB reference rates (14:15 CET), vs Mon 30 Nov 1.2916",
+      "chg": -0.0002,
+      "key": "usdsgd",
+      "label": "USD/SGD",
+      "level": 1.2914,
+      "pct": -0.02,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    }
+  ],
+  "numbers_note": "Quiet: nothing passed the filter.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The STI gained 0.2% (10.13 points) to 4,998.69, led by Hongkong Land (+2.5%); AEM rebounded 6.1% after an analyst called its fall over a US trade-secrets lawsuit 'excessive'.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sti-0-2-against-mixed-regional-showing"
+    },
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "text": "Foreign Minister Vivian Balakrishnan said Singapore will negotiate on the proposed US tariff of up to 20% in good faith but will not compromise national interests, including retirement savings under the CPF, and that ASEAN cannot yet negotiate as a bloc.",
+      "url": "https://www.channelnewsasia.com/singapore/singapore-us-tariffs-vivian-balakrishnan-national-interests-negotiations-6592261"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "5,000 is a round number, not a signal. The tariff talks are the real risk to Singapore's export-heavy companies and to the Singapore dollar.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-02T06:51:35+08:00",
+  "sources": [
+    {
+      "outlet": "AFP (via The Straits Times)",
+      "time_myt": "Tue 1 Dec, 22:45",
+      "title": "Huang tells House panels he gave no secrets",
+      "url": "https://www.straitstimes.com/world/united-states/nvidias-jensen-huang-says-he-did-not-believe-alice-huang-was-a-chinese-intelligence-operative"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Tue 1 Dec, 18:29",
+      "title": "STI up 0.2% as region mixed",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sti-0-2-against-mixed-regional-showing"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "Tue 1 Dec, 17:26",
+      "title": "Bursa snaps five-day run; ringgit slips",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/01/fbm-klci-snaps-five-day-rally-holds-above-1600"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Tue 1 Dec, 15:30",
+      "title": "Balakrishnan: Singapore will negotiate on tariffs, not surrender interests",
+      "url": "https://www.channelnewsasia.com/singapore/singapore-us-tariffs-vivian-balakrishnan-national-interests-negotiations-6592261"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Tue 1 Dec",
+      "title": "Euro reference rates, 1 Dec",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    }
+  ],
+  "v": 1
+}

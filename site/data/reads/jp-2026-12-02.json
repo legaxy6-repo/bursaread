@@ -1,0 +1,117 @@
+{
+  "area": "jp",
+  "calendar": [],
+  "corrections": [],
+  "covers": "Tokyo Tue 1 Dec close",
+  "date": "2026-12-02",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Japan Times)",
+      "status": "building",
+      "text": "Officials are reported to see a high chance of a hike to 1.5% on 18 December, and swaps price about 93%.",
+      "title": "BoJ December hike watch",
+      "url": "https://www.japantimes.co.jp/business/2026/12/01/economy/boj-officials-december-hike/"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "new",
+      "text": "The dollar is trading just under 160 yen, a level traders see as a possible trigger for intervention.",
+      "title": "Yen near 160",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/us-dollar-retreats-20-month-high-labour-data"
+    }
+  ],
+  "for_malaysia": "Currency channel: a weak yen makes Japanese goods cheaper against Malaysian exporters and lowers the ringgit value of yen income; a BoJ hike or intervention that lifts the yen would ease that. Rates channel: higher Japanese rates can draw Japanese money home from Asian bonds, MGS included, though that is slow-moving.",
+  "gaps": [
+    "TOPIX close not confirmed",
+    "JGB 10-year yield for 1 Dec not yet published"
+  ],
+  "headline": "A quiet day for the Nikkei (+0.5%); the story is a December BoJ hike, which officials reportedly see as highly likely and swaps price at about 93%.",
+  "numbers": [
+    {
+      "as_of": "Tue 1 Dec close",
+      "key": "nikkei",
+      "label": "Nikkei 225",
+      "level": 60355.85,
+      "pct": 0.47,
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/01/fbm-klci-snaps-five-day-rally-holds-above-1600"
+    },
+    {
+      "as_of": "Tue 1 Dec, cross of ECB reference rates (14:15 CET), vs Mon 30 Nov 159.64",
+      "chg": 0.23,
+      "key": "usdjpy",
+      "label": "USD/JPY",
+      "level": 159.87,
+      "pct": 0.14,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Current rate; next decision 18 Dec",
+      "chg_bp": 0,
+      "key": "boj",
+      "label": "BoJ policy rate",
+      "level": 1.25,
+      "source": "Bloomberg (via The Japan Times)",
+      "unit": "%",
+      "url": "https://www.japantimes.co.jp/business/2026/12/01/economy/boj-officials-december-hike/"
+    }
+  ],
+  "numbers_note": "Nothing passed the filter; a quiet session with the yen pinned just under 160.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Star",
+      "text": "The Nikkei 225 rose 0.47% to 60,355.85.",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/01/fbm-klci-snaps-five-day-rally-holds-above-1600"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Japan Times)",
+      "text": "BoJ officials see a high probability of raising the rate from 1.25% at the meeting ending 18 December, according to people familiar with the matter; overnight index swaps imply about a 93% chance of a hike to 1.5%.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/01/economy/boj-officials-december-hike/"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The yen traded at 159.71 per dollar, close to the 160 level traders worry could prompt Japanese intervention.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/us-dollar-retreats-20-month-high-labour-data"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "A BoJ hike that is 93% priced will do little for the yen on its own while the Fed is also hiking; the yen near 160 is what makes intervention, not the BoJ, the bigger near-term swing factor.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-02T06:51:35+08:00",
+  "sources": [
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Tue 1 Dec, 20:19",
+      "title": "Dollar eases from 20-month high before US jobs data",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/us-dollar-retreats-20-month-high-labour-data"
+    },
+    {
+      "outlet": "Bloomberg (via The Japan Times)",
+      "time_myt": "Tue 1 Dec, 19:02",
+      "title": "BoJ officials see high chance of December hike",
+      "url": "https://www.japantimes.co.jp/business/2026/12/01/economy/boj-officials-december-hike/"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "Tue 1 Dec, 17:26",
+      "title": "Bursa snaps five-day run; regional closes",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/01/fbm-klci-snaps-five-day-rally-holds-above-1600"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Tue 1 Dec",
+      "title": "Euro reference rates, 1 Dec",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    }
+  ],
+  "v": 1
+}

@@ -1,0 +1,129 @@
+{
+  "area": "cn",
+  "calendar": [],
+  "corrections": [],
+  "covers": "Shanghai and Hong Kong Tue 1 Dec close",
+  "date": "2026-12-02",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Japan Times)",
+      "status": "building",
+      "text": "The rally from Beijing's order for state investors to buy stocks slowed, and investors said more steps are needed for a lasting recovery.",
+      "title": "Beijing's market support push",
+      "url": "https://www.japantimes.co.jp/business/2026/12/01/markets/beijing-sliding-stocks/"
+    },
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "status": "building",
+      "text": "Beijing hit back at the US advisory, calling it a smear and urging Washington to stop 'unilateral restrictive measures'.",
+      "title": "US warning on China business risk",
+      "url": "https://www.channelnewsasia.com/east-asia/china-slams-us-business-risks-warning-advisory-6596466"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "new",
+      "text": "Licences will be needed from 29 December to export some legged robots and parts, a new lever in the tech rivalry with the US.",
+      "title": "China robot export controls",
+      "url": "https://www.businesstimes.com.sg/international/global/china-imposes-export-controls-certain-robots-and-related-technology"
+    }
+  ],
+  "for_malaysia": "Trade channel: each new round of US–China tech controls (US chip curbs, now Chinese robot curbs) raises compliance risk for Malaysian firms in the chip and electronics supply chain. Sentiment channel: a stalling China rally removes one support for Asian risk appetite and for Bursa's China-linked names.",
+  "gaps": [
+    "Onshore yuan close not confirmed",
+    "1-year loan prime rate not confirmed"
+  ],
+  "headline": "Mainland stocks snapped their state-backed rally and Hong Kong slipped, as new Chinese export controls on some robots hit robot makers; the index moves were small.",
+  "numbers": [
+    {
+      "as_of": "Tue 1 Dec close",
+      "key": "shcomp",
+      "label": "Shanghai Composite",
+      "level": 3653.22,
+      "pct": -0.58,
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/01/fbm-klci-snaps-five-day-rally-holds-above-1600"
+    },
+    {
+      "as_of": "Tue 1 Dec close",
+      "key": "csi300",
+      "label": "CSI 300",
+      "level": 4082.27,
+      "pct": -0.78,
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/01/fbm-klci-snaps-five-day-rally-holds-above-1600"
+    },
+    {
+      "as_of": "Tue 1 Dec close",
+      "key": "hsi",
+      "label": "Hang Seng",
+      "level": 22800.89,
+      "pct": -0.44,
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/01/fbm-klci-snaps-five-day-rally-holds-above-1600"
+    }
+  ],
+  "numbers_note": "Nothing passed the 1% filter: a pause after the policy rally, not a reversal.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Star",
+      "text": "The CSI 300 fell 0.78% to 4,082.27, the Shanghai Composite 0.58% to 3,653.22 and the Hang Seng 0.44% to 22,800.89.",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/01/fbm-klci-snaps-five-day-rally-holds-above-1600"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "China will require export licences for certain legged and wheel-legged robots, joints and related software from 29 December, citing national security; Unitree fell 8% and Ubtech 2.8%, and Citi saw no immediate supply-chain impact but rising geopolitical risk.",
+      "url": "https://www.businesstimes.com.sg/international/global/china-imposes-export-controls-certain-robots-and-related-technology"
+    },
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "text": "China's commerce ministry called Monday's US advisory on business risks in China 'malicious interference', about two weeks before Trump is expected to meet Xi at the G20 in Miami.",
+      "url": "https://www.channelnewsasia.com/east-asia/china-slams-us-business-risks-warning-advisory-6596466"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Japan Times)",
+      "text": "Beijing's unprecedented order for state investors to buy more stocks set off the sharpest rally in two years, but as it slowed, investors said more measures would be needed for a durable recovery.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/01/markets/beijing-sliding-stocks/"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "Sub-1% falls after last week's state-driven surge are noise. The test is whether the 'national team' keeps buying on down days; a rally that needs official buying to hold is fragile.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-02T06:51:35+08:00",
+  "sources": [
+    {
+      "outlet": "CNA",
+      "time_myt": "Tue 1 Dec, 22:12",
+      "title": "China calls US business-risk advisory interference",
+      "url": "https://www.channelnewsasia.com/east-asia/china-slams-us-business-risks-warning-advisory-6596466"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "Tue 1 Dec, 17:26",
+      "title": "Bursa snaps five-day run; regional closes",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/01/fbm-klci-snaps-five-day-rally-holds-above-1600"
+    },
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Tue 1 Dec, 12:43",
+      "title": "China puts export controls on some robots",
+      "url": "https://www.businesstimes.com.sg/international/global/china-imposes-export-controls-certain-robots-and-related-technology"
+    },
+    {
+      "outlet": "Reuters (via The Japan Times)",
+      "time_myt": "Tue 1 Dec, 12:27",
+      "title": "Why Beijing worries about falling stocks",
+      "url": "https://www.japantimes.co.jp/business/2026/12/01/markets/beijing-sliding-stocks/"
+    }
+  ],
+  "v": 1
+}
