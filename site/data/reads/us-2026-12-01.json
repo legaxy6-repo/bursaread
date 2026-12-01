@@ -187,5 +187,105 @@
       "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
     }
   ],
+  "us_open": {
+    "as_of": "09:45 ET / 22:45 MYT (index levels at the 09:30 ET open)",
+    "board": [
+      {
+        "as_of": "09:30 ET open",
+        "chg": 23.7,
+        "key": "sp500",
+        "label": "S&P 500",
+        "level": 7368.47,
+        "pct": 0.32,
+        "source": "Reuters (via The Standard)",
+        "url": "https://www.thestandard.com.hk/finance/article/350172/SP-500-Nasdaq-open-higher-as-AI-stocks-continue-to-recover"
+      },
+      {
+        "as_of": "09:30 ET open",
+        "chg": 87.2,
+        "key": "nasdaq",
+        "label": "Nasdaq",
+        "level": 24566.44,
+        "pct": 0.36,
+        "source": "Reuters (via The Standard)",
+        "url": "https://www.thestandard.com.hk/finance/article/350172/SP-500-Nasdaq-open-higher-as-AI-stocks-continue-to-recover"
+      },
+      {
+        "as_of": "08:10 ET",
+        "chg": 1.6,
+        "key": "brent",
+        "label": "Brent (US$/bbl)",
+        "level": 92.04,
+        "pct": null,
+        "source": "AP (via WPTF)",
+        "url": "https://www.wptf.com/2026/12/01/wall-street-poised-to-open-with-gains-after-logging-third-straight-losing-month/"
+      },
+      {
+        "as_of": "09:46 ET (spot)",
+        "chg": null,
+        "key": "gold",
+        "label": "Gold (US$/oz)",
+        "level": 3635.55,
+        "pct": null,
+        "source": "Alpha Vantage",
+        "url": null
+      }
+    ],
+    "drivers": [
+      {
+        "kind": "reported",
+        "source": "AP (via WPTF)",
+        "text": "Nvidia rose 4.3% premarket ahead of reinstated CEO Jensen Huang's closed-door House interview, as lawmakers probe whether its advanced chips reached China in breach of export controls; Micron, Broadcom and Intel were each up 2.8%, and S&P 500 futures were up 0.7% at 08:10 ET.",
+        "url": "https://www.wptf.com/2026/12/01/wall-street-poised-to-open-with-gains-after-logging-third-straight-losing-month/"
+      },
+      {
+        "kind": "reported",
+        "source": "Reuters (via Yerepouni Daily News)",
+        "text": "Rates are the counterweight: traders see a Fed hike on 9 Dec as a certainty (CME FedWatch), the 2-year yield rose about 4bp to 4.77% and the 10-year as much as 5bp to 4.98% before the US open, and an FT report that OpenAI is struggling to close a $20bn funding round revived AI valuation worries.",
+        "url": "https://www.yerepouni-news.com/stocks-start-december-higher-as-dollar-eases-fed-and-ai-in-focus/"
+      },
+      {
+        "kind": "inference",
+        "source": "Desk inference",
+        "text": "Opening shape: a gap up, but a small one. The S&P 500's 0.32% gain at the bell is about half the 0.7% futures gain at 08:10 ET, so part of the pre-market bounce was sold into. Whether the first 15 minutes extended or faded the open is not confirmed.",
+        "url": null
+      }
+    ],
+    "for_tomorrow": "If this open holds, Korea and Taiwan get another chip-led prop on Wednesday, but Bursa has little AI exposure so the lift there is marginal. The channel that matters for the ringgit is rates: a fully priced Fed hike and a 2-year near 4.8% keep the dollar firm and cap any ringgit gain; a 0.3% open is noise until JOLTS and ISM at 23:00 MYT.",
+    "published_at": "2026-12-01T22:48:00+08:00",
+    "setup": "Wall Street opened modestly higher as Nvidia and other AI chip stocks extended their rebound ahead of Jensen Huang's closed-door House interview, but the gain was about half what futures signalled, with rising Treasury yields on a fully priced Fed hike acting as the cap.",
+    "watch": [
+      {
+        "event": "Jensen Huang's closed-door, under-oath interview with House committees",
+        "region": "US",
+        "time_myt": "Tue 1 Dec, from about 22:00",
+        "why": "Leaks of damaging answers on China chip diversion would reverse Nvidia's pre-market pop and the AI-led open; a quiet session lets the rebound hold."
+      },
+      {
+        "event": "JOLTS job openings (October) and ISM manufacturing (November)",
+        "region": "US",
+        "time_myt": "Tue 1 Dec, 23:00",
+        "why": "Firm numbers push yields and hike bets higher and would likely fade the open; soft ones ease the rate cap and support the rebound."
+      },
+      {
+        "event": "Marvell Technology earnings, after the US close",
+        "region": "US",
+        "time_myt": "Wed 2 Dec, after 05:00",
+        "why": "A strong AI-networking outlook would confirm the chip rebound into Asia's open; a miss would reopen November's AI-spending doubts."
+      },
+      {
+        "event": "Huang's public testimony before the Senate Banking Committee",
+        "region": "US",
+        "time_myt": "Thu 3 Dec, US daytime (Thu night MYT, time TBC)",
+        "why": "The public version of today's risk: a clean hearing removes a headline overhang; new export-control threats would hit chips again."
+      },
+      {
+        "event": "November nonfarm payrolls",
+        "region": "US",
+        "time_myt": "Fri 4 Dec, 21:30",
+        "why": "The last big input before the 9 Dec Fed meeting: a strong print raises odds of further hikes in 2027 and pressures equities and Asian FX."
+      }
+    ]
+  },
   "v": 1
 }
