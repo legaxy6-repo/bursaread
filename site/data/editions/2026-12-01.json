@@ -1,0 +1,550 @@
+{
+  "bursa_date": "2026-11-30",
+  "calendar": [
+    {
+      "event": "Jensen Huang's closed-door interview with House committees, under oath",
+      "region": "US",
+      "source": "Reuters (via CNA)",
+      "time_myt": "Tue 1 Dec, from about 22:00",
+      "url": "https://www.channelnewsasia.com/business/nvidia-ceo-jensen-huangs-congressional-interview-be-under-oath-6594001",
+      "why": "Any finding on chip diversion via South-east Asia would revive the AI sell-off and hit regional server and chip supply chains."
+    },
+    {
+      "event": "ISM manufacturing (November) and JOLTS job openings (October)",
+      "region": "US",
+      "source": "Reuters (via FMT)",
+      "time_myt": "Tue 1 Dec, 23:00",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/30/dollar-hovers-near-20-month-high-on-ai-rally-hawkish-fed-bets",
+      "why": "Strong numbers would cement next week's hike and push bets on more in 2027; weak ones would revive talk of a pause."
+    },
+    {
+      "event": "Public Senate Banking hearing on Nvidia and chip diversion to China",
+      "region": "US",
+      "source": "AFP (via CNA)",
+      "time_myt": "Thu 3 Dec, time not stated",
+      "url": "https://www.channelnewsasia.com/world/jensen-huang-nvidia-us-congress-scrutiny-6590496",
+      "why": "Malaysia-bound hardware is now named in the diversion probe; tougher rules would land on Johor data centres and Penang E&E."
+    },
+    {
+      "event": "US employment data, November",
+      "region": "US",
+      "source": "Bernama",
+      "time_myt": "Fri 4 Dec, 21:30",
+      "url": "https://www.bernama.com/tv/news.php?id=2640663",
+      "why": "Bank Muamalat expects a healthy print that argues for tighter Fed policy, which keeps the dollar bid; a weak one is the ringgit's best chance."
+    },
+    {
+      "event": "FOMC decision (meeting 8–9 Dec ET)",
+      "region": "US",
+      "source": "Bernama (via Malay Mail)",
+      "time_myt": "Thu 10 Dec, about 03:00",
+      "url": "https://www.malaymail.com/news/money/2026/11/30/ringgit-gains-elsewhere-but-the-us-dollar-proves-a-tougher-opponent/245402",
+      "why": "A hike with BNM on hold widens the US–Malaysia rate gap; a signal that it is the last one is what would ease pressure on USD/MYR."
+    }
+  ],
+  "corrections": [
+    {
+      "now": "−8bp, from −107bp (MGS 3.78% on 26 Nov vs UST 4.85% on 25 Nov)",
+      "source": "US Treasury",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611",
+      "was": "−6bp, from −109bp",
+      "where": "Morning Read 30 Nov, MGS–UST 10Y spread change"
+    },
+    {
+      "now": "No confirmed 27 Nov session close: that figure was a daily reference price that also prints weekend values, so the history row stays blank",
+      "source": "Alpha Vantage",
+      "url": null,
+      "was": "US$3,653.96 (+86.24, +2.42%) shown as a 27 Nov price",
+      "where": "Morning Read 30 Nov board, Gold (27 Nov)"
+    }
+  ],
+  "covers": "Bursa Mon 30 Nov close · Europe Mon 30 Nov (close not confirmed) · US Mon 30 Nov close",
+  "date": "2026-12-01",
+  "desk": {
+    "check": [
+      "The bank's own AUD/MYR board rate and spread, not BNM's middle rate",
+      "Today's BNM rates, since Monday's 5pm fix is already a day old",
+      "Tonight's US ISM and JOLTS (23:00) and Friday's payrolls, which can move the dollar again",
+      "The deposit's tenure and early-uplift terms before any conversion talk"
+    ],
+    "explain": "At BNM's 5pm middle rate, AUD/MYR fell to 2.7286 on Monday from 2.7526 (−0.87%), while USD/MYR barely moved (4.1215 from 4.1225). A ringgit cross is built from two US-dollar prices, so the drop came from the Aussie losing ground to the US dollar, about 0.85% on the AUD/USD rate implied by BNM's figures, not from ringgit strength. Bank Muamalat's chief economist said expectations of Fed tightening in December and 2027 lifted the greenback; no reporter gave an Australia-specific reason. The euro moved the same way after Spain's election (EUR/MYR −0.44%). The deposit's interest rate hasn't changed; only the ringgit value of the principal moved, and that matters only when it is converted.",
+    "question": "My Australian dollar deposit is worth less in ringgit today, but the ringgit didn't strengthen against the US dollar. Why?"
+  },
+  "fx": [
+    {
+      "as_of": "30 Nov, BNM 5pm middle",
+      "chg": -0.001,
+      "key": "usdmyr",
+      "label": "USD/MYR",
+      "level": 4.1215,
+      "pct": -0.02,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "30 Nov, BNM 5pm middle",
+      "chg": -0.0023,
+      "key": "sgdmyr",
+      "label": "SGD/MYR",
+      "level": 3.195,
+      "pct": -0.07,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "30 Nov, BNM 5pm middle",
+      "chg": 0,
+      "key": "cnymyr",
+      "label": "CNY/MYR",
+      "level": 0.6195,
+      "pct": 0,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "30 Nov, BNM 5pm middle",
+      "chg": -0.024,
+      "key": "audmyr",
+      "label": "AUD/MYR",
+      "level": 2.7286,
+      "pct": -0.87,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "30 Nov, BNM 5pm middle",
+      "chg": -0.02,
+      "key": "eurmyr",
+      "label": "EUR/MYR",
+      "level": 4.4999,
+      "pct": -0.44,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "30 Nov, BNM 5pm middle",
+      "chg": -0.0209,
+      "key": "gbpmyr",
+      "label": "GBP/MYR",
+      "level": 5.3901,
+      "pct": -0.39,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "30 Nov, BNM 5pm middle",
+      "chg": -0.0044,
+      "key": "jpymyr100",
+      "label": "JPY/MYR (per 100)",
+      "level": 2.5811,
+      "pct": -0.17,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "US Mon 30 Nov close",
+      "chg": null,
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": null,
+      "pct": null,
+      "source": null,
+      "url": null
+    }
+  ],
+  "gaps": [
+    "MGS closing yields for 30 Nov not yet published by BNM",
+    "MYOR for 30 Nov not yet published; board shows 27 Nov",
+    "Brent and gold closes for 30 Nov not confirmed",
+    "Dollar index close not confirmed",
+    "European closing levels for Monday not confirmed"
+  ],
+  "headline": "An AI-led Asian rebound lifted the KLCI 1.27% back above 1,600 to 1,609.40, while the ringgit held flat on the dollar (BNM 5pm 4.1215) but gained on the euro and Aussie as a fully priced Fed hike kept the greenback bid.",
+  "learn": {
+    "answer": "It rises about 0.5% as well. The Aussie leg is unchanged, so the whole move comes from the ringgit weakening against the dollar, and the customer's AUD is worth more ringgit even though nothing happened in Australia.",
+    "body": "Most ringgit crosses are built from two US-dollar prices: AUD/MYR is roughly AUD/USD multiplied by USD/MYR. On Monday BNM's 5pm USD/MYR barely moved (4.1225 to 4.1215), yet AUD/MYR fell 0.87% to 2.7286, so almost all of the drop came from AUD/USD, which BNM's own rates imply slid from about 0.6677 to 0.6620. EUR/MYR fell 0.44% the same way, with the euro dipping after Spain's election. That is how Bernama could report the ringgit gaining against most majors while slipping against the dollar: one broad dollar move shows up in every cross at once. On any cross move, the desk's first question is which leg moved.",
+    "concept": "Cross rates: why AUD/MYR can fall while USD/MYR stands still",
+    "question": "If USD/MYR rises 0.5% and AUD/USD is unchanged, what happens to AUD/MYR?"
+  },
+  "markets": [
+    {
+      "as_of": "30 Nov 5pm close (range 1,590.80–1,609.40)",
+      "chg": 20.16,
+      "key": "klci",
+      "label": "FBM KLCI",
+      "level": 1609.4,
+      "pct": 1.27,
+      "source": "Bernama (via Malay Mail)",
+      "url": "https://www.malaymail.com/news/money/2026/11/30/bursa-malaysia-ends-november-with-a-bang-reclaiming-the-1600-mark/245400"
+    },
+    {
+      "as_of": "Mon 30 Nov close (preliminary)",
+      "chg": 46.27,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7343.76,
+      "pct": 0.63,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks"
+    },
+    {
+      "as_of": "Mon 30 Nov settle",
+      "chg": null,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": null,
+      "pct": null,
+      "source": null,
+      "url": null
+    },
+    {
+      "as_of": "30 Nov close, Feb 2027 contract",
+      "chg": -44,
+      "key": "cpo_3m",
+      "label": "CPO 3rd month (RM/t)",
+      "level": 4264,
+      "pct": -1.02,
+      "source": "Bernama",
+      "url": "https://www.bernama.com/en/market/news.php?id=2641781"
+    },
+    {
+      "as_of": "Mon 30 Nov close",
+      "chg": null,
+      "key": "gold",
+      "label": "Gold (US$/oz)",
+      "level": null,
+      "pct": null,
+      "source": null,
+      "url": null
+    }
+  ],
+  "numbers_note": "Only the KLCI (+1.27%), AUD/MYR (−0.87%) and CPO (−1.02%) cleared the move filter; USD/MYR (−0.02%) and the US 10-year (−1bp) were noise, so the ringgit story was the dollar beating the euro and Aussie, not anything Malaysian.",
+  "one_thing": {
+    "steps": [
+      {
+        "fact": "Seoul surged more than 6% as AI stocks powered an Asian rebound, with SK hynix up more than 11% and Kioxia more than 12%.",
+        "kind": "reported",
+        "node": "Asia Mon",
+        "source": "AFP (via Malay Mail)",
+        "url": "https://www.malaymail.com/news/money/2026/11/30/seoul-surges-more-than-6pc-as-ai-stocks-power-asian-market-rebound/245390"
+      },
+      {
+        "fact": "The FBM KLCI rose 20.16 points (1.27%) to 1,609.40, closing at its intraday high after a mid-morning low of 1,590.80, on turnover of RM4.48 billion; Rakuten Trade's Thong Pak Leng credited renewed buying in semiconductor and AI-related stocks after Wall Street's tech-led rally on Friday.",
+        "kind": "reported",
+        "node": "Bursa Mon",
+        "source": "Bernama (via Malay Mail)",
+        "url": "https://www.malaymail.com/news/money/2026/11/30/bursa-malaysia-ends-november-with-a-bang-reclaiming-the-1600-mark/245400"
+      },
+      {
+        "fact": "The euro dipped against the dollar after Spain's Popular Party and Vox won a clear majority in a snap election, ousting Pedro Sánchez's Socialists.",
+        "kind": "reported",
+        "node": "Europe Mon",
+        "source": "AFP (via Malay Mail)",
+        "url": "https://www.malaymail.com/news/money/2026/11/30/seoul-surges-more-than-6pc-as-ai-stocks-power-asian-market-rebound/245390"
+      },
+      {
+        "fact": "At BNM's 5pm middle rate USD/MYR was all but unchanged at 4.1215 (from 4.1225), but EUR/MYR fell 0.44% to 4.4999 and AUD/MYR 0.87% to 2.7286.",
+        "kind": "reported",
+        "node": "Ringgit",
+        "source": "BNM",
+        "url": "https://www.bnm.gov.my/exchange-rates"
+      },
+      {
+        "fact": "By the 6pm close the ringgit had slipped to 4.1230/1280 per US dollar from 4.1190/1230, which Bank Muamalat's Mohd Afzanizam Abdul Rashid put down to expectations of Fed tightening in December and 2027.",
+        "kind": "reported",
+        "node": "Ringgit",
+        "source": "Bernama (via Malay Mail)",
+        "url": "https://www.malaymail.com/news/money/2026/11/30/ringgit-gains-elsewhere-but-the-us-dollar-proves-a-tougher-opponent/245402"
+      },
+      {
+        "fact": "Overnight the 2-year Treasury yield rose 5bp to 4.74% while the 10-year slipped 1bp to 4.93%.",
+        "kind": "reported",
+        "node": "US Mon",
+        "source": "US Treasury",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+      },
+      {
+        "fact": "When the dollar is strong against everything, USD/MYR can look calm while the ringgit gains on the euro and Aussie; the driver is the Fed hike being priced into the 2-year, so Friday's payrolls, not Bursa's AI rally, decide the next ringgit move.",
+        "kind": "inference",
+        "node": "So what",
+        "source": "Desk inference",
+        "url": null
+      }
+    ],
+    "title": "A strong dollar, a flat USD/MYR, and the ringgit's crosses doing the moving"
+  },
+  "published_at": "2026-12-01T07:20:00+08:00",
+  "rates": [
+    {
+      "as_of": "MPC 5 Nov 2026 (held)",
+      "chg_bp": 0,
+      "key": "opr",
+      "label": "OPR",
+      "level": 2.75,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://www.bnm.gov.my/-/monetary-policy-statement-05112026"
+    },
+    {
+      "as_of": "27 Nov (latest published; BNM posts MYOR the next business day)",
+      "chg_bp": 1,
+      "key": "myor",
+      "label": "MYOR (overnight)",
+      "level": 2.76,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/data-catalogue/myor_daily"
+    },
+    {
+      "as_of": "30 Nov close",
+      "chg_bp": null,
+      "key": "mgs3",
+      "label": "MGS 3Y",
+      "level": null,
+      "source": null,
+      "unit": "%",
+      "url": null
+    },
+    {
+      "as_of": "30 Nov close",
+      "chg_bp": null,
+      "key": "mgs5",
+      "label": "MGS 5Y",
+      "level": null,
+      "source": null,
+      "unit": "%",
+      "url": null
+    },
+    {
+      "as_of": "30 Nov close",
+      "chg_bp": null,
+      "key": "mgs10",
+      "label": "MGS 10Y",
+      "level": null,
+      "source": null,
+      "unit": "%",
+      "url": null
+    },
+    {
+      "as_of": "Mon 30 Nov close (vs Fri 27 Nov 4.69%)",
+      "chg_bp": 5,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.74,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+    },
+    {
+      "as_of": "Mon 30 Nov close (vs Fri 27 Nov 4.94%)",
+      "chg_bp": -1,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 4.93,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+    },
+    {
+      "as_of": "Needs MGS 10Y for 30 Nov",
+      "chg_bp": null,
+      "key": "spread_bp",
+      "label": "MGS–UST 10Y spread",
+      "level": null,
+      "source": "Desk calc",
+      "unit": "bp",
+      "url": null
+    }
+  ],
+  "sections": [
+    {
+      "headline": "Malaysia is now named in the Nvidia diversion story just as Huang testifies under oath, and KL says it will enforce US data-centre chip rules.",
+      "key": "chips_dc",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "AFP (via Malay Mail)",
+          "text": "Gigabyte is investigating whether a GB300 NVL72 server rack with Nvidia chips found in a Shanghai data centre is the unit it shipped to a Malaysian client in 2025; it said the client signed an undertaking not to resell.",
+          "url": "https://www.malaymail.com/news/money/2026/11/30/taiwans-gigabyte-probes-possible-diversion-of-malaysia-bound-nvidia-ai-hardware-to-china/245389"
+        },
+        {
+          "kind": "reported",
+          "source": "Bernama (via Malay Mail)",
+          "text": "Deputy trade minister Sim Tze Tzin said Malaysia will comply with US rules for data centres using US chips, after the US Bureau of Industry and Security directed Malaysia and four other countries to follow its rule on chips of 5 nanometres and below.",
+          "url": "https://www.malaymail.com/news/malaysia/2026/11/30/miti-malaysia-to-enforce-us-rules-on-data-centres-using-advanced-american-chips/245322"
+        },
+        {
+          "kind": "reported",
+          "source": "Reuters (via CNA)",
+          "text": "Nvidia CEO Jensen Huang's interview with congressional committees on Tuesday will be under oath, a House Foreign Affairs Committee spokesperson said.",
+          "url": "https://www.channelnewsasia.com/business/nvidia-ceo-jensen-huangs-congressional-interview-be-under-oath-6594001"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "Monday's Bursa rally was bought on AI and semiconductor names; the same theme now carries Malaysia-specific compliance risk, so a bad headline from Washington this week could unwind it faster than a macro shock.",
+          "url": null
+        }
+      ],
+      "title": "Chips & data centres",
+      "trigger": "US export-control news; Malaysia-bound Nvidia rack under investigation"
+    },
+    {
+      "headline": "A December Fed hike is fully priced and local economists now talk of more in 2027, keeping the dollar bid even on a quiet USD/MYR day.",
+      "key": "rates_ringgit",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "Bernama (via Malay Mail)",
+          "text": "Bank Muamalat's Mohd Afzanizam Abdul Rashid said expectations of Fed tightening in December and 2027 strengthened the greenback, and that he expects Friday's payrolls to show a healthy labour market that calls for a more restrictive stance.",
+          "url": "https://www.malaymail.com/news/money/2026/11/30/ringgit-gains-elsewhere-but-the-us-dollar-proves-a-tougher-opponent/245402"
+        },
+        {
+          "kind": "reported",
+          "source": "Reuters (via The Straits Times)",
+          "text": "Traders are fully pricing a quarter-point Fed hike next week, even as AI stocks lifted the S&P 500 0.63% on Monday.",
+          "url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks"
+        },
+        {
+          "kind": "reported",
+          "source": "US Treasury",
+          "text": "The 2-year Treasury yield rose 5bp to 4.74% while the 10-year fell 1bp to 4.93%, a flattening that points at the Fed rather than growth.",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "USD/MYR was flat at BNM's 5pm fix (4.1215) but weaker by the 6pm close (4.1230/1280): the dollar bid came late in the day. With the OPR at 2.75%, a Fed hike to a 4.25% upper bound would widen the policy gap to 150bp.",
+          "url": null
+        }
+      ],
+      "title": "Fed & BNM",
+      "trigger": "Reported shift in expectations: Fed tightening seen in December and 2027; UST 2Y +5bp"
+    },
+    {
+      "headline": "Bursa beat its 2026 IPO market-cap target by about RM10 billion and now wants bigger listings and more foreign money.",
+      "key": "deals",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "Bernama (via Malay Mail)",
+          "text": "Bursa Malaysia CEO Datuk Fad'l Mohamed said 2026 IPO market capitalisation reached about RM44 billion against a RM34 billion target, from 60 IPOs so far this year, matching 2025's full-year count.",
+          "url": "https://www.malaymail.com/news/money/2026/11/30/bursa-malaysia-beats-2026-ipo-market-cap-target-by-rm10b-eyes-bigger-listings/245386"
+        },
+        {
+          "kind": "reported",
+          "source": "Bernama (via Malay Mail)",
+          "text": "He said Bursa now targets market capitalisation rather than IPO count, will announce its 2027 KPI in January, and wants more foreign participation to improve price discovery.",
+          "url": "https://www.malaymail.com/news/money/2026/11/30/bursa-malaysia-beats-2026-ipo-market-cap-target-by-rm10b-eyes-bigger-listings/245386"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "The window is open on the domestic side: the KLCI is back above 1,600 and Monday's turnover was RM4.48 billion. The limit is foreign demand, which a Fed still hiking and a strong dollar make harder to win for ringgit-priced deals.",
+          "url": null
+        }
+      ],
+      "title": "Deal tape",
+      "trigger": "IPO market data from Bursa's CEO"
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "CNA (Reuters)",
+      "time_myt": "1 Dec, 06:17",
+      "title": "Huang's congressional interview to be under oath",
+      "url": "https://www.channelnewsasia.com/business/nvidia-ceo-jensen-huangs-congressional-interview-be-under-oath-6594001"
+    },
+    {
+      "outlet": "The Straits Times (Reuters)",
+      "time_myt": "1 Dec, 05:35",
+      "title": "Wall Street ends higher on Alphabet and AI rebound",
+      "url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "1 Dec",
+      "title": "Daily par yield curve, November 2026",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "30 Nov, 21:20",
+      "title": "CPO futures slip on high inventories and weak exports",
+      "url": "https://www.bernama.com/en/market/news.php?id=2641781"
+    },
+    {
+      "outlet": "Malay Mail (Bernama)",
+      "time_myt": "30 Nov, 18:31",
+      "title": "Ringgit firmer on majors but softer on the dollar",
+      "url": "https://www.malaymail.com/news/money/2026/11/30/ringgit-gains-elsewhere-but-the-us-dollar-proves-a-tougher-opponent/245402"
+    },
+    {
+      "outlet": "Malay Mail (Bernama)",
+      "time_myt": "30 Nov, 18:19",
+      "title": "KLCI reclaims 1,600 to end November",
+      "url": "https://www.malaymail.com/news/money/2026/11/30/bursa-malaysia-ends-november-with-a-bang-reclaiming-the-1600-mark/245400"
+    },
+    {
+      "outlet": "Malay Mail (AFP)",
+      "time_myt": "30 Nov, 17:39",
+      "title": "Gigabyte probes possible diversion of Malaysia-bound Nvidia rack",
+      "url": "https://www.malaymail.com/news/money/2026/11/30/taiwans-gigabyte-probes-possible-diversion-of-malaysia-bound-nvidia-ai-hardware-to-china/245389"
+    },
+    {
+      "outlet": "Malay Mail (Bernama)",
+      "time_myt": "30 Nov, 17:34",
+      "title": "Bursa beats 2026 IPO market-cap target",
+      "url": "https://www.malaymail.com/news/money/2026/11/30/bursa-malaysia-beats-2026-ipo-market-cap-target-by-rm10b-eyes-bigger-listings/245386"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "30 Nov, 17:00",
+      "title": "Exchange rates, 5pm middle",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "outlet": "Malay Mail (AFP)",
+      "time_myt": "30 Nov",
+      "title": "AI stocks drive Asian rebound; euro dips after Spain vote",
+      "url": "https://www.malaymail.com/news/money/2026/11/30/seoul-surges-more-than-6pc-as-ai-stocks-power-asian-market-rebound/245390"
+    },
+    {
+      "outlet": "Malay Mail (Bernama)",
+      "time_myt": "30 Nov, 12:37",
+      "title": "Miti says Malaysia will enforce US data-centre chip rules",
+      "url": "https://www.malaymail.com/news/malaysia/2026/11/30/miti-malaysia-to-enforce-us-rules-on-data-centres-using-advanced-american-chips/245322"
+    },
+    {
+      "outlet": "FMT (Reuters)",
+      "time_myt": "30 Nov, 10:00",
+      "title": "Dollar near 20-month high on AI rally and Fed bets",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/11/30/dollar-hovers-near-20-month-high-on-ai-rally-hawkish-fed-bets"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "30 Nov",
+      "title": "MYOR daily series",
+      "url": "https://data.bnm.gov.my/data-catalogue/myor_daily"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "",
+      "title": "Week-ahead outlook and US data calendar",
+      "url": "https://www.bernama.com/tv/news.php?id=2640663"
+    },
+    {
+      "outlet": "CNA (AFP)",
+      "time_myt": "",
+      "title": "Huang faces US congressional scrutiny",
+      "url": "https://www.channelnewsasia.com/world/jensen-huang-nvidia-us-congress-scrutiny-6590496"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "",
+      "title": "Monetary Policy Statement, 5 Nov 2026",
+      "url": "https://www.bnm.gov.my/-/monetary-policy-statement-05112026"
+    }
+  ],
+  "v": 1
+}
