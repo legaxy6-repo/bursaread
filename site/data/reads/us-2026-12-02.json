@@ -203,5 +203,110 @@
       "url": "https://adpemploymentreport.com/"
     }
   ],
+  "us_open": {
+    "as_of": "09:45 ET / 22:45 MYT",
+    "board": [
+      {
+        "as_of": "09:30 ET open",
+        "chg": -13.5,
+        "key": "sp500",
+        "label": "S&P 500",
+        "level": 7390.68,
+        "pct": -0.18,
+        "source": "Reuters (via The Standard)",
+        "url": "https://www.thestandard.com.hk/finance/article/350287/SP-500-Nasdaq-open-lower-as-AI-rebound-fizzles-Fed-in-focus"
+      },
+      {
+        "as_of": "09:30 ET open",
+        "chg": -118.6,
+        "key": "nasdaq",
+        "label": "Nasdaq",
+        "level": 24681.47,
+        "pct": -0.48,
+        "source": "Reuters (via The Standard)",
+        "url": "https://www.thestandard.com.hk/finance/article/350287/SP-500-Nasdaq-open-lower-as-AI-rebound-fizzles-Fed-in-focus"
+      },
+      {
+        "as_of": "09:30 ET open",
+        "chg": 16.8,
+        "key": "dow",
+        "label": "Dow",
+        "level": 50952.09,
+        "pct": 0.03,
+        "source": "Reuters (via The Standard)",
+        "url": "https://www.thestandard.com.hk/finance/article/350287/SP-500-Nasdaq-open-lower-as-AI-rebound-fizzles-Fed-in-focus"
+      },
+      {
+        "as_of": "spot, 2 Dec 14:47 (provider timestamp); change vs prior close not confirmed",
+        "chg": null,
+        "key": "gold",
+        "label": "Gold (US$/oz)",
+        "level": 3655.01,
+        "pct": null,
+        "source": "Alpha Vantage",
+        "url": null
+      }
+    ],
+    "drivers": [
+      {
+        "kind": "reported",
+        "source": "Reuters (via The Standard)",
+        "text": "Opening shape: a small gap lower for tech after Tuesday's rally. At the open the S&P 500 fell 0.18% to 7,390.68 and the Nasdaq 0.48% to 24,681.47, while the Dow rose 0.03% to 50,952.09; Reuters put it down to fatigue in the AI rebound and rate expectations for next week's Fed meeting.",
+        "url": "https://www.thestandard.com.hk/finance/article/350287/SP-500-Nasdaq-open-lower-as-AI-rebound-fizzles-Fed-in-focus"
+      },
+      {
+        "kind": "reported",
+        "source": "CNBC",
+        "text": "Nvidia is the AI-side catalyst: lawmakers who questioned CEO Jensen Huang on Tuesday say he acknowledged some Nvidia chips had been diverted to China, which appears to conflict with his earlier claims.",
+        "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+      },
+      {
+        "kind": "reported",
+        "source": "Reuters (via KELO)",
+        "text": "ADP private payrolls rose 76,000 in November, a touch below the 80,000 forecast, and October was revised down to 67,000 from 86,000. Not enough to move the Fed debate; Friday's BLS report is expected to show nonfarm payrolls up 90,000 with unemployment at 4.1%.",
+        "url": "https://kelo.com/2026/12/02/us-private-payrolls-increase-moderately-in-november-adp-says/"
+      },
+      {
+        "kind": "inference",
+        "source": "Desk inference",
+        "text": "This is a rotation, not a risk-off move: money is coming out of chips and going into blue chips, and the S&P 500 is barely changed. The real pressure on Asia is still the rates side (10-year Treasury above 5% and a strong dollar), not this open.",
+        "url": null
+      }
+    ],
+    "for_tomorrow": "Desk inference: if this split holds, expect a soft start for chip-heavy Taiwan and Korea and Bursa's tech names, but no broad Asian sell-off: the S&P 500's move is close to noise. For the ringgit, today's open changes little; the strong dollar and Treasury yields above 5% remain the pressure, and Friday's payrolls matter more.",
+    "gaps": [
+      "UST 10Y, dollar index and Brent at the open not confirmed",
+      "Index direction after the first 15 minutes not confirmed",
+      "Gold change vs Tuesday not confirmed"
+    ],
+    "published_at": "2026-12-02T22:58:00+08:00",
+    "setup": "US stocks opened split: the S&P 500 and Nasdaq slipped while the Dow edged up, as the recent recovery in AI shares showed fatigue and investors weighed next week's Fed decision.",
+    "watch": [
+      {
+        "event": "Nvidia general counsel Tim Teter questioned by House lawmakers in a closed-door session",
+        "region": "US",
+        "time_myt": "Wed 2 Dec, tonight (time not announced)",
+        "why": "New detail on what Nvidia knew about chip diversion would deepen the chip selling; little news would let the AI trade steady into the close."
+      },
+      {
+        "event": "Jensen Huang's public Senate Banking Committee hearing",
+        "region": "US",
+        "time_myt": "Thu 3 Dec, US session (time not confirmed)",
+        "why": "The first public testimony; a clean session could reverse today's chip weakness, while new admissions would extend it into Asia's Friday open."
+      },
+      {
+        "event": "BLS November jobs report (consensus: payrolls +90,000, unemployment 4.1%)",
+        "region": "US",
+        "time_myt": "Fri 4 Dec, 21:30",
+        "why": "A strong number lifts the odds of a half-point Fed hike and pushes yields and the dollar higher; a weak one eases the rates pressure that has held back Asian currencies."
+      },
+      {
+        "event": "Fed rate decision and new projections",
+        "region": "US",
+        "time_myt": "Thu 10 Dec, 03:00",
+        "why": "A quarter-point hike is priced in; the signal on January is what will move Treasuries, the dollar and the ringgit."
+      }
+    ]
+  },
   "v": 1
 }
