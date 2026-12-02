@@ -1,0 +1,123 @@
+{
+  "area": "sg",
+  "calendar": [],
+  "corrections": [],
+  "covers": "SGX Wed 2 Dec close",
+  "date": "2026-12-03",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "status": "new",
+      "text": "SIA's share drop followed its plan to inject up to US$942 million into Air India; IG said it added to pressure on the index.",
+      "title": "SIA's Air India cash call",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-fall-banks-sia-close-lower-sti-down-0-5"
+    },
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "status": "building",
+      "text": "UOB's Jester Koh flagged new US licensing rules on exports of advanced AI chips and servers to markets including Singapore and Malaysia as a risk to electronics sentiment.",
+      "title": "US chip curbs on South-east Asia",
+      "url": "https://www.straitstimes.com/business/spore-factory-activity-rises-in-november-as-manufacturers-push-to-fulfil-higher-orders"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "status": "fading",
+      "text": "No new negotiating step was reported this session; a broker cited the tariff backdrop only as background pressure.",
+      "title": "US tariff of up to 20% on Singapore",
+      "url": null
+    }
+  ],
+  "for_malaysia": "Desk inference: trade channel. Singapore's electronics orders at multi-year highs point to firm regional demand for AI hardware that also runs through Penang and Kulim, but the same new US licensing rules cover Malaysia, so the upside comes with compliance risk.",
+  "gaps": [],
+  "headline": "The STI fell 0.5% to 4,972.75 as REITs slid on Fed hike bets and SIA dropped 5.3% on its Air India cash injection; factory activity edged up in November.",
+  "numbers": [
+    {
+      "as_of": "Wed 2 Dec close",
+      "chg": -25.94,
+      "key": "sti",
+      "label": "Straits Times Index",
+      "level": 4972.75,
+      "pct": -0.5,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-fall-banks-sia-close-lower-sti-down-0-5"
+    },
+    {
+      "as_of": "Wed 2 Dec, cross of ECB reference rates (14:15 CET), vs Tue 1 Dec 1.2914",
+      "chg": 0.0033,
+      "key": "usdsgd",
+      "label": "USD/SGD",
+      "level": 1.2947,
+      "pct": 0.26,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Value date Tue 1 Dec (published 2 Dec), vs Mon 30 Nov 1.4484%",
+      "chg_bp": -8.27,
+      "key": "sora",
+      "label": "SORA",
+      "level": 1.3657,
+      "source": "MAS",
+      "unit": "%",
+      "url": "https://eservices.mas.gov.sg/statistics/dir/DomesticInterestRates.aspx"
+    }
+  ],
+  "numbers_note": "Desk inference: nothing passed the filter; SORA's 8bp dip is normal day-to-day movement in an overnight rate, not a policy signal.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The STI lost 0.5% to 4,972.75. IG's Jaycee Lai said REITs were the main drag as markets price a December Fed hike with Treasury yields around 5%.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-fall-banks-sia-close-lower-sti-down-0-5"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "Singapore Airlines was the worst STI stock, down 5.3% to S$6.39, after news it will inject up to 87 billion rupees (US$942 million) into loss-making Air India.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-fall-banks-sia-close-lower-sti-down-0-5"
+    },
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "text": "The manufacturing PMI rose to 51.5 in November from 51.4, its 16th month of expansion, led by electronics at 52.7; new export orders for electronics hit their highest since March 2018, DBS's Chua Han Teng said.",
+      "url": "https://www.straitstimes.com/business/spore-factory-activity-rises-in-november-as-manufacturers-push-to-fulfil-higher-orders"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "The STI's fall was ordinary (under 1%). REITs falling on US rate bets is the textbook reaction: higher yields elsewhere make their payouts look less attractive.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-03T07:02:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Wed 2 Dec, 21:00",
+      "title": "Singapore factory activity rises in November on electronics",
+      "url": "https://www.straitstimes.com/business/spore-factory-activity-rises-in-november-as-manufacturers-push-to-fulfil-higher-orders"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Wed 2 Dec, 18:17",
+      "title": "STI down 0.5% as banks and SIA close lower",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-fall-banks-sia-close-lower-sti-down-0-5"
+    },
+    {
+      "outlet": "MAS",
+      "time_myt": "Wed 2 Dec",
+      "title": "Domestic interest rates: SORA",
+      "url": "https://eservices.mas.gov.sg/statistics/dir/DomesticInterestRates.aspx"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Wed 2 Dec, 21:15",
+      "title": "Euro foreign exchange reference rates, 2 Dec",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    }
+  ],
+  "v": 1
+}

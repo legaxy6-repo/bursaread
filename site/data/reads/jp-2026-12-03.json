@@ -1,0 +1,130 @@
+{
+  "area": "jp",
+  "calendar": [],
+  "corrections": [],
+  "covers": "Tokyo Wed 2 Dec close",
+  "date": "2026-12-03",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "status": "building",
+      "text": "Pricing for a hike at the 18 December meeting rose to about 95%, and the weak yen adds pressure on the BoJ to move.",
+      "title": "BoJ December hike watch",
+      "url": "https://www.japantimes.co.jp/business/2026/12/02/markets/yen-weak-july-intervention-risk/"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "building",
+      "text": "The yen broke 160 and then 161 per dollar; Tokyo repeated its warning but one analyst expects no intervention before next week's Fed and BoJ meetings.",
+      "title": "Yen past 160",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/us-dollar-firm-fed-hike-bets-yen-161-puts-japan-intervention-focus"
+    }
+  ],
+  "for_malaysia": "Desk inference: currency channel. A yen at 161 shows how hard the strong dollar is pressing on Asian currencies, the ringgit included. If Tokyo intervenes, the dollar could ease across Asia; until then, a cheap yen also makes Japanese exports more competitive against regional rivals.",
+  "gaps": [
+    "TOPIX close not confirmed",
+    "JGB 10-year yield for 2 Dec not yet published"
+  ],
+  "headline": "The yen broke through 161 per dollar, its weakest since July, despite a fresh warning from Tokyo; the Nikkei rose a quiet 0.46%.",
+  "numbers": [
+    {
+      "as_of": "Wed 2 Dec close",
+      "chg": null,
+      "key": "nikkei",
+      "label": "Nikkei 225",
+      "level": 60632.73,
+      "pct": 0.46,
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/02/fbm-klci-holds-above-1600-ringgit-slumps-to-one-year-low"
+    },
+    {
+      "as_of": "Wed 2 Dec, cross of ECB reference rates (14:15 CET), vs Tue 1 Dec 159.87",
+      "chg": 1.49,
+      "key": "usdjpy",
+      "label": "USD/JPY",
+      "level": 161.36,
+      "pct": 0.93,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Current rate; next decision 18 Dec",
+      "chg_bp": 0,
+      "key": "boj",
+      "label": "BoJ policy rate",
+      "level": 1.25,
+      "source": "Bloomberg (via The Japan Times)",
+      "unit": "%",
+      "url": "https://www.japantimes.co.jp/business/2026/12/01/economy/boj-officials-december-hike/"
+    }
+  ],
+  "numbers_note": "Desk inference: USD/JPY's 0.93% rise passed the 0.5% currency filter and took it past the 160-161 zone where Japan intervened before; the Nikkei's 0.46% was noise.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "text": "The yen broke ¥160 per dollar and traded as weak as ¥160.90, its weakest since July, after strong US job-openings data lifted bets on faster Fed hikes. Finance Minister Satsuki Katayama said the stance to take 'decisive action when needed' is unchanged.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/02/markets/yen-weak-july-intervention-risk/"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "Later in the day the yen weakened as far as ¥161.47 per dollar and last traded at ¥161.36 in European trade, a four-month low; one Gaitame.com analyst said he does not expect intervention this week.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/us-dollar-firm-fed-hike-bets-yen-161-puts-japan-intervention-focus"
+    },
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "text": "Markets price about a 95% chance of a BoJ rate hike at the meeting ending 18 December (Totan ICAP data, Wednesday morning).",
+      "url": "https://www.japantimes.co.jp/business/2026/12/02/markets/yen-weak-july-intervention-risk/"
+    },
+    {
+      "kind": "reported",
+      "source": "The Star",
+      "text": "The Nikkei 225 closed 0.46% higher at 60,632.73.",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/02/fbm-klci-holds-above-1600-ringgit-slumps-to-one-year-low"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "The yen's fall is a dollar story more than a Japan story: it is weakening even with a December BoJ hike almost fully priced, which says markets expect the Fed to keep outpacing the BoJ.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-03T07:02:00+08:00",
+  "sources": [
+    {
+      "outlet": "ECB",
+      "time_myt": "Wed 2 Dec, 21:15",
+      "title": "Euro foreign exchange reference rates, 2 Dec",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Wed 2 Dec, 20:49",
+      "title": "Dollar firm on Fed hike bets; yen at 161 puts intervention in focus",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/us-dollar-firm-fed-hike-bets-yen-161-puts-japan-intervention-focus"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "Wed 2 Dec, 17:27",
+      "title": "KLCI holds above 1,600; regional index closes",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/02/fbm-klci-holds-above-1600-ringgit-slumps-to-one-year-low"
+    },
+    {
+      "outlet": "The Japan Times",
+      "time_myt": "Wed 2 Dec, 15:53",
+      "title": "Yen breaks 160 per dollar and weakens to July levels",
+      "url": "https://www.japantimes.co.jp/business/2026/12/02/markets/yen-weak-july-intervention-risk/"
+    },
+    {
+      "outlet": "Bloomberg (via The Japan Times)",
+      "time_myt": "Tue 1 Dec, 19:02",
+      "title": "BoJ officials said to see high chance of December hike",
+      "url": "https://www.japantimes.co.jp/business/2026/12/01/economy/boj-officials-december-hike/"
+    }
+  ],
+  "v": 1
+}

@@ -1,0 +1,231 @@
+{
+  "area": "gl",
+  "calendar": [
+    {
+      "event": "Jensen Huang's public testimony to the Senate Banking Committee",
+      "region": "US",
+      "source": "Reuters (via The Business Times)",
+      "time_myt": "Thu 3 Dec, US session (night in Malaysia; exact time not confirmed)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-wall-street-ends-mixed-nvidia-weighs-nasdaq",
+      "why": "New admissions on chip diversion could extend Nvidia's slide into Asian chip stocks on Friday; a clean session could steady the AI trade."
+    },
+    {
+      "event": "Eurozone producer prices (October)",
+      "region": "EU",
+      "source": "Reuters (via The Business Times)",
+      "time_myt": "Thu 3 Dec, 18:00 (Eurostat's usual 11:00 CET slot)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-end-two-week-high-defence-boost",
+      "why": "A hot reading would firm the case for an ECB hike beyond December; a soft one would support the view that December is the last."
+    }
+  ],
+  "corrections": [
+    {
+      "now": "BNM's 5pm middle rate for 1 Dec was 4.1310, 0.23% weaker than 4.1215 on 30 Nov; the Malaysia edition's BNM figure is the one to use.",
+      "source": "BNM",
+      "url": "https://api.bnm.gov.my/public/exchange-rate/USD/date/2026-12-01?session=1700&quote=rm",
+      "was": "The ringgit weakened 0.13% to 4.1308 per US dollar on Tuesday (a market rate)",
+      "where": "Global read, 2 Dec"
+    }
+  ],
+  "covers": "All areas: US Wed 2 Dec close, Europe and Asia Wed 2 Dec",
+  "date": "2026-12-03",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "status": "building",
+      "text": "Strong US data raised bets on faster Fed hikes, while markets price about a 95% chance of a BoJ hike on 18 December.",
+      "title": "Central banks still tightening",
+      "url": "https://www.japantimes.co.jp/business/2026/12/02/markets/yen-weak-july-intervention-risk/"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Star)",
+      "status": "building",
+      "text": "Huang has acknowledged under oath that some Nvidia chips were diverted to China, and he faces a public Senate hearing on Thursday.",
+      "title": "Nvidia and the AI trade",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/02/huang-says-nvidia-chips-were-diverted-to-china-reversing-denials"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "building",
+      "text": "Brent rose for a second day as more tankers hit mines in the Strait of Hormuz.",
+      "title": "Oil's war premium",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-extends-rally-mounting-attacks-gulf-shipping-raise-supply-concerns"
+    }
+  ],
+  "for_malaysia": "Desk inference: the strong dollar is the main channel. Rising US yields and a weak yen and euro mean the ringgit faces the same pressure as its peers, while Fitch's positive outlook is a medium-term support rather than a fix for this week. Oil near US$95 helps Petronas-linked revenue but raises costs for airlines and importers.",
+  "gaps": [
+    "Dollar index close not confirmed"
+  ],
+  "headline": "A mixed day: Nvidia's slide held Wall Street back while Europe rose to a two-week high, and the yen weakened past 161 per dollar as markets priced more Fed hikes.",
+  "numbers": [
+    {
+      "as_of": "Wed 2 Dec close",
+      "chg": null,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7401.26,
+      "pct": -0.04,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-wall-street-ends-mixed-nvidia-weighs-nasdaq"
+    },
+    {
+      "as_of": "Wed 2 Dec close",
+      "chg": null,
+      "key": "nikkei",
+      "label": "Nikkei 225",
+      "level": 60632.73,
+      "pct": 0.46,
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/02/fbm-klci-holds-above-1600-ringgit-slumps-to-one-year-low"
+    },
+    {
+      "as_of": "Wed 2 Dec close",
+      "chg": null,
+      "key": "hsi",
+      "label": "Hang Seng",
+      "level": 22663.35,
+      "pct": -0.6,
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/02/fbm-klci-holds-above-1600-ringgit-slumps-to-one-year-low"
+    },
+    {
+      "as_of": "Wed 2 Dec close",
+      "chg": null,
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 656.02,
+      "pct": 1.1,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-end-two-week-high-defence-boost"
+    },
+    {
+      "as_of": "Wed 2 Dec close (vs Tue 1 Dec 5.06%)",
+      "chg_bp": 1,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 5.07,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Wed 2 Dec settlement as reported (story timed 15:58 GMT)",
+      "chg": 0.54,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": 95.43,
+      "pct": 0.6,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-extends-rally-mounting-attacks-gulf-shipping-raise-supply-concerns"
+    },
+    {
+      "as_of": "Wed 2 Dec spot, Asian-European session (intraday)",
+      "chg": null,
+      "key": "gold",
+      "label": "Gold (US$/oz)",
+      "level": 3624,
+      "pct": 0.5,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/asian-stocks-bounce-while-dollar-climbs-on-hawkish-fed-bets"
+    }
+  ],
+  "numbers_note": "Desk inference: only the Stoxx 600 (+1.1%) passed the index filter; the bigger move was in currencies, where the yen fell 0.93% against the dollar.",
+  "points": [
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "Wall Street ended mixed: Nvidia fell 3% ahead of Huang's Senate hearing, the Nasdaq lost 0.45% and the Dow gained 0.63%.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-wall-street-ends-mixed-nvidia-weighs-nasdaq"
+    },
+    {
+      "area": "jp",
+      "kind": "reported",
+      "source": "The Japan Times",
+      "text": "The yen broke ¥160 and traded as weak as ¥160.90 per dollar, its weakest since July, after strong US data lifted Fed hike bets; Japan's finance minister repeated that Tokyo is ready to act.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/02/markets/yen-weak-july-intervention-risk/"
+    },
+    {
+      "area": "eu",
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "Europe's Stoxx 600 rose 1.1% to a two-week high, led by defence stocks after Safran's talks to buy Theon.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-end-two-week-high-defence-boost"
+    },
+    {
+      "area": "my",
+      "kind": "reported",
+      "source": "The Star",
+      "text": "Fitch revised its outlook on Malaysia's rating to positive from stable, citing strong medium-term growth and Malaysia's role in global chip supply chains.",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/02/fbm-klci-holds-above-1600-ringgit-slumps-to-one-year-low"
+    },
+    {
+      "area": "us",
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "Across markets the common thread is US rates: a 10-year Treasury yield above 5% and Fed hikes being priced are pushing the dollar up against the yen and euro, more than any single stock story.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-03T07:02:00+08:00",
+  "sources": [
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Thu 3 Dec, 06:09",
+      "title": "Oil extends gains as more Hormuz tanker attacks stir supply fears",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-extends-rally-mounting-attacks-gulf-shipping-raise-supply-concerns"
+    },
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Thu 3 Dec, 06:05",
+      "title": "European shares end at two-week high on defence gains",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-end-two-week-high-defence-boost"
+    },
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Thu 3 Dec, 05:56",
+      "title": "Wall Street ends mixed as Nvidia drags on the Nasdaq",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-wall-street-ends-mixed-nvidia-weighs-nasdaq"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Thu 3 Dec, ~05:00",
+      "title": "Daily par yield curve rates, December 2026",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "Reuters (via The Straits Times)",
+      "time_myt": "Wed 2 Dec, 19:51",
+      "title": "Stocks mixed as dollar holds gains on hawkish Fed bets",
+      "url": "https://www.straitstimes.com/business/asian-stocks-bounce-while-dollar-climbs-on-hawkish-fed-bets"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "Wed 2 Dec, 17:27",
+      "title": "KLCI holds above 1,600; Fitch outlook to positive; regional closes",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/02/fbm-klci-holds-above-1600-ringgit-slumps-to-one-year-low"
+    },
+    {
+      "outlet": "Bloomberg (via The Star)",
+      "time_myt": "Wed 2 Dec, 16:46",
+      "title": "Huang says Nvidia chips were diverted to China",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/02/huang-says-nvidia-chips-were-diverted-to-china-reversing-denials"
+    },
+    {
+      "outlet": "The Japan Times",
+      "time_myt": "Wed 2 Dec, 15:53",
+      "title": "Yen breaks 160 per dollar and weakens to July levels",
+      "url": "https://www.japantimes.co.jp/business/2026/12/02/markets/yen-weak-july-intervention-risk/"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "Wed 2 Dec, 17:07",
+      "title": "USD/MYR 5pm rate, 1 Dec",
+      "url": "https://api.bnm.gov.my/public/exchange-rate/USD/date/2026-12-01?session=1700&quote=rm"
+    }
+  ],
+  "v": 1
+}

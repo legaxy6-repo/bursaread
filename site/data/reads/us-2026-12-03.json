@@ -1,0 +1,191 @@
+{
+  "area": "us",
+  "calendar": [
+    {
+      "event": "Jensen Huang's public testimony to the Senate Banking Committee",
+      "region": "US",
+      "source": "Reuters (via The Business Times)",
+      "time_myt": "Thu 3 Dec, US session (night in Malaysia; exact time not confirmed)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-wall-street-ends-mixed-nvidia-weighs-nasdaq",
+      "why": "New admissions on chip diversion could extend Nvidia's slide into Asian chip stocks on Friday; a clean session could steady the AI trade."
+    }
+  ],
+  "corrections": [
+    {
+      "now": "The Reuters story does not mention the Fed; it says economists cautioned against putting too much weight on the report. The Fed judgement was the desk's own view.",
+      "source": "Reuters (via KELO)",
+      "url": "https://kelo.com/2026/12/02/us-private-payrolls-increase-moderately-in-november-adp-says/",
+      "was": "ADP payrolls were 'not enough to move the Fed debate', presented as reported",
+      "where": "US open update, 2 Dec"
+    }
+  ],
+  "covers": "NYSE Wed 2 Dec close",
+  "date": "2026-12-03",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Standard)",
+      "status": "building",
+      "text": "Citigroup now expects a January hike on top of next week's, calling recent data 'unambiguously hawkish' after strong job-openings and factory data. Traders price a 91.2% chance of a 25bp hike next week and 8.8% of 50bp (CME FedWatch).",
+      "title": "Fed back in hiking mode",
+      "url": "https://www.thestandard.com.hk/finance/article/350285/Citigroup-adds-January-Fed-hike-after-run-of-hawkish-data"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Star)",
+      "status": "building",
+      "text": "Huang has now acknowledged under oath that some Nvidia chips were diverted to China; his public Senate Banking Committee hearing is on Thursday.",
+      "title": "Nvidia under congressional scrutiny",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/02/huang-says-nvidia-chips-were-diverted-to-china-reversing-denials"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "building",
+      "text": "Brent settled up 0.6% at US$95.43 as more tankers hit mines in the Strait of Hormuz, after rising more than US$4 the session before; ING still expects a 2027 supply surplus.",
+      "title": "Oil's war premium",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-extends-rally-mounting-attacks-gulf-shipping-raise-supply-concerns"
+    }
+  ],
+  "for_malaysia": "Desk inference: rates channel first. A 10-year Treasury yield above 5% with more Fed hikes being priced keeps US-Malaysia rate gaps wide and the ringgit under pressure. Trade channel second: Huang's admission that chips were diverted to China raises the odds of tighter US checks on AI-chip shipments through hubs such as Malaysia, a risk for data-centre and chip-related names on Bursa.",
+  "gaps": [
+    "Dollar index close not confirmed",
+    "WTI final settlement not confirmed"
+  ],
+  "headline": "Wall Street ended mixed: Nvidia fell 3% ahead of Jensen Huang's Senate hearing and pulled the Nasdaq down 0.45%, while the Dow rose 0.63% and the 10-year Treasury yield stayed above 5%.",
+  "numbers": [
+    {
+      "as_of": "Wed 2 Dec close",
+      "chg": null,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7401.26,
+      "pct": -0.04,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-wall-street-ends-mixed-nvidia-weighs-nasdaq"
+    },
+    {
+      "as_of": "Wed 2 Dec close",
+      "chg": null,
+      "key": "nasdaq",
+      "label": "Nasdaq",
+      "level": 24689.01,
+      "pct": -0.45,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-wall-street-ends-mixed-nvidia-weighs-nasdaq"
+    },
+    {
+      "as_of": "Wed 2 Dec close",
+      "chg": null,
+      "key": "dow",
+      "label": "Dow",
+      "level": 51257.32,
+      "pct": 0.63,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-wall-street-ends-mixed-nvidia-weighs-nasdaq"
+    },
+    {
+      "as_of": "Wed 2 Dec close (vs Tue 1 Dec 4.84%)",
+      "chg_bp": 2,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.86,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Wed 2 Dec close (vs Tue 1 Dec 5.06%)",
+      "chg_bp": 1,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 5.07,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Range 3.75–4.00% since 17 Sep 2026; next decision 9 Dec (US time)",
+      "chg_bp": 0,
+      "key": "fedfunds",
+      "label": "Fed funds target, upper bound",
+      "level": 4,
+      "source": "Federal Reserve",
+      "unit": "%",
+      "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
+    }
+  ],
+  "numbers_note": "Desk inference: no index or yield passed the desk's filter (the Nasdaq's 0.45% and the 10-year's 1bp are small); the story is the level, a 10-year yield holding above 5%, not the day's change.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The S&P 500 slipped 0.04% to 7,401.26 and the Nasdaq fell 0.45% to 24,689.01, while the Dow rose 0.63% to 51,257.32. Nvidia fell 3% ahead of CEO Jensen Huang's testimony to the Senate Banking Committee on Thursday; healthcare rose 1.7%, led by Amgen (+3.4%) after a Wells Fargo upgrade.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-wall-street-ends-mixed-nvidia-weighs-nasdaq"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Star)",
+      "text": "Under oath, Huang now agrees that some Nvidia chips were diverted to China, Representative Greg Meeks said after Tuesday's closed-door questioning, reversing years of denials.",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/02/huang-says-nvidia-chips-were-diverted-to-china-reversing-denials"
+    },
+    {
+      "kind": "reported",
+      "source": "US Treasury",
+      "text": "Treasury yields edged up again: the 10-year closed at 5.07% (+1bp) and the 2-year at 4.86% (+2bp), the second straight close above 5% for the 10-year.",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "The index moves were noise; the S&P 500 barely moved. What matters is the rates backdrop: two days above 5% on the 10-year and a bank now calling for a January hike mean US rates are rising, not peaking, which keeps the dollar strong against Asian currencies.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-03T07:02:00+08:00",
+  "sources": [
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Thu 3 Dec, 06:09",
+      "title": "Oil extends gains as more Hormuz tanker attacks stir supply fears",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-extends-rally-mounting-attacks-gulf-shipping-raise-supply-concerns"
+    },
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Thu 3 Dec, 05:56",
+      "title": "Wall Street ends mixed as Nvidia drags on the Nasdaq",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-wall-street-ends-mixed-nvidia-weighs-nasdaq"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Thu 3 Dec, ~05:00",
+      "title": "Daily par yield curve rates, December 2026",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "Reuters (via The Standard)",
+      "time_myt": "Wed 2 Dec, 22:42",
+      "title": "Citigroup adds a January Fed hike to its forecast",
+      "url": "https://www.thestandard.com.hk/finance/article/350285/Citigroup-adds-January-Fed-hike-after-run-of-hawkish-data"
+    },
+    {
+      "outlet": "Bloomberg (via The Star)",
+      "time_myt": "Wed 2 Dec, 16:46",
+      "title": "Huang says Nvidia chips were diverted to China",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/02/huang-says-nvidia-chips-were-diverted-to-china-reversing-denials"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "Standing page",
+      "title": "Fed open market operations and target range",
+      "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
+    },
+    {
+      "outlet": "Reuters (via KELO)",
+      "time_myt": "Wed 2 Dec",
+      "title": "US private payrolls rise moderately in November (ADP)",
+      "url": "https://kelo.com/2026/12/02/us-private-payrolls-increase-moderately-in-november-adp-says/"
+    }
+  ],
+  "v": 1
+}
