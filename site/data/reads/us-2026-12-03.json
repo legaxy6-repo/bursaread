@@ -187,5 +187,75 @@
       "url": "https://kelo.com/2026/12/02/us-private-payrolls-increase-moderately-in-november-adp-says/"
     }
   ],
+  "us_open": {
+    "as_of": "09:45 ET / 22:45 MYT",
+    "board": [
+      {
+        "as_of": "09:48 ET (spot; change vs prior close not confirmed)",
+        "chg": null,
+        "key": "gold",
+        "label": "Gold (US$/oz)",
+        "level": 3757.91,
+        "pct": null,
+        "source": "Alpha Vantage",
+        "url": null
+      }
+    ],
+    "drivers": [
+      {
+        "kind": "reported",
+        "source": "Reuters (via KELO)",
+        "text": "Nvidia fell 3.6% premarket ahead of CEO Jensen Huang's testimony to the Senate Banking Committee, where lawmakers planned to ask about his ties to an alleged Chinese spy and AI-chip exports to China. Salesforce slid 9.3% after forecasting fourth-quarter revenue below estimates. At 7:20 a.m. ET, S&P 500 E-minis were down 1.2% and Nasdaq 100 E-minis down 1.28%.",
+        "url": "https://kelo.com/2026/12/03/wall-st-futures-fall-as-investors-await-huangs-senate-hearing/"
+      },
+      {
+        "kind": "reported",
+        "source": "Reuters (via KELO)",
+        "text": "Bitcoin hit its lowest in two years after major US tech firms jointly urged faster adoption of post-quantum cryptography, which protects encrypted data from future quantum computing attacks. Strategy and Coinbase fell sharply, while cybersecurity names (Palo Alto, CrowdStrike, Zscaler) and quantum names (IBM, D-Wave) rose. Traders price a quarter-point Fed hike next week and more than a 70% chance of another in January (CME FedWatch).",
+        "url": "https://kelo.com/2026/12/03/wall-st-futures-fall-as-investors-await-huangs-senate-hearing/"
+      },
+      {
+        "kind": "reported",
+        "source": "US Department of Labor",
+        "text": "Initial jobless claims fell 10,000 to 181,000 in the week to 28 Nov (prior week revised up to 191,000). Continuing claims rose 44,000 to 1.73 million in the week to 21 Nov. Consensus not confirmed. The labour market is still tight, which supports next week's hike.",
+        "url": "https://www.dol.gov/ui/data.pdf"
+      },
+      {
+        "kind": "reported",
+        "source": "AP (via Local10)",
+        "text": "Opening shape: a gap down. AP said the AI-stock recovery was 'faltering' after conflicting Nvidia testimony and crypto was falling sharply; just before the open, S&P 500 futures were down 0.72%, Dow futures 0.73% and Nasdaq 100 futures 0.58%. That is a smaller drop than the 1.2% losses at 7:20 a.m. Whether the first 15 minutes extended or faded the drop is not confirmed.",
+        "url": "https://www.local10.com/business/2026/12/03/world-stocks-are-mostly-higher-as-the-nvidia-inquiry-widens-in-the-us/"
+      }
+    ],
+    "for_tomorrow": "Desk inference: if this holds, expect a soft Asian open on Friday, led by chip and AI-supply-chain names, which puts Malaysia's semiconductor and data-centre stocks on Bursa in the firing line. For the ringgit, risk-off and a hawkish Fed both favour the dollar, but tonight's ISM and Friday's payrolls matter more than this open. The crypto rout is largely noise for Bursa.",
+    "published_at": "2026-12-03T22:58:00+08:00",
+    "setup": "Wall Street is set to start lower, with tech hit by Nvidia's Senate hearing and crypto hit by fears about encryption; S&P 500 futures were down about 0.7% shortly before the bell, after falling as much as 1.2% earlier.",
+    "watch": [
+      {
+        "event": "Jensen Huang's public testimony to the Senate Banking Committee",
+        "region": "US",
+        "time_myt": "Thu 3 Dec, US session (exact time not confirmed)",
+        "why": "Fresh admissions on chips diverted to China, or signs of tougher export checks, would extend the tech sell-off; a contained hearing lets the morning losses fade."
+      },
+      {
+        "event": "ISM services PMI (Nov) and factory orders (Oct)",
+        "region": "US",
+        "time_myt": "Thu 3 Dec, 23:00",
+        "why": "A strong services print or a hot prices-paid reading adds to January-hike bets and keeps pressure on stocks; a miss would ease rate fears and could cut the losses."
+      },
+      {
+        "event": "November jobs report (nonfarm payrolls, unemployment)",
+        "region": "US",
+        "time_myt": "Fri 4 Dec, 21:30",
+        "why": "The bigger macro test this week: strong payrolls lock in next week's hike and strengthen the case for January."
+      },
+      {
+        "event": "FOMC rate decision (9 Dec US time)",
+        "region": "US",
+        "time_myt": "Thu 10 Dec, 03:00",
+        "why": "A 25bp hike is priced in; the statement and dot plot will show whether January is also in play."
+      }
+    ]
+  },
   "v": 1
 }
