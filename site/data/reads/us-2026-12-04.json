@@ -1,0 +1,234 @@
+{
+  "area": "us",
+  "calendar": [
+    {
+      "event": "November jobs report (nonfarm payrolls, unemployment rate)",
+      "region": "US",
+      "source": "BLS",
+      "time_myt": "Fri 4 Dec, 21:30",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "why": "Strong hiring cements next week's hike and adds to January bets; a weak print would be the first crack in this week's run of strong data."
+    }
+  ],
+  "corrections": [
+    {
+      "now": "That Bloomberg page supports only the admission; the Thursday hearing was reported in the Reuters Wall Street close on The Business Times. The hearing took place on 3 Dec",
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-wall-street-ends-mixed-nvidia-weighs-nasdaq",
+      "was": "Huang's under-oath admission and his Thursday Senate Banking Committee hearing were both credited to a Bloomberg story on The Star",
+      "where": "US read, 3 Dec (developments)"
+    },
+    {
+      "now": "The Labor Department release gives only the figures (181,000, down 10,000; continuing claims 1.73 million); the view on the labour market and the Fed was desk inference",
+      "source": "US Department of Labor",
+      "url": "https://www.dol.gov/ui/data.pdf",
+      "was": "The jobless claims line said, as reported, \"The labour market is still tight, which supports next week's hike\"",
+      "where": "US open read, 3 Dec (drivers)"
+    }
+  ],
+  "covers": "NYSE Thu 3 Dec close",
+  "date": "2026-12-04",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "US Department of Labor",
+      "status": "building",
+      "text": "Another tight labour reading: initial jobless claims fell 10,000 to 181,000 in the week to 28 Nov, a day before the November jobs report.",
+      "title": "Fed back in hiking mode",
+      "url": "https://www.dol.gov/ui/data.pdf"
+    },
+    {
+      "kind": "reported",
+      "source": "AFP (via CNA)",
+      "status": "building",
+      "text": "The public Senate hearing took place: Huang admitted chips are being smuggled, and confirmed Nvidia gave US$25 million to Trump's White House ballroom project.",
+      "title": "Nvidia under congressional scrutiny",
+      "url": "https://www.channelnewsasia.com/world/nvidia-jensen-huang-us-senate-ai-chips-6602891"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "building",
+      "text": "The premium eased: Brent settled 2.5% lower at US$92.94 as rising US inventories and record US output outweighed more tanker attacks near Hormuz.",
+      "title": "Oil's war premium",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-8-oil-settles-2-barrel-lower-market-weighs-mounting-supply-and-gulf-tanker-attacks"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "status": "new",
+      "text": "A joint call by big US tech firms to adopt post-quantum cryptography hit crypto stocks (Strategy down over 15%, Coinbase almost 10%) and lifted cybersecurity names.",
+      "title": "Encryption scare",
+      "url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-nvidia-huang-6603466"
+    }
+  ],
+  "for_malaysia": "Desk inference: a dollar at a 21-month high and a 10-year Treasury yield above 5% both keep pressure on the ringgit through the rates and currency channels, and lower oil hurts Malaysia as a net oil exporter. The chip rally is a sentiment plus for Bursa's semiconductor names, but the DayOne–Speedmatrix split shows US chip curbs now reaching tenants in Malaysian data centres.",
+  "gaps": [
+    "2-year Treasury yield not confirmed",
+    "Official Treasury closing yields not yet confirmed"
+  ],
+  "headline": "Wall Street ended flat as Jensen Huang admitted to senators that Nvidia chips are being smuggled; chip stocks rallied anyway, and strong jobs and services data lifted the dollar for a sixth day.",
+  "numbers": [
+    {
+      "as_of": "Thu 3 Dec close",
+      "chg": null,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7405.98,
+      "pct": 0.06,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-nvidia-huang-6603466"
+    },
+    {
+      "as_of": "Thu 3 Dec close",
+      "chg": null,
+      "key": "nasdaq",
+      "label": "Nasdaq",
+      "level": 24773.02,
+      "pct": 0.34,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-nvidia-huang-6603466"
+    },
+    {
+      "as_of": "Thu 3 Dec close",
+      "chg": null,
+      "key": "dow",
+      "label": "Dow",
+      "level": 51156.87,
+      "pct": -0.2,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-nvidia-huang-6603466"
+    },
+    {
+      "as_of": "Thu 3 Dec, late New York trade as reported (intraday; Treasury's official close not yet confirmed)",
+      "chg_bp": 0.4,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 5.08,
+      "source": "Reuters (via CNA)",
+      "unit": "%",
+      "url": "https://www.channelnewsasia.com/business/stocks-rise-bitcoin-tumbles-encryption-worries-6600866"
+    },
+    {
+      "as_of": "Thu 3 Dec, late New York trade as reported (intraday; story timed 05:17 MYT Fri)",
+      "chg": null,
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 105.07,
+      "pct": 0.29,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/stocks-rise-bitcoin-tumbles-encryption-worries-6600866"
+    },
+    {
+      "as_of": "Range 3.75–4.00% since 17 Sep 2026; next decision 9 Dec (US time)",
+      "chg_bp": 0,
+      "key": "fedfunds",
+      "label": "Fed funds target, upper bound",
+      "level": 4,
+      "source": "Federal Reserve",
+      "unit": "%",
+      "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
+    },
+    {
+      "as_of": "Thu 3 Dec settlement",
+      "chg": -2.63,
+      "key": "wti",
+      "label": "WTI (US$/bbl)",
+      "level": 84.36,
+      "pct": -3,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-8-oil-settles-2-barrel-lower-market-weighs-mounting-supply-and-gulf-tanker-attacks"
+    }
+  ],
+  "numbers_note": "Only WTI's 3% fall passed the desk's filter; the index moves were noise at headline level, the real move was underneath (chips up 3.9%, cybersecurity up about 14%), and the 10-year yield sat still just above 5%.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "The S&P 500 rose 0.06% to 7,405.98, the Nasdaq 0.34% and the Dow fell 0.20%. The PHLX chip index jumped 3.9% as AMD and Micron rallied over 5%, while Nvidia closed 0.8% lower after senators confronted Huang.",
+      "url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-nvidia-huang-6603466"
+    },
+    {
+      "kind": "reported",
+      "source": "AFP (via CNA)",
+      "text": "At his first public hearing, Huang told the Senate Banking Committee: \"Regretfully, I do believe that computers are being smuggled with our chips in it.\" Senator Warren said Congress \"is going to stop your company from endangering our national security\"; Democrats take over both chambers in January.",
+      "url": "https://www.channelnewsasia.com/world/nvidia-jensen-huang-us-senate-ai-chips-6602891"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "The ISM services index rose to 55.8 in November from 54.5, above the 54.5 economists expected. The dollar index rose for a sixth day and touched 105.10, its highest since 5 March 2025.",
+      "url": "https://www.channelnewsasia.com/business/dollar-climbs-fed-rate-hike-expectations-safe-haven-boost-6600766"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "Bitcoin fell 12% to US$52,177.60, its lowest in more than two years, after OpenAI, Anthropic, Cloudflare and Google urged organisations to move faster to post-quantum cryptography. Palo Alto Networks, CrowdStrike and Zscaler each rose about 14%.",
+      "url": "https://www.channelnewsasia.com/business/stocks-rise-bitcoin-tumbles-encryption-worries-6600866"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "text": "Malaysia read-across: DayOne Data Centers is ending its contracts with Speedmatrix, the Malaysian unit of Megaspeed, the Singapore company at the centre of the Nvidia chip-smuggling case. Speedmatrix rented 18 megawatts from DayOne.",
+      "url": "https://www.businesstimes.com.sg/international/asean/dayone-cuts-ties-megaspeed-malaysian-unit-following-us-chip-curbs"
+    }
+  ],
+  "published_at": "2026-12-04T06:53:22+08:00",
+  "sources": [
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Fri 4 Dec, 06:25",
+      "title": "Oil settles about US$2 lower on US supply",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-8-oil-settles-2-barrel-lower-market-weighs-mounting-supply-and-gulf-tanker-attacks"
+    },
+    {
+      "outlet": "Reuters (via CNA)",
+      "time_myt": "Fri 4 Dec, 05:50",
+      "title": "Wall Street ends mixed after senators question Nvidia CEO",
+      "url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-nvidia-huang-6603466"
+    },
+    {
+      "outlet": "Reuters (via CNA)",
+      "time_myt": "Fri 4 Dec, 05:17",
+      "title": "World stocks edge up, bitcoin falls on encryption fears",
+      "url": "https://www.channelnewsasia.com/business/stocks-rise-bitcoin-tumbles-encryption-worries-6600866"
+    },
+    {
+      "outlet": "Reuters (via CNA)",
+      "time_myt": "Fri 4 Dec, 00:02",
+      "title": "Dollar rises sixth day on Fed hike bets and haven demand",
+      "url": "https://www.channelnewsasia.com/business/dollar-climbs-fed-rate-hike-expectations-safe-haven-boost-6600766"
+    },
+    {
+      "outlet": "AFP (via CNA)",
+      "time_myt": "Thu 3 Dec, 23:34",
+      "title": "Huang admits chip smuggling at Senate hearing",
+      "url": "https://www.channelnewsasia.com/world/nvidia-jensen-huang-us-senate-ai-chips-6602891"
+    },
+    {
+      "outlet": "US Department of Labor",
+      "time_myt": "Thu 3 Dec, 21:30",
+      "title": "Weekly unemployment insurance claims",
+      "url": "https://www.dol.gov/ui/data.pdf"
+    },
+    {
+      "outlet": "Bloomberg (via The Business Times)",
+      "time_myt": "Thu 3 Dec, 10:51",
+      "title": "DayOne ends ties with Megaspeed's Malaysian unit",
+      "url": "https://www.businesstimes.com.sg/international/asean/dayone-cuts-ties-megaspeed-malaysian-unit-following-us-chip-curbs"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "Standing page",
+      "title": "FOMC target range",
+      "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
+    },
+    {
+      "outlet": "BLS",
+      "time_myt": "Standing page",
+      "title": "Employment Situation release schedule",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
+    }
+  ],
+  "v": 1
+}

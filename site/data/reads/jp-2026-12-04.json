@@ -1,0 +1,156 @@
+{
+  "area": "jp",
+  "calendar": [],
+  "corrections": [
+    {
+      "now": "The Japan Times gave about 95% (Totan ICAP, Wednesday morning) with no earlier figure, so it did not say pricing rose; the roughly 93% figure was a different measure (overnight index swaps) in a 1 Dec Bloomberg story",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/02/markets/yen-weak-july-intervention-risk/",
+      "was": "Pricing for a BoJ hike on 18 December \"rose\" to about 95%",
+      "where": "Japan read, 3 Dec (developments)"
+    }
+  ],
+  "covers": "Tokyo Thu 3 Dec close",
+  "date": "2026-12-04",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "status": "building",
+      "text": "Tokyo faces a choice between intervening now or waiting for a widely expected BoJ rate hike later this month.",
+      "title": "BoJ December hike watch",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/japans-yen-defence-faces-scrutiny-intervention-bar-rises"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "status": "building",
+      "text": "The dollar eased to 160.73 yen from Wednesday's four-month high of 161.47 after Katayama's call with Bessent.",
+      "title": "Yen past 160",
+      "url": "https://www.channelnewsasia.com/business/dollar-climbs-fed-rate-hike-expectations-safe-haven-boost-6600766"
+    }
+  ],
+  "for_malaysia": "Desk inference: Tokyo's chip-led gain is a sentiment plus for Asian tech, including Bursa's semiconductor names. If Japan does intervene, the dollar would likely dip and give the ringgit brief relief through the currency channel.",
+  "gaps": [
+    "TOPIX close not confirmed",
+    "Thursday's 10-year JGB yield not yet published"
+  ],
+  "headline": "The Nikkei rose 1.61% to 61,609.90 on renewed AI and chip buying, while the yen held near 160.8 per dollar after Tokyo and Washington pledged close coordination on currencies.",
+  "numbers": [
+    {
+      "as_of": "Thu 3 Dec close",
+      "chg": null,
+      "key": "nikkei",
+      "label": "Nikkei 225",
+      "level": 61609.9,
+      "pct": 1.61,
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/03/fbm-klci-falls-for-third-straight-day-breaches-1600-level"
+    },
+    {
+      "as_of": "Thu 3 Dec, cross of ECB reference rates (14:15 CET), vs Wed 2 Dec 161.36",
+      "chg": -1.01,
+      "key": "usdjpy",
+      "label": "USD/JPY",
+      "level": 160.35,
+      "pct": -0.63,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Current rate; next decision 18 Dec",
+      "chg_bp": 0,
+      "key": "boj",
+      "label": "BoJ policy rate",
+      "level": 1.25,
+      "source": "Bloomberg (via The Japan Times)",
+      "unit": "%",
+      "url": "https://www.japantimes.co.jp/business/2026/12/01/economy/boj-officials-december-hike/"
+    }
+  ],
+  "numbers_note": "The Nikkei's 1.6% gain passed the filter and was chip-led; the yen's 0.6% rebound in the ECB cross also passed, but it was a pause near 161, not a reversal.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Star",
+      "text": "The Nikkei 225 rose 1.61% to 61,609.90; South Korea's Kospi gained 3.17% and Taiwan's Taiex 1.92%.",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/03/fbm-klci-falls-for-third-straight-day-breaches-1600-level"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "IG's Jaycee Lai said renewed buying in AI and chip-related stocks lifted Japan, South Korea and Taiwan, but warned higher US rates and the Nvidia inquiry still weigh on the sector.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-rise-amid-mixed-regional-showing-sti-0-8"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "Finance Minister Katayama said she agreed with US Treasury Secretary Bessent to keep close coordination and vigilance over currencies, and that Tokyo \"would not hesitate to take firm and decisive action\". The yen was flat at 160.79 per dollar.",
+      "url": "https://www.channelnewsasia.com/business/stocks-rise-bitcoin-tumbles-encryption-worries-6600866"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "text": "Goldman Sachs said the case for intervention is weaker when broad dollar strength, not domestic factors, drives the yen down; ITC Markets' Sean Callow called it \"a lousy time to conduct large-scale intervention\" with the Fed meeting days away.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/japans-yen-defence-faces-scrutiny-intervention-bar-rises"
+    },
+    {
+      "kind": "reported",
+      "source": "Ministry of Finance",
+      "text": "The 10-year JGB yield rose 5.9bp to 2.783% on Wed 2 Dec, the latest official figure.",
+      "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv"
+    }
+  ],
+  "published_at": "2026-12-04T06:53:22+08:00",
+  "sources": [
+    {
+      "outlet": "Reuters (via CNA)",
+      "time_myt": "Fri 4 Dec, 05:17",
+      "title": "World stocks edge up; Katayama and Bessent on FX",
+      "url": "https://www.channelnewsasia.com/business/stocks-rise-bitcoin-tumbles-encryption-worries-6600866"
+    },
+    {
+      "outlet": "Reuters (via CNA)",
+      "time_myt": "Fri 4 Dec, 00:02",
+      "title": "Dollar rises sixth day; yen off four-month low",
+      "url": "https://www.channelnewsasia.com/business/dollar-climbs-fed-rate-hike-expectations-safe-haven-boost-6600766"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Thu 3 Dec, about 23:00",
+      "title": "Euro reference rates, 3 Dec",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 3 Dec, 18:41",
+      "title": "STI rises as regional chip stocks rally",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-rise-amid-mixed-regional-showing-sti-0-8"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "Thu 3 Dec, 17:25",
+      "title": "KLCI falls below 1,600; regional closes",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/03/fbm-klci-falls-for-third-straight-day-breaches-1600-level"
+    },
+    {
+      "outlet": "Bloomberg (via The Business Times)",
+      "time_myt": "Thu 3 Dec, 16:29",
+      "title": "Japan's yen defence faces a higher bar",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/japans-yen-defence-faces-scrutiny-intervention-bar-rises"
+    },
+    {
+      "outlet": "Ministry of Finance",
+      "time_myt": "Wed 2 Dec",
+      "title": "JGB interest rates, December 2026",
+      "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv"
+    },
+    {
+      "outlet": "Bloomberg (via The Japan Times)",
+      "time_myt": "Tue 1 Dec",
+      "title": "BoJ officials lean toward December hike",
+      "url": "https://www.japantimes.co.jp/business/2026/12/01/economy/boj-officials-december-hike/"
+    }
+  ],
+  "v": 1
+}

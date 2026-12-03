@@ -1,0 +1,143 @@
+{
+  "area": "sg",
+  "calendar": [],
+  "corrections": [],
+  "covers": "SGX Thu 3 Dec close",
+  "date": "2026-12-04",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "status": "building",
+      "text": "Political pushback grew: the Workers' Party called the proposal unjustified and said CPF policy is for Singaporeans to decide.",
+      "title": "US tariff of up to 20% on Singapore",
+      "url": "https://www.channelnewsasia.com/singapore/workers-party-us-tariffs-reject-disagrees-cpf-6601046"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "status": "building",
+      "text": "DayOne is cutting ties with the Malaysian unit of Singapore's Megaspeed after it was put on a US trade blacklist on 24 Nov.",
+      "title": "US chip curbs on South-east Asia",
+      "url": "https://www.businesstimes.com.sg/international/asean/dayone-cuts-ties-megaspeed-malaysian-unit-following-us-chip-curbs"
+    },
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "status": "new",
+      "text": "MAS is following up with UOB Kay Hian and Azalea on the root causes; both firms say operations continue normally.",
+      "title": "Broker data breaches",
+      "url": "https://www.channelnewsasia.com/singapore/mas-uob-kay-hian-azalea-cybersecurity-financial-institution-6602616"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "status": "fading",
+      "text": "No new company step was reported this session.",
+      "title": "SIA's Air India cash call",
+      "url": null
+    }
+  ],
+  "for_malaysia": "Desk inference: Singapore's STI gained while the KLCI slipped below 1,600 on the same day, so the regional chip bounce did not reach Bursa's big caps. The Megaspeed fallout is a direct trade and investment channel: Johor and Malaysian data-centre landlords face the same tenant checks as DayOne.",
+  "gaps": [],
+  "headline": "The STI rose 0.8% back above 5,000 on a regional chip rebound, while MAS said customers' assets are safe after data breaches at UOB Kay Hian and Azalea.",
+  "numbers": [
+    {
+      "as_of": "Thu 3 Dec close (The Star reported 5,020.14, +0.95%)",
+      "chg": 42.09,
+      "key": "sti",
+      "label": "Straits Times Index",
+      "level": 5014.84,
+      "pct": 0.8,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-rise-amid-mixed-regional-showing-sti-0-8"
+    },
+    {
+      "as_of": "Thu 3 Dec, cross of ECB reference rates (14:15 CET), vs Wed 2 Dec 1.2947",
+      "chg": -0.001,
+      "key": "usdsgd",
+      "label": "USD/SGD",
+      "level": 1.2937,
+      "pct": -0.08,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Value date Wed 2 Dec (published 3 Dec), vs Tue 1 Dec 1.3657%",
+      "chg_bp": 3.51,
+      "key": "sora",
+      "label": "SORA",
+      "level": 1.4008,
+      "source": "MAS",
+      "unit": "%",
+      "url": "https://eservices.mas.gov.sg/statistics/dir/DomesticInterestRates.aspx"
+    }
+  ],
+  "numbers_note": "Nothing passed the 1% filter; the STI's 0.8% bounce back above 5,000 was regional chip buying, not a Singapore story.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The STI gained 0.8% (42.09 points) to 5,014.84; IG said the move was driven by the region. Seatrium led with a 4% gain and all three banks rose, OCBC by 1.3%. (The Star gave 5,020.14, +0.95%.)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-rise-amid-mixed-regional-showing-sti-0-8"
+    },
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "text": "MAS said cyber incidents at UOB Kay Hian and Azalea led to theft of customers' personal data, but both firms confirmed assets are safe and no unauthorised transactions were found. About 85,000 people may be affected at UOB Kay Hian.",
+      "url": "https://www.channelnewsasia.com/singapore/mas-uob-kay-hian-azalea-cybersecurity-financial-institution-6602616"
+    },
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "text": "The Workers' Party said it \"strongly disagrees\" with the proposed US tariff of up to 20% on Singapore's exports, which followed a USTR report that took aim at the CPF scheme.",
+      "url": "https://www.channelnewsasia.com/singapore/workers-party-us-tariffs-reject-disagrees-cpf-6601046"
+    }
+  ],
+  "published_at": "2026-12-04T06:53:22+08:00",
+  "sources": [
+    {
+      "outlet": "CNA",
+      "time_myt": "Thu 3 Dec, 21:47",
+      "title": "MAS says UOB Kay Hian, Azalea customers' assets safe",
+      "url": "https://www.channelnewsasia.com/singapore/mas-uob-kay-hian-azalea-cybersecurity-financial-institution-6602616"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 3 Dec, 18:41",
+      "title": "STI rises 0.8% amid mixed region",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-rise-amid-mixed-regional-showing-sti-0-8"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "Thu 3 Dec, 17:25",
+      "title": "KLCI falls below 1,600; regional closes",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/03/fbm-klci-falls-for-third-straight-day-breaches-1600-level"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Thu 3 Dec, 11:26",
+      "title": "Workers' Party rejects proposed US tariffs",
+      "url": "https://www.channelnewsasia.com/singapore/workers-party-us-tariffs-reject-disagrees-cpf-6601046"
+    },
+    {
+      "outlet": "Bloomberg (via The Business Times)",
+      "time_myt": "Thu 3 Dec, 10:51",
+      "title": "DayOne ends ties with Megaspeed's Malaysian unit",
+      "url": "https://www.businesstimes.com.sg/international/asean/dayone-cuts-ties-megaspeed-malaysian-unit-following-us-chip-curbs"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Thu 3 Dec",
+      "title": "Euro reference rates, 3 Dec",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "outlet": "MAS",
+      "time_myt": "Thu 3 Dec",
+      "title": "Domestic interest rates (SORA)",
+      "url": "https://eservices.mas.gov.sg/statistics/dir/DomesticInterestRates.aspx"
+    }
+  ],
+  "v": 1
+}

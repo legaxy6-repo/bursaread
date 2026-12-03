@@ -1,0 +1,132 @@
+{
+  "area": "eu",
+  "calendar": [],
+  "corrections": [],
+  "covers": "Europe Thu 3 Dec close",
+  "date": "2026-12-04",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "building",
+      "text": "Eurozone services growth stayed sluggish in November, and the ECB is expected to raise rates by another 25 basis points, LSEG-compiled data showed.",
+      "title": "ECB hike on 17 December",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europes-stoxx-600-ends-slightly-higher-defence-tech-offset-financials-slide"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "building",
+      "text": "Defence led again, up 2.1% to its highest since late September, extending a two-week rebound from four months of losses.",
+      "title": "Defence stocks recover",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europes-stoxx-600-ends-slightly-higher-defence-tech-offset-financials-slide"
+    }
+  ],
+  "for_malaysia": "Desk inference: Europe's flat session is not a driver for Bursa. The weaker euro and pound are the same broad dollar strength that is pushing the ringgit down, so the currency channel is what matters here.",
+  "gaps": [
+    "DAX and FTSE 100 closes not confirmed",
+    "Bund and gilt 10-year yields not confirmed"
+  ],
+  "headline": "European shares edged up for a sixth straight session, their longest run since August, as defence and tech offset a 1.4% slide in banks; the euro and pound kept falling against a strong dollar.",
+  "numbers": [
+    {
+      "as_of": "Thu 3 Dec close (level from The Business Times copy; 0.1% rise given in Reuters world markets story on CNA)",
+      "chg": null,
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 656.67,
+      "pct": 0.1,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europes-stoxx-600-ends-slightly-higher-defence-tech-offset-financials-slide"
+    },
+    {
+      "as_of": "ECB reference rate, Thu 3 Dec (14:15 CET), vs Wed 2 Dec 1.0856",
+      "chg": -0.0029,
+      "key": "eurusd",
+      "label": "EUR/USD",
+      "level": 1.0827,
+      "pct": -0.27,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Thu 3 Dec, cross of ECB reference rates (14:15 CET), vs Wed 2 Dec 1.3019",
+      "chg": -0.0037,
+      "key": "gbpusd",
+      "label": "GBP/USD",
+      "level": 1.2982,
+      "pct": -0.28,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Since 16 Sep 2026; next decision 17 Dec",
+      "chg_bp": 0,
+      "key": "ecb",
+      "label": "ECB deposit rate",
+      "level": 2.5,
+      "source": "ECB",
+      "unit": "%",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Since 5 Nov 2026",
+      "chg_bp": 0,
+      "key": "boe",
+      "label": "BoE Bank Rate",
+      "level": 4,
+      "source": "Bank of England",
+      "unit": "%",
+      "url": "https://www.bankofengland.co.uk/boeapps/database/Bank-Rate.asp"
+    }
+  ],
+  "numbers_note": "Nothing passed the desk's filters; the index's 0.1% gain was noise, and the steady slide in the euro and pound is a dollar story, not a European one.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The Stoxx 600 closed slightly higher at 656.67, its sixth straight gain and longest streak since August. Defence rose 2.1% to its highest since late September and tech 1.7%, while banks and financial services fell 1.4% and insurers 1.6%.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europes-stoxx-600-ends-slightly-higher-defence-tech-offset-financials-slide"
+    },
+    {
+      "kind": "reported",
+      "source": "ECB",
+      "text": "The ECB's reference rate put the euro at US$1.0827, down from 1.0856, and the pound's cross at US$1.2982, down from 1.3019.",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    }
+  ],
+  "published_at": "2026-12-04T06:53:22+08:00",
+  "sources": [
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Fri 4 Dec, 06:29",
+      "title": "Stoxx 600 ends slightly higher on defence, tech",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europes-stoxx-600-ends-slightly-higher-defence-tech-offset-financials-slide"
+    },
+    {
+      "outlet": "Reuters (via CNA)",
+      "time_myt": "Fri 4 Dec, 05:17",
+      "title": "World stocks edge up; Stoxx 600 up 0.1%",
+      "url": "https://www.channelnewsasia.com/business/stocks-rise-bitcoin-tumbles-encryption-worries-6600866"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Thu 3 Dec, about 23:00",
+      "title": "Euro reference rates, 3 Dec",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Standing page",
+      "title": "Key ECB interest rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "outlet": "Bank of England",
+      "time_myt": "Standing page",
+      "title": "Bank Rate history",
+      "url": "https://www.bankofengland.co.uk/boeapps/database/Bank-Rate.asp"
+    }
+  ],
+  "v": 1
+}

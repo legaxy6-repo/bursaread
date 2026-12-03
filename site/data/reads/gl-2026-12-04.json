@@ -1,0 +1,226 @@
+{
+  "area": "gl",
+  "calendar": [
+    {
+      "event": "November jobs report (nonfarm payrolls, unemployment rate)",
+      "region": "US",
+      "source": "BLS",
+      "time_myt": "Fri 4 Dec, 21:30",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "why": "Strong hiring cements next week's Fed hike and adds to January bets; a weak print would be the first crack in this week's strong data."
+    }
+  ],
+  "corrections": [
+    {
+      "now": "That Bloomberg page supports only the admission; the Thursday hearing was reported in the Reuters Wall Street close on The Business Times. The hearing took place on 3 Dec",
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-wall-street-ends-mixed-nvidia-weighs-nasdaq",
+      "was": "Huang's under-oath admission and his Thursday Senate Banking Committee hearing were both credited to a Bloomberg story on The Star",
+      "where": "Global read, 3 Dec (developments)"
+    }
+  ],
+  "covers": "All areas: US Thu 3 Dec close, Europe and Asia Thu 3 Dec",
+  "date": "2026-12-04",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "status": "building",
+      "text": "Markets fully price at least a 25bp Fed hike next week, with a 4.5% chance of 50bp (CME FedWatch).",
+      "title": "Central banks still tightening",
+      "url": "https://www.channelnewsasia.com/business/dollar-climbs-fed-rate-hike-expectations-safe-haven-boost-6600766"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "status": "building",
+      "text": "Huang's admission did not sink chips: Nvidia fell 0.8% but the chip index rose 3.9% and Asian chip stocks rallied.",
+      "title": "Nvidia and the AI trade",
+      "url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-nvidia-huang-6603466"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "building",
+      "text": "The premium eased: Brent settled 2.5% lower at US$92.94 as rising US inventories and record US output outweighed tanker attacks near Hormuz.",
+      "title": "Oil's war premium",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-8-oil-settles-2-barrel-lower-market-weighs-mounting-supply-and-gulf-tanker-attacks"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "status": "new",
+      "text": "Big US tech firms urged a faster move to post-quantum cryptography; bitcoin fell 12% to its lowest in over two years and cybersecurity stocks jumped.",
+      "title": "Encryption scare",
+      "url": "https://www.channelnewsasia.com/business/stocks-rise-bitcoin-tumbles-encryption-worries-6600866"
+    }
+  ],
+  "for_malaysia": "Desk inference: the day's mix is soft for Malaysia. A dollar at a 21-month high, US yields above 5% and lower oil all lean on the ringgit, and the regional chip bounce skipped the KLCI. The Megaspeed fallout now reaches Malaysian data-centre tenants, so US chip curbs remain the key sector risk for Bursa.",
+  "gaps": [
+    "Gold price not confirmed",
+    "2-year Treasury yield not confirmed"
+  ],
+  "headline": "A split day: Jensen Huang admitted to senators that Nvidia chips are being smuggled and Wall Street ended flat, while Asia's chip stocks rallied and strong US data lifted the dollar for a sixth day.",
+  "numbers": [
+    {
+      "as_of": "Thu 3 Dec close",
+      "chg": null,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7405.98,
+      "pct": 0.06,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-nvidia-huang-6603466"
+    },
+    {
+      "as_of": "Thu 3 Dec close",
+      "chg": null,
+      "key": "nikkei",
+      "label": "Nikkei 225",
+      "level": 61609.9,
+      "pct": 1.61,
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/03/fbm-klci-falls-for-third-straight-day-breaches-1600-level"
+    },
+    {
+      "as_of": "Thu 3 Dec close",
+      "chg": null,
+      "key": "hsi",
+      "label": "Hang Seng",
+      "level": 22536.62,
+      "pct": -0.56,
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/03/fbm-klci-falls-for-third-straight-day-breaches-1600-level"
+    },
+    {
+      "as_of": "Thu 3 Dec close (level from The Business Times copy; 0.1% rise given in Reuters world markets story on CNA)",
+      "chg": null,
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 656.67,
+      "pct": 0.1,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europes-stoxx-600-ends-slightly-higher-defence-tech-offset-financials-slide"
+    },
+    {
+      "as_of": "Thu 3 Dec, late New York trade as reported (intraday; Treasury's official close not yet confirmed)",
+      "chg_bp": 0.4,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 5.08,
+      "source": "Reuters (via CNA)",
+      "unit": "%",
+      "url": "https://www.channelnewsasia.com/business/stocks-rise-bitcoin-tumbles-encryption-worries-6600866"
+    },
+    {
+      "as_of": "Thu 3 Dec, late New York trade as reported (intraday; story timed 05:17 MYT Fri)",
+      "chg": null,
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 105.07,
+      "pct": 0.29,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/stocks-rise-bitcoin-tumbles-encryption-worries-6600866"
+    },
+    {
+      "as_of": "Thu 3 Dec settlement",
+      "chg": -2.39,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": 92.94,
+      "pct": -2.5,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-8-oil-settles-2-barrel-lower-market-weighs-mounting-supply-and-gulf-tanker-attacks"
+    }
+  ],
+  "numbers_note": "Desk inference: only the Nikkei (+1.6%) and oil (Brent -2.5%, WTI -3%) passed the filters; the rest was a flat day with the action inside sectors.",
+  "points": [
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "AFP (via CNA)",
+      "text": "At his first public hearing, Huang told the Senate Banking Committee he believes computers are being smuggled with Nvidia chips in them; Senator Warren said Congress will stop Nvidia endangering national security.",
+      "url": "https://www.channelnewsasia.com/world/nvidia-jensen-huang-us-senate-ai-chips-6602891"
+    },
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "Wall Street ended mixed (S&P 500 +0.06%, Nasdaq +0.34%, Dow -0.20%), with Nvidia down 0.8% but the PHLX chip index up 3.9%.",
+      "url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-nvidia-huang-6603466"
+    },
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "The ISM services index rose to 55.8 in November, beating the 54.5 forecast, and the dollar index rose for a sixth day to its highest since March 2025.",
+      "url": "https://www.channelnewsasia.com/business/dollar-climbs-fed-rate-hike-expectations-safe-haven-boost-6600766"
+    },
+    {
+      "area": "jp",
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "Renewed buying in AI and chip stocks lifted Japan's Nikkei 1.6%, Korea's Kospi 3.2% and Taiwan's Taiex 1.9%, while Hong Kong's Hang Seng lost 0.6%.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-rise-amid-mixed-regional-showing-sti-0-8"
+    },
+    {
+      "area": "my",
+      "kind": "reported",
+      "source": "The Star",
+      "text": "Malaysia's FBM KLCI fell 0.41% to 1,596.05, a third straight loss and below 1,600, led by plantation stocks.",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/03/fbm-klci-falls-for-third-straight-day-breaches-1600-level"
+    }
+  ],
+  "published_at": "2026-12-04T06:53:22+08:00",
+  "sources": [
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Fri 4 Dec, 06:25",
+      "title": "Oil settles about US$2 lower on US supply",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-8-oil-settles-2-barrel-lower-market-weighs-mounting-supply-and-gulf-tanker-attacks"
+    },
+    {
+      "outlet": "Reuters (via CNA)",
+      "time_myt": "Fri 4 Dec, 05:50",
+      "title": "Wall Street ends mixed after senators question Nvidia CEO",
+      "url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-nvidia-huang-6603466"
+    },
+    {
+      "outlet": "Reuters (via CNA)",
+      "time_myt": "Fri 4 Dec, 05:17",
+      "title": "World stocks edge up, bitcoin falls on encryption fears",
+      "url": "https://www.channelnewsasia.com/business/stocks-rise-bitcoin-tumbles-encryption-worries-6600866"
+    },
+    {
+      "outlet": "Reuters (via CNA)",
+      "time_myt": "Fri 4 Dec, 00:02",
+      "title": "Dollar rises sixth day on Fed hike bets",
+      "url": "https://www.channelnewsasia.com/business/dollar-climbs-fed-rate-hike-expectations-safe-haven-boost-6600766"
+    },
+    {
+      "outlet": "AFP (via CNA)",
+      "time_myt": "Thu 3 Dec, 23:34",
+      "title": "Huang admits chip smuggling at Senate hearing",
+      "url": "https://www.channelnewsasia.com/world/nvidia-jensen-huang-us-senate-ai-chips-6602891"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 3 Dec, 18:41",
+      "title": "STI rises as regional chip stocks rally",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-rise-amid-mixed-regional-showing-sti-0-8"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "Thu 3 Dec, 17:25",
+      "title": "KLCI falls below 1,600; regional closes",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/03/fbm-klci-falls-for-third-straight-day-breaches-1600-level"
+    },
+    {
+      "outlet": "BLS",
+      "time_myt": "Standing page",
+      "title": "Employment Situation release schedule",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
+    }
+  ],
+  "v": 1
+}
