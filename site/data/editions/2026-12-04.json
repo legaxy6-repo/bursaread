@@ -1,0 +1,545 @@
+{
+  "bursa_date": "2026-12-03",
+  "calendar": [
+    {
+      "event": "November jobs report (nonfarm payrolls, unemployment rate)",
+      "region": "US",
+      "source": "BLS",
+      "time_myt": "Fri 4 Dec, 21:30",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm",
+      "why": "Strong hiring cements next week's hike and adds to January bets, extending the dollar's pull on the ringgit; a weak print would be the first crack in this week's strong data."
+    },
+    {
+      "event": "BNM publishes MYOR and MGS closing yields for 3 Dec",
+      "region": "MY",
+      "source": "BNM",
+      "time_myt": "Fri 4 Dec, time not stated",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv",
+      "why": "Shows whether Thursday's weaker ringgit and 5%-plus US yields pushed MGS yields up for a second day."
+    },
+    {
+      "event": "FOMC decision (meeting 8–9 Dec)",
+      "region": "US",
+      "source": "Bernama (via Malay Mail)",
+      "time_myt": "Thu 10 Dec, early morning (statement time not stated)",
+      "url": "https://www.malaymail.com/news/money/2026/12/03/ringgit-slips-against-us-dollar-as-stronger-us-jobs-data-lifts-greenback/245811",
+      "why": "A 25bp hike is priced; a 50bp move, which Bank Muamalat calls a small chance, would widen the US–Malaysia rate gap further, while a 'last hike' signal would ease pressure on USD/MYR."
+    },
+    {
+      "event": "ECB decision",
+      "region": "EU",
+      "source": "ECB",
+      "time_myt": "Thu 17 Dec, time not stated",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "why": "A hike would support the euro, which the ringgit gained on Thursday, and move EUR/MYR."
+    },
+    {
+      "event": "BoJ decision",
+      "region": "JP",
+      "source": "Bloomberg (via The Japan Times)",
+      "time_myt": "Fri 18 Dec, time not stated",
+      "url": "https://www.japantimes.co.jp/business/2026/12/01/economy/boj-officials-december-hike/",
+      "why": "A hike would support the yen, already up 0.44% against the ringgit on Thursday, and move JPY/MYR; a hold would weaken it."
+    },
+    {
+      "event": "BNM MPC, first meeting of 2027",
+      "region": "MY",
+      "source": "BNM",
+      "time_myt": "Thu 21 Jan 2027, time not stated",
+      "url": "https://www.bnm.gov.my/-/monetary-policy-statement-05112026",
+      "why": "BNM's next chance to respond if the Fed keeps hiking and the ringgit keeps weakening."
+    }
+  ],
+  "corrections": [
+    {
+      "now": "2 Dec close 3.82% (+3bp); MGS–UST 10Y spread for 2 Dec −125bp",
+      "source": "BNM",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv",
+      "was": "3.79% (−1bp), shown as the latest close with 2 Dec 'not yet published'",
+      "where": "Morning Read 3 Dec, MGS 10Y"
+    },
+    {
+      "now": "2 Dec close 3.58% (+1bp)",
+      "source": "BNM",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv",
+      "was": "3.57% (−1bp), a 1 Dec figure",
+      "where": "Morning Read 3 Dec, MGS 5Y"
+    },
+    {
+      "now": "2 Dec close 3.37% (0bp)",
+      "source": "BNM",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv",
+      "was": "3.37% (+1bp), the 1 Dec change",
+      "where": "Morning Read 3 Dec, MGS 3Y"
+    },
+    {
+      "now": "1 Dec MYOR 2.75%, unchanged (0bp); 2 Dec also 2.75%",
+      "source": "BNM",
+      "url": "https://data.bnm.gov.my/dataset/myor_daily.csv",
+      "was": "2.75% (−1bp), dated 30 Nov",
+      "where": "Morning Read 3 Dec, MYOR"
+    }
+  ],
+  "covers": "Bursa Thu 3 Dec close · Europe Thu 3 Dec close · US Thu 3 Dec close",
+  "date": "2026-12-04",
+  "desk": {
+    "check": [
+      "The bank's own SGD TT selling rate today; BNM's middle rate is not a customer rate",
+      "The fee due date and the amount, and whether the customer already holds SGD",
+      "Event risk: US jobs report tonight 9:30pm and the FOMC decision early Thu 10 Dec",
+      "Any SGD foreign-currency account or forward product rules and minimums, if the customer asks"
+    ],
+    "explain": "BNM's 5pm rate for one Singapore dollar went from 3.2170 ringgit on Wednesday to 3.2229 on Thursday. The main push is the US dollar, not Singapore: strong US jobs and services data have markets expecting a Fed rate hike next week, which lifts the US dollar against most Asian currencies, and the ringgit has been weaker than the Singapore dollar in that move. On a S$20,000 fee, the change from 3.2170 to 3.2229 is about RM118. What happens next depends on events nobody can call, including the US jobs report tonight and the Fed decision early on 10 December Malaysian time.",
+    "question": "I pay my son's university fees in Singapore every term and the ringgit keeps falling. Why is the Singapore dollar getting more expensive, and does it make a difference when I convert?"
+  },
+  "fx": [
+    {
+      "as_of": "3 Dec, BNM 5pm middle",
+      "chg": 0.009,
+      "key": "usdmyr",
+      "label": "USD/MYR",
+      "level": 4.1725,
+      "pct": 0.22,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "3 Dec, BNM 5pm middle",
+      "chg": 0.0059,
+      "key": "sgdmyr",
+      "label": "SGD/MYR",
+      "level": 3.2229,
+      "pct": 0.18,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "3 Dec, BNM 5pm middle",
+      "chg": 0.0015,
+      "key": "cnymyr",
+      "label": "CNY/MYR",
+      "level": 0.6266,
+      "pct": 0.24,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "3 Dec, BNM 5pm middle",
+      "chg": 0.0039,
+      "key": "audmyr",
+      "label": "AUD/MYR",
+      "level": 2.7647,
+      "pct": 0.14,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "3 Dec, BNM 5pm middle",
+      "chg": -0.0069,
+      "key": "eurmyr",
+      "label": "EUR/MYR",
+      "level": 4.5151,
+      "pct": -0.15,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "3 Dec, BNM 5pm middle",
+      "chg": -0.0099,
+      "key": "gbpmyr",
+      "label": "GBP/MYR",
+      "level": 5.4099,
+      "pct": -0.18,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "3 Dec, BNM 5pm middle",
+      "chg": 0.0114,
+      "key": "jpymyr100",
+      "label": "JPY/MYR (per 100)",
+      "level": 2.5966,
+      "pct": 0.44,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "Thu 3 Dec, late New York trade as reported (intraday; story timed 05:17 MYT Fri)",
+      "chg": null,
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 105.07,
+      "pct": 0.29,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/stocks-rise-bitcoin-tumbles-encryption-worries-6600866"
+    }
+  ],
+  "gaps": [
+    "MGS yields and MYOR for 3 Dec not yet published",
+    "US 2-year Treasury yield for 3 Dec not confirmed",
+    "Official Treasury and dollar index closes not confirmed",
+    "Gold closing price not confirmed"
+  ],
+  "headline": "Strong US data lifted the dollar for a sixth day and pushed the ringgit to its weakest since November 2025 (BNM 5pm USD/MYR 4.1725, +0.22%), while the KLCI slipped below 1,600 and missed Asia's chip rally.",
+  "learn": {
+    "answer": "EUR/MYR rises about 1%, to roughly 4.56. Nothing changed between the ringgit and the dollar; the whole move comes from the euro's gain against the dollar, which a customer converting to euros still pays for.",
+    "body": "Most currency pairs are priced through the US dollar. EUR/MYR is roughly EUR/USD multiplied by USD/MYR. On Thursday the ECB's reference rate put the euro at US$1.0827, down 0.27%, while BNM's USD/MYR rose 0.22% to 4.1725. Multiply them and the euro costs about 4.5176 ringgit, close to BNM's 4.5151 (the small difference is timing: BNM's rate is at 5pm Malaysia, the ECB's at 9:15pm). Because the euro fell more against the dollar than the ringgit did, EUR/MYR fell 0.15%: the ringgit 'gained' on the euro without getting any stronger. The yen went the other way, firming against the dollar, so JPY/MYR rose 0.44%.",
+    "concept": "Cross rates: how the ringgit can fall and rise on the same day",
+    "question": "If USD/MYR is unchanged tomorrow but EUR/USD rises 1%, what happens to EUR/MYR, and has anything changed for the ringgit itself?"
+  },
+  "markets": [
+    {
+      "as_of": "3 Dec close (range 1,594.36–1,604.16)",
+      "chg": -6.65,
+      "key": "klci",
+      "label": "FBM KLCI",
+      "level": 1596.05,
+      "pct": -0.41,
+      "source": "Bernama (via Malay Mail)",
+      "url": "https://www.malaymail.com/news/money/2026/12/03/bursa-malaysia-falls-below-1600-points-as-profit-taking-continues/245804"
+    },
+    {
+      "as_of": "Thu 3 Dec close",
+      "chg": null,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7405.98,
+      "pct": 0.06,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-nvidia-huang-6603466"
+    },
+    {
+      "as_of": "Thu 3 Dec settlement",
+      "chg": -2.39,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": 92.94,
+      "pct": -2.5,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-8-oil-settles-2-barrel-lower-market-weighs-mounting-supply-and-gulf-tanker-attacks"
+    },
+    {
+      "as_of": "3 Dec close, Feb 2027 contract",
+      "chg": -73,
+      "key": "cpo_3m",
+      "label": "CPO 3rd month (RM/t)",
+      "level": 4300,
+      "pct": -1.67,
+      "source": "Bernama",
+      "url": "https://www.bernama.com/en/market/news.php?id=2643441"
+    },
+    {
+      "as_of": "Live spot, feed timestamp 3 Dec 23:17 (intraday)",
+      "chg": null,
+      "key": "gold",
+      "label": "Gold (US$/oz)",
+      "level": 3729.85,
+      "pct": null,
+      "source": "Alpha Vantage",
+      "url": null
+    }
+  ],
+  "numbers_note": "Desk inference: nothing on the Malaysian board passed the move filter. USD/MYR +0.22%, CPO −1.7% and Brent −2.5% are all under their thresholds and the KLCI's −0.41% is noise; the signal is direction, not size, with the ringgit down for a second day to a one-year low and the KLCI down for a third.",
+  "one_thing": {
+    "steps": [
+      {
+        "fact": "The KLCI opened at 1,603.37 and touched 1,604.16, then slid to close at 1,596.05, down 6.65 points; Rakuten Trade's Thong Pak Leng said buying momentum had moderated after the recent rebound and elevated US Treasury yields could cap gains.",
+        "kind": "reported",
+        "node": "Bursa Thu",
+        "source": "Bernama (via Malay Mail)",
+        "url": "https://www.malaymail.com/news/money/2026/12/03/bursa-malaysia-falls-below-1600-points-as-profit-taking-continues/245804"
+      },
+      {
+        "fact": "The same day Korea's Kospi rose 3.17%, Taiwan's Taiex 1.92% and Japan's Nikkei 1.61%, while plantation stocks led Bursa lower (Kuala Lumpur Kepong −28 sen to RM21.22).",
+        "kind": "reported",
+        "node": "Asia Thu",
+        "source": "The Star",
+        "url": "https://www.thestar.com.my/business/business-news/2026/12/03/fbm-klci-falls-for-third-straight-day-breaches-1600-level"
+      },
+      {
+        "fact": "BNM's 5pm middle rate rose to 4.1725 per US dollar from 4.1635 (+0.22%); the ringgit also lost to the yen (+0.44%), yuan and Singapore dollar but gained on the euro and pound.",
+        "kind": "reported",
+        "node": "Ringgit",
+        "source": "BNM",
+        "url": "https://www.bnm.gov.my/exchange-rates"
+      },
+      {
+        "fact": "Bernama tied the slide to upbeat US private payrolls (ADP 76,000 in November from 67,000); Bank Muamalat's Afzanizam said there is \"a small chance\" the Fed hikes by 50bp next week.",
+        "kind": "reported",
+        "node": "Ringgit",
+        "source": "Bernama (via Malay Mail)",
+        "url": "https://www.malaymail.com/news/money/2026/12/03/ringgit-slips-against-us-dollar-as-stronger-us-jobs-data-lifts-greenback/245811"
+      },
+      {
+        "fact": "The ISM services index rose to 55.8 in November, above the 54.5 expected, and the dollar index rose for a sixth day, touching 105.10, its highest since 5 March 2025.",
+        "kind": "reported",
+        "node": "US Thu",
+        "source": "Reuters (via CNA)",
+        "url": "https://www.channelnewsasia.com/business/dollar-climbs-fed-rate-hike-expectations-safe-haven-boost-6600766"
+      },
+      {
+        "fact": "Wall Street ended flat (S&P 500 +0.06% to 7,405.98) after Jensen Huang told senators Nvidia chips are being smuggled; Nvidia fell 0.8% but the PHLX chip index jumped 3.9%.",
+        "kind": "reported",
+        "node": "US Thu",
+        "source": "Reuters (via CNA)",
+        "url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-nvidia-huang-6603466"
+      },
+      {
+        "fact": "A strong dollar is not the same as a weak ringgit everywhere: the ringgit rose against the euro and pound on Thursday because the dollar beat them by more. Against the dollar it is a slow grind, not a rout (+0.22%, just over a quarter of Wednesday's 0.79%), driven by US data that keeps the Fed hiking while BNM holds at 2.75% until 21 January. Bursa's problem is different: the regional chip bounce went to Seoul and Taipei, while Malaysia's index is weighted to banks, planters and utilities, and Malaysian data centres are where US chip curbs bite.",
+        "kind": "inference",
+        "node": "So what",
+        "source": "Desk inference",
+        "url": null
+      }
+    ],
+    "title": "Asia bought chips, Malaysia sold planters, and the dollar kept winning"
+  },
+  "published_at": "2026-12-04T07:21:00+08:00",
+  "rates": [
+    {
+      "as_of": "MPC 5 Nov 2026 (held); next MPC 21 Jan 2027",
+      "chg_bp": 0,
+      "key": "opr",
+      "label": "OPR",
+      "level": 2.75,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://www.bnm.gov.my/-/monetary-policy-statement-05112026"
+    },
+    {
+      "as_of": "2 Dec (published 3 Dec; 3 Dec rate due today)",
+      "chg_bp": 0,
+      "key": "myor",
+      "label": "MYOR (overnight)",
+      "level": 2.75,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/myor_daily.csv"
+    },
+    {
+      "as_of": "2 Dec close (latest published; 3 Dec not out by 7:20am 4 Dec)",
+      "chg_bp": 0,
+      "key": "mgs3",
+      "label": "MGS 3Y",
+      "level": 3.37,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "2 Dec close (latest published; 3 Dec not out by 7:20am 4 Dec)",
+      "chg_bp": 1,
+      "key": "mgs5",
+      "label": "MGS 5Y",
+      "level": 3.58,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "2 Dec close (latest published; 3 Dec not out by 7:20am 4 Dec)",
+      "chg_bp": 3,
+      "key": "mgs10",
+      "label": "MGS 10Y",
+      "level": 3.82,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "Thu 3 Dec close not confirmed",
+      "chg_bp": null,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": null,
+      "source": "",
+      "unit": "%",
+      "url": null
+    },
+    {
+      "as_of": "Thu 3 Dec, late New York trade as reported (intraday; Treasury's official close not yet confirmed)",
+      "chg_bp": 0.4,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 5.08,
+      "source": "Reuters (via CNA)",
+      "unit": "%",
+      "url": "https://www.channelnewsasia.com/business/stocks-rise-bitcoin-tumbles-encryption-worries-6600866"
+    },
+    {
+      "as_of": "2 Dec closes (MGS 3.82% vs UST 5.07%); vs −127bp on 1 Dec",
+      "chg_bp": 2,
+      "key": "spread_bp",
+      "label": "MGS–UST 10Y spread",
+      "level": -125,
+      "source": "Desk calc",
+      "unit": "bp",
+      "url": null
+    }
+  ],
+  "sections": [
+    {
+      "headline": "Huang admitted chip smuggling to the Senate and chip stocks rallied anyway; the Malaysian exposure is in data-centre tenants, not the KLCI.",
+      "key": "chips_dc",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "AFP (via CNA)",
+          "text": "At his first public hearing, Huang told the Senate Banking Committee: \"Regretfully, I do believe that computers are being smuggled with our chips in it.\" Senator Warren said Congress \"is going to stop your company from endangering our national security\".",
+          "url": "https://www.channelnewsasia.com/world/nvidia-jensen-huang-us-senate-ai-chips-6602891"
+        },
+        {
+          "kind": "reported",
+          "source": "Bloomberg (via The Business Times)",
+          "text": "DayOne Data Centers is ending its contracts with Speedmatrix, the Malaysian unit of Megaspeed, the Singapore company at the centre of the Nvidia chip-smuggling case; Speedmatrix rented 18 megawatts from DayOne.",
+          "url": "https://www.businesstimes.com.sg/international/asean/dayone-cuts-ties-megaspeed-malaysian-unit-following-us-chip-curbs"
+        },
+        {
+          "kind": "reported",
+          "source": "The Star",
+          "text": "The Star tied Thursday's ringgit pressure to concerns over US chip export controls, weakness in the AI sector and falling oil prices.",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/03/fbm-klci-falls-for-third-straight-day-breaches-1600-level"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "The chip rally helps Penang suppliers at the margin (UMS Integration rose 18 sen), but the bigger Malaysian risk is tighter checks on who rents AI capacity in Johor and Selangor data centres; each new tenant exit like Speedmatrix is a hit to the data-centre growth story that has supported Malaysian investment numbers.",
+          "url": null
+        }
+      ],
+      "title": "Chips & data centres",
+      "trigger": "PHLX chip index +3.9%; Nvidia CEO's Senate testimony on smuggling"
+    },
+    {
+      "headline": "Foreign institutions were net sellers again on Wednesday while local funds absorbed the selling.",
+      "key": "flows",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "The Star",
+          "text": "On Wednesday foreign institutions were net sellers of RM72 million, local institutions net buyers of RM83 million and retail investors net sellers of RM11 million.",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/03/fbm-klci-falls-for-third-straight-day-breaches-1600-level"
+        },
+        {
+          "kind": "reported",
+          "source": "Bernama (via Malay Mail)",
+          "text": "Rakuten Trade's Thong Pak Leng expects the KLCI to trade between 1,590 and 1,610 into the weekend, with 1,600 now resistance; the plantation index fell 78.24 points while financial services edged up.",
+          "url": "https://www.malaymail.com/news/money/2026/12/03/bursa-malaysia-falls-below-1600-points-as-profit-taking-continues/245804"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "RM72 million is small against a RM2.2 billion trading day; what matters is the pattern. With US 10-year yields above 5% and the ringgit at a one-year low, a foreign investor earns less on MGS and loses on the currency, so foreign selling and a weaker ringgit tend to feed each other until the Fed signals a stop.",
+          "url": null
+        }
+      ],
+      "title": "Foreign flows",
+      "trigger": "Foreign net selling of RM72 million reported for Wed 2 Dec"
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "4 Dec, 06:25",
+      "title": "Oil settles about US$2 lower on rising US supply",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-8-oil-settles-2-barrel-lower-market-weighs-mounting-supply-and-gulf-tanker-attacks"
+    },
+    {
+      "outlet": "Reuters (via CNA)",
+      "time_myt": "4 Dec, 05:50",
+      "title": "Wall Street flat as senators question Nvidia's CEO",
+      "url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-nvidia-huang-6603466"
+    },
+    {
+      "outlet": "Reuters (via CNA)",
+      "time_myt": "4 Dec, 05:17",
+      "title": "World stocks edge up as bitcoin falls on encryption fears",
+      "url": "https://www.channelnewsasia.com/business/stocks-rise-bitcoin-tumbles-encryption-worries-6600866"
+    },
+    {
+      "outlet": "Reuters (via CNA)",
+      "time_myt": "4 Dec, 00:02",
+      "title": "Dollar up for a sixth day on Fed hike bets",
+      "url": "https://www.channelnewsasia.com/business/dollar-climbs-fed-rate-hike-expectations-safe-haven-boost-6600766"
+    },
+    {
+      "outlet": "AFP (via CNA)",
+      "time_myt": "3 Dec, 23:34",
+      "title": "Huang tells senators Nvidia chips are being smuggled",
+      "url": "https://www.channelnewsasia.com/world/nvidia-jensen-huang-us-senate-ai-chips-6602891"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "3 Dec, 21:35",
+      "title": "CPO futures lower on sluggish exports",
+      "url": "https://www.bernama.com/en/market/news.php?id=2643441"
+    },
+    {
+      "outlet": "Bernama (via Malay Mail)",
+      "time_myt": "3 Dec, 18:38",
+      "title": "Ringgit slips as US jobs data lifts the dollar",
+      "url": "https://www.malaymail.com/news/money/2026/12/03/ringgit-slips-against-us-dollar-as-stronger-us-jobs-data-lifts-greenback/245811"
+    },
+    {
+      "outlet": "Bernama (via Malay Mail)",
+      "time_myt": "3 Dec, 18:12",
+      "title": "KLCI falls below 1,600 on profit-taking",
+      "url": "https://www.malaymail.com/news/money/2026/12/03/bursa-malaysia-falls-below-1600-points-as-profit-taking-continues/245804"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "3 Dec, 17:25",
+      "title": "KLCI down a third day as planters weigh; ringgit at one-year low",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/03/fbm-klci-falls-for-third-straight-day-breaches-1600-level"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "3 Dec, 17:00",
+      "title": "Exchange rates, 5pm middle, 3 Dec",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "outlet": "Bloomberg (via The Business Times)",
+      "time_myt": "3 Dec, 10:51",
+      "title": "DayOne ends ties with Megaspeed's Malaysian unit",
+      "url": "https://www.businesstimes.com.sg/international/asean/dayone-cuts-ties-megaspeed-malaysian-unit-following-us-chip-curbs"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "3 Dec",
+      "title": "MYOR daily data, 2 Dec",
+      "url": "https://data.bnm.gov.my/dataset/myor_daily.csv"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "2 Dec, 18:30",
+      "title": "MGS benchmark yields, 2 Dec",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "outlet": "Bloomberg (via The Japan Times)",
+      "time_myt": "1 Dec",
+      "title": "BoJ officials see high chance of a December hike",
+      "url": "https://www.japantimes.co.jp/business/2026/12/01/economy/boj-officials-december-hike/"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "5 Nov",
+      "title": "Monetary Policy Statement: OPR held at 2.75%",
+      "url": "https://www.bnm.gov.my/-/monetary-policy-statement-05112026"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Standing page",
+      "title": "Key ECB interest rates and euro reference rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "outlet": "BLS",
+      "time_myt": "Standing page",
+      "title": "Employment Situation release schedule",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
+    }
+  ],
+  "v": 1
+}
