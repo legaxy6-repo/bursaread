@@ -230,5 +230,58 @@
       "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
     }
   ],
+  "us_open": {
+    "as_of": "09:45 ET / 22:45 MYT; cash-open index levels not confirmed from a checkable source, latest confirmed futures 08:31 ET",
+    "board": [],
+    "drivers": [
+      {
+        "kind": "reported",
+        "source": "Reuters (via WHTC)",
+        "text": "A Wall Street Journal report said OpenAI is falling behind its internal Q4 revenue targets. At 04:55 ET Nasdaq 100 futures were down 2.19% and S&P 500 futures 0.97%; AMD fell 6.3% and Nvidia 4.3% before the bell.",
+        "url": "https://whtc.com/2026/12/04/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns/"
+      },
+      {
+        "kind": "reported",
+        "source": "BLS",
+        "text": "BLS: nonfarm payrolls fell 6,000 in November and unemployment eased to 4.0% from 4.1%. September and October were revised down a combined 78,000 (October to +144,000). Average hourly earnings rose 0.2% m/m, 3.0% y/y.",
+        "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      },
+      {
+        "kind": "reported",
+        "source": "Reuters (via WHTC)",
+        "text": "Opening shape: the jobs miss (-6,000 vs +90,000 in a Reuters poll; jobless 4% vs 4.1% expected) eased worries about restrictive Fed policy and trimmed losses. At 08:31 ET S&P 500 futures were down 0.41%, Dow futures up 0.21% and Nasdaq 100 futures down 1.38%. That points to a gap down for tech, a gap up for the Dow, and a smaller fall than overnight. Whether the first 15 minutes extended or faded the move is not confirmed.",
+        "url": "https://whtc.com/2026/12/04/sp-500-futures-trim-losses-after-november-jobs-data/"
+      },
+      {
+        "kind": "reported",
+        "source": "Bloomberg",
+        "text": "Treasuries gained after the payrolls drop as traders pared bets on Fed tightening (headline report; yield levels not confirmed). Treasury's official 10-year closed at 5.08% on 3 Dec, the 2-year at 4.86%.",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-04/treasuries-rise-after-weak-jobs-report-pares-fed-rate-hike-bets"
+      }
+    ],
+    "for_tomorrow": "Desk inference: Bursa and most of Asia are shut for the weekend, so this lands on Monday's open. If the split holds, chip-heavy Taiwan and Korea open soft again, while a weaker US jobs picture and lower Treasury yields slightly ease the dollar pressure on the ringgit; with a 9 Dec hike still largely priced, that relief is marginal. For Bursa, the AI sell-off matters more than the jobs number: watch the tech and data-centre names.",
+    "published_at": "2026-12-04T22:58:00+08:00",
+    "setup": "The US day is starting split: chip and AI stocks are being sold on a Wall Street Journal report that OpenAI is missing its Q4 revenue target, while a surprise 6,000 drop in November payrolls eased fears of a tighter Fed and lifted the Dow.",
+    "watch": [
+      {
+        "event": "US cash close",
+        "region": "US",
+        "time_myt": "Sat 5 Dec, 05:00",
+        "why": "If buyers absorb the chip selling, as they did on Thursday when the Nasdaq 100 reversed a 0.39% drop, the OpenAI hit is a one-day scare. A Nasdaq close near the lows means AI doubts are spreading."
+      },
+      {
+        "event": "FOMC rate decision (9 Dec, 14:00 ET)",
+        "region": "US",
+        "time_myt": "Thu 10 Dec, 03:00",
+        "why": "A hike before today was close to fully priced. A hold, or a hike with softer guidance, would confirm that the weak jobs report changed the Fed's path; a hawkish hike would reverse today's yield relief."
+      },
+      {
+        "event": "November CPI (BLS)",
+        "region": "US",
+        "time_myt": "Thu 10 Dec, 21:30",
+        "why": "Hot inflation would cancel the dovish read of today's payrolls; a soft print would build on it."
+      }
+    ]
+  },
   "v": 1
 }
