@@ -1,0 +1,266 @@
+{
+  "area": "gl",
+  "calendar": [
+    {
+      "event": "US exchanges start 23-hour weekday trading",
+      "region": "US",
+      "source": "AP (via The Straits Times)",
+      "time_myt": "Mon 7 Dec, 10:00",
+      "url": "https://www.straitstimes.com/business/us-stock-markets-to-extend-trading-to-overnight-hours-from-dec-6-evening",
+      "why": "Overnight prices for AI stocks will trade during Asian hours, with thin volume and bigger swings."
+    },
+    {
+      "event": "PBOC November reserves, including gold",
+      "region": "CN",
+      "source": "Bloomberg (via The Business Times)",
+      "time_myt": "Mon 7 Dec, time not stated",
+      "url": "https://www.businesstimes.com.sg/international/gold-gains-traders-mull-fed-rate-path-after-weak-jobs-data",
+      "why": "Central-bank buying is a key support for gold."
+    },
+    {
+      "event": "FOMC rate decision",
+      "region": "US",
+      "source": "The Straits Times",
+      "time_myt": "Thu 10 Dec, 03:00",
+      "url": "https://www.straitstimes.com/business/singapore-mortgage-rates-may-have-further-to-rise-with-fed-widely-expected-to-hike-this-week",
+      "why": "A hike is expected; the guidance on 2027 decides whether the dollar's run continues."
+    },
+    {
+      "event": "November CPI",
+      "region": "US",
+      "source": "The Straits Times",
+      "time_myt": "Thu 10 Dec, 21:30",
+      "url": "https://www.straitstimes.com/business/singapore-mortgage-rates-may-have-further-to-rise-with-fed-widely-expected-to-hike-this-week",
+      "why": "Hot inflation would cancel the dovish read of the jobs miss."
+    }
+  ],
+  "corrections": [
+    {
+      "now": "The Reuters story gives Nvidia -0.8% and the chip index +3.9% only; the smuggling admission was in AFP's story on CNA, and the Asian chip rally in The Business Times.",
+      "source": "AFP (via CNA)",
+      "url": "https://www.channelnewsasia.com/world/nvidia-jensen-huang-us-senate-ai-chips-6602891",
+      "was": "Huang's admission did not sink chips: Nvidia fell 0.8% but the chip index rose 3.9% and Asian chip stocks rallied (Reuters via CNA).",
+      "where": "Global read, 4 Dec"
+    },
+    {
+      "now": "The 0.1% rise is in the Reuters world markets story on CNA; The Business Times copy gives only the level.",
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/stocks-rise-bitcoin-tumbles-encryption-worries-6600866",
+      "was": "Stoxx 600 656.67, +0.1%, sourced to Reuters (via The Business Times)",
+      "where": "Global read, 4 Dec"
+    }
+  ],
+  "covers": "All areas: US Fri 4 Dec close, Europe and Asia Fri 4 Dec",
+  "date": "2026-12-07",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "status": "building",
+      "text": "Swaps still fully price a quarter-point Fed hike next week and at least two more next year, down from almost a full point of tightening before the jobs data.",
+      "title": "Central banks still tightening",
+      "url": "https://www.businesstimes.com.sg/international/gold-gains-traders-mull-fed-rate-path-after-weak-jobs-data"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "status": "building",
+      "text": "Nvidia fell 7.8% on its filing delay and the PHLX chip index 6.4%, while data-centre firms CoreWeave, Nebius and IREN each sank more than 11%.",
+      "title": "Nvidia and the AI trade",
+      "url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-jobs-nvidia-ai-6606081"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "status": "building",
+      "text": "Brent fell 1.4% to settle below US$92 and ended the week lower as forecasters line up behind a 2027 surplus.",
+      "title": "Oil's war premium",
+      "url": "https://www.businesstimes.com.sg/international/oil-continues-slump-amid-equities-decline-seasonal-trading-dip"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "status": "building",
+      "text": "Bitcoin was down about 13.8% at US$41,399.77 on Saturday morning New York time.",
+      "title": "Encryption scare",
+      "url": "https://www.channelnewsasia.com/business/bitcoin-down-138-41399-6606826"
+    }
+  ],
+  "for_malaysia": "Desk inference: Bursa opens the week facing Friday's US AI sell-off, which already hit regional chip stocks, so tech and data-centre names are most exposed (sentiment channel). The ringgit, near a one-year low, hinges on Thursday's Fed decision; the weak jobs data and a possible BoJ hike are modest offsets (currency channel).",
+  "gaps": [
+    "Brent settlement price not confirmed",
+    "Gold closing price not confirmed",
+    "Dollar index close not confirmed"
+  ],
+  "headline": "A global tech sell-off: Nvidia's delayed filing and a report that OpenAI is missing revenue targets hit stocks from Seoul to New York, while a surprise fall in US jobs trimmed bets on Fed hikes after this week.",
+  "numbers": [
+    {
+      "as_of": "Fri 4 Dec close",
+      "chg": null,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7297.07,
+      "pct": -1.47,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-jobs-nvidia-ai-6606081"
+    },
+    {
+      "as_of": "Fri 4 Dec close",
+      "chg": null,
+      "key": "nikkei",
+      "label": "Nikkei 225",
+      "level": 59944.73,
+      "pct": -2.7,
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/04/bursa-malaysia-extends-losses-as-over-700-stocks-end-in-the-red"
+    },
+    {
+      "as_of": "Fri 4 Dec close",
+      "chg": null,
+      "key": "hsi",
+      "label": "Hang Seng",
+      "level": 22272.52,
+      "pct": -1.17,
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/04/bursa-malaysia-extends-losses-as-over-700-stocks-end-in-the-red"
+    },
+    {
+      "as_of": "Fri 4 Dec, intraday 08:00 GMT (16:00 MYT)",
+      "chg": null,
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 654.91,
+      "pct": -0.25,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-slip-tech-weakness-set-weekly-gain"
+    },
+    {
+      "as_of": "Thu 3 Dec close (latest Treasury publishes; Fri 4 Dec not yet posted)",
+      "chg_bp": 1,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 5.08,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Fri 4 Dec, intraday 12:19pm New York (01:19 MYT Sat)",
+      "chg": null,
+      "key": "gold",
+      "label": "Gold (US$/oz)",
+      "level": 3768,
+      "pct": 0.9,
+      "source": "Bloomberg (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/international/gold-gains-traders-mull-fed-rate-path-after-weak-jobs-data"
+    }
+  ],
+  "numbers_note": "Desk inference: US and Asian indices passed the 1% filter on one theme, AI; bonds and currencies moved less, and Friday's Treasury rally is not yet in official data.",
+  "points": [
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "The S&P 500 fell 1.47% and the Nasdaq 2.37% as Nvidia dropped 7.8% on a report it would delay its quarterly filing; Oracle slid 9.5% after a Wall Street Journal report that OpenAI is behind its Q4 revenue targets.",
+      "url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-jobs-nvidia-ai-6606081"
+    },
+    {
+      "area": "jp",
+      "kind": "reported",
+      "source": "The Star",
+      "text": "Asia sold off earlier in the day: Korea's Kospi plunged 5.01%, Japan's Nikkei 2.7%, Hong Kong's Hang Seng 1.17% and MSCI's Asia ex-Japan index 2.45%.",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/04/bursa-malaysia-extends-losses-as-over-700-stocks-end-in-the-red"
+    },
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "US payrolls unexpectedly fell 6,000 in November against a forecast rise of 90,000, though unemployment dipped to 4%.",
+      "url": "https://www.businesstimes.com.sg/international/us-economy-unexpectedly-sheds-jobs-november-unemployment-rate-falls-4"
+    },
+    {
+      "area": "jp",
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "Kyodo reported the Bank of Japan has told the government it plans to raise rates to 1.5% next week.",
+      "url": "https://www.channelnewsasia.com/business/boj-has-told-japan-government-it-plans-raise-rate-15-next-week-kyodo-reports-6607636"
+    },
+    {
+      "area": "my",
+      "kind": "reported",
+      "source": "The Star",
+      "text": "The FBM KLCI fell 0.85% to 1,582.41, a fourth straight loss, and the ringgit weakened 0.34% to 4.1840 per dollar, near a one-year low.",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/04/bursa-malaysia-extends-losses-as-over-700-stocks-end-in-the-red"
+    }
+  ],
+  "published_at": "2026-12-07T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "AP (via The Straits Times)",
+      "time_myt": "Mon 7 Dec, 06:02",
+      "title": "US 23-hour trading starts",
+      "url": "https://www.straitstimes.com/business/us-stock-markets-to-extend-trading-to-overnight-hours-from-dec-6-evening"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Mon 7 Dec, 05:00",
+      "title": "Fed decision and CPI this week",
+      "url": "https://www.straitstimes.com/business/singapore-mortgage-rates-may-have-further-to-rise-with-fed-widely-expected-to-hike-this-week"
+    },
+    {
+      "outlet": "Reuters (via CNA)",
+      "time_myt": "Sun 6 Dec, 16:03",
+      "title": "BoJ plans hike to 1.5%, Kyodo says",
+      "url": "https://www.channelnewsasia.com/business/boj-has-told-japan-government-it-plans-raise-rate-15-next-week-kyodo-reports-6607636"
+    },
+    {
+      "outlet": "Reuters (via CNA)",
+      "time_myt": "Sat 5 Dec, 21:15",
+      "title": "Bitcoin down 13.8%",
+      "url": "https://www.channelnewsasia.com/business/bitcoin-down-138-41399-6606826"
+    },
+    {
+      "outlet": "Bloomberg (via The Business Times)",
+      "time_myt": "Sat 5 Dec, 11:37",
+      "title": "Gold rises after jobs data",
+      "url": "https://www.businesstimes.com.sg/international/gold-gains-traders-mull-fed-rate-path-after-weak-jobs-data"
+    },
+    {
+      "outlet": "Bloomberg (via The Business Times)",
+      "time_myt": "Sat 5 Dec, 08:46",
+      "title": "Oil slides into weekend",
+      "url": "https://www.businesstimes.com.sg/international/oil-continues-slump-amid-equities-decline-seasonal-trading-dip"
+    },
+    {
+      "outlet": "Reuters (via CNA)",
+      "time_myt": "Sat 5 Dec, 05:25",
+      "title": "Wall Street drops on Nvidia",
+      "url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-jobs-nvidia-ai-6606081"
+    },
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Fri 4 Dec, 22:27",
+      "title": "US sheds jobs in November",
+      "url": "https://www.businesstimes.com.sg/international/us-economy-unexpectedly-sheds-jobs-november-unemployment-rate-falls-4"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "Fri 4 Dec, 17:26",
+      "title": "Bursa extends losses; regional closes",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/04/bursa-malaysia-extends-losses-as-over-700-stocks-end-in-the-red"
+    },
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Fri 4 Dec, 16:32",
+      "title": "European shares slip on tech",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-slip-tech-weakness-set-weekly-gain"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Fri 4 Dec",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    }
+  ],
+  "v": 1
+}

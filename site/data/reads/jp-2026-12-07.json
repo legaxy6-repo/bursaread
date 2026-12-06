@@ -1,0 +1,154 @@
+{
+  "area": "jp",
+  "calendar": [],
+  "corrections": [
+    {
+      "now": "The Reuters story gives both levels and reports the call, but does not say the yen moved because of it.",
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/dollar-climbs-fed-rate-hike-expectations-safe-haven-boost-6600766",
+      "was": "The dollar eased to 160.73 yen from Wednesday's four-month high of 161.47 after Katayama's call with Bessent.",
+      "where": "Japan read, 4 Dec"
+    }
+  ],
+  "covers": "Tokyo Fri 4 Dec close",
+  "date": "2026-12-07",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "status": "building",
+      "text": "Kyodo says the BoJ has told the government it plans a 25bp hike to 1.5%; many market players see 1.75% or 2.0% by June.",
+      "title": "BoJ December hike watch",
+      "url": "https://www.channelnewsasia.com/business/boj-has-told-japan-government-it-plans-raise-rate-15-next-week-kyodo-reports-6607636"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Japan Times)",
+      "status": "building",
+      "text": "The yen slipped to 161.17 after the US–Japan talks stopped short of concrete steps to support it.",
+      "title": "Yen past 160",
+      "url": "https://www.japantimes.co.jp/business/2026/12/05/markets/yen-risks-us-japan-talks/"
+    }
+  ],
+  "for_malaysia": "Desk inference: a BoJ hike would narrow the US–Japan rate gap and could firm the yen; less one-way dollar strength would help Asian currencies including the ringgit (currency channel), but the Fed decision the same week matters more.",
+  "gaps": [
+    "TOPIX close not confirmed",
+    "Friday's 10-year JGB yield not yet published"
+  ],
+  "headline": "The Nikkei fell 2.7% below 60,000 in the region's AI sell-off, and over the weekend Kyodo reported the BoJ has told the government it plans to raise rates to 1.5% next week.",
+  "numbers": [
+    {
+      "as_of": "Fri 4 Dec close",
+      "chg": null,
+      "key": "nikkei",
+      "label": "Nikkei 225",
+      "level": 59944.73,
+      "pct": -2.7,
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/04/bursa-malaysia-extends-losses-as-over-700-stocks-end-in-the-red"
+    },
+    {
+      "as_of": "Fri 4 Dec, cross of ECB reference rates (14:15 CET), vs Thu 3 Dec 160.35",
+      "chg": 0.7,
+      "key": "usdjpy",
+      "label": "USD/JPY",
+      "level": 161.05,
+      "pct": 0.44,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Thu 3 Dec (latest published), vs Wed 2 Dec 2.783%",
+      "chg_bp": 2.7,
+      "key": "jgb10",
+      "label": "JGB 10Y",
+      "level": 2.81,
+      "source": "Ministry of Finance",
+      "unit": "%",
+      "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv"
+    },
+    {
+      "as_of": "Current rate; next decision 17–18 Dec",
+      "chg_bp": 0,
+      "key": "boj",
+      "label": "BoJ policy rate",
+      "level": 1.25,
+      "source": "Reuters (via CNA)",
+      "unit": "%",
+      "url": "https://www.channelnewsasia.com/business/boj-has-told-japan-government-it-plans-raise-rate-15-next-week-kyodo-reports-6607636"
+    }
+  ],
+  "numbers_note": "Desk inference: the Nikkei passed the 1% filter and broke below 60,000; the yen and JGB moves were inside the filter.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Star",
+      "text": "The Nikkei 225 fell 2.7% to 59,944.73, while South Korea's Kospi plunged 5.01%.",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/04/bursa-malaysia-extends-losses-as-over-700-stocks-end-in-the-red"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "Kyodo reported on Sunday that the BoJ has told the government it plans to raise its policy rate to 1.5% from 1.25% next week. Reuters had reported on Friday that a hike at the 17–18 Dec meeting is all but certain.",
+      "url": "https://www.channelnewsasia.com/business/boj-has-told-japan-government-it-plans-raise-rate-15-next-week-kyodo-reports-6607636"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Japan Times)",
+      "text": "The yen fell as much as 0.2% to 161.17 per dollar on Friday. SMBC Nikko's Rinto Maruyama called the Bessent–Katayama talks \"somewhat underwhelming\" because they offered no concrete steps.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/05/markets/yen-risks-us-japan-talks/"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "SPI Asset Management's Stephen Innes said Japan is prepared to intervene again, possibly with US cooperation, if yen weakness becomes disorderly.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-fall-amid-regional-downturn-sti-down-0-1"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "Desk inference: no Tokyo-specific catalyst was reported; the fall matches the AI-led selling across Asia. A BoJ hike would be the first policy step that works against the yen's slide, rather than more verbal warnings.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-07T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "Reuters (via CNA)",
+      "time_myt": "Sun 6 Dec, 16:03",
+      "title": "BoJ plans hike to 1.5%, Kyodo says",
+      "url": "https://www.channelnewsasia.com/business/boj-has-told-japan-government-it-plans-raise-rate-15-next-week-kyodo-reports-6607636"
+    },
+    {
+      "outlet": "Bloomberg (via The Japan Times)",
+      "time_myt": "Sat 5 Dec, 08:51",
+      "title": "Yen at risk after US–Japan talks",
+      "url": "https://www.japantimes.co.jp/business/2026/12/05/markets/yen-risks-us-japan-talks/"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Fri 4 Dec, 18:30",
+      "title": "STI falls; regional moves",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-fall-amid-regional-downturn-sti-down-0-1"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "Fri 4 Dec, 17:26",
+      "title": "Bursa extends losses; regional closes",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/04/bursa-malaysia-extends-losses-as-over-700-stocks-end-in-the-red"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Fri 4 Dec",
+      "title": "Euro reference rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "outlet": "Ministry of Finance",
+      "time_myt": "Fri 4 Dec",
+      "title": "JGB yields",
+      "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv"
+    }
+  ],
+  "v": 1
+}

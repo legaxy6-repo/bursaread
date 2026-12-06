@@ -1,0 +1,161 @@
+{
+  "area": "eu",
+  "calendar": [],
+  "corrections": [
+    {
+      "now": "The Business Times copy gives 656.67 and 'slightly higher'; the 0.1% rise is in the Reuters world markets story on CNA.",
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/stocks-rise-bitcoin-tumbles-encryption-worries-6600866",
+      "was": "Stoxx 600 656.67, +0.1%, sourced to Reuters (via The Business Times)",
+      "where": "Europe read, 4 Dec"
+    }
+  ],
+  "covers": "Europe Fri 4 Dec (closing levels not confirmed)",
+  "date": "2026-12-07",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "AP (via CNA)",
+      "status": "new",
+      "text": "Lagarde, stepping down on 7 Feb 2027, is set to lead the World Economic Forum, nine months before her term was due to end.",
+      "title": "ECB leadership change",
+      "url": "https://www.channelnewsasia.com/world/christine-ladarde-world-economic-forum-6606351"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "fading",
+      "text": "No new signal this session; markets had expected another 25bp rise, LSEG data showed earlier in the week.",
+      "title": "ECB hike on 17 December",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europes-stoxx-600-ends-slightly-higher-defence-tech-offset-financials-slide"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "fading",
+      "text": "No defence move reported this session; last week's rally was led by industrials and defence.",
+      "title": "Defence stocks recover",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-slip-tech-weakness-set-weekly-gain"
+    }
+  ],
+  "for_malaysia": "Desk inference: Europe matters to Malaysia mainly through the dollar this week: a weak euro and pound mean broad dollar strength, which keeps pressure on the ringgit (currency channel).",
+  "gaps": [
+    "Stoxx 600 closing level not confirmed",
+    "DAX and FTSE 100 closes not confirmed",
+    "Bund and gilt 10-year yields not confirmed"
+  ],
+  "headline": "European shares slipped after a six-day winning run as the OpenAI report hit tech, and ECB President Lagarde was offered the top job at the World Economic Forum.",
+  "numbers": [
+    {
+      "as_of": "Fri 4 Dec, intraday 08:00 GMT (16:00 MYT)",
+      "chg": null,
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 654.91,
+      "pct": -0.25,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-slip-tech-weakness-set-weekly-gain"
+    },
+    {
+      "as_of": "ECB reference rate, Fri 4 Dec (14:15 CET), vs Thu 3 Dec 1.0827",
+      "chg": -0.0026,
+      "key": "eurusd",
+      "label": "EUR/USD",
+      "level": 1.0801,
+      "pct": -0.24,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Fri 4 Dec, cross of ECB reference rates (14:15 CET), vs Thu 3 Dec 1.2982",
+      "chg": -0.0033,
+      "key": "gbpusd",
+      "label": "GBP/USD",
+      "level": 1.2949,
+      "pct": -0.25,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Since 16 Sep 2026; next decision 17 Dec",
+      "chg_bp": 0,
+      "key": "ecb",
+      "label": "ECB deposit rate",
+      "level": 2.5,
+      "source": "ECB",
+      "unit": "%",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Since 5 Nov 2026",
+      "chg_bp": 0,
+      "key": "boe",
+      "label": "BoE Bank Rate",
+      "level": 4,
+      "source": "Bank of England",
+      "unit": "%",
+      "url": "https://www.bankofengland.co.uk/boeapps/database/Bank-Rate.asp"
+    }
+  ],
+  "numbers_note": "Desk inference: nothing confirmed passed the filter; Europe was a side-show to the US AI sell-off.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The Stoxx 600 opened 0.25% lower at 654.91 after six straight gains, with tech down 1.24% on the OpenAI report. ASML fell 4.4% after revising a restructuring plan, and Swiss Re 5.3% after its 2027 profit outlook disappointed.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-slip-tech-weakness-set-weekly-gain"
+    },
+    {
+      "kind": "reported",
+      "source": "AP (via CNA)",
+      "text": "The World Economic Forum offered Lagarde its top job from around late March; she told ECB colleagues she intends to accept, pending an ethics review. The ECB has said she will step down on 7 Feb 2027.",
+      "url": "https://www.channelnewsasia.com/world/christine-ladarde-world-economic-forum-6606351"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "Desk inference: the euro and pound each slipped about 0.25% against the dollar: noise inside the filter, driven by the dollar rather than by European news.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-07T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "AP (via CNA)",
+      "time_myt": "Sat 5 Dec, 09:32",
+      "title": "WEF offers Lagarde top job",
+      "url": "https://www.channelnewsasia.com/world/christine-ladarde-world-economic-forum-6606351"
+    },
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Fri 4 Dec, 16:32",
+      "title": "European shares slip on tech",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-slip-tech-weakness-set-weekly-gain"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Fri 4 Dec",
+      "title": "Euro reference rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Thu 3 Dec",
+      "title": "Stoxx 600 ends slightly higher",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europes-stoxx-600-ends-slightly-higher-defence-tech-offset-financials-slide"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "",
+      "title": "Key ECB interest rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "outlet": "Bank of England",
+      "time_myt": "",
+      "title": "Bank Rate history",
+      "url": "https://www.bankofengland.co.uk/boeapps/database/Bank-Rate.asp"
+    }
+  ],
+  "v": 1
+}

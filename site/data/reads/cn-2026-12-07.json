@@ -1,0 +1,112 @@
+{
+  "area": "cn",
+  "calendar": [
+    {
+      "event": "PBOC releases November reserve holdings, including gold",
+      "region": "CN",
+      "source": "Bloomberg (via The Business Times)",
+      "time_myt": "Mon 7 Dec, time not stated",
+      "url": "https://www.businesstimes.com.sg/international/gold-gains-traders-mull-fed-rate-path-after-weak-jobs-data",
+      "why": "Continued gold buying would support a metal down about 14% this year; a pause would remove a key prop."
+    }
+  ],
+  "corrections": [],
+  "covers": "Shanghai and Hong Kong Fri 4 Dec close",
+  "date": "2026-12-07",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "status": "new",
+      "text": "Officials are expected to stress tech supply-chain self-sufficiency after US chip curbs; Morgan Stanley says localising chip equipment and software has become more urgent.",
+      "title": "Year-end policy meetings",
+      "url": "https://www.businesstimes.com.sg/international/global/china-set-map-out-2027-economic-plans-under-us-tech-curbs"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Star)",
+      "status": "fading",
+      "text": "No new data this session after November's private PMI showed services firms cutting staff for the first time since April.",
+      "title": "Services jobs slipping",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/03/china039s-services-activity-growth-quickens-but-employment-falls-private-pmi-shows"
+    }
+  ],
+  "for_malaysia": "Desk inference: a Chinese policy round focused on tech self-sufficiency rather than consumption offers little near-term lift to Malaysian exports to China (trade channel), and Hong Kong weakness adds to soft regional sentiment for Bursa.",
+  "gaps": [
+    "Shanghai Composite close not confirmed",
+    "Onshore yuan close not confirmed",
+    "1-year loan prime rate not confirmed"
+  ],
+  "headline": "Hong Kong and mainland stocks fell more than 1% in a region-wide sell-off, as Beijing prepares year-end meetings expected to put tech self-sufficiency ahead of consumer stimulus.",
+  "numbers": [
+    {
+      "as_of": "Fri 4 Dec close",
+      "chg": null,
+      "key": "csi300",
+      "label": "CSI 300",
+      "level": 4005.79,
+      "pct": -1.33,
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/04/bursa-malaysia-extends-losses-as-over-700-stocks-end-in-the-red"
+    },
+    {
+      "as_of": "Fri 4 Dec close",
+      "chg": null,
+      "key": "hsi",
+      "label": "Hang Seng",
+      "level": 22272.52,
+      "pct": -1.17,
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/04/bursa-malaysia-extends-losses-as-over-700-stocks-end-in-the-red"
+    }
+  ],
+  "numbers_note": "Desk inference: both the Hang Seng and CSI 300 passed the 1% filter, in line with the region rather than leading it.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Star",
+      "text": "The Hang Seng fell 1.17% to 22,272.52 and the CSI 300 1.33% to 4,005.79, as MSCI's Asia ex-Japan index sank 2.45%. No China-specific catalyst was reported.",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/04/bursa-malaysia-extends-losses-as-over-700-stocks-end-in-the-red"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "text": "The Politburo and then the Central Economic Work Conference will set 2027 priorities in the coming days. Goldman expects a growth target of around 4.5%; analysts see aggressive demand stimulus as unlikely, and the stock market needed a state-engineered rescue last week.",
+      "url": "https://www.businesstimes.com.sg/international/global/china-set-map-out-2027-economic-plans-under-us-tech-curbs"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "Desk inference: Friday's fall looks like China caught in the global AI sell-off rather than a China story; the year-end meetings are the next real catalyst.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-07T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "Bloomberg (via The Business Times)",
+      "time_myt": "Sat 5 Dec, 11:37",
+      "title": "Gold and PBOC reserve data due Monday",
+      "url": "https://www.businesstimes.com.sg/international/gold-gains-traders-mull-fed-rate-path-after-weak-jobs-data"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "Fri 4 Dec, 17:26",
+      "title": "Bursa extends losses; regional closes",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/04/bursa-malaysia-extends-losses-as-over-700-stocks-end-in-the-red"
+    },
+    {
+      "outlet": "Bloomberg (via The Business Times)",
+      "time_myt": "Fri 4 Dec, 14:48",
+      "title": "China to map out 2027 plans under US tech curbs",
+      "url": "https://www.businesstimes.com.sg/international/global/china-set-map-out-2027-economic-plans-under-us-tech-curbs"
+    },
+    {
+      "outlet": "Reuters (via The Star)",
+      "time_myt": "Thu 3 Dec",
+      "title": "China services PMI: jobs fall",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/03/china039s-services-activity-growth-quickens-but-employment-falls-private-pmi-shows"
+    }
+  ],
+  "v": 1
+}
