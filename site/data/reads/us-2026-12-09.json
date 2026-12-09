@@ -1,0 +1,59 @@
+{
+  "area": "us",
+  "covers": "US open only; no morning read for this date",
+  "date": "2026-12-09",
+  "us_open": {
+    "as_of": "09:45 ET / 22:45 MYT; opening prices not confirmed",
+    "board": [],
+    "drivers": [
+      {
+        "kind": "reported",
+        "source": "Reuters (via The Star)",
+        "text": "The Fed is widely expected to raise rates by 25bp at today's meeting, with a small chance of 50bp. The rate was held at 3.75%-4% in October. Chair Warsh holds a press conference after the decision, and new economic projections come out at the same time.",
+        "url": "https://www.thestar.com.my/business/business-news/2026/12/07/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound"
+      },
+      {
+        "kind": "reported",
+        "source": "Kenanga Research (via Business Today)",
+        "text": "Markets price about a 95% chance of the 25bp hike and expect the projections to show roughly two more hikes in 2027. A more hawkish outlook than that, plus fresh AI-growth doubts, are the risks Kenanga flagged for US stocks.",
+        "url": "https://www.businesstoday.com.my/2026/12/07/wall-street-faces-downward-pressure-ahead-of-fed-rate-decision-says-kenanga/"
+      },
+      {
+        "kind": "reported",
+        "source": "US Treasury",
+        "text": "The US 10-year yield closed at 5.01% on 8 Dec, unchanged from 7 Dec; the 2-year rose to 4.83% from 4.79%. Today's yields are not yet published.",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+      },
+      {
+        "kind": "inference",
+        "source": "Desk inference",
+        "text": "Opening gap versus the prior close and whether the first 15 minutes extended or faded it: not confirmed from a checkable source. Treat the open as unconfirmed rather than assume a direction.",
+        "url": null
+      }
+    ],
+    "for_tomorrow": "Tonight's open is largely noise: the Fed statement lands around 03:00 MYT, before Thursday's Asia and Bursa open, so that outcome, not today's first-hour price action, sets tone. A hawkish outlook would favour a firmer dollar and pressure on the ringgit and Bursa; a softer one would ease that.",
+    "published_at": "2026-12-09T22:50:00+08:00",
+    "setup": "Fed decision day: a 25bp hike is the near-certain call, so the open is a wait-and-see session; the S&P 500's opening move is not confirmed.",
+    "watch": [
+      {
+        "event": "Fed decision and projections, then Warsh press conference",
+        "region": "US",
+        "time_myt": "Thu 10 Dec, ~03:00 (2pm ET, usual release time)",
+        "why": "A 25bp hike is priced. A projection of more than about two hikes in 2027 would be hawkish and could lift yields and the dollar; fewer would be a relief."
+      },
+      {
+        "event": "Broadcom results",
+        "region": "US",
+        "time_myt": "Thu 10 Dec, after the US close (from 05:00)",
+        "why": "Reuters said they could test sentiment on the AI trade. A weak print would extend the AI doubts; a strong one would support the recent rebound."
+      },
+      {
+        "event": "US November CPI",
+        "region": "US",
+        "time_myt": "Thu 10 Dec, 21:30 (8:30am ET)",
+        "why": "Lands after the Fed decision, so it cannot change today's move. A hot number would reinforce the case for further hikes in 2027."
+      }
+    ]
+  },
+  "v": 1
+}
