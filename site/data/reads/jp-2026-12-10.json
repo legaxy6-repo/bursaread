@@ -1,0 +1,157 @@
+{
+  "area": "jp",
+  "calendar": [
+    {
+      "event": "US November CPI",
+      "region": "US",
+      "source": "The Japan Times",
+      "time_myt": "Thu 10 Dec, 21:30",
+      "url": "https://www.japantimes.co.jp/business/2026/12/09/economy/yen-defense-playbook-rewrite/",
+      "why": "A hot reading would add dollar strength and raise the odds of yen intervention talk; a soft one would ease the pressure."
+    }
+  ],
+  "corrections": [],
+  "covers": "Tokyo Wed 9 Dec close",
+  "date": "2026-12-10",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "status": "building",
+      "text": "A Reuters poll now shows unanimity among 70 economists for a 25bp hike to 1.5% on 17–18 Dec, with 1.75% expected by March.",
+      "title": "BoJ December hike watch",
+      "url": "https://www.channelnewsasia.com/business/boj-raise-rates-in-december-and-twice-more-reach-2-next-year-reuters-poll-6660176"
+    },
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "status": "building",
+      "text": "USD/JPY edged up to about 161.2 on the ECB cross, while the Japan Times says authorities have rewritten their intervention playbook after record ¥27 trillion of spending.",
+      "title": "Yen near the intervention zone",
+      "url": "https://www.japantimes.co.jp/business/2026/12/09/economy/yen-defense-playbook-rewrite/"
+    },
+    {
+      "kind": "reported",
+      "source": "The Star",
+      "status": "building",
+      "text": "Tokyo Electron's near-9% slide in morning trade follows the Nvidia filing delay and the congressional testimony due Thursday.",
+      "title": "Chip stocks under pressure",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh"
+    }
+  ],
+  "for_malaysia": "A yen near 161 and rising Fed-BoJ rate gap keep the dollar firm against Asian currencies including the ringgit (currency channel). A chip-led Tokyo sell-off feeds into sentiment for Malaysian electronics and data-centre names (sentiment channel).",
+  "gaps": [
+    "TOPIX close not confirmed",
+    "JGB 10Y for 9 Dec not yet published"
+  ],
+  "headline": "The Nikkei fell 1.1% to 59,354.99 in a chip-led Asian sell-off, the yen stayed above 161 per dollar, and all 70 economists polled expect a BoJ hike to 1.5% next week.",
+  "numbers": [
+    {
+      "as_of": "Wed 9 Dec close",
+      "chg": null,
+      "key": "nikkei",
+      "label": "Nikkei 225",
+      "level": 59354.99,
+      "pct": -1.1,
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/bursa-malaysia-sees-red-as-investors-brace-for-us-rate-hike"
+    },
+    {
+      "as_of": "Wed 9 Dec cross of ECB reference rates (14:15 CET), vs Tue 8 Dec 160.66",
+      "chg": 0.54,
+      "key": "usdjpy",
+      "label": "USD/JPY",
+      "level": 161.19,
+      "pct": 0.33,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Tue 8 Dec (Wed 9 Dec not yet published), vs 2.771% on Mon 7 Dec",
+      "chg_bp": -5.1,
+      "key": "jgb10",
+      "label": "JGB 10Y",
+      "level": 2.72,
+      "source": "Ministry of Finance",
+      "unit": "%",
+      "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv"
+    },
+    {
+      "as_of": "Current rate; next decision 17–18 Dec",
+      "chg_bp": 0,
+      "key": "boj",
+      "label": "BoJ policy rate",
+      "level": 1.25,
+      "source": "Reuters (via CNA)",
+      "unit": "%",
+      "url": "https://www.channelnewsasia.com/business/boj-raise-rates-in-december-and-twice-more-reach-2-next-year-reuters-poll-6660176"
+    }
+  ],
+  "numbers_note": "Desk inference: the Nikkei's 1.1% fall is just past the 1% filter and is a tech-sector story (chip equipment), not a broad Japan move; USD/JPY moved 0.33%, under the 0.5% filter, but sits near levels where Tokyo has intervened.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Star",
+      "text": "The Nikkei 225 fell 1.1% to 59,354.99 as most Asian bourses ended lower.",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/bursa-malaysia-sees-red-as-investors-brace-for-us-rate-hike"
+    },
+    {
+      "kind": "reported",
+      "source": "The Star",
+      "text": "Chip-equipment maker Tokyo Electron was down nearly 9% in morning trade as investors worried about Nvidia's delayed filing, Jensen Huang's congressional testimony on Thursday and the Fed (intraday).",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "All 70 economists in a Reuters poll expect the BoJ to raise its rate 25bp to 1.5% on 17–18 Dec; about three-quarters expect 1.75% by end-March, and the yen's renewed slide above 160 is cited as a concern.",
+      "url": "https://www.channelnewsasia.com/business/boj-raise-rates-in-december-and-twice-more-reach-2-next-year-reuters-poll-6660176"
+    },
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "text": "Tokyo has spent a record ¥27 trillion this year defending the yen and authorities may act again if it weakens after the Fed decision and US inflation data due Thursday.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/09/economy/yen-defense-playbook-rewrite/"
+    }
+  ],
+  "published_at": "2026-12-10T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Star",
+      "time_myt": "Wed 21:00",
+      "title": "Regional wrap with Nikkei close",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/bursa-malaysia-sees-red-as-investors-brace-for-us-rate-hike"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "Wed 12:13",
+      "title": "Asian shares dip; Tokyo Electron down nearly 9% intraday",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Thu 06:00",
+      "title": "Reuters poll: BoJ to hike in December",
+      "url": "https://www.channelnewsasia.com/business/boj-raise-rates-in-december-and-twice-more-reach-2-next-year-reuters-poll-6660176"
+    },
+    {
+      "outlet": "The Japan Times",
+      "time_myt": "Wed 20:00",
+      "title": "Japan rewrites its playbook for defending the yen",
+      "url": "https://www.japantimes.co.jp/business/2026/12/09/economy/yen-defense-playbook-rewrite/"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Wed 21:00",
+      "title": "Euro reference rates, 9 Dec",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "outlet": "Ministry of Finance",
+      "time_myt": "Wed 21:00",
+      "title": "JGB yields to 8 Dec",
+      "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv"
+    }
+  ],
+  "v": 1
+}

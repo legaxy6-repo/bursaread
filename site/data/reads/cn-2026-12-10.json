@@ -1,0 +1,119 @@
+{
+  "area": "cn",
+  "calendar": [],
+  "corrections": [],
+  "covers": "Hong Kong Wed 9 Dec close; Shanghai and CSI 300 closes not confirmed",
+  "date": "2026-12-10",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "status": "new",
+      "text": "A US bill to bar Chinese cars and new EU emergency import-curb tools landed on the same day, on top of US chip curbs.",
+      "title": "Trade defences stack up on China",
+      "url": "https://www.channelnewsasia.com/world/eu-tools-import-curbs-china-trade-war-risk-6658736"
+    },
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "status": "new",
+      "text": "PPI at 5.3% is the first easing since July, even as the Middle East conflict keeps energy costs high; consumer inflation stays at 0.6%.",
+      "title": "Factory-gate inflation eases",
+      "url": "https://www.japantimes.co.jp/business/2026/12/09/china-producer-price-ease/"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "status": "fading",
+      "text": "No new signal on the expected tech self-sufficiency focus this session.",
+      "title": "Year-end policy meetings",
+      "url": null
+    }
+  ],
+  "for_malaysia": "Weaker Chinese producer-price pressure and softer oil reduce imported-cost pressure into the region (trade and commodities channels); the US car ban and EU import curbs raise the chance more Chinese goods are redirected towards ASEAN, which would matter for Malaysian manufacturers. Region-wide equity weakness also weighs on Bursa sentiment.",
+  "gaps": [
+    "Shanghai Composite and CSI 300 closes not confirmed",
+    "USD/CNY onshore rate not confirmed",
+    "1-year LPR fixing not confirmed"
+  ],
+  "headline": "Hong Kong shares slipped 0.5% and China's factory-gate inflation eased for the first time in four months, as the US and EU both moved on China trade defences.",
+  "numbers": [
+    {
+      "as_of": "Wed 9 Dec close",
+      "chg": null,
+      "key": "hsi",
+      "label": "Hang Seng",
+      "level": 22443.29,
+      "pct": -0.5,
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/bursa-malaysia-sees-red-as-investors-brace-for-us-rate-hike"
+    }
+  ],
+  "numbers_note": "Desk inference: the Hang Seng's 0.5% fall is below the 1% filter and is noise against a region-wide chip sell-off; the inflation data and the two trade-defence moves are the real content.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "text": "Producer prices rose 5.3% in November, down from 5.7% in October and the first easing in four months; consumer prices rose 0.6%, in line with forecast and far below Beijing's roughly 2% target. The article does not say why producer inflation eased.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/09/china-producer-price-ease/"
+    },
+    {
+      "kind": "reported",
+      "source": "The Star",
+      "text": "The Hang Seng fell 0.5% to 22,443.29 as most Asian bourses ended lower.",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/bursa-malaysia-sees-red-as-investors-brace-for-us-rate-hike"
+    },
+    {
+      "kind": "reported",
+      "source": "The Star",
+      "text": "The CSI 300 weakened 0.7% in morning trade after the inflation data showed prices eased.",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh"
+    },
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "text": "The US House passed by voice vote a bill banning Chinese cars until at least 2042; it still faces an uncertain Senate.",
+      "url": "https://www.channelnewsasia.com/business/us-house-approves-chinese-car-ban-bill-fate-uncertain-in-senate-6660111"
+    },
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "text": "The EU unveiled emergency import-curb tools for use in a trade war with China, a move that risks undermining a fragile truce; Beijing vowed to protect its interests beforehand.",
+      "url": "https://www.channelnewsasia.com/world/eu-tools-import-curbs-china-trade-war-risk-6658736"
+    }
+  ],
+  "published_at": "2026-12-10T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Japan Times",
+      "time_myt": "Wed 21:00",
+      "title": "China factory-gate prices ease for first time in four months",
+      "url": "https://www.japantimes.co.jp/business/2026/12/09/china-producer-price-ease/"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "Wed 21:00",
+      "title": "Regional wrap with Hang Seng close",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/bursa-malaysia-sees-red-as-investors-brace-for-us-rate-hike"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "Wed 12:13",
+      "title": "Asian shares dip; CSI 300 down 0.7% in morning trade",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Thu 05:00",
+      "title": "US House passes Chinese car ban bill",
+      "url": "https://www.channelnewsasia.com/business/us-house-approves-chinese-car-ban-bill-fate-uncertain-in-senate-6660111"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Wed 23:00",
+      "title": "EU unveils trade-war tools against China",
+      "url": "https://www.channelnewsasia.com/world/eu-tools-import-curbs-china-trade-war-risk-6658736"
+    }
+  ],
+  "v": 1
+}

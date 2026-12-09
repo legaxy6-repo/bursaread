@@ -1,0 +1,229 @@
+{
+  "area": "gl",
+  "calendar": [
+    {
+      "event": "US November CPI",
+      "region": "US",
+      "source": "CNA",
+      "time_myt": "Thu 10 Dec, 21:30",
+      "url": "https://www.channelnewsasia.com/world/fed-raises-interest-rates-us-stocks-wall-street-warsh-6660121",
+      "why": "A hot reading would reinforce the post-Fed hike path; a soft one would test January-hike odds of 75.9%."
+    },
+    {
+      "event": "Nvidia CEO Huang testifies to Congress",
+      "region": "US",
+      "source": "The Star",
+      "time_myt": "Thu 10 Dec (US time; exact time not confirmed)",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh",
+      "why": "Fresh regulatory headlines could extend the AI-chip sell-off."
+    },
+    {
+      "event": "First Asian trading after the Fed hike and projections",
+      "region": "JP",
+      "source": "Desk inference",
+      "time_myt": "Thu 10 Dec, Asian open",
+      "url": "",
+      "why": "Whether Tokyo and Hong Kong follow Wall Street's recovery or the chip sell-off decides regional tone."
+    }
+  ],
+  "corrections": [],
+  "covers": "All areas: US Wed 9 Dec close, Europe Wed 9 Dec close, Asia Wed 9 Dec close",
+  "date": "2026-12-10",
+  "developments": [
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "status": "building",
+      "text": "The Fed delivered its second hike of 2026 and signalled more; economists unanimously expect the BoJ to hike on 17–18 Dec and the ECB is expected to follow next week.",
+      "title": "Central banks keep hiking",
+      "url": null
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "status": "building",
+      "text": "Tokyo Electron slid nearly 9% in morning trade on Nvidia filing and testimony worries, while Broadcom's forecast beat estimates after the US close.",
+      "title": "AI trade under strain",
+      "url": "https://www.channelnewsasia.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-6660076"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "status": "building",
+      "text": "Brent settled at US$89.70, its lowest close in over two weeks, as US stock builds offset Hormuz attacks.",
+      "title": "Oil's war premium",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-settles-us1-lower-hefty-us-crude-stock-build"
+    },
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "status": "new",
+      "text": "A US House bill to ban Chinese cars and new EU import-curb tools landed the same day.",
+      "title": "Trade defences against China",
+      "url": "https://www.channelnewsasia.com/world/eu-tools-import-curbs-china-trade-war-risk-6658736"
+    }
+  ],
+  "for_malaysia": "A Fed still tightening and a dollar near a 21-month high keep pressure on the ringgit and MGS yields, while the drop in UST yields and in Brent is a small offset. Region-wide chip weakness is a sentiment risk for Bursa's tech and electronics names, and new US and EU curbs on China could redirect trade towards ASEAN.",
+  "gaps": [
+    "Dollar index and gold closes not confirmed"
+  ],
+  "headline": "The Fed raised rates a quarter point and signalled two more hikes in 2027, yet Wall Street ended flat, Asia fell on chip losses and Europe edged up on defence stocks.",
+  "numbers": [
+    {
+      "as_of": "Wed 9 Dec close",
+      "chg": 0.99,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7258.07,
+      "pct": 0.01,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/world/fed-raises-interest-rates-us-stocks-wall-street-warsh-6660121"
+    },
+    {
+      "as_of": "Wed 9 Dec close",
+      "chg": null,
+      "key": "nikkei",
+      "label": "Nikkei 225",
+      "level": 59354.99,
+      "pct": -1.1,
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/bursa-malaysia-sees-red-as-investors-brace-for-us-rate-hike"
+    },
+    {
+      "as_of": "Wed 9 Dec close",
+      "chg": null,
+      "key": "hsi",
+      "label": "Hang Seng",
+      "level": 22443.29,
+      "pct": -0.5,
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/bursa-malaysia-sees-red-as-investors-brace-for-us-rate-hike"
+    },
+    {
+      "as_of": "Wed 9 Dec close",
+      "chg": null,
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 656.02,
+      "pct": 0.4,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-end-higher-defence-boost-ahead-fed-rate-decision"
+    },
+    {
+      "as_of": "Wed 9 Dec par yield curve, vs 5.01% on Tue 8 Dec",
+      "chg_bp": -9,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 4.92,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Wed 9 Dec settle",
+      "chg": -1.05,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": 89.7,
+      "pct": -1.16,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-settles-us1-lower-hefty-us-crude-stock-build"
+    }
+  ],
+  "numbers_note": "Desk inference: of the cross-market strip only the US 10-year yield (-9bp) passed the desk filter; Brent fell 1.16% and equities moved under 1.1%, so the day was a hawkish-central-bank story that markets absorbed calmly.",
+  "points": [
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "CNA",
+      "text": "The Fed raised rates 0.25 points to 4.00–4.25% and its projections show at least two more hikes in 2027.",
+      "url": "https://www.channelnewsasia.com/world/us-fed-inflation-interest-rates-trump-pressure-6659911"
+    },
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "Stocks fell after the statement then recovered as Chair Warsh said inflation is too high but not getting worse; the S&P 500 ended up 0.01%.",
+      "url": "https://www.channelnewsasia.com/world/fed-raises-interest-rates-us-stocks-wall-street-warsh-6660121"
+    },
+    {
+      "area": "jp",
+      "kind": "reported",
+      "source": "The Star",
+      "text": "The Nikkei fell 1.1% to 59,354.99 and the Hang Seng 0.5% to 22,443.29 as most Asian bourses ended lower.",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/bursa-malaysia-sees-red-as-investors-brace-for-us-rate-hike"
+    },
+    {
+      "area": "eu",
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The Stoxx 600 rose 0.4% to 656.02, led by defence stocks and a £8.79bn bid for Melrose.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-end-higher-defence-boost-ahead-fed-rate-decision"
+    },
+    {
+      "area": "cn",
+      "kind": "reported",
+      "source": "The Japan Times",
+      "text": "China's producer price inflation eased to 5.3% in November from 5.7%, the first easing in four months; consumer prices rose 0.6%.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/09/china-producer-price-ease/"
+    }
+  ],
+  "published_at": "2026-12-10T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "CNA",
+      "time_myt": "Thu 05:00",
+      "title": "Fed hikes; S&P 500 ends near flat",
+      "url": "https://www.channelnewsasia.com/world/fed-raises-interest-rates-us-stocks-wall-street-warsh-6660121"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Thu 05:00",
+      "title": "Fed hikes despite Trump pressure",
+      "url": "https://www.channelnewsasia.com/world/us-fed-inflation-interest-rates-trump-pressure-6659911"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "Wed 21:00",
+      "title": "Regional wrap with Asian closes",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/bursa-malaysia-sees-red-as-investors-brace-for-us-rate-hike"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 01:00",
+      "title": "European shares end higher",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-end-higher-defence-boost-ahead-fed-rate-decision"
+    },
+    {
+      "outlet": "The Japan Times",
+      "time_myt": "Wed 21:00",
+      "title": "China factory-gate prices ease",
+      "url": "https://www.japantimes.co.jp/business/2026/12/09/china-producer-price-ease/"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 05:00",
+      "title": "Oil settles lower on crude build",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-settles-us1-lower-hefty-us-crude-stock-build"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Thu 05:00",
+      "title": "Broadcom forecasts revenue above estimates",
+      "url": "https://www.channelnewsasia.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-6660076"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Wed 23:00",
+      "title": "EU unveils trade-war tools against China",
+      "url": "https://www.channelnewsasia.com/world/eu-tools-import-curbs-china-trade-war-risk-6658736"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "Wed 12:13",
+      "title": "Asian shares dip on tech losses",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh"
+    }
+  ],
+  "v": 1
+}

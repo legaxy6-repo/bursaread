@@ -1,0 +1,158 @@
+{
+  "area": "eu",
+  "calendar": [],
+  "corrections": [],
+  "covers": "Europe Wed 9 Dec close",
+  "date": "2026-12-10",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "status": "building",
+      "text": "Markets now expect a quarter-point rise next week, with the deposit rate at 2.5%.",
+      "title": "ECB hike on 17 December",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-end-higher-defence-boost-ahead-fed-rate-decision"
+    },
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "status": "new",
+      "text": "Brussels' new emergency import-curb tools aim to speed up responses in a trade conflict but risk the current truce.",
+      "title": "EU–China trade friction",
+      "url": "https://www.channelnewsasia.com/world/eu-tools-import-curbs-china-trade-war-risk-6658736"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "status": "building",
+      "text": "The sector led gains again, up 2.7%, helped by the Melrose bid.",
+      "title": "Defence stocks rally",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-end-higher-defence-boost-ahead-fed-rate-decision"
+    }
+  ],
+  "for_malaysia": "A euro near a 19-month low against the dollar and an expected ECB hike next week keep global rates elevated (rates channel). Fresh EU curbs aimed at China could redirect Chinese exports towards ASEAN, relevant to Malaysian manufacturers (trade channel).",
+  "gaps": [
+    "DAX and FTSE 100 closes not confirmed",
+    "Bund 10Y and Gilt 10Y yields not confirmed"
+  ],
+  "headline": "The Stoxx 600 rose 0.4% to 656.02 on defence stocks and a £8.79bn bid for Melrose, with the ECB widely expected to hike next week.",
+  "numbers": [
+    {
+      "as_of": "Wed 9 Dec close",
+      "chg": null,
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 656.02,
+      "pct": 0.4,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-end-higher-defence-boost-ahead-fed-rate-decision"
+    },
+    {
+      "as_of": "Wed 9 Dec ECB reference rate (14:15 CET), vs Tue 8 Dec 1.0846",
+      "chg": 0.0034,
+      "key": "eurusd",
+      "label": "EUR/USD",
+      "level": 1.088,
+      "pct": 0.31,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Wed 9 Dec cross of ECB reference rates (14:15 CET), vs Tue 8 Dec 1.2991",
+      "chg": 0.0056,
+      "key": "gbpusd",
+      "label": "GBP/USD",
+      "level": 1.3047,
+      "pct": 0.43,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Current rate on 9 Dec; hike widely expected next week",
+      "chg_bp": 0,
+      "key": "ecb",
+      "label": "ECB deposit rate",
+      "level": 2.5,
+      "source": "ECB",
+      "unit": "%",
+      "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?lastNObservations=1&format=csvdata"
+    },
+    {
+      "as_of": "Current rate; next decision 17 Dec",
+      "chg_bp": 0,
+      "key": "boe",
+      "label": "BoE Bank Rate",
+      "level": 4,
+      "source": "Bank of England",
+      "unit": "%",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+    }
+  ],
+  "numbers_note": "Desk inference: the Stoxx 600's 0.4% rise and the pound's 0.43% move are under the filters; the defence rally and the Melrose bid are sector and deal stories, not a market-wide move.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The Stoxx 600 rose 0.4% to 656.02; defence stocks gained 2.7% after Melrose jumped 22% on an £8.79bn takeover proposal from a consortium led by Advent and Bain Capital, and banks rose 1.5%.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-end-higher-defence-boost-ahead-fed-rate-decision"
+    },
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "text": "The EU presented emergency import-curb tools for a possible trade war with China, a move that risks undermining a fragile trade truce.",
+      "url": "https://www.channelnewsasia.com/world/eu-tools-import-curbs-china-trade-war-risk-6658736"
+    },
+    {
+      "kind": "reported",
+      "source": "The Star",
+      "text": "The euro was stuck near US$1.086 in morning trade, close to its recent 19-month low, as the dollar held near a 21-month peak ahead of the Fed (intraday).",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The ECB is widely expected to raise rates by a quarter point next week, and France's finance minister said French growth will be slower than previously expected.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-end-higher-defence-boost-ahead-fed-rate-decision"
+    }
+  ],
+  "published_at": "2026-12-10T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 01:00",
+      "title": "European shares end higher on defence boost",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-end-higher-defence-boost-ahead-fed-rate-decision"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Wed 23:00",
+      "title": "EU unveils trade-war tools against China",
+      "url": "https://www.channelnewsasia.com/world/eu-tools-import-curbs-china-trade-war-risk-6658736"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "Wed 12:13",
+      "title": "Asian shares dip; euro near US$1.086",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Wed 21:00",
+      "title": "Euro reference rates, 9 Dec",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Thu 06:00",
+      "title": "Deposit facility rate, 9 Dec",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "outlet": "Bank of England",
+      "time_myt": "Thu 06:00",
+      "title": "Bank Rate 4%",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+    }
+  ],
+  "v": 1
+}

@@ -1,0 +1,113 @@
+{
+  "area": "sg",
+  "calendar": [],
+  "corrections": [],
+  "covers": "SGX Wed 9 Dec close",
+  "date": "2026-12-10",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "status": "new",
+      "text": "Temasek is leaning into the AI-stock sell-off, which is one big investor's view against the caution seen across Asian tech.",
+      "title": "AI sell-off and Singapore money",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapores-temasek-plans-add-ai-exposure-after-stock-sell"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "status": "fading",
+      "text": "No new step reported this session after last week's Anwar–Wong talks on a joint response.",
+      "title": "US chip curbs on South-east Asia",
+      "url": null
+    }
+  ],
+  "for_malaysia": "Singapore banks fell in step with Bursa's banking-heavy index on the same day, a sentiment link driven by the Fed and rates. USD/SGD was stable, so the Singapore dollar gave no extra signal for the ringgit.",
+  "gaps": [
+    "SORA for the latest date not confirmed"
+  ],
+  "headline": "The STI fell 0.7% to 4,906.18 as DBS, OCBC and UOB slipped further ahead of the Fed decision.",
+  "numbers": [
+    {
+      "as_of": "Wed 9 Dec close (The Star's wrap gives 4,907.51)",
+      "chg": -34.25,
+      "key": "sti",
+      "label": "Straits Times Index",
+      "level": 4906.18,
+      "pct": -0.69,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-fall-banks-slip-further-sti-drops-0-7"
+    },
+    {
+      "as_of": "Wed 9 Dec cross of ECB reference rates (14:15 CET), vs Tue 8 Dec 1.2934",
+      "chg": -0.0007,
+      "key": "usdsgd",
+      "label": "USD/SGD",
+      "level": 1.2926,
+      "pct": -0.06,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    }
+  ],
+  "numbers_note": "Desk inference: the STI's 0.7% fall is under the 1% filter and mostly a bank-led drift; USD/SGD barely moved, so it is noise next to the regional tech sell-off.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The Straits Times Index lost 34.25 points, or 0.7%, to 4,906.18; DBS fell 1% to S$64.87, OCBC 1.1% to S$26.06 and UOB 0.5% to S$35.18, and losers beat gainers 325 to 191.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-fall-banks-slip-further-sti-drops-0-7"
+    },
+    {
+      "kind": "reported",
+      "source": "The Star",
+      "text": "The Star's regional wrap put the STI at 4,907.51, down 0.65%, slightly different from the Business Times figure.",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/bursa-malaysia-sees-red-as-investors-brace-for-us-rate-hike"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "Temasek says the AI-stock correction is \"quite healthy\" and plans to top up AI exposure, aiming to more than double the allocation to as much as 15% by 2031.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapores-temasek-plans-add-ai-exposure-after-stock-sell"
+    },
+    {
+      "kind": "reported",
+      "source": "The Star",
+      "text": "MSCI's Asia-Pacific ex-Japan index lost 0.9% in early trade as Nvidia's delayed filing and AI worries outweighed a modest Wall Street rebound.",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh"
+    }
+  ],
+  "published_at": "2026-12-10T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Wed 18:00",
+      "title": "Singapore shares fall as banks slip; STI drops 0.7%",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-fall-banks-slip-further-sti-drops-0-7"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "Wed 21:00",
+      "title": "Regional wrap with STI close",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/bursa-malaysia-sees-red-as-investors-brace-for-us-rate-hike"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Wed 15:00",
+      "title": "Temasek plans to add AI exposure after stock sell-off",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapores-temasek-plans-add-ai-exposure-after-stock-sell"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "Wed 12:13",
+      "title": "Asian shares dip on tech losses",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Wed 21:00",
+      "title": "Euro reference rates, 9 Dec",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    }
+  ],
+  "v": 1
+}

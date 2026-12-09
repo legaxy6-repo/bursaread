@@ -1,0 +1,214 @@
+{
+  "area": "us",
+  "calendar": [
+    {
+      "event": "US November CPI",
+      "region": "US",
+      "source": "CNA",
+      "time_myt": "Thu 10 Dec, 21:30",
+      "url": "https://www.channelnewsasia.com/world/fed-raises-interest-rates-us-stocks-wall-street-warsh-6660121",
+      "why": "A hot reading would reinforce the hike path priced after the Fed; a soft one would test the 75.9% January-hike odds."
+    },
+    {
+      "event": "Nvidia CEO Jensen Huang testifies to Congress",
+      "region": "US",
+      "source": "The Star",
+      "time_myt": "Thu 10 Dec (US time; exact time not confirmed)",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh",
+      "why": "Fresh regulatory headlines could extend the AI-chip sell-off seen in Asia."
+    }
+  ],
+  "corrections": [
+    {
+      "now": "The Business Times (Bloomberg) says the crypto collapse was triggered by calls for an overhaul of encryption systems due to threats from AI; it does not say who made those calls.",
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/international/gold-gains-traders-mull-fed-rate-path-after-weak-jobs-data",
+      "was": "Crypto kept falling after big tech's call for stronger encryption",
+      "where": "US read, 7 Dec"
+    }
+  ],
+  "covers": "NYSE Wed 9 Dec close",
+  "date": "2026-12-10",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "status": "building",
+      "text": "Second hike of 2026 delivered; projections point to two more in 2027, and November CPI on Thursday tests that path.",
+      "title": "Fed back in hiking mode",
+      "url": "https://www.channelnewsasia.com/world/us-fed-inflation-interest-rates-trump-pressure-6659911"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "status": "building",
+      "text": "Nvidia filed its delayed 10-Q before the final SEC deadline on 9 Dec and Huang will take a US$1 base salary; shares rose 2.3% on the day.",
+      "title": "Nvidia under scrutiny",
+      "url": "https://www.businesstimes.com.sg/companies-markets/nvidia-files-latest-quarterly-report-final-sec-deadline-cuts-jensen-huangs-salary-us1"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "status": "building",
+      "text": "Brent slipped to US$89.70 on stock builds and evidence shippers are coping, while Hormuz attacks still put a floor under prices.",
+      "title": "Oil's war premium",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-settles-us1-lower-hefty-us-crude-stock-build"
+    }
+  ],
+  "for_malaysia": "A Fed still hiking and a dollar near a 21-month high keep pressure on the ringgit and on MGS yields (rates and currency channels); the fall in UST yields is a small offset. Lower Brent helps Malaysia's import bill but trims petroleum revenue and oil-and-gas sentiment.",
+  "gaps": [
+    "Dollar index (DXY) close not confirmed"
+  ],
+  "headline": "The Fed raised rates a quarter point and signalled at least two more hikes in 2027, yet the S&P 500 ended flat after swinging on the news.",
+  "numbers": [
+    {
+      "as_of": "Wed 9 Dec close",
+      "chg": 0.99,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7258.07,
+      "pct": 0.01,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/world/fed-raises-interest-rates-us-stocks-wall-street-warsh-6660121"
+    },
+    {
+      "as_of": "Wed 9 Dec close",
+      "chg": 37.28,
+      "key": "nasdaq",
+      "label": "Nasdaq",
+      "level": 24063.38,
+      "pct": 0.16,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/world/fed-raises-interest-rates-us-stocks-wall-street-warsh-6660121"
+    },
+    {
+      "as_of": "Wed 9 Dec close",
+      "chg": -3.63,
+      "key": "dow",
+      "label": "Dow",
+      "level": 50735.17,
+      "pct": -0.01,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/world/fed-raises-interest-rates-us-stocks-wall-street-warsh-6660121"
+    },
+    {
+      "as_of": "Wed 9 Dec par yield curve, vs 4.83% on Tue 8 Dec",
+      "chg_bp": -5,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.78,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Wed 9 Dec par yield curve, vs 5.01% on Tue 8 Dec",
+      "chg_bp": -9,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 4.92,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Raised on Wed 9 Dec to 4.00–4.25%",
+      "chg_bp": 25,
+      "key": "fedfunds",
+      "label": "Fed funds target, upper bound",
+      "level": 4.25,
+      "source": "Reuters (via The Business Times)",
+      "unit": "%",
+      "url": "https://www.businesstimes.com.sg/international/us-federal-reserve-raises-rates-quarter-percentage-point-sees-multiple-hikes-2027"
+    },
+    {
+      "as_of": "Wed 9 Dec settle",
+      "chg": -0.28,
+      "key": "wti",
+      "label": "WTI (US$/bbl)",
+      "level": 82.01,
+      "pct": -0.34,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-settles-us1-lower-hefty-us-crude-stock-build"
+    }
+  ],
+  "numbers_note": "Desk inference: only the 10-year yield (-9bp) passed the filter; the three indices moved under 0.2% and the real move was inside the session, with the S&P 500 down about 0.6% after the statement before recovering, which is below the 1% reversal bar.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "text": "The Fed raised rates 0.25 points to 4.00–4.25% in a unanimous vote, citing \"elevated\" inflation, and its projections show at least two more increases in 2027.",
+      "url": "https://www.channelnewsasia.com/world/us-fed-inflation-interest-rates-trump-pressure-6659911"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "Stocks fell after the statement, which one strategist called more hawkish than expected, then recovered as Chair Warsh said inflation is too high but not getting worse; the S&P 500 and Nasdaq closed marginally higher and the Dow marginally lower.",
+      "url": "https://www.channelnewsasia.com/world/fed-raises-interest-rates-us-stocks-wall-street-warsh-6660121"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "Eight of 18 officials see a third hike in 2027, and futures put the chance of another quarter-point hike in January at 75.9%, up from 67% just before the announcement.",
+      "url": "https://www.businesstimes.com.sg/international/us-federal-reserve-raises-rates-quarter-percentage-point-sees-multiple-hikes-2027"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "Brent fell 1.16% to US$89.70, its lowest close in over two weeks, on a bigger-than-expected US crude stock build and Goldman data showing Gulf shippers have adapted to Hormuz disruption; WTI fell 0.34% to US$82.01.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-settles-us1-lower-hefty-us-crude-stock-build"
+    },
+    {
+      "kind": "inference",
+      "source": "US Treasury",
+      "text": "The 10-year Treasury yield fell 9bp to 4.92% and the 2-year fell 5bp to 4.78%; no reporter gave a reason for the drop. Desk inference: the market had priced a harsher message than it got, and Warsh's \"not getting worse\" line eased that.",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    }
+  ],
+  "published_at": "2026-12-10T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "CNA",
+      "time_myt": "Thu 05:00",
+      "title": "Fed raises rates, S&P 500 ends near flat",
+      "url": "https://www.channelnewsasia.com/world/fed-raises-interest-rates-us-stocks-wall-street-warsh-6660121"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Thu 05:00",
+      "title": "Fed hikes despite Trump pressure; 4.00–4.25%",
+      "url": "https://www.channelnewsasia.com/world/us-fed-inflation-interest-rates-trump-pressure-6659911"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 05:00",
+      "title": "Fed projections: two-plus hikes in 2027",
+      "url": "https://www.businesstimes.com.sg/international/us-federal-reserve-raises-rates-quarter-percentage-point-sees-multiple-hikes-2027"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 05:00",
+      "title": "Oil settles about US$1 lower on crude build",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-settles-us1-lower-hefty-us-crude-stock-build"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 05:00",
+      "title": "Nvidia files delayed 10-Q",
+      "url": "https://www.businesstimes.com.sg/companies-markets/nvidia-files-latest-quarterly-report-final-sec-deadline-cuts-jensen-huangs-salary-us1"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Thu 05:00",
+      "title": "Daily par yield curve, Dec 2026",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "Wed 12:13",
+      "title": "Asian shares dip as Nvidia, Fed jitters weigh",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh"
+    }
+  ],
+  "v": 1
+}
