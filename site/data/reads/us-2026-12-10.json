@@ -210,5 +210,109 @@
       "url": "https://www.thestar.com.my/business/business-news/2026/12/09/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh"
     }
   ],
+  "us_open": {
+    "as_of": "09:45 ET / 22:45 MYT",
+    "board": [
+      {
+        "as_of": "09:30 ET (start of trading)",
+        "chg": null,
+        "key": "sp500",
+        "label": "S&P 500",
+        "level": null,
+        "pct": -0.8,
+        "source": "AP (via YourErie)",
+        "url": "https://www.yourerie.com/news/business/ap-business/ap-asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/"
+      },
+      {
+        "as_of": "09:30 ET (start of trading)",
+        "chg": null,
+        "key": "nasdaq",
+        "label": "Nasdaq",
+        "level": null,
+        "pct": -0.8,
+        "source": "AP (via YourErie)",
+        "url": "https://www.yourerie.com/news/business/ap-business/ap-asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/"
+      },
+      {
+        "as_of": "09:30 ET (start of trading)",
+        "chg": -624,
+        "key": "dow",
+        "label": "Dow",
+        "level": null,
+        "pct": null,
+        "source": "AP (via YourErie)",
+        "url": "https://www.yourerie.com/news/business/ap-business/ap-asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/"
+      },
+      {
+        "as_of": "09:46 ET spot (change vs prior close not confirmed)",
+        "chg": null,
+        "key": "gold",
+        "label": "Gold (US$/oz)",
+        "level": 3770.05,
+        "pct": null,
+        "source": "Alpha Vantage",
+        "url": null
+      }
+    ],
+    "drivers": [
+      {
+        "kind": "reported",
+        "source": "AP (via YourErie)",
+        "text": "Gap down at the bell: the S&P 500 fell 0.8% at the start of trading, the Dow dropped 624 points and the Nasdaq sank 0.8%. Treasury yields rose on expectations that the Fed will keep hiking. Whether the first 15 minutes extended or pared the drop is not confirmed.",
+        "url": "https://www.yourerie.com/news/business/ap-business/ap-asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/"
+      },
+      {
+        "kind": "reported",
+        "source": "Reuters (via Devdiscourse)",
+        "text": "November CPI matched forecasts: +3.7% y/y and -0.1% m/m. Jobless claims rose to 193,000 against 191,000 expected. Traders still lifted the odds of a January hike to 80% from about 76% before the data (CME FedWatch), and S&P 500 E-minis were down 1.01% at 08:51 ET. Aberdeen's Sree Kochugovindan said the data doesn't significantly change the Fed outlook and called the knee-jerk equity reaction possibly unsustainable.",
+        "url": "https://www.devdiscourse.com/article/international/4019478-us-stocks-wall-st-set-to-open-lower-after-inflation-data-fuels-rate-hike-bets"
+      },
+      {
+        "kind": "reported",
+        "source": "BLS",
+        "text": "Inside the CPI, a 8.6% drop in gasoline drove the headline decline. Core CPI rose 0.2% m/m and 2.9% y/y, and shelter rose 0.4%, so underlying inflation has not cooled.",
+        "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+      },
+      {
+        "kind": "reported",
+        "source": "Reuters (via FMT)",
+        "text": "Tech hit before the bell: Nvidia's delayed 10-Q warned for the first time that AI data-centre partners are struggling to raise capital and secure land and power. Hours later, Nvidia-backed Nscale paused work on its West Virginia data centre while it seeks financing. Intel fell 2.4%, Micron 1.7% and AMD 1.9% premarket.",
+        "url": "https://www.freemalaysiatoday.com/category/business/2026/12/10/wall-street-futures-fall-as-nvidia-warning-hawkish-fed-weigh-on-sentiment"
+      }
+    ],
+    "for_tomorrow": "Desk inference: if the open holds, expect a soft Friday open for Asian tech (Taiwan and Korea chip names). Firmer US yields and about 80% odds of a January hike keep the dollar supported against the ringgit. Bursa has less tech exposure, so expect a milder, sentiment-led dip there. Because the CPI was in line, this is a repricing of the Fed path plus AI-funding worries, not a data shock, and it could fade by the close.",
+    "gaps": [
+      "Index levels at 09:45 ET not confirmed (only opening % moves)",
+      "UST 10Y, dollar index and Brent intraday levels not confirmed"
+    ],
+    "published_at": "2026-12-10T22:47:00+08:00",
+    "setup": "US stocks gapped about 0.8% lower at the open: November CPI came in line, but traders still raised bets on a January Fed hike to about 80%, and Nvidia's warning on AI financing plus Nscale's paused data centre hit tech.",
+    "watch": [
+      {
+        "event": "Nvidia CEO Jensen Huang's closed-door appearance before the House Intelligence Committee",
+        "region": "US",
+        "time_myt": "Thu 10 Dec, US daytime (exact time not confirmed)",
+        "why": "New regulatory or export-control headlines would deepen the AI-chip sell-off; a quiet session would let tech pare losses."
+      },
+      {
+        "event": "US 30-year Treasury bond auction (scheduled this week)",
+        "region": "US",
+        "time_myt": "Fri 11 Dec, early morning (time not confirmed)",
+        "why": "A weak auction with a tail would push long yields up and confirm the risk-off open; strong demand would ease pressure on equities."
+      },
+      {
+        "event": "NYSE close",
+        "region": "US",
+        "time_myt": "Fri 11 Dec, 05:00",
+        "why": "A close still about 1% lower confirms the repricing toward a January hike; a close back near flat would mean the move was a knee-jerk reaction to in-line data, as Aberdeen suggested."
+      },
+      {
+        "event": "Costco quarterly results after the close",
+        "region": "US",
+        "time_myt": "Fri 11 Dec, after 05:00 (exact time not confirmed)",
+        "why": "A read on US consumer spending: strong comparable sales would back the 'resilient economy' case for more Fed hikes."
+      }
+    ]
+  },
   "v": 1
 }
