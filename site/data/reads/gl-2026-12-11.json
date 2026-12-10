@@ -1,0 +1,206 @@
+{
+  "area": "gl",
+  "calendar": [],
+  "corrections": [],
+  "covers": "All areas: US and Europe Thu 10 Dec close; Tokyo, Hong Kong and Singapore Thu 10 Dec close; Shanghai close not confirmed",
+  "date": "2026-12-11",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "building",
+      "text": "Data-centre financing doubts (Nscale's pause, Nvidia's partner warning) pushed US tech down 3.8% and pulled Europe lower.",
+      "title": "AI-funding worries",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-wall-st-tumbles-around-3-ai-fears-jolt-tech-more-rate-hikes-seen"
+    },
+    {
+      "kind": "reported",
+      "source": "Federal Reserve",
+      "status": "building",
+      "text": "The Fed hiked to 4.00–4.25% and signalled two more hikes in 2027; the ECB is priced for a hike next week and the BoJ is expected to hike on 17–18 Dec.",
+      "title": "Central banks still tightening",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "building",
+      "text": "The dollar index is near a 21-month high and the yen is at ¥161, a level where traders watch for Tokyo intervention.",
+      "title": "Strong dollar, weak yen",
+      "url": "https://www.businesstimes.com.sg/international/greenback-nears-21-month-highs-after-fed-raises-rates"
+    },
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "status": "building",
+      "text": "The US House passed a Chinese car ban and the EU proposed DiversifyEU retaliation and supply-chain powers.",
+      "title": "Trade defences on China",
+      "url": "https://www.channelnewsasia.com/business/us-house-approves-chinese-car-ban-bill-fate-uncertain-in-senate-6660111"
+    }
+  ],
+  "for_malaysia": "A dollar near its 21-month high and hikes ahead in the US, euro area and Japan keep pressure on the ringgit and MGS yields (currency and rates channels). Wall Street's 3% drop and a likely weak Asian open are a sentiment risk for Bursa's tech and data-centre names, while EU and US curbs on China could push more Chinese goods towards ASEAN (trade channel).",
+  "gaps": [
+    "Brent and gold prices not confirmed",
+    "Nikkei and Hang Seng closing levels not confirmed",
+    "Shanghai close not confirmed"
+  ],
+  "headline": "Wall Street fell about 3% on AI-financing fears after the Fed's hike, Europe lost 1.3%, and Asia ended flat to higher before the US slide.",
+  "numbers": [
+    {
+      "as_of": "Thu 10 Dec close",
+      "chg": -211.5,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7046.57,
+      "pct": -2.91,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-wall-st-tumbles-around-3-ai-fears-jolt-tech-more-rate-hikes-seen"
+    },
+    {
+      "as_of": "Thu 10 Dec close, % only (level not confirmed)",
+      "chg": null,
+      "key": "nikkei",
+      "label": "Nikkei 225",
+      "level": null,
+      "pct": 0.8,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-rise-fed-hikes-rates-sti-inches-0-06"
+    },
+    {
+      "as_of": "Thu 10 Dec close, % only (level not confirmed)",
+      "chg": null,
+      "key": "hsi",
+      "label": "Hang Seng",
+      "level": null,
+      "pct": -0.08,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-rise-fed-hikes-rates-sti-inches-0-06"
+    },
+    {
+      "as_of": "Thu 10 Dec close",
+      "chg": -8.21,
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 647.81,
+      "pct": -1.3,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-slides-lower-after-hawkish-fed-tech-chemicals-weigh"
+    },
+    {
+      "as_of": "Thu 10 Dec par yield curve, vs 4.92% on Wed 9 Dec",
+      "chg_bp": 1,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 4.93,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Thu 10 Dec intraday (Asian and London trade); 21-month high is 105.31",
+      "chg": null,
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 104.8,
+      "pct": 0.2,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/international/greenback-nears-21-month-highs-after-fed-raises-rates"
+    }
+  ],
+  "numbers_note": "Desk inference: only the US and Europe passed the 1% filter; Asia closed before the US fell, so Friday's Asian open carries the damage, while the dollar near its 21-month high and flat yields say the stress is in equities, not bonds.",
+  "points": [
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The S&P 500 fell 2.91%, the Dow 3.13% and the Nasdaq 3.03% as tech slid 3.8% after Nscale paused a data centre while seeking financing, and Nvidia's filing flagged partner-financing strain.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-wall-st-tumbles-around-3-ai-fears-jolt-tech-more-rate-hikes-seen"
+    },
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "text": "Nvidia fell 5.5%, and Huang told Congress chips were 'regrettably' diverted to China as Nvidia moves to keep ownership of systems at cloud providers.",
+      "url": "https://www.businesstimes.com.sg/international/huang-vows-tighten-control-chips-fight-smuggling"
+    },
+    {
+      "area": "eu",
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The Stoxx 600 fell 1.3% to 647.81, with traders pricing a 97% chance of an ECB hike next week.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-slides-lower-after-hawkish-fed-tech-chemicals-weigh"
+    },
+    {
+      "area": "jp",
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The yen sat at ¥161 per dollar, its weakest since July, with a BoJ hike expected on 17–18 Dec.",
+      "url": "https://www.businesstimes.com.sg/international/greenback-nears-21-month-highs-after-fed-raises-rates"
+    },
+    {
+      "area": "cn",
+      "kind": "reported",
+      "source": "CNA",
+      "text": "The US House passed a ban on Chinese cars and the EU proposed DiversifyEU powers; Beijing called the US bill 'protectionist'.",
+      "url": "https://www.channelnewsasia.com/business/us-house-approves-chinese-car-ban-bill-fate-uncertain-in-senate-6660111"
+    }
+  ],
+  "published_at": "2026-12-11T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Fri 06:42",
+      "title": "Huang vows tighter chip control",
+      "url": "https://www.businesstimes.com.sg/international/huang-vows-tighten-control-chips-fight-smuggling"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Fri 06:18",
+      "title": "European shares slide after hawkish Fed",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-slides-lower-after-hawkish-fed-tech-chemicals-weigh"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Fri 06:13",
+      "title": "Wall Street tumbles about 3%",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-wall-st-tumbles-around-3-ai-fears-jolt-tech-more-rate-hikes-seen"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 20:07",
+      "title": "Greenback nears 21-month highs",
+      "url": "https://www.businesstimes.com.sg/international/greenback-nears-21-month-highs-after-fed-raises-rates"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 19:16",
+      "title": "Singapore shares rise; STI up 0.06%",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-rise-fed-hikes-rates-sti-inches-0-06"
+    },
+    {
+      "outlet": "The Japan Times",
+      "time_myt": "Thu 10:57",
+      "title": "EU trade defence powers",
+      "url": "https://www.japantimes.co.jp/business/2026/12/10/eu-china-us-trade-defense/"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Thu 05:32",
+      "title": "US House passes Chinese car ban",
+      "url": "https://www.channelnewsasia.com/business/us-house-approves-chinese-car-ban-bill-fate-uncertain-in-senate-6660111"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Thu 05:00",
+      "title": "Daily par yield curve, Dec 2026",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "Thu 04:00",
+      "title": "FOMC statement, 9 Dec",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    }
+  ],
+  "v": 1
+}

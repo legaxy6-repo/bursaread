@@ -1,0 +1,150 @@
+{
+  "area": "jp",
+  "calendar": [],
+  "corrections": [
+    {
+      "now": "That story has no USD/JPY level; 161.19 on 9 Dec is the ECB cross (175.38 / 1.0880), restated here from the ECB data",
+      "source": "ECB",
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+JPY+GBP+SGD+CNY.EUR.SP00.A?lastNObservations=3&format=csvdata",
+      "was": "USD/JPY edged up to about 161.2, cited to a Japan Times story",
+      "where": "Japan read, 10 Dec"
+    }
+  ],
+  "covers": "Tokyo Thu 10 Dec close",
+  "date": "2026-12-11",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "building",
+      "text": "Economists in a Reuters poll expect a quarter-point BoJ hike on 17–18 Dec, with the yen's slide adding pressure on the BoJ to signal its path.",
+      "title": "BoJ December hike watch",
+      "url": "https://www.businesstimes.com.sg/international/greenback-nears-21-month-highs-after-fed-raises-rates"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Japan Times)",
+      "status": "building",
+      "text": "The yen hit its weakest since July at about ¥161 and Tokyo has spent a record ¥27 trillion defending it this year.",
+      "title": "Yen near the intervention zone",
+      "url": "https://www.japantimes.co.jp/business/2026/12/09/economy/yen-defense-playbook-rewrite/"
+    }
+  ],
+  "for_malaysia": "A yen near ¥161 and a Fed that keeps hiking keep the dollar firm against Asian currencies, including the ringgit (currency channel). Wall Street's 3% fall after Tokyo closed points to a weak Japan open and chip-sector sentiment hitting Malaysian electronics names (sentiment channel).",
+  "gaps": [
+    "Nikkei and TOPIX closing levels not confirmed",
+    "JGB 10Y for 10 Dec not yet published"
+  ],
+  "headline": "The Nikkei rose 0.8% before Wall Street's slide, while the yen sat at ¥161 per dollar, its weakest since July.",
+  "numbers": [
+    {
+      "as_of": "Thu 10 Dec cross of ECB reference rates (14:15 CET), vs 161.19 on Wed 9 Dec",
+      "chg": 0.003,
+      "key": "usdjpy",
+      "label": "USD/JPY",
+      "level": 161.2,
+      "pct": 0.002,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Wed 9 Dec (Thu 10 Dec not yet published), vs 2.72% on Tue 8 Dec",
+      "chg_bp": -2.6,
+      "key": "jgb10",
+      "label": "JGB 10Y",
+      "level": 2.694,
+      "source": "Ministry of Finance",
+      "unit": "%",
+      "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv"
+    },
+    {
+      "as_of": "Current rate; next decision 17–18 Dec",
+      "chg_bp": 0,
+      "key": "boj",
+      "label": "BoJ policy rate",
+      "level": 1.25,
+      "source": "Reuters (via CNA)",
+      "unit": "%",
+      "url": "https://www.channelnewsasia.com/business/boj-raise-rates-in-december-and-twice-more-reach-2-next-year-reuters-poll-6660176"
+    }
+  ],
+  "numbers_note": "Desk inference: the Nikkei's 0.8% gain and USD/JPY's flat move passed no filter, but a yen at ¥161 is a multi-month level; today's US sell-off came after Tokyo closed, so Friday's open is where it lands.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "Japan's Nikkei 225 rose 0.8% on Thursday, while South Korea's Kospi gained 1.7%.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-rise-fed-hikes-rates-sti-inches-0-06"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Japan Times)",
+      "text": "The yen traded in the ¥161-per-dollar range after briefly hitting its weakest since July, after the Fed hiked and signalled more tightening.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/10/yen-slumps-july-level/"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The yen plumbed 161.68 on Wednesday, the first time since 30 Jul; traders see the area beyond 160 as a possible Tokyo intervention point. A Reuters poll expects the BoJ to hike a quarter point on 17–18 Dec, again by end-March and to 2% before the end of 2027.",
+      "url": "https://www.businesstimes.com.sg/international/greenback-nears-21-month-highs-after-fed-raises-rates"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Japan Times)",
+      "text": "Tokyo has spent a record ¥27 trillion this year defending the yen and has rewritten its intervention playbook.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/09/economy/yen-defense-playbook-rewrite/"
+    }
+  ],
+  "published_at": "2026-12-11T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Fri 06:13",
+      "title": "Wall Street tumbles around 3%",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-wall-st-tumbles-around-3-ai-fears-jolt-tech-more-rate-hikes-seen"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 20:07",
+      "title": "Greenback nears 21-month highs after Fed raises rates",
+      "url": "https://www.businesstimes.com.sg/international/greenback-nears-21-month-highs-after-fed-raises-rates"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 19:16",
+      "title": "Singapore shares rise; STI inches up 0.06%",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-rise-fed-hikes-rates-sti-inches-0-06"
+    },
+    {
+      "outlet": "The Japan Times",
+      "time_myt": "Thu 10:28",
+      "title": "Yen reaches weakest level since July",
+      "url": "https://www.japantimes.co.jp/business/2026/12/10/yen-slumps-july-level/"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Thu 05:00",
+      "title": "Reuters poll: BoJ to hike in December",
+      "url": "https://www.channelnewsasia.com/business/boj-raise-rates-in-december-and-twice-more-reach-2-next-year-reuters-poll-6660176"
+    },
+    {
+      "outlet": "The Japan Times",
+      "time_myt": "Wed 20:00",
+      "title": "Japan rewrites playbook for defending the yen",
+      "url": "https://www.japantimes.co.jp/business/2026/12/09/economy/yen-defense-playbook-rewrite/"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Thu 22:00",
+      "title": "Euro reference rates, 10 Dec",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "outlet": "Ministry of Finance",
+      "time_myt": "Thu 22:00",
+      "title": "JGB yields to 9 Dec",
+      "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv"
+    }
+  ],
+  "v": 1
+}

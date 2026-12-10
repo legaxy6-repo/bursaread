@@ -1,0 +1,107 @@
+{
+  "area": "sg",
+  "calendar": [],
+  "corrections": [],
+  "covers": "SGX Thu 10 Dec close",
+  "date": "2026-12-11",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "status": "fading",
+      "text": "Temasek said on Wednesday the AI correction is 'quite healthy' and plans to raise its AI exposure to as much as 15% by 2031.",
+      "title": "AI sell-off and Singapore money",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapores-temasek-plans-add-ai-exposure-after-stock-sell"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "status": "new",
+      "text": "Nvidia's chip-diversion scandal runs through Singapore-based Megaspeed, which denies diverting chips to China.",
+      "title": "Chip diversion probe",
+      "url": "https://www.businesstimes.com.sg/international/huang-vows-tighten-control-chips-fight-smuggling"
+    }
+  ],
+  "for_malaysia": "Singapore ended flat while the KLCI slipped 0.2% (The Star), so the Singapore dollar gave no extra signal for the ringgit. Singapore and Malaysia both host AI data-centre and chip-trade activity, so the diversion probe and Friday's likely weak open are sentiment risks for both (sentiment and trade channels).",
+  "gaps": [
+    "SORA for the latest date not confirmed"
+  ],
+  "headline": "The STI edged up 0.06% to 4,909.14 as Singapore Airlines jumped 6.5% on an upgrade, with the banks flat.",
+  "numbers": [
+    {
+      "as_of": "Thu 10 Dec close",
+      "chg": 2.96,
+      "key": "sti",
+      "label": "Straits Times Index",
+      "level": 4909.14,
+      "pct": 0.06,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-rise-fed-hikes-rates-sti-inches-0-06"
+    },
+    {
+      "as_of": "Thu 10 Dec cross of ECB reference rates (14:15 CET), vs 1.2926 on Wed 9 Dec",
+      "chg": 0.0003,
+      "key": "usdsgd",
+      "label": "USD/SGD",
+      "level": 1.293,
+      "pct": 0.02,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    }
+  ],
+  "numbers_note": "Desk inference: the STI's 0.06% and USD/SGD's 0.02% are noise. The index closed before Wall Street's 3% fall, so any reaction shows up on Friday.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The STI gained 2.96 points, or 0.06%, to 4,909.14, with gainers beating losers 260 to 250; Singapore Airlines rose 6.5% to S$6.74 after JPMorgan upgraded it to 'overweight', rebounding from a seven-month low.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-rise-fed-hikes-rates-sti-inches-0-06"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The banks were mixed: UOB rose 0.06% to S$35.20, DBS fell 0.05% to S$64.84 and OCBC 0.04% to S$26.05.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-rise-fed-hikes-rates-sti-inches-0-06"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "text": "Nvidia's Huang said Nvidia chips have been diverted to China; the scandal involves a former executive of Singapore-based Megaspeed International, which the Justice Department has accused of ties to chip smugglers and which has denied diverting chips.",
+      "url": "https://www.businesstimes.com.sg/international/huang-vows-tighten-control-chips-fight-smuggling"
+    }
+  ],
+  "published_at": "2026-12-11T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Fri 06:42",
+      "title": "Huang vows to tighten control of chips",
+      "url": "https://www.businesstimes.com.sg/international/huang-vows-tighten-control-chips-fight-smuggling"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 19:16",
+      "title": "Singapore shares rise as Fed hikes; STI up 0.06%",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-rise-fed-hikes-rates-sti-inches-0-06"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "Thu 18:15",
+      "title": "Bursa Malaysia ends lower on persistent selling pressure",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/10/bursa-malaysia-ends-lower-on-persistent-selling-pressure"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Wed 15:00",
+      "title": "Temasek plans to add AI exposure after sell-off",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapores-temasek-plans-add-ai-exposure-after-stock-sell"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Thu 22:00",
+      "title": "Euro reference rates, 10 Dec",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    }
+  ],
+  "v": 1
+}

@@ -1,0 +1,206 @@
+{
+  "area": "us",
+  "calendar": [],
+  "corrections": [
+    {
+      "now": "That page gives the 10-Q filing and US$1 salary but no share move; the claim is dropped",
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/nvidia-files-latest-quarterly-report-final-sec-deadline-cuts-jensen-huangs-salary-us1",
+      "was": "Nvidia shares rose 2.3% on the day (cited to a Business Times filing story)",
+      "where": "US read, 10 Dec"
+    }
+  ],
+  "covers": "NYSE Thu 10 Dec close",
+  "date": "2026-12-11",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "new",
+      "text": "Nscale's pause, Nvidia's 10-Q warning that data-centre partners struggle to get financing, land and power, and Caterpillar's drop made data-centre financing the day's driver.",
+      "title": "AI-funding fears",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-wall-st-tumbles-around-3-ai-fears-jolt-tech-more-rate-hikes-seen"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "building",
+      "text": "Morgan Stanley and Barclays raised their 2027 forecasts to at least two hikes after the Fed's quarter-point rise to 4.00–4.25%; US November CPI fell on cheaper petrol but stayed high enough to keep tightening bets alive.",
+      "title": "Fed in hiking mode",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-wall-st-tumbles-around-3-ai-fears-jolt-tech-more-rate-hikes-seen"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "status": "building",
+      "text": "Nvidia is tightening control of its chips after the diversion allegations and has flagged possible material fines; Huang appeared before the House Intelligence Committee on Thursday.",
+      "title": "Nvidia under scrutiny",
+      "url": "https://www.businesstimes.com.sg/international/huang-vows-tighten-control-chips-fight-smuggling"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "status": "fading",
+      "text": "WTI drifted near US$82 in thin trade as a surplus outlook and a stronger dollar offset attack risk; US Central Command says record crude volumes are leaving Hormuz.",
+      "title": "Oil's war premium",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-drifts-investors-shift-focus-macroeconomic-signals"
+    }
+  ],
+  "for_malaysia": "A dollar near its 21-month high and a Fed still hiking keep pressure on the ringgit and on MGS yields (currency and rates channels). A 3% drop in US tech and data-centre names is a sentiment risk for Bursa's technology and data-centre-linked stocks, though Bursa has far less AI exposure than Wall Street; the KLCI was already down 0.2% on Thursday.",
+  "gaps": [
+    "WTI settlement not confirmed",
+    "Dollar index closing level not confirmed"
+  ],
+  "headline": "Wall Street fell about 3% as an AI-financing scare hit tech, a day after the Fed hiked and signalled more.",
+  "numbers": [
+    {
+      "as_of": "Thu 10 Dec close",
+      "chg": -211.5,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7046.57,
+      "pct": -2.91,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-wall-st-tumbles-around-3-ai-fears-jolt-tech-more-rate-hikes-seen"
+    },
+    {
+      "as_of": "Thu 10 Dec close",
+      "chg": -729.04,
+      "key": "nasdaq",
+      "label": "Nasdaq",
+      "level": 23334.34,
+      "pct": -3.03,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-wall-st-tumbles-around-3-ai-fears-jolt-tech-more-rate-hikes-seen"
+    },
+    {
+      "as_of": "Thu 10 Dec close",
+      "chg": -1586.58,
+      "key": "dow",
+      "label": "Dow",
+      "level": 49148.59,
+      "pct": -3.13,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-wall-st-tumbles-around-3-ai-fears-jolt-tech-more-rate-hikes-seen"
+    },
+    {
+      "as_of": "Thu 10 Dec par yield curve, vs 4.78% on Wed 9 Dec",
+      "chg_bp": 0,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.78,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Thu 10 Dec par yield curve, vs 4.92% on Wed 9 Dec",
+      "chg_bp": 1,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 4.93,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Thu 10 Dec intraday (Asian and London trade); 21-month high is 105.31",
+      "chg": null,
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 104.8,
+      "pct": 0.2,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/international/greenback-nears-21-month-highs-after-fed-raises-rates"
+    },
+    {
+      "as_of": "Raised on Wed 9 Dec to 4.00–4.25%, 12-0 vote",
+      "chg_bp": 25,
+      "key": "fedfunds",
+      "label": "Fed funds target, upper bound",
+      "level": 4.25,
+      "source": "Federal Reserve",
+      "unit": "%",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    }
+  ],
+  "numbers_note": "Desk inference: all three indices passed the 1% filter by a wide margin, and the VIX and breadth confirm it was broad; yields (+1bp) did not pass the 5–6bp filter, so this is an equity-led move, not a rates one.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The S&P 500 fell 2.91% to 7,046.57, its deepest drop since 20 Nov, the Dow lost 3.13% (biggest since 5 Nov) and the Nasdaq 3.03%; tech fell 3.8% after Nvidia-backed Nscale paused work at a West Virginia data centre while it seeks financing, and all 11 S&P sectors closed lower. The VIX rose to 26.23, its highest close since 26 Nov.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-wall-st-tumbles-around-3-ai-fears-jolt-tech-more-rate-hikes-seen"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "Caterpillar fell 7.8% (a key data-centre equipment supplier), CoreWeave 6.4% and Nebius 9.9%; the semiconductor index lost 4.7%, and Broadcom (+2% after raising its AI chip forecast) was the only tech stock to rise. Strategists cited slower-growth worries from tighter Fed policy, AI-funding doubts and year-end tax-loss selling.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-wall-st-tumbles-around-3-ai-fears-jolt-tech-more-rate-hikes-seen"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "text": "Nvidia fell 5.5% to US$125.57, down 33% this year. Huang told a US House committee the company will keep ownership of complete computers supplied to regional cloud providers and inspect sites, saying chips were 'regrettably' diverted to China.",
+      "url": "https://www.businesstimes.com.sg/international/huang-vows-tighten-control-chips-fight-smuggling"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Japan Times)",
+      "text": "Nvidia's 10-Q says potential export-control fines tied to Taiwan deliveries involving one customer are 'reasonably possible' and 'could be material'.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/10/tech/nvidia-material-fines-taiwan-chip/"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "Treasury yields barely moved (10Y +1bp, 2Y unchanged) while stocks fell about 3%. Desk inference: this was not a rates shock; the sell-off reads as AI-funding and growth worry, and bonds did not act as a refuge.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-11T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Fri 06:13",
+      "title": "Wall Street tumbles about 3% on AI fears, more rate hikes seen",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-wall-st-tumbles-around-3-ai-fears-jolt-tech-more-rate-hikes-seen"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Fri 06:42",
+      "title": "Huang vows tighter control of chips to fight smuggling",
+      "url": "https://www.businesstimes.com.sg/international/huang-vows-tighten-control-chips-fight-smuggling"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Fri 06:25",
+      "title": "Oil drifts as focus shifts to macro signals",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-drifts-investors-shift-focus-macroeconomic-signals"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 20:07",
+      "title": "Greenback nears 21-month highs after Fed raises rates",
+      "url": "https://www.businesstimes.com.sg/international/greenback-nears-21-month-highs-after-fed-raises-rates"
+    },
+    {
+      "outlet": "The Japan Times",
+      "time_myt": "Thu 16:12",
+      "title": "Nvidia warns of 'material' fines tied to Taiwan chip flows",
+      "url": "https://www.japantimes.co.jp/business/2026/12/10/tech/nvidia-material-fines-taiwan-chip/"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Thu 05:00",
+      "title": "Daily par yield curve, Dec 2026",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "Thu 04:00",
+      "title": "FOMC statement, 9 Dec",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    }
+  ],
+  "v": 1
+}

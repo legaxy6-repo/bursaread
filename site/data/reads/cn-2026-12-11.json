@@ -1,0 +1,129 @@
+{
+  "area": "cn",
+  "calendar": [],
+  "corrections": [
+    {
+      "now": "The Japan Times says CPI came in at 0.6% in November; the page gives no 'stays' comparison",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/09/china-producer-price-ease/",
+      "was": "consumer inflation stays at 0.6%",
+      "where": "China read, 10 Dec"
+    },
+    {
+      "now": "The EU tools and the US car bill are in separate stories; the chip-curb claim is not on that page and is dropped",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/us-house-approves-chinese-car-ban-bill-fate-uncertain-in-senate-6660111",
+      "was": "US bill and EU tools plus US chip curbs, all cited to one CNA EU story",
+      "where": "China read, 10 Dec"
+    }
+  ],
+  "covers": "Hong Kong Thu 10 Dec close; Shanghai and CSI 300 closes not confirmed",
+  "date": "2026-12-11",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "status": "building",
+      "text": "The US House passed a Chinese car ban (CNA) and, separately, the EU proposed DiversifyEU powers to retaliate and cut dependence on China-heavy supply chains (Japan Times).",
+      "title": "Trade defences stack up on China",
+      "url": "https://www.channelnewsasia.com/business/us-house-approves-chinese-car-ban-bill-fate-uncertain-in-senate-6660111"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "status": "new",
+      "text": "Huang acknowledged Nvidia chips were diverted to China and unveiled tighter ownership and inspection of systems at cloud providers.",
+      "title": "Chip diversion to China",
+      "url": "https://www.businesstimes.com.sg/international/huang-vows-tighten-control-chips-fight-smuggling"
+    },
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "status": "fading",
+      "text": "China's producer prices rose 5.3% in November, the first easing in four months; no new data this session.",
+      "title": "Factory-gate inflation eases",
+      "url": "https://www.japantimes.co.jp/business/2026/12/09/china-producer-price-ease/"
+    }
+  ],
+  "for_malaysia": "Tighter US and EU curbs raise the chance Chinese goods are redirected to ASEAN, which matters for Malaysian manufacturers (trade channel). Nvidia's move to keep ownership of chips at cloud providers could touch data-centre buildouts in Malaysia and Singapore (sentiment and trade channels).",
+  "gaps": [
+    "Hang Seng closing level not confirmed",
+    "Shanghai Composite and CSI 300 closes not confirmed",
+    "USD/CNY onshore rate not confirmed",
+    "1-year LPR fixing not confirmed"
+  ],
+  "headline": "Hong Kong's Hang Seng ended almost flat while Washington and Brussels both moved to wall off Chinese goods.",
+  "numbers": [
+    {
+      "as_of": "Thu 10 Dec close, % only (level not confirmed)",
+      "chg": null,
+      "key": "hsi",
+      "label": "Hang Seng",
+      "level": null,
+      "pct": -0.08,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-rise-fed-hikes-rates-sti-inches-0-06"
+    }
+  ],
+  "numbers_note": "Desk inference: the Hang Seng's 0.08% move is far under the 1% filter, so it is noise; the trade and chip-control headlines are the real content.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The Hang Seng lost 0.08% on Thursday, in a region where Nikkei rose 0.8% and Kospi 1.7%.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-rise-fed-hikes-rates-sti-inches-0-06"
+    },
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "text": "Beijing slammed the US House's passage of a bill banning Chinese cars as 'protectionist'; the bill passed by voice vote and faces an uncertain Senate.",
+      "url": "https://www.channelnewsasia.com/business/us-house-approves-chinese-car-ban-bill-fate-uncertain-in-senate-6660111"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Japan Times)",
+      "text": "The EU proposed 'DiversifyEU', which would first cut dependence on permanent magnets and inverters and give Brussels faster powers to retaliate against governments that pose a geopolitical threat.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/10/eu-china-us-trade-defense/"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "text": "Huang told Congress that 'recent reporting appears to confirm that, regrettably, Nvidia chips have been diverted to China' and Nvidia will retain ownership of systems it supplies to regional cloud providers.",
+      "url": "https://www.businesstimes.com.sg/international/huang-vows-tighten-control-chips-fight-smuggling"
+    }
+  ],
+  "published_at": "2026-12-11T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Fri 06:42",
+      "title": "Huang vows to tighten control of chips",
+      "url": "https://www.businesstimes.com.sg/international/huang-vows-tighten-control-chips-fight-smuggling"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 19:16",
+      "title": "Singapore shares rise; STI inches up 0.06%",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-rise-fed-hikes-rates-sti-inches-0-06"
+    },
+    {
+      "outlet": "The Japan Times",
+      "time_myt": "Thu 10:57",
+      "title": "EU targets China and US with new trade defence powers",
+      "url": "https://www.japantimes.co.jp/business/2026/12/10/eu-china-us-trade-defense/"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Thu 05:32",
+      "title": "US House passes Chinese car ban; Beijing objects",
+      "url": "https://www.channelnewsasia.com/business/us-house-approves-chinese-car-ban-bill-fate-uncertain-in-senate-6660111"
+    },
+    {
+      "outlet": "The Japan Times",
+      "time_myt": "Wed 21:00",
+      "title": "China factory-gate prices ease for first time in four months",
+      "url": "https://www.japantimes.co.jp/business/2026/12/09/china-producer-price-ease/"
+    }
+  ],
+  "v": 1
+}
