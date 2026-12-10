@@ -1,0 +1,559 @@
+{
+  "bursa_date": "2026-12-09",
+  "calendar": [
+    {
+      "event": "US November CPI",
+      "region": "US",
+      "source": "CNA",
+      "time_myt": "Thu 10 Dec, 21:30",
+      "url": "https://www.channelnewsasia.com/world/fed-raises-interest-rates-us-stocks-wall-street-warsh-6660121",
+      "why": "A hot print backs the Fed's 2027 hike path and could reverse the overnight fall in UST yields that helped the ringgit; a soft one tests the 75.9% January-hike odds."
+    },
+    {
+      "event": "MPOB November palm oil stocks and exports",
+      "region": "MY",
+      "source": "Bernama",
+      "time_myt": "Thu 10 Dec (time not stated)",
+      "url": "https://www.bernama.com/en/market/news.php?id=2645641",
+      "why": "Traders expect another record in Malaysian inventories; a bigger build would cap CPO and plantation stocks."
+    },
+    {
+      "event": "Nvidia CEO Jensen Huang testifies to Congress",
+      "region": "US",
+      "source": "The Star",
+      "time_myt": "Thu 10 Dec (US time; exact time not confirmed)",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh",
+      "why": "Fresh regulatory headlines could extend the AI-chip selling that has weighed on Asia and Bursa tech names."
+    },
+    {
+      "event": "DOSM October industrial production, labour force, manufacturing and wholesale & retail data",
+      "region": "MY",
+      "source": "DOSM",
+      "time_myt": "Fri 11 Dec (time not stated)",
+      "url": "https://www.dosm.gov.my/portal-main/arc?search_year=2026&search_month=12",
+      "why": "Industrial production shows whether E&E output held up through the AI-chip jitters; a miss adds to the KLCI's weak run."
+    },
+    {
+      "event": "Bank of Japan policy decision",
+      "region": "JP",
+      "source": "Reuters (via CNA)",
+      "time_myt": "Thu 17–Fri 18 Dec",
+      "url": "https://www.channelnewsasia.com/business/boj-raise-rates-in-december-and-twice-more-reach-2-next-year-reuters-poll-6660176",
+      "why": "All 70 economists in a Reuters poll expect a hike to 1.5%; a hike that lifts the yen would ease the pressure on JPY/MYR, now at 2.5640."
+    }
+  ],
+  "corrections": [
+    {
+      "now": "Johari made the statement on 1 Dec 2026; it was earlier news, not new on 4 Dec",
+      "source": "Bernama (via NST)",
+      "url": "https://www.nst.com.my/amp/news/nation/2026/12/1590011/data-centres-can-continue-operate-chips-outside-scope-us-restrictions",
+      "was": "Johari's statement that data centres can keep operating with chips outside the US curbs was presented as news from the Fri 4 Dec session",
+      "where": "Edition 7 Dec, Chips & data centres"
+    }
+  ],
+  "covers": "Bursa Wed 9 Dec close · Europe Wed 9 Dec · US Wed 9 Dec close (Fed decision day)",
+  "date": "2026-12-10",
+  "desk": {
+    "check": [
+      "The bank's own board rates for ringgit and foreign-currency fixed deposits today",
+      "BNM's current OPR and the date of the next MPC",
+      "Tonight's US CPI at 21:30 MYT, which can move USD/MYR before the customer's deposit is placed"
+    ],
+    "explain": "Ringgit fixed-deposit rates follow BNM's OPR, not the Fed. The OPR is 2.75% (held at the 5 Nov MPC), and MYOR, the overnight rate banks now reference, is also 2.75%. The Fed's move to 4.00–4.25% widens the gap between US and Malaysian rates, which is why US-dollar deposits pay more than ringgit ones. That extra interest carries currency risk: USD/MYR fell from 4.1845 to 4.1325 between Friday and Wednesday (BNM 5pm), a 1.2% move in three sessions, which can wipe out months of the extra interest.",
+    "question": "The Fed just raised US rates. Will my ringgit fixed-deposit rate go up too?"
+  },
+  "fx": [
+    {
+      "as_of": "9 Dec, BNM 5pm middle",
+      "chg": -0.009,
+      "key": "usdmyr",
+      "label": "USD/MYR",
+      "level": 4.1325,
+      "pct": -0.22,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "9 Dec, BNM 5pm middle",
+      "chg": -0.0081,
+      "key": "sgdmyr",
+      "label": "SGD/MYR",
+      "level": 3.1947,
+      "pct": -0.25,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "9 Dec, BNM 5pm middle",
+      "chg": -0.0014,
+      "key": "cnymyr",
+      "label": "CNY/MYR",
+      "level": 0.6191,
+      "pct": -0.23,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "9 Dec, BNM 5pm middle",
+      "chg": 0.0011,
+      "key": "audmyr",
+      "label": "AUD/MYR",
+      "level": 2.7239,
+      "pct": 0.04,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "9 Dec, BNM 5pm middle",
+      "chg": -0.0056,
+      "key": "eurmyr",
+      "label": "EUR/MYR",
+      "level": 4.4902,
+      "pct": -0.12,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "9 Dec, BNM 5pm middle",
+      "chg": 0.0034,
+      "key": "gbpmyr",
+      "label": "GBP/MYR",
+      "level": 5.3826,
+      "pct": 0.06,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "9 Dec, BNM 5pm middle",
+      "chg": -0.0148,
+      "key": "jpymyr100",
+      "label": "JPY/MYR (per 100)",
+      "level": 2.564,
+      "pct": -0.57,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "Wed 9 Dec close not confirmed",
+      "chg": null,
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": null,
+      "pct": null,
+      "source": "",
+      "url": null
+    }
+  ],
+  "gaps": [
+    "Dollar index (DXY) close not confirmed",
+    "Gold 9 Dec closing price not confirmed; live spot shown",
+    "MYOR for 9 Dec not yet published",
+    "Foreign fund flows for 9 Dec not reported"
+  ],
+  "headline": "The Fed hiked a quarter point and flagged two more for 2027, but the ringgit firmed before the call (BNM 5pm USD/MYR 4.1325, −0.22%) while the KLCI slid to 1,538.79 on hike nerves and AI jitters.",
+  "learn": {
+    "answer": "The spread widens to about −119bp, so US bonds pay more relative to MGS. All else equal, that favours dollar assets and pushes the ringgit weaker, though equity flows or a softer broad dollar could offset it.",
+    "body": "The MGS–UST 10-year spread is the Malaysian 10-year yield minus the US one. On Wednesday MGS 10Y closed at 3.83%, unchanged, while UST 10Y fell 9bp to 4.92%, so the spread moved from −118bp to −109bp. A less negative spread means US bonds pay less extra over Malaysian ones, so the pull of money from ringgit into dollar assets weakens a little. That is one reason the ringgit firmed to 4.1325 at BNM's 5pm fix. The spread is only one channel: equity flows, oil and palm prices, and the broad dollar also move USD/MYR.",
+    "concept": "How US yields reach MGS and the ringgit: the 10-year spread",
+    "question": "If tonight's US CPI is hot and UST 10Y rises 10bp while MGS 10Y stays at 3.83%, what happens to the spread, and which way does that push the ringgit, all else equal?"
+  },
+  "markets": [
+    {
+      "as_of": "9 Dec close (range 1,531.04–1,545.02)",
+      "chg": -8.51,
+      "key": "klci",
+      "label": "FBM KLCI",
+      "level": 1538.79,
+      "pct": -0.55,
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/bursa-malaysia-sees-red-as-investors-brace-for-us-rate-hike"
+    },
+    {
+      "as_of": "Wed 9 Dec close",
+      "chg": 0.99,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7258.07,
+      "pct": 0.01,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/world/fed-raises-interest-rates-us-stocks-wall-street-warsh-6660121"
+    },
+    {
+      "as_of": "Wed 9 Dec settle",
+      "chg": -1.05,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": 89.7,
+      "pct": -1.16,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-settles-us1-lower-hefty-us-crude-stock-build"
+    },
+    {
+      "as_of": "9 Dec close, Feb 2027 contract",
+      "chg": 10,
+      "key": "cpo_3m",
+      "label": "CPO 3rd month (RM/t)",
+      "level": 4148,
+      "pct": 0.24,
+      "source": "Bernama",
+      "url": "https://www.bernama.com/en/market/news.php?id=2646075"
+    },
+    {
+      "as_of": "Live spot, feed time 2026-12-09 23:16:57 (intraday; not a close)",
+      "chg": null,
+      "key": "gold",
+      "label": "Gold (US$/oz)",
+      "level": 3818.64,
+      "pct": null,
+      "source": "Alpha Vantage",
+      "url": null
+    }
+  ],
+  "numbers_note": "Desk inference: only UST 10Y (−9bp) and JPY/MYR (−0.57%, a weak yen) passed the move filter. Flat MGS yields and a 0.22% ringgit gain say Malaysian markets had already priced the Fed. The KLCI's −0.55% is small for one day, but the index is 2.8% below Friday's 1,582.41.",
+  "one_thing": {
+    "steps": [
+      {
+        "fact": "The KLCI fell 8.51 points (0.55%) to 1,538.79, with losers beating gainers 663 to 319, as investors braced for the US hike amid lingering AI concerns.",
+        "kind": "reported",
+        "node": "Bursa Wed",
+        "source": "The Star",
+        "url": "https://www.thestar.com.my/business/business-news/2026/12/09/bursa-malaysia-sees-red-as-investors-brace-for-us-rate-hike"
+      },
+      {
+        "fact": "The ringgit firmed to 4.1310/1350 per US dollar at 6pm from 4.1400/1440; Bank Muamalat's Afzanizam said the 25bp hike was priced in and the question was the 2027 path.",
+        "kind": "reported",
+        "node": "Ringgit",
+        "source": "Bernama (via The Star)",
+        "url": "https://www.thestar.com.my/business/business-news/2026/12/09/ringgit-ends-higher-against-us-dollar-ahead-of-fed-decision"
+      },
+      {
+        "fact": "The Stoxx 600 rose 0.4% to 656.02, led by defence stocks and a £8.79bn bid for Melrose.",
+        "kind": "reported",
+        "node": "Europe Wed",
+        "source": "The Business Times",
+        "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-end-higher-defence-boost-ahead-fed-rate-decision"
+      },
+      {
+        "fact": "The Fed raised rates 0.25 points to 4.00–4.25% in a unanimous vote, and its projections show at least two more increases in 2027.",
+        "kind": "reported",
+        "node": "US Wed",
+        "source": "CNA",
+        "url": "https://www.channelnewsasia.com/world/us-fed-inflation-interest-rates-trump-pressure-6659911"
+      },
+      {
+        "fact": "Stocks fell after the statement, then recovered when Chair Warsh said inflation is too high but not getting worse; the S&P 500 closed up 0.01% at 7,258.07.",
+        "kind": "reported",
+        "node": "US Wed",
+        "source": "Reuters (via CNA)",
+        "url": "https://www.channelnewsasia.com/world/fed-raises-interest-rates-us-stocks-wall-street-warsh-6660121"
+      },
+      {
+        "fact": "The 10-year Treasury yield fell 9bp to 4.92% and the 2-year 5bp to 4.78%.",
+        "kind": "reported",
+        "node": "UST",
+        "source": "US Treasury",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+      },
+      {
+        "fact": "A hike everyone expected does not move the ringgit; the guidance does. Lower US yields narrowed the MGS–UST 10Y gap to −109bp from −118bp, a mild support for the ringgit, but 75.9% January-hike odds mean tonight's US CPI can undo it.",
+        "kind": "inference",
+        "node": "So what",
+        "source": "Desk inference",
+        "url": null
+      }
+    ],
+    "title": "A priced-in Fed hike: the guidance, not the hike, moved markets"
+  },
+  "published_at": "2026-12-10T07:18:41+08:00",
+  "rates": [
+    {
+      "as_of": "MPC 5 Nov 2026 (held)",
+      "chg_bp": 0,
+      "key": "opr",
+      "label": "OPR",
+      "level": 2.75,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://www.bnm.gov.my/-/monetary-policy-statement-05112026"
+    },
+    {
+      "as_of": "8 Dec (published 9 Dec); 9 Dec rate due today",
+      "chg_bp": 0,
+      "key": "myor",
+      "label": "MYOR (overnight)",
+      "level": 2.75,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/myor_daily.csv"
+    },
+    {
+      "as_of": "9 Dec close",
+      "chg_bp": 0,
+      "key": "mgs3",
+      "label": "MGS 3Y",
+      "level": 3.35,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "9 Dec close",
+      "chg_bp": 0,
+      "key": "mgs5",
+      "label": "MGS 5Y",
+      "level": 3.55,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "9 Dec close",
+      "chg_bp": 0,
+      "key": "mgs10",
+      "label": "MGS 10Y",
+      "level": 3.83,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "Wed 9 Dec par yield curve, vs 4.83% on Tue 8 Dec",
+      "chg_bp": -5,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.78,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Wed 9 Dec par yield curve, vs 5.01% on Tue 8 Dec",
+      "chg_bp": -9,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 4.92,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "MGS 9 Dec close 3.83% vs UST 9 Dec 4.92%; −118bp on 8 Dec",
+      "chg_bp": 9,
+      "key": "spread_bp",
+      "label": "MGS–UST 10Y spread",
+      "level": -109,
+      "source": "Desk calc",
+      "unit": "bp",
+      "url": null
+    }
+  ],
+  "sections": [
+    {
+      "headline": "The Fed hiked and pointed to more, and Malaysian bonds did not move.",
+      "key": "rates_ringgit",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "CNA",
+          "text": "The Fed raised rates 0.25 points to 4.00–4.25% in a unanimous vote, citing \"elevated\" inflation, and its projections show at least two more increases in 2027.",
+          "url": "https://www.channelnewsasia.com/world/us-fed-inflation-interest-rates-trump-pressure-6659911"
+        },
+        {
+          "kind": "reported",
+          "source": "The Business Times",
+          "text": "Futures put the chance of another quarter-point hike in January at 75.9%, up from 67% just before the announcement.",
+          "url": "https://www.businesstimes.com.sg/international/us-federal-reserve-raises-rates-quarter-percentage-point-sees-multiple-hikes-2027"
+        },
+        {
+          "kind": "reported",
+          "source": "BNM",
+          "text": "MGS yields were unchanged on 9 Dec: 3Y 3.35%, 5Y 3.55%, 10Y 3.83%.",
+          "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "With the OPR at 2.75% and the Fed's upper bound at 4.25%, the policy gap is 150bp. That gap is the carry headwind for the ringgit; this week it has been offset by falling US Treasury yields.",
+          "url": null
+        }
+      ],
+      "title": "Fed & BNM",
+      "trigger": "Fed decision; UST 10Y −9bp"
+    },
+    {
+      "headline": "China's factory-gate inflation cooled as the EU readied trade defences.",
+      "key": "china",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "The Japan Times",
+          "text": "China's producer prices rose 5.3% in November, down from 5.7% in October and the first easing in four months; consumer prices rose 0.6%.",
+          "url": "https://www.japantimes.co.jp/business/2026/12/09/china-producer-price-ease/"
+        },
+        {
+          "kind": "reported",
+          "source": "CNA",
+          "text": "The EU presented emergency import-curb tools for a possible trade war with China, a move that risks undermining a fragile trade truce.",
+          "url": "https://www.channelnewsasia.com/world/eu-tools-import-curbs-china-trade-war-risk-6658736"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "For Malaysia this is a demand question for intermediate-goods exports to China, not a ringgit driver today: CNY/MYR moved only 0.23% on BNM's 5pm rate.",
+          "url": null
+        }
+      ],
+      "title": "China",
+      "trigger": "China November PPI/CPI release"
+    },
+    {
+      "headline": "An ACE debut broke issue price on a down day.",
+      "key": "deals",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "The Star",
+          "text": "SCA Solutions fell 2.5 sen (8.93%) to 25.5 sen on its ACE Market debut.",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/09/bursa-malaysia-sees-red-as-investors-brace-for-us-rate-hike"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "A Fed still hiking, a KLCI 2.8% below Friday's close and a debut below issue price narrow the window for small-cap equity raising. Flat MGS yields mean ringgit bond and sukuk funding costs are not rising, so the debt window looks more open than the equity one.",
+          "url": null
+        }
+      ],
+      "title": "Deal tape",
+      "trigger": "SCA Solutions ACE Market debut"
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "Reuters (via CNA)",
+      "time_myt": "10 Dec, 05:00",
+      "title": "Fed hikes; S&P 500 ends flat after swinging on the news",
+      "url": "https://www.channelnewsasia.com/world/fed-raises-interest-rates-us-stocks-wall-street-warsh-6660121"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "10 Dec, 05:00",
+      "title": "Fed raises rates to 4.00–4.25%, sees more hikes in 2027",
+      "url": "https://www.channelnewsasia.com/world/us-fed-inflation-interest-rates-trump-pressure-6659911"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "10 Dec, 05:00",
+      "title": "Fed projections and January hike odds",
+      "url": "https://www.businesstimes.com.sg/international/us-federal-reserve-raises-rates-quarter-percentage-point-sees-multiple-hikes-2027"
+    },
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "10 Dec, 05:00",
+      "title": "Oil settles about US$1 lower on US crude build",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-settles-us1-lower-hefty-us-crude-stock-build"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "10 Dec (time not stated)",
+      "title": "Daily par yield curve, December 2026",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "10 Dec (time not stated)",
+      "title": "European shares end higher on defence, Melrose bid",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-end-higher-defence-boost-ahead-fed-rate-decision"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "9 Dec, 21:47",
+      "title": "CPO futures close mixed on bargain hunting",
+      "url": "https://www.bernama.com/en/market/news.php?id=2646075"
+    },
+    {
+      "outlet": "Bernama (via The Star)",
+      "time_myt": "9 Dec, 19:02",
+      "title": "Ringgit ends higher against US dollar ahead of Fed",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/ringgit-ends-higher-against-us-dollar-ahead-of-fed-decision"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "9 Dec, 18:33",
+      "title": "KLCI futures close lower; spot index at 1,538.79",
+      "url": "https://www.bernama.com/en/market/news.php?id=2645983"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "9 Dec, 17:26",
+      "title": "Bursa in the red as investors brace for US hike",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/bursa-malaysia-sees-red-as-investors-brace-for-us-rate-hike"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "9 Dec, 17:00",
+      "title": "Ringgit 5pm middle rates",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "9 Dec (close)",
+      "title": "Benchmark MGS yields, daily",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "9 Dec (8 Dec rate)",
+      "title": "MYOR daily",
+      "url": "https://data.bnm.gov.my/dataset/myor_daily.csv"
+    },
+    {
+      "outlet": "The Japan Times",
+      "time_myt": "9 Dec (time not stated)",
+      "title": "China producer price inflation eases",
+      "url": "https://www.japantimes.co.jp/business/2026/12/09/china-producer-price-ease/"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "9 Dec (time not stated)",
+      "title": "EU unveils import-curb tools for China trade war risk",
+      "url": "https://www.channelnewsasia.com/world/eu-tools-import-curbs-china-trade-war-risk-6658736"
+    },
+    {
+      "outlet": "Reuters (via CNA)",
+      "time_myt": "9 Dec (time not stated)",
+      "title": "Reuters poll: BoJ to hike in December",
+      "url": "https://www.channelnewsasia.com/business/boj-raise-rates-in-december-and-twice-more-reach-2-next-year-reuters-poll-6660176"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "9 Dec, 12:13",
+      "title": "Asian shares dip as Nvidia, Fed jitters weigh",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh"
+    },
+    {
+      "outlet": "DOSM",
+      "time_myt": "9 Dec (release calendar)",
+      "title": "December 2026 release calendar",
+      "url": "https://www.dosm.gov.my/portal-main/arc?search_year=2026&search_month=12"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "8 Dec, 21:20",
+      "title": "CPO futures lower; MPOB data due Thursday",
+      "url": "https://www.bernama.com/en/market/news.php?id=2645641"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "5 Nov",
+      "title": "Monetary Policy Statement, 5 Nov 2026",
+      "url": "https://www.bnm.gov.my/-/monetary-policy-statement-05112026"
+    },
+    {
+      "outlet": "Bernama (via NST)",
+      "time_myt": "1 Dec, 15:34",
+      "title": "Data centres can keep operating with chips outside US curbs",
+      "url": "https://www.nst.com.my/amp/news/nation/2026/12/1590011/data-centres-can-continue-operate-chips-outside-scope-us-restrictions"
+    }
+  ],
+  "v": 1
+}
