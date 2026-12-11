@@ -202,5 +202,83 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
     }
   ],
+  "us_open": {
+    "as_of": "09:45 ET / 22:45 MYT (Fri 11 Dec); index levels are the opening snapshot",
+    "board": [
+      {
+        "as_of": "Fri 11 Dec open (Reuters snapshot)",
+        "chg": -10.8,
+        "key": "sp500",
+        "label": "S&P 500",
+        "level": 7035.73,
+        "pct": -0.15,
+        "source": "Reuters (via Devdiscourse)",
+        "url": "https://www.devdiscourse.com/article/international/4020144-us-stocks-snapshot-wall-st-opens-muted-as-chip-recovery-met-with-ai-rate-hike-risks"
+      },
+      {
+        "as_of": "Thu 10 Dec par yield close; today's intraday not confirmed",
+        "chg_bp": 1,
+        "key": "ust10",
+        "label": "UST 10Y",
+        "level": 4.93,
+        "source": "US Treasury",
+        "unit": "%",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+      },
+      {
+        "as_of": "09:46 ET spot; change vs prior close not confirmed",
+        "chg": null,
+        "key": "gold",
+        "label": "Gold (US$/oz)",
+        "level": 3713.13,
+        "pct": null,
+        "source": "Alpha Vantage",
+        "url": null
+      }
+    ],
+    "drivers": [
+      {
+        "kind": "reported",
+        "source": "Reuters (via Devdiscourse)",
+        "text": "Opening shape: a near-flat open versus Thursday's close. The S&P 500 opened down 10.8 points (-0.15%) at 7,035.73, the Dow down 179.6 (-0.37%) at 48,968.95 and the Nasdaq up 24.2 (+0.10%) at 23,358.51. Chip firms recovered some of the prior session's losses, while doubts over how AI is financed and possible rate hikes limited appetite. Whether the first 15 minutes extended or faded the open is not confirmed.",
+        "url": "https://www.devdiscourse.com/article/international/4020144-us-stocks-snapshot-wall-st-opens-muted-as-chip-recovery-met-with-ai-rate-hike-risks"
+      },
+      {
+        "kind": "reported",
+        "source": "Reuters (via AOL)",
+        "text": "Oil fell more than 5% after the US House narrowly passed a resolution seeking to halt military action against Iran unless Congress authorises it. Pre-market, Micron (+2.9%) and Broadcom (+1.4%) led the chip bounce, while Dell (-6%) and RH (-6.9%, Q3 miss) fell; reporters also cited Fed Chair Kevin Warsh calling inflation 'too high', keeping 2027 hike bets alive.",
+        "url": "https://www.aol.com/articles/us-stock-futures-inch-lower-104628000.html"
+      },
+      {
+        "kind": "reported",
+        "source": "US Treasury",
+        "text": "Treasuries were calm going into today: the 10Y par yield closed Thursday at 4.93% (+1bp) and the 2Y at 4.78% (unchanged), so the rout was not a rates shock. Today's intraday yields are not confirmed.",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+      },
+      {
+        "kind": "inference",
+        "source": "Desk inference",
+        "text": "Desk inference: a flat open after a 3% drop is a pause, not a reversal. The cheaper oil helps the inflation outlook at the margin, but nothing reported today changes the AI-funding or Fed-hike story that drove Thursday.",
+        "url": null
+      }
+    ],
+    "for_tomorrow": "Desk inference: Malaysia doesn't trade until Monday, so this open is noise unless it holds to Friday's close. If chips hold their bounce, Bursa's tech and data-centre names avoid a second leg down on Monday; the ringgit stays tied to a hawkish Fed and a firm dollar, and a sharp oil drop trims one of its supports as Malaysia is an oil and gas exporter.",
+    "published_at": "2026-12-11T22:55:00+08:00",
+    "setup": "Wall Street opened flat after Thursday's ~3% rout: chipmakers clawed back some losses, but AI-financing doubts and the risk of more Fed hikes kept buyers cautious.",
+    "watch": [
+      {
+        "event": "US cash close (end of a sharply down week)",
+        "region": "US",
+        "time_myt": "Sat 12 Dec, 05:00",
+        "why": "A close with the Nasdaq and chips still green confirms Thursday's rout has paused; a slide back below the open (S&P under 7,035) says AI-funding selling is not done."
+      },
+      {
+        "event": "Bursa and regional open, first trade on Friday's US close",
+        "region": "Asia",
+        "time_myt": "Mon 14 Dec, 09:00",
+        "why": "Asian tech and data-centre names take their cue from where US chips finish Friday, not from this open."
+      }
+    ]
+  },
   "v": 1
 }
