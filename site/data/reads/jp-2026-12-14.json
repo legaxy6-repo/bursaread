@@ -1,0 +1,141 @@
+{
+  "area": "jp",
+  "calendar": [
+    {
+      "event": "Bank of Japan policy decision",
+      "region": "JP",
+      "source": "The Japan Times",
+      "time_myt": "Fri 18 Dec",
+      "url": "https://www.japantimes.co.jp/business/2026/12/11/economy/boj-rate-hikes-december-march/",
+      "why": "A hike is almost fully expected; a hawkish signal on the path to 2% could support the yen, a cautious one raises intervention odds."
+    }
+  ],
+  "corrections": [],
+  "covers": "Tokyo Fri 11 Dec close",
+  "date": "2026-12-14",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Japan Times)",
+      "status": "building",
+      "text": "Economists are near-unanimous on a quarter-point hike, with a second hike expected by March.",
+      "title": "BoJ hike on 18 Dec",
+      "url": "https://www.japantimes.co.jp/business/2026/12/11/economy/boj-rate-hikes-december-march/"
+    },
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "status": "building",
+      "text": "The yen is near levels that triggered joint intervention in July, and officials are warning markets.",
+      "title": "Yen at the intervention line",
+      "url": "https://www.japantimes.co.jp/business/2026/12/11/markets/yen-nikkei-markets/"
+    },
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "status": "new",
+      "text": "SoftBank and Kioxia led the Nikkei lower as the AI sell-off hit Tokyo.",
+      "title": "AI stocks lead Tokyo down",
+      "url": "https://www.japantimes.co.jp/business/2026/12/11/markets/yen-nikkei-markets/"
+    }
+  ],
+  "for_malaysia": "A weak yen or sharp intervention-driven rebound moves Asian currencies and carry trades, which can spill into the ringgit (currency). Japan is a major trading partner, so a lasting AI-led slump in Tokyo and a possible BoJ hike also matter for Bursa sentiment and regional funding costs (rates, sentiment).",
+  "gaps": [
+    "Topix close not confirmed",
+    "BoJ policy rate level not confirmed",
+    "JGB 10Y for 11 Dec not yet published"
+  ],
+  "headline": "The Nikkei plunged 3.76% to 57,564.61 as AI stocks sold off, with the yen near 161.5 per dollar and Tokyo officials issuing fresh warnings ahead of an expected BoJ hike on 18 Dec.",
+  "numbers": [
+    {
+      "as_of": "Fri 11 Dec close",
+      "key": "nikkei",
+      "label": "Nikkei 225",
+      "level": 57564.61,
+      "pct": -3.76,
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/11/markets/yen-nikkei-markets/"
+    },
+    {
+      "as_of": "Fri 11 Dec cross of ECB reference rates (14:15 CET), vs 161.198 on Thu 10 Dec",
+      "chg": 0.003,
+      "key": "usdjpy",
+      "label": "USD/JPY",
+      "level": 161.2,
+      "pct": 0.002,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Thu 10 Dec (Fri 11 Dec not yet published), vs 2.694% on Wed 9 Dec",
+      "chg_bp": -1.3,
+      "key": "jgb10",
+      "label": "JGB 10Y",
+      "level": 2.681,
+      "source": "Ministry of Finance",
+      "unit": "%",
+      "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv"
+    }
+  ],
+  "numbers_note": "Past the filter: the Nikkei (-3.76%, far beyond 1%). The yen was inside the 0.5% filter but sits at a level officials are defending; the JGB 10Y barely moved.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "text": "The Nikkei 225 fell 3.76% to 57,564.61 on Friday tracking Wall Street's overnight sell-off; SoftBank Group was briefly down more than 9% and Kioxia more than 8%.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/11/markets/yen-nikkei-markets/"
+    },
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "text": "Vice finance minister for international affairs Atsushi Mimura said there had been \"an overreaction to news that was already expected\" and Finance Minister Satsuki Katayama said Tokyo is \"always ready to take decisive action\"; the yen touched 161.72 per dollar and has been above 160 all month. At the last joint US-Japan intervention in late July the yen was near 164.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/11/markets/yen-nikkei-markets/"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Japan Times)",
+      "text": "All but one of 54 economists surveyed expect the BoJ to raise rates by a quarter point on 18 Dec, about three-quarters expect another hike in March, and the median terminal rate rose to 2%.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/11/economy/boj-rate-hikes-december-march/"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Japan Times)",
+      "text": "The yen weakened for a sixth week in seven, falling 0.4% on the week to 161.39 at midday in New York; Evercore and Goldman strategists said intervention is possible even with a BoJ hike due.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "text": "The Topix was down 2.3% in midday Asian trade (closing level not confirmed).",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/ai-sell-sends-asian-stocks-tumbling-bonds-jump"
+    }
+  ],
+  "published_at": "2026-12-14T06:55:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Japan Times",
+      "time_myt": "Fri 11 Dec 13:07",
+      "title": "Yen weakens and Nikkei 225 falls after US rate increase",
+      "url": "https://www.japantimes.co.jp/business/2026/12/11/markets/yen-nikkei-markets/"
+    },
+    {
+      "outlet": "The Japan Times (Bloomberg)",
+      "time_myt": "Fri 11 Dec 10:47",
+      "title": "BoJ watchers expect rate hikes in December and March",
+      "url": "https://www.japantimes.co.jp/business/2026/12/11/economy/boj-rate-hikes-december-march/"
+    },
+    {
+      "outlet": "The Japan Times (Bloomberg)",
+      "time_myt": "Sat 12 Dec 07:42",
+      "title": "Yen hovers near levels strategists flag for intervention risks",
+      "url": "https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/"
+    },
+    {
+      "outlet": "The Business Times (Bloomberg)",
+      "time_myt": "Fri 11 Dec 11:25",
+      "title": "AI sell-off sends Asian stocks tumbling as bonds jump",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/ai-sell-sends-asian-stocks-tumbling-bonds-jump"
+    }
+  ],
+  "v": 1
+}

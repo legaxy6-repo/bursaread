@@ -1,0 +1,256 @@
+{
+  "area": "gl",
+  "calendar": [
+    {
+      "event": "G20 leaders' summit in Miami",
+      "region": "US",
+      "source": "The Straits Times",
+      "time_myt": "Mon 14 Dec to Tue 15 Dec (US time)",
+      "url": "https://www.straitstimes.com/world/united-states/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi",
+      "why": "Trade and Ukraine are on the agenda; the Vietnam trade deal is due to be signed."
+    },
+    {
+      "event": "Trump-Xi dinner",
+      "region": "US",
+      "source": "The Business Times",
+      "time_myt": "Tue 15 Dec US evening (early Wed 16 Dec MYT)",
+      "url": "https://www.businesstimes.com.sg/international/trump-and-xis-g20-dinner-4-things-know-nvidia-fallout-tests-us-china-ties",
+      "why": "A truce extension would lower tariff risk; no announcements expected."
+    },
+    {
+      "event": "ECB policy meeting",
+      "region": "EU",
+      "source": "Reuters (via The Business Times)",
+      "time_myt": "Next week (date to be confirmed)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-stoxx-600-ends-2-week-low-energy-and-banks-weigh-rate-outlook-focus",
+      "why": "A 25bp hike is expected; 2027 guidance would move the euro and yields."
+    },
+    {
+      "event": "Bank of Japan policy decision",
+      "region": "JP",
+      "source": "The Japan Times",
+      "time_myt": "Fri 18 Dec",
+      "url": "https://www.japantimes.co.jp/business/2026/12/11/economy/boj-rate-hikes-december-march/",
+      "why": "A hike is near-unanimously expected; signals on the path to 2% will test the yen."
+    }
+  ],
+  "corrections": [],
+  "covers": "All areas: US, Europe and Asia Fri 11 Dec close",
+  "date": "2026-12-14",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "building",
+      "text": "Thursday's rout over Nscale and Nvidia scrutiny partly reversed, but the S&P 500 still ended the week down about 3.2%.",
+      "title": "AI-financing fears",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-nasdaq-sp-500-end-higher-pause-tech-selling-decline-oil"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "status": "building",
+      "text": "Fed officials pencilled in a further 50bp of 2027 hikes (eight of 18 saw 75bp), after a quarter-point hike on 9 Dec.",
+      "title": "Central banks still hiking",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-holds-decline-stubborn-us-inflation-fuels-rate-hike-bets"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Japan Times)",
+      "status": "building",
+      "text": "The yen is near the level that prompted the July joint intervention and officials are warning markets.",
+      "title": "Strong dollar, weak yen",
+      "url": "https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "status": "new",
+      "text": "Trump and Xi dine on 15 Dec as the trade truce nears its 10 Jan 2027 expiry, with low expectations.",
+      "title": "US-China summit week",
+      "url": "https://www.businesstimes.com.sg/international/trump-and-xis-g20-dinner-4-things-know-nvidia-fallout-tests-us-china-ties"
+    }
+  ],
+  "for_malaysia": "The week's shared driver is a strong dollar and rising global rates, which usually pressure the ringgit and make foreign holders of Malaysian bonds more cautious (currency, rates). A weaker oil price and an AI-led equity wobble cut energy earnings and test Bursa tech and banks (commodities, sentiment); the US-China dinner is the main trade risk to watch.",
+  "gaps": [
+    "Gold close not confirmed",
+    "Shanghai and Topix closes not confirmed"
+  ],
+  "headline": "Wall Street bounced 0.3% on Friday (Nasdaq +1.1%) but lost 3.2% on the week, Asia and Europe closed lower, and Brent sank 6% as the dollar stayed near 21-month highs.",
+  "numbers": [
+    {
+      "as_of": "Fri 11 Dec close",
+      "chg": 19.6,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7066.17,
+      "pct": 0.28,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-nasdaq-sp-500-end-higher-pause-tech-selling-decline-oil"
+    },
+    {
+      "as_of": "Fri 11 Dec close",
+      "key": "nikkei",
+      "label": "Nikkei 225",
+      "level": 57564.61,
+      "pct": -3.76,
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/11/markets/yen-nikkei-markets/"
+    },
+    {
+      "as_of": "Fri 11 Dec close",
+      "key": "hsi",
+      "label": "Hang Seng",
+      "level": 22227.41,
+      "pct": -0.9,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/regional-markets-tumble-nikkei-falls-3-8-kospi-dives-5-4-and-sti-retreats-2-7"
+    },
+    {
+      "as_of": "Fri 11 Dec close",
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 643.67,
+      "pct": -0.6,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-stoxx-600-ends-2-week-low-energy-and-banks-weigh-rate-outlook-focus"
+    },
+    {
+      "as_of": "Fri 11 Dec par yield curve, vs 4.93% on Thu 10 Dec",
+      "chg_bp": -5,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 4.88,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Fri 11 Dec intraday (late US trade); highest since March 2025",
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 105.49,
+      "pct": -0.2,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-dollar-gains-versus-euro-rate-outlook"
+    },
+    {
+      "as_of": "Fri 11 Dec settle; lowest since August",
+      "chg": -5.41,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": 84.77,
+      "pct": -6,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/oil-falls-us-house-vote-curb-iran-war-netanyahu-departure"
+    }
+  ],
+  "numbers_note": "Past the filter: the Nikkei (-3.76%), the STI (-2.7%) and Brent (-6%); the Nasdaq (+1.1%) rebounded. The 10-year yield fell 5bp, borderline. Equities fell in Asia after Thursday's US rout and bounced only in the US.",
+  "points": [
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The S&P 500 rose 0.3% to 7,066.17 and the Nasdaq 1.1% as chips rebounded and oil fell, but the S&P lost about 3.2% on the week and gains faded as Fed officials talked up more 2027 hikes.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-nasdaq-sp-500-end-higher-pause-tech-selling-decline-oil"
+    },
+    {
+      "area": "jp",
+      "kind": "reported",
+      "source": "The Japan Times",
+      "text": "The Nikkei fell 3.76% to 57,564.61 as AI stocks sold off, with the yen near 161.5 and Tokyo officials warning markets ahead of an expected BoJ hike on 18 Dec.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/11/markets/yen-nikkei-markets/"
+    },
+    {
+      "area": "sg",
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The Straits Times Index fell 2.7% to 4,777.29, its lowest close since March, led by DBS, OCBC, UOB and SGX.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/regional-markets-tumble-nikkei-falls-3-8-kospi-dives-5-4-and-sti-retreats-2-7"
+    },
+    {
+      "area": "eu",
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The Stoxx 600 fell 0.6% to a two-week low of 643.67 as energy and banks dropped, with a 25bp ECB hike expected next week.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-stoxx-600-ends-2-week-low-energy-and-banks-weigh-rate-outlook-focus"
+    },
+    {
+      "area": "cn",
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "Trump and Xi will hold a G20 dinner on 15 Dec with no major announcements expected, and the US-China trade truce expires on 10 Jan 2027.",
+      "url": "https://www.businesstimes.com.sg/international/trump-and-xis-g20-dinner-4-things-know-nvidia-fallout-tests-us-china-ties"
+    }
+  ],
+  "published_at": "2026-12-14T06:55:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times (Reuters)",
+      "time_myt": "Sat 12 Dec 08:13",
+      "title": "Wall Street ends higher; week down 3.2%",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-nasdaq-sp-500-end-higher-pause-tech-selling-decline-oil"
+    },
+    {
+      "outlet": "The Business Times (Reuters)",
+      "time_myt": "Sat 12 Dec 08:22",
+      "title": "Stoxx 600 two-week low",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-stoxx-600-ends-2-week-low-energy-and-banks-weigh-rate-outlook-focus"
+    },
+    {
+      "outlet": "The Business Times (Reuters)",
+      "time_myt": "Sat 12 Dec 08:39",
+      "title": "Oil falls on US House vote and Netanyahu exit",
+      "url": "https://www.businesstimes.com.sg/companies-markets/oil-falls-us-house-vote-curb-iran-war-netanyahu-departure"
+    },
+    {
+      "outlet": "The Business Times (Reuters)",
+      "time_myt": "Sun 13 Dec 16:08",
+      "title": "Dollar gains against euro",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-dollar-gains-versus-euro-rate-outlook"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Fri 11 Dec 09:25",
+      "title": "STI falls 2.7%",
+      "url": "https://www.businesstimes.com.sg/companies-markets/regional-markets-tumble-nikkei-falls-3-8-kospi-dives-5-4-and-sti-retreats-2-7"
+    },
+    {
+      "outlet": "The Japan Times",
+      "time_myt": "Fri 11 Dec 13:07",
+      "title": "Nikkei falls, yen weakens",
+      "url": "https://www.japantimes.co.jp/business/2026/12/11/markets/yen-nikkei-markets/"
+    },
+    {
+      "outlet": "The Japan Times (Bloomberg)",
+      "time_myt": "Sat 12 Dec 07:42",
+      "title": "Yen near intervention levels",
+      "url": "https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/"
+    },
+    {
+      "outlet": "The Business Times (Bloomberg)",
+      "time_myt": "Fri 11 Dec 08:38",
+      "title": "Gold holds decline as sticky inflation fuels rate hike bets",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-holds-decline-stubborn-us-inflation-fuels-rate-hike-bets"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Sun 13 Dec 15:22",
+      "title": "Trump and Xi G20 dinner",
+      "url": "https://www.businesstimes.com.sg/international/trump-and-xis-g20-dinner-4-things-know-nvidia-fallout-tests-us-china-ties"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Sun 13 Dec 14:30",
+      "title": "G20 with Putin on Zoom",
+      "url": "https://www.straitstimes.com/world/united-states/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Fri 11 Dec",
+      "title": "Daily par yield curve, Dec 2026",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    }
+  ],
+  "v": 1
+}

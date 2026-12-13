@@ -1,0 +1,115 @@
+{
+  "area": "cn",
+  "calendar": [
+    {
+      "event": "Trump-Xi dinner at the G20",
+      "region": "CN",
+      "source": "The Business Times",
+      "time_myt": "Tue 15 Dec US evening (early Wed 16 Dec MYT)",
+      "url": "https://www.businesstimes.com.sg/international/trump-and-xis-g20-dinner-4-things-know-nvidia-fallout-tests-us-china-ties",
+      "why": "Any truce extension beyond 10 Jan 2027 would lower tariff risk; a chip-curb dispute would raise it."
+    }
+  ],
+  "corrections": [],
+  "covers": "Hong Kong Fri 11 Dec close; Shanghai and CSI 300 closes not confirmed",
+  "date": "2026-12-14",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "status": "new",
+      "text": "Leaders meet on 15 Dec with no announcements expected, while Washington pushes to tighten control of advanced chips after the Nvidia espionage scandal.",
+      "title": "US-China talks, low bar",
+      "url": "https://www.businesstimes.com.sg/international/trump-and-xis-g20-dinner-4-things-know-nvidia-fallout-tests-us-china-ties"
+    },
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "status": "new",
+      "text": "The work conference stressed employment, household income and domestic demand, with only moderate stimulus expected.",
+      "title": "China 2027 policy tilt",
+      "url": "https://www.straitstimes.com/asia/east-asia/jobs-incomes-and-ai-chinas-economic-priorities-for-2027-reflect-mounting-pressures"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "status": "building",
+      "text": "The Nvidia espionage scandal has sharpened Washington's push to restrict China's access to advanced chips.",
+      "title": "Nvidia fallout",
+      "url": "https://www.businesstimes.com.sg/international/trump-and-xis-g20-dinner-4-things-know-nvidia-fallout-tests-us-china-ties"
+    }
+  ],
+  "for_malaysia": "Chinese and Hong Kong equities are moving with the global AI trade, so a further tech slide would weigh on regional sentiment and Bursa tech and E&E names. A US-China truce extension would help Malaysian trade-linked sectors, while a breakdown would raise tariff and chip-supply risk (trade).",
+  "gaps": [
+    "Shanghai and CSI 300 closes not confirmed",
+    "USD/CNY onshore rate not confirmed",
+    "1-year loan prime rate not confirmed"
+  ],
+  "headline": "Hong Kong's Hang Seng fell 0.9% to 22,227.41 in Friday's AI-led sell-off, and the week ahead is dominated by a Trump-Xi dinner with low expectations.",
+  "numbers": [
+    {
+      "as_of": "Fri 11 Dec close",
+      "key": "hsi",
+      "label": "Hang Seng",
+      "level": 22227.41,
+      "pct": -0.9,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/regional-markets-tumble-nikkei-falls-3-8-kospi-dives-5-4-and-sti-retreats-2-7"
+    }
+  ],
+  "numbers_note": "The Hang Seng's 0.9% fall sits just inside the 1% filter; Shanghai and CSI 300 closes were not confirmed. The sell-off was regional and AI-driven rather than China-specific.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The Hang Seng fell 0.9% to 22,227.41 on Friday, while Japan's Nikkei dropped 3.8% and Korea's Kospi 5.4%.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/regional-markets-tumble-nikkei-falls-3-8-kospi-dives-5-4-and-sti-retreats-2-7"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "text": "In Asian hours Bloomberg reported the Shanghai Composite down 1% and the Hang Seng down 1.1% as the AI sell-off spread, with MSCI Asia down more than 3% (Shanghai and Hang Seng moves were midday, not closing, figures).",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/ai-sell-sends-asian-stocks-tumbling-bonds-jump"
+    },
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "text": "Beijing's annual Central Economic Work Conference (9-10 Dec) put jobs first, citing AI's threat to employment and youth unemployment of 17%; analysts expect only moderate stimulus and a property market that may not stabilise before 2028.",
+      "url": "https://www.straitstimes.com/asia/east-asia/jobs-incomes-and-ai-chinas-economic-priorities-for-2027-reflect-mounting-pressures"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "Trump and Xi will meet for dinner on 15 Dec after the G20; the White House expects no major announcements, the trade truce expires on 10 Jan 2027, and the Nvidia espionage fallout and rare-earth leverage remain unresolved.",
+      "url": "https://www.businesstimes.com.sg/international/trump-and-xis-g20-dinner-4-things-know-nvidia-fallout-tests-us-china-ties"
+    }
+  ],
+  "published_at": "2026-12-14T06:55:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Fri 11 Dec 09:25",
+      "title": "STI falls 2.7%; Nikkei, Kospi and Hang Seng close lower",
+      "url": "https://www.businesstimes.com.sg/companies-markets/regional-markets-tumble-nikkei-falls-3-8-kospi-dives-5-4-and-sti-retreats-2-7"
+    },
+    {
+      "outlet": "The Business Times (Bloomberg)",
+      "time_myt": "Fri 11 Dec 11:25",
+      "title": "AI sell-off sends Asian stocks tumbling as bonds jump",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/ai-sell-sends-asian-stocks-tumbling-bonds-jump"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Sat 12 Dec 10:00",
+      "title": "China's 2027 economic priorities: AI, jobs and incomes",
+      "url": "https://www.straitstimes.com/asia/east-asia/jobs-incomes-and-ai-chinas-economic-priorities-for-2027-reflect-mounting-pressures"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Sun 13 Dec 15:22",
+      "title": "Trump and Xi G20 dinner: four things to know",
+      "url": "https://www.businesstimes.com.sg/international/trump-and-xis-g20-dinner-4-things-know-nvidia-fallout-tests-us-china-ties"
+    }
+  ],
+  "v": 1
+}

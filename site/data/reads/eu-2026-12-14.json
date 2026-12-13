@@ -1,0 +1,158 @@
+{
+  "area": "eu",
+  "calendar": [
+    {
+      "event": "ECB policy meeting",
+      "region": "EU",
+      "source": "Reuters (via The Business Times)",
+      "time_myt": "Next week (date to be confirmed)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-stoxx-600-ends-2-week-low-energy-and-banks-weigh-rate-outlook-focus",
+      "why": "A 25bp hike is expected; guidance on 2027 hikes would move the euro and bond yields."
+    }
+  ],
+  "corrections": [],
+  "covers": "Europe Fri 11 Dec close",
+  "date": "2026-12-14",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "building",
+      "text": "Markets expect a 25bp ECB hike and guidance on 2027 policy, with Europe's AI-rotation trade easing.",
+      "title": "ECB hike expected next week",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-stoxx-600-ends-2-week-low-energy-and-banks-weigh-rate-outlook-focus"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "status": "new",
+      "text": "The ECB expanded its probe into banks' use of AI amid worry over unseen risks.",
+      "title": "ECB widens bank AI probe",
+      "url": "https://www.businesstimes.com.sg/international/ecb-expands-bank-ai-probe-worry-over-unseen-risks-grows"
+    }
+  ],
+  "for_malaysia": "A weak euro and sterling mirror dollar strength, so they add little relief for the ringgit (currency). An ECB hike and slower European demand matter for Malaysian exporters of electronics and gloves, and lower oil trims energy-linked trade income (trade, commodities).",
+  "gaps": [
+    "DAX and FTSE 100 index levels not confirmed",
+    "Bund 10Y and Gilt 10Y yields not confirmed"
+  ],
+  "headline": "The Stoxx 600 fell 0.6% to a two-week low of 643.67 (down 2% on the week) as energy and banks dropped, with next week's ECB hike in focus.",
+  "numbers": [
+    {
+      "as_of": "Fri 11 Dec close",
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 643.67,
+      "pct": -0.6,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-stoxx-600-ends-2-week-low-energy-and-banks-weigh-rate-outlook-focus"
+    },
+    {
+      "as_of": "Fri 11 Dec ECB reference rate (14:15 CET), vs 1.0855 on Thu 10 Dec",
+      "chg": -0.0035,
+      "key": "eurusd",
+      "label": "EUR/USD",
+      "level": 1.082,
+      "pct": -0.32,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Fri 11 Dec cross of ECB reference rates (14:15 CET), vs 1.3013 on Thu 10 Dec",
+      "chg": -0.0056,
+      "key": "gbpusd",
+      "label": "GBP/USD",
+      "level": 1.2957,
+      "pct": -0.43,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Current deposit facility rate (since 16 Sep 2026); hike expected next week",
+      "chg_bp": 0,
+      "key": "ecb",
+      "label": "ECB deposit rate",
+      "level": 2.5,
+      "source": "ECB",
+      "unit": "%",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Current rate (since 5 Nov 2026)",
+      "chg_bp": 0,
+      "key": "boe",
+      "label": "BoE Bank Rate",
+      "level": 4,
+      "source": "Bank of England",
+      "unit": "%",
+      "url": "https://www.bankofengland.co.uk/boeapps/database/Bank-Rate.asp"
+    }
+  ],
+  "numbers_note": "Past the filter: the intraday reversal (Stoxx 600 from -2% to -0.6%) and the 4.3% energy-sector fall; indices and currencies were inside their filters on the day, though the week was down 2%.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The Stoxx 600 closed 0.6% lower at 643.67, a two-week low, and fell 2% on the week; it pared early losses of more than 2%. Energy fell 4.3% as oil hit its lowest since August, banks fell 2.1%, and Lufthansa (+7.3%) and Ryanair (+4.5%) led gainers.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-stoxx-600-ends-2-week-low-energy-and-banks-weigh-rate-outlook-focus"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The FTSE 100 fell 0.8% after UK data showed zero growth in October, and France's CAC 40 fell 0.4% as PM Lecornu survived two no-confidence votes and pushed through part two of the 2027 budget.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-stoxx-600-ends-2-week-low-energy-and-banks-weigh-rate-outlook-focus"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The euro was heading for an eighth straight weekly loss at its lowest since March 2025 (about US$1.078 in New York), and sterling was near US$1.292, its lowest since April 2025, as traders priced a 71% chance of another Fed hike in January.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-dollar-gains-versus-euro-rate-outlook"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "Policymakers are expected to raise rates 25bp at next week's ECB meeting and give fresh 2027 guidance; Oxford Economics said a pivot to cuts is unlikely before 2028.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-stoxx-600-ends-2-week-low-energy-and-banks-weigh-rate-outlook-focus"
+    }
+  ],
+  "published_at": "2026-12-14T06:55:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times (Reuters)",
+      "time_myt": "Sat 12 Dec 08:22",
+      "title": "Stoxx 600 ends at two-week low as energy and banks weigh",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-stoxx-600-ends-2-week-low-energy-and-banks-weigh-rate-outlook-focus"
+    },
+    {
+      "outlet": "The Business Times (Reuters)",
+      "time_myt": "Sun 13 Dec 16:08",
+      "title": "Dollar gains against euro on rate outlook",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-dollar-gains-versus-euro-rate-outlook"
+    },
+    {
+      "outlet": "The Business Times (Bloomberg)",
+      "time_myt": "Fri 11 Dec 16:01",
+      "title": "ECB expands bank AI probe",
+      "url": "https://www.businesstimes.com.sg/international/ecb-expands-bank-ai-probe-worry-over-unseen-risks-grows"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Fri 11 Dec",
+      "title": "Euro reference rates 11 Dec 2026",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Current",
+      "title": "Key ECB interest rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "outlet": "Bank of England",
+      "time_myt": "Current",
+      "title": "Bank Rate history",
+      "url": "https://www.bankofengland.co.uk/boeapps/database/Bank-Rate.asp"
+    }
+  ],
+  "v": 1
+}

@@ -1,0 +1,101 @@
+{
+  "area": "sg",
+  "calendar": [],
+  "corrections": [],
+  "covers": "SGX Fri 11 Dec close",
+  "date": "2026-12-14",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "status": "building",
+      "text": "The three banks have been in a sustained downturn since November, with deposit competition and market volatility cited.",
+      "title": "Bank shares under pressure",
+      "url": "https://www.straitstimes.com/business/dbs-ocbc-and-uob-shares-face-test-with-fed-rate-hike-deposit-competition"
+    },
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "status": "new",
+      "text": "Higher-for-longer rates are the main drag on S-REIT valuations into 2027.",
+      "title": "Rates weigh on S-REITs",
+      "url": "https://www.straitstimes.com/business/dbs-ocbc-and-uob-shares-face-test-with-fed-rate-hike-deposit-competition"
+    }
+  ],
+  "for_malaysia": "Singapore's bank sell-off is a read on regional financials sentiment, which tends to carry over to Bursa banks (sentiment). A softer STI and firmer US dollar also tie to ringgit and SORA-MYOR rate spreads, which Malaysia's own read covers (rates, currency).",
+  "gaps": [
+    "SORA rate not confirmed"
+  ],
+  "headline": "The Straits Times Index sank 2.7% to 4,777.29, its lowest close since March, as DBS, OCBC and UOB fell about 4-5% and SGX dropped 4.8%.",
+  "numbers": [
+    {
+      "as_of": "Fri 11 Dec close",
+      "chg": -131.85,
+      "key": "sti",
+      "label": "Straits Times Index",
+      "level": 4777.29,
+      "pct": -2.69,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/regional-markets-tumble-nikkei-falls-3-8-kospi-dives-5-4-and-sti-retreats-2-7"
+    },
+    {
+      "as_of": "Fri 11 Dec cross of ECB reference rates (14:15 CET), vs 1.2930 on Thu 10 Dec",
+      "chg": 0.0031,
+      "key": "usdsgd",
+      "label": "USD/SGD",
+      "level": 1.2961,
+      "pct": 0.24,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    }
+  ],
+  "numbers_note": "The STI's 2.7% fall is well past the 1% filter, led by banks and SGX; USD/SGD rose 0.24%, inside the 0.5% currency filter.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The STI fell 131.85 points, or 2.7%, to 4,777.29 on Friday, its lowest close since 9 March; decliners beat gainers 360 to 204 on S$2.3 billion of turnover.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/regional-markets-tumble-nikkei-falls-3-8-kospi-dives-5-4-and-sti-retreats-2-7"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "OCBC fell 4.8% to S$24.80, DBS 4.2% to S$62.12 (near a six-month low), UOB almost 4% to S$33.80 and SGX 4.8% to S$20.12; Singapore Airlines rose 1.9% to S$6.87.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/regional-markets-tumble-nikkei-falls-3-8-kospi-dives-5-4-and-sti-retreats-2-7"
+    },
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "text": "For the week the STI fell more than 4%, with DBS down 7.1%, OCBC 9.1% and UOB 7.1%, all more than 20% below their 52-week highs. Analysts quoted by The Straits Times said bank shares are pressured by a broad market sell-off hitting wealth income, higher deposit costs and doubts about whether a higher SORA will lift margins.",
+      "url": "https://www.straitstimes.com/business/dbs-ocbc-and-uob-shares-face-test-with-fed-rate-hike-deposit-competition"
+    },
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "text": "Major S-REITs fell over the week; Macquarie said they remain overshadowed by rising rates in the first half of 2027.",
+      "url": "https://www.straitstimes.com/business/dbs-ocbc-and-uob-shares-face-test-with-fed-rate-hike-deposit-competition"
+    }
+  ],
+  "published_at": "2026-12-14T06:55:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Fri 11 Dec 09:25",
+      "title": "STI sinks 2.7% to 4,777.29",
+      "url": "https://www.businesstimes.com.sg/companies-markets/regional-markets-tumble-nikkei-falls-3-8-kospi-dives-5-4-and-sti-retreats-2-7"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Mon 14 Dec 06:00",
+      "title": "Market Insights Dec 7-11: banks face Fed hike test",
+      "url": "https://www.straitstimes.com/business/dbs-ocbc-and-uob-shares-face-test-with-fed-rate-hike-deposit-competition"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Fri 11 Dec",
+      "title": "Euro reference rates 11 Dec 2026",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    }
+  ],
+  "v": 1
+}
