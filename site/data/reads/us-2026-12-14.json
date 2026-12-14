@@ -239,5 +239,115 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
     }
   ],
+  "us_open": {
+    "as_of": "09:49 ET / 22:49 MYT",
+    "board": [
+      {
+        "as_of": "about 09:32 ET (opening print)",
+        "chg": 15.3,
+        "key": "sp500",
+        "label": "S&P 500",
+        "level": 7081.46,
+        "pct": 0.22,
+        "source": "Reuters (via Devdiscourse)",
+        "url": "https://www.devdiscourse.com/article/international/4020899-us-stocks-snapshot-wall-st-opens-muted-as-ai-sector-seesaws-after-losses"
+      },
+      {
+        "as_of": "about 09:32 ET (opening print)",
+        "chg": 35.2,
+        "key": "nasdaq",
+        "label": "Nasdaq",
+        "level": 23623.2,
+        "pct": 0.15,
+        "source": "Reuters (via Devdiscourse)",
+        "url": "https://www.devdiscourse.com/article/international/4020899-us-stocks-snapshot-wall-st-opens-muted-as-ai-sector-seesaws-after-losses"
+      },
+      {
+        "as_of": "about 09:32 ET (opening print)",
+        "chg": 25.1,
+        "key": "dow",
+        "label": "Dow",
+        "level": 49018.96,
+        "pct": 0.05,
+        "source": "Reuters (via Devdiscourse)",
+        "url": "https://www.devdiscourse.com/article/international/4020899-us-stocks-snapshot-wall-st-opens-muted-as-ai-sector-seesaws-after-losses"
+      },
+      {
+        "as_of": "05:35 ET (pre-market)",
+        "chg": 1.18,
+        "key": "brent",
+        "label": "Brent (US$/bbl)",
+        "level": 85.95,
+        "pct": 1.39,
+        "source": "Reuters (via Business Recorder)",
+        "url": "https://www.brecorder.com/news/40453501/oil-rebounds-from-4-month-lows-on-continued-attacks-in-middle-east"
+      },
+      {
+        "as_of": "09:46 ET (spot; change not confirmed)",
+        "chg": null,
+        "key": "gold",
+        "label": "Gold (US$/oz)",
+        "level": 3697.67,
+        "pct": null,
+        "source": "Alpha Vantage",
+        "url": null
+      }
+    ],
+    "drivers": [
+      {
+        "kind": "reported",
+        "source": "Reuters (via Devdiscourse)",
+        "text": "Small gap up, muted: just after the open the S&P 500 was up 15.3 points (+0.22%) at 7,081.46, the Nasdaq up 35.2 (+0.15%) at 23,623.20 and the Dow up 25.1 (+0.05%) at 49,018.96. Reuters said AI-linked stocks were swinging between gains and losses after a selloff driven by financing worries. Whether the first 15 minutes extended or faded the gap is not confirmed.",
+        "url": "https://www.devdiscourse.com/article/international/4020899-us-stocks-snapshot-wall-st-opens-muted-as-ai-sector-seesaws-after-losses"
+      },
+      {
+        "kind": "reported",
+        "source": "AP (via CP24)",
+        "text": "Before the open, AP said the sharp losses in Nvidia and other AI-related stocks had halted or slowed for now, with Oracle and Micron due to report this week.",
+        "url": "https://www.cp24.com/news/money/2026/12/14/world-shares-mostly-gain-after-ai-stocks-steady-on-wall-street/"
+      },
+      {
+        "kind": "reported",
+        "source": "CNBC",
+        "text": "St. Louis Fed President Alberto Musalem told CNBC he sees \"a few more\" rate hikes to control inflation, so the hawkish message from last week has not softened.",
+        "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
+      },
+      {
+        "kind": "reported",
+        "source": "Reuters (via Business Recorder)",
+        "text": "Oil is bouncing: Brent was up US$1.18 (+1.39%) at US$85.95 at 10:35 GMT, off Friday's four-month low, as Middle East attacks (a tanker hit in the Strait of Hormuz, Houthi claims of strikes on Saudi targets) outweighed hopes of easing tensions.",
+        "url": "https://www.brecorder.com/news/40453501/oil-rebounds-from-4-month-lows-on-continued-attacks-in-middle-east"
+      }
+    ],
+    "for_tomorrow": "Mostly noise so far: a 0.2% open tells Asia little, and Oracle's results, due before Bursa opens on Tuesday, matter more for regional tech and Malaysia's E&E names. For the ringgit, talk of more Fed hikes keeps the pressure on; a Brent bounce, if it holds, helps only at the margin.",
+    "published_at": "2026-12-14T22:50:00+08:00",
+    "setup": "Wall Street opened only slightly higher (S&P 500 +0.22% at the first print) as AI stocks swung between gains and losses after a selloff driven by worries about how the technology is financed.",
+    "watch": [
+      {
+        "event": "Oracle quarterly results, after the US close",
+        "region": "US",
+        "time_myt": "Tue 15 Dec, from about 05:00 (call 06:00)",
+        "why": "The AI-financing test: reassurance on debt and spending would support the open; a miss or bigger funding needs would reverse it and hit Asian tech."
+      },
+      {
+        "event": "US producer prices (November)",
+        "region": "US",
+        "time_myt": "Tue 15 Dec, 21:30",
+        "why": "A hot print backs the call for more Fed hikes and works against stocks; a soft one gives the bounce room."
+      },
+      {
+        "event": "Trump-Xi dinner after the G20",
+        "region": "US",
+        "time_myt": "Wed 16 Dec, early morning (Tue US evening)",
+        "why": "A truce extension would ease tariff and chip risk; friction over chips would do the opposite."
+      },
+      {
+        "event": "US retail sales (November)",
+        "region": "US",
+        "time_myt": "Wed 16 Dec, 21:30",
+        "why": "Shows whether demand is holding up under inflation and higher rates."
+      }
+    ]
+  },
   "v": 1
 }
