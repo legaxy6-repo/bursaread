@@ -1,0 +1,606 @@
+{
+  "bursa_date": "2026-12-11",
+  "calendar": [
+    {
+      "event": "Bank of Japan Tankan business survey",
+      "region": "JP",
+      "source": "The Edge",
+      "time_myt": "Mon 14 Dec (time not stated)",
+      "url": "https://theedgemalaysia.com/node/829397",
+      "why": "A weak reading would test expectations of a BoJ hike this week and so the yen, after JPY/MYR rose 0.79% on Friday."
+    },
+    {
+      "event": "China November activity data: industrial output and retail sales",
+      "region": "CN",
+      "source": "National Bureau of Statistics of China",
+      "time_myt": "Tue 15 Dec, 10:00",
+      "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html",
+      "why": "A soft print would weigh on the yuan and on demand expectations for Malaysian exports and commodities."
+    },
+    {
+      "event": "KK Mart lists on Bursa's Main Market",
+      "region": "MY",
+      "source": "The Edge",
+      "time_myt": "Tue 15 Dec (time not stated)",
+      "url": "https://theedgemalaysia.com/node/827364",
+      "why": "A debut under the 55 sen IPO price would signal a shut window for new floats; holding it would say demand survives the slide."
+    },
+    {
+      "event": "Trump–Xi dinner after the G20 summit",
+      "region": "US",
+      "source": "Bernama-Anadolu (via The Star)",
+      "time_myt": "Tue 15 Dec US time (early Wed 16 Dec MYT)",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/trump-to-host-xi-for-dinner-at-g20-summit-us-hopes-to-extend-trade-truce-with-china",
+      "why": "The US hopes to extend the trade truce that ends on 10 Jan; a stumble would hit the yuan, the ringgit and tech exporters."
+    },
+    {
+      "event": "US November retail sales",
+      "region": "US",
+      "source": "US Census Bureau",
+      "time_myt": "Wed 16 Dec, 21:30",
+      "url": "https://www.census.gov/retail/marts/www/marts_current.pdf",
+      "why": "A strong number would back the case for more Fed hikes and the dollar; a weak one would ease it."
+    },
+    {
+      "event": "ECB rate decision (second day of meeting)",
+      "region": "EU",
+      "source": "ECB",
+      "time_myt": "Thu 17 Dec",
+      "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+      "why": "Reuters reports a 25bp hike is expected; the 2027 guidance matters more for the euro and EUR/MYR."
+    },
+    {
+      "event": "Bank of Japan policy meeting",
+      "region": "JP",
+      "source": "Bank of Japan",
+      "time_myt": "Thu 17–Fri 18 Dec",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+      "why": "A hike from 1.25% to 1.5% is expected; the yen's reaction is what reaches JPY/MYR."
+    },
+    {
+      "event": "DOSM November CPI and external trade",
+      "region": "MY",
+      "source": "DOSM",
+      "time_myt": "Fri 18 Dec (time not stated)",
+      "url": "https://www.dosm.gov.my/portal-main/arc?search_year=2026&search_month=12",
+      "why": "Trade shows whether E&E exports are holding up; a CPI surprise would change the talk on BNM's OPR."
+    }
+  ],
+  "corrections": [],
+  "covers": "Bursa Fri 11 Dec close · Europe Fri 11 Dec · US Fri 11 Dec close",
+  "date": "2026-12-14",
+  "desk": {
+    "check": [
+      "The bank's own AUD selling rate for the amount and channel, not BNM's middle rate",
+      "BNM's 5pm middle rate today and the 6pm ringgit close",
+      "Whether Asia follows Friday's US chip bounce or keeps selling",
+      "The payment deadline; US retail sales land Wednesday 21:30"
+    ],
+    "explain": "On BNM's 5pm rates the ringgit weakened against all seven currencies we track: USD/MYR went to 4.1675 (+0.71%), SGD/MYR to 3.2178 (+0.57%) and JPY/MYR per 100 to 2.5875 (+0.79%). AUD/MYR rose only 0.06% to 2.7222 because the Australian dollar fell against the US dollar by almost as much as the ringgit did. Reporters linked the ringgit's fall to US inflation data that raised expectations of more Fed hikes, and to a global share selloff that sent money into the US dollar. One day's move does not tell you where the rate goes next.",
+    "question": "Why did USD/MYR jump on Friday when AUD/MYR barely moved? I have Australian tuition fees to pay."
+  },
+  "fx": [
+    {
+      "as_of": "11 Dec, BNM 5pm middle",
+      "chg": 0.0295,
+      "key": "usdmyr",
+      "label": "USD/MYR",
+      "level": 4.1675,
+      "pct": 0.71,
+      "source": "BNM",
+      "url": "https://data.bnm.gov.my/dataset/exchangerates_daily_1700.csv"
+    },
+    {
+      "as_of": "11 Dec, BNM 5pm middle",
+      "chg": 0.0181,
+      "key": "sgdmyr",
+      "label": "SGD/MYR",
+      "level": 3.2178,
+      "pct": 0.57,
+      "source": "BNM",
+      "url": "https://data.bnm.gov.my/dataset/exchangerates_daily_1700.csv"
+    },
+    {
+      "as_of": "11 Dec, BNM 5pm middle",
+      "chg": 0.0041,
+      "key": "cnymyr",
+      "label": "CNY/MYR",
+      "level": 0.6241,
+      "pct": 0.66,
+      "source": "BNM",
+      "url": "https://data.bnm.gov.my/dataset/exchangerates_daily_1700.csv"
+    },
+    {
+      "as_of": "11 Dec, BNM 5pm middle",
+      "chg": 0.0015,
+      "key": "audmyr",
+      "label": "AUD/MYR",
+      "level": 2.7222,
+      "pct": 0.06,
+      "source": "BNM",
+      "url": "https://data.bnm.gov.my/dataset/exchangerates_daily_1700.csv"
+    },
+    {
+      "as_of": "11 Dec, BNM 5pm middle",
+      "chg": 0.0236,
+      "key": "eurmyr",
+      "label": "EUR/MYR",
+      "level": 4.5142,
+      "pct": 0.53,
+      "source": "BNM",
+      "url": "https://data.bnm.gov.my/dataset/exchangerates_daily_1700.csv"
+    },
+    {
+      "as_of": "11 Dec, BNM 5pm middle",
+      "chg": 0.0155,
+      "key": "gbpmyr",
+      "label": "GBP/MYR",
+      "level": 5.4046,
+      "pct": 0.29,
+      "source": "BNM",
+      "url": "https://data.bnm.gov.my/dataset/exchangerates_daily_1700.csv"
+    },
+    {
+      "as_of": "11 Dec, BNM 5pm middle",
+      "chg": 0.0202,
+      "key": "jpymyr100",
+      "label": "JPY/MYR (per 100)",
+      "level": 2.5875,
+      "pct": 0.79,
+      "source": "BNM",
+      "url": "https://data.bnm.gov.my/dataset/exchangerates_daily_1700.csv"
+    },
+    {
+      "as_of": "Fri 11 Dec intraday (late US trade); highest since March 2025",
+      "chg": null,
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 105.49,
+      "pct": -0.2,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-dollar-gains-versus-euro-rate-outlook"
+    }
+  ],
+  "gaps": [
+    "MYOR for 11 Dec not yet published",
+    "Dollar index close not confirmed; intraday shown",
+    "Gold close not confirmed; live Monday spot shown",
+    "Last week's foreign fund-flow figure not confirmed"
+  ],
+  "headline": "The ringgit fell 0.71% to 4.1675 and the KLCI slid a ninth day to 1,531.84; US chip stocks bounced and Brent sank 6% after Bursa had shut.",
+  "learn": {
+    "answer": "It fell about 0.15%: the implied SGD/USD went from about 0.7732 to 0.7721. The ringgit fell further than the Singapore dollar, so SGD/MYR still went up.",
+    "body": "Banks usually build a ringgit cross rate from two legs: AUD/MYR is roughly USD/MYR times AUD/USD. On Thursday that was 4.1380 × 0.6575 = 2.7207, and on Friday 4.1675 × 0.6532 = 2.7222. The USD/MYR leg rose 0.71% but the AUD/USD leg fell 0.65%, so the two almost cancelled and the cross rose only 0.06%. These AUD/USD figures are implied from BNM's two middle rates, not market quotes. When a customer asks whether the ringgit is weak, check several crosses before blaming it on the ringgit alone.",
+    "concept": "Cross rates",
+    "question": "SGD/MYR rose 0.57% while USD/MYR rose 0.71%. What did the Singapore dollar do against the US dollar?"
+  },
+  "markets": [
+    {
+      "as_of": "11 Dec close (range 1,520.82–1,534.09)",
+      "chg": -4.64,
+      "key": "klci",
+      "label": "FBM KLCI",
+      "level": 1531.84,
+      "pct": -0.3,
+      "source": "Business Today",
+      "url": "https://www.businesstoday.com.my/2026/12/11/bursa-extends-losses-into-close-klci-sheds-4-64-points/"
+    },
+    {
+      "as_of": "Fri 11 Dec close",
+      "chg": 19.6,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7066.17,
+      "pct": 0.28,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-nasdaq-sp-500-end-higher-pause-tech-selling-decline-oil"
+    },
+    {
+      "as_of": "Fri 11 Dec settlement",
+      "chg": -5.41,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": 84.77,
+      "pct": -6,
+      "source": "Reuters (via The Star)",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/12/hoping-for-better-times-oil-falls-to-lowest-since-aug-as-us-house-votes-to-curb-iran-war"
+    },
+    {
+      "as_of": "11 Dec close, Feb 2027 contract",
+      "chg": 1,
+      "key": "cpo_3m",
+      "label": "CPO 3rd month (RM/t)",
+      "level": 4263,
+      "pct": 0.02,
+      "source": "Bernama",
+      "url": "https://www.bernama.com/en/market/news.php?id=2647001"
+    },
+    {
+      "as_of": "Live spot, feed time 2026-12-13 23:17 (intraday, early Monday trade; not a close)",
+      "chg": null,
+      "key": "gold",
+      "label": "Gold (US$/oz)",
+      "level": 3728.67,
+      "pct": null,
+      "source": "Alpha Vantage",
+      "url": null
+    }
+  ],
+  "numbers_note": "Desk inference: Brent (−6.0%), USD/MYR (+0.71%) and UST 10Y (−5bp) passed the move filter; the KLCI (−0.30%), MGS (within 2bp) and CPO (+0.02%) are noise, so Friday was an oil and currency day, not a local rates one.",
+  "one_thing": {
+    "steps": [
+      {
+        "fact": "The KLCI opened at 1,525.70, down 10.78 points, hit 1,520.82, then pared the loss to close 4.64 points lower at 1,531.84, with sentiment cautious after Thursday's Wall Street selloff.",
+        "kind": "reported",
+        "node": "Bursa Fri",
+        "source": "Business Today",
+        "url": "https://www.businesstoday.com.my/2026/12/11/bursa-extends-losses-into-close-klci-sheds-4-64-points/"
+      },
+      {
+        "fact": "Bursa's 0.30% fall was its ninth straight, but small beside the region: MSCI Asia ex-Japan lost 3.13%, Korea's Kospi 5.36% and Japan's Nikkei 3.76%.",
+        "kind": "reported",
+        "node": "Asia Fri",
+        "source": "The Star",
+        "url": "https://www.thestar.com.my/business/business-news/2026/12/11/bursa-malaysia-extends-losing-streak-to-nine-days-amid-regional-selloff"
+      },
+      {
+        "fact": "At 6pm the ringgit was 4.1700/1750 per US dollar against 4.1440/1495 on Thursday, as US inflation data raised expectations of another Fed hike in early 2027.",
+        "kind": "reported",
+        "node": "Ringgit Fri",
+        "source": "Bernama (via The Star)",
+        "url": "https://www.thestar.com.my/business/business-news/2026/12/11/ringgit-closes-lower-against-greenback-amid-fed-rate-hike-expectations"
+      },
+      {
+        "fact": "The STOXX 600 fell more than 2% early, then pared to close 0.64% lower at 643.67; energy lost 4.3% as oil hit its lowest since August.",
+        "kind": "reported",
+        "node": "Europe Fri",
+        "source": "Reuters (via Euronext)",
+        "url": "https://live.euronext.com/en/financial-news/european-shares-hit-two-week-low-energy-and-banks-lead-selloff"
+      },
+      {
+        "fact": "Brent settled US$5.41 lower at US$84.77 a barrel, with reasons given including easing Iran tensions, rising inventories and worries about a slowing US economy.",
+        "kind": "reported",
+        "node": "Oil Fri",
+        "source": "Reuters (via The Star)",
+        "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/12/hoping-for-better-times-oil-falls-to-lowest-since-aug-as-us-house-votes-to-curb-iran-war"
+      },
+      {
+        "fact": "The S&P 500 rose 0.3% to 7,066.17 and the chip index 4.2% after a 4.7% fall, as investors reconsidered Thursday's tech losses and cheaper oil lifted risk appetite; gains faded late on Fed hike talk.",
+        "kind": "reported",
+        "node": "US Fri",
+        "source": "Reuters (via The Business Times)",
+        "url": "https://www.businesstimes.com.sg/companies-markets/us-nasdaq-sp-500-end-higher-pause-tech-selling-decline-oil"
+      },
+      {
+        "fact": "Bursa and BNM's Friday rates reflect Thursday's Wall Street rout, not Friday's bounce. The ringgit fell 0.71% while MGS 10Y moved only 1bp, so the pressure came through the currency, not local bond yields. This morning pulls two ways: the chip rebound helps sentiment, while cheaper oil cuts against energy names and petroleum revenue.",
+        "kind": "inference",
+        "node": "So what",
+        "source": "Desk inference",
+        "url": null
+      }
+    ],
+    "title": "Asia took the hit; the relief came after it shut"
+  },
+  "published_at": "2026-12-14T07:20:48+08:00",
+  "rates": [
+    {
+      "as_of": "MPC 5 Nov 2026 (held)",
+      "chg_bp": 0,
+      "key": "opr",
+      "label": "OPR",
+      "level": 2.75,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://www.bnm.gov.my/-/monetary-policy-statement-05112026"
+    },
+    {
+      "as_of": "11 Dec rate not yet published; 10 Dec was 2.75%",
+      "chg_bp": null,
+      "key": "myor",
+      "label": "MYOR (overnight)",
+      "level": null,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/myor_daily.csv"
+    },
+    {
+      "as_of": "11 Dec close",
+      "chg_bp": 0,
+      "key": "mgs3",
+      "label": "MGS 3Y",
+      "level": 3.36,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "11 Dec close, vs last trade 3.55% on 9 Dec",
+      "chg_bp": -2,
+      "key": "mgs5",
+      "label": "MGS 5Y",
+      "level": 3.53,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "11 Dec close",
+      "chg_bp": 1,
+      "key": "mgs10",
+      "label": "MGS 10Y",
+      "level": 3.83,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "Fri 11 Dec par yield curve, vs 4.78% on Thu 10 Dec",
+      "chg_bp": -4,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.74,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Fri 11 Dec par yield curve, vs 4.93% on Thu 10 Dec",
+      "chg_bp": -5,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 4.88,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "MGS 11 Dec close 3.83% vs UST 11 Dec 4.88%; −111bp on 10 Dec",
+      "chg_bp": 6,
+      "key": "spread_bp",
+      "label": "MGS–UST 10Y spread",
+      "level": -105,
+      "source": "Desk calc",
+      "unit": "bp",
+      "url": null
+    }
+  ],
+  "sections": [
+    {
+      "headline": "Bursa's losing run has a chip-curb story behind it, and one US bounce does not remove it.",
+      "key": "chips_dc",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "Bloomberg (via The Star)",
+          "text": "Tighter US chip curbs and renewed Nvidia concerns are clouding the AI outlook, leaving data-centre hub Malaysia particularly exposed because the boom had lifted earnings hopes in technology, utilities and construction.",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/11/chip-curbs-put-malaysia-stocks-on-longest-losing-run-since-2020"
+        },
+        {
+          "kind": "reported",
+          "source": "Bloomberg (via The Star)",
+          "text": "Macquarie's Jayden Vantarakis said additional political risk ahead of general elections has, in his view, kept foreign investors on the sidelines.",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/11/chip-curbs-put-malaysia-stocks-on-longest-losing-run-since-2020"
+        },
+        {
+          "kind": "reported",
+          "source": "The Edge",
+          "text": "On 1 Dec, PM Anwar told the Dewan Rakyat Malaysia would accept US chipmakers' output here being exported to the US, but not curbs stopping Chinese or other firms investing and making chips for their own markets.",
+          "url": "https://theedgemalaysia.com/node/828007"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "Friday's US chip rally can lift Penang and data-centre names for a day, but export licensing is a policy limit on earnings that a price bounce does not change.",
+          "url": null
+        }
+      ],
+      "title": "Chips & data centres",
+      "trigger": "US chip curbs on Malaysia in focus; US chip index +4.2% after −4.7%"
+    },
+    {
+      "headline": "The dollar's support is the Fed path, while BNM last held at 2.75%.",
+      "key": "rates_ringgit",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "Bernama (via The Star)",
+          "text": "Bank Muamalat's Mohd Afzanizam said expected cumulative Fed hikes of 50bp in 2027 are the main driver of dollar strength; futures showed a 71.2% chance of a hike in January and 61.9% in March.",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/11/ringgit-closes-lower-against-greenback-amid-fed-rate-hike-expectations"
+        },
+        {
+          "kind": "reported",
+          "source": "The Star",
+          "text": "The ringgit led Asian currency losses on Friday morning, at 4.1678 per US dollar at 10.27am, as an equity rout pushed money into the dollar.",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/11/ringgit-leads-asian-currency-losses-as-us-dollar-nears-21-month-high"
+        },
+        {
+          "kind": "reported",
+          "source": "US Treasury",
+          "text": "The US 10-year par yield fell 5bp to 4.88% and the 2-year 4bp to 4.74% on Friday.",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "US yields fell and the MGS–UST 10Y gap narrowed 6bp, yet the ringgit dropped: the rate gap sets the slow pressure but did not cause Friday's move, which looks like dollar demand in a selloff.",
+          "url": null
+        }
+      ],
+      "title": "Fed & BNM",
+      "trigger": "USD/MYR +0.71%; UST 10Y −5bp"
+    },
+    {
+      "headline": "KK Mart lists on Tuesday straight into a nine-day index slide.",
+      "key": "deals",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "The Edge",
+          "text": "The IPO at 55 sen a share raises RM462 million and values KK Mart at about RM1.93 billion.",
+          "url": "https://theedgemalaysia.com/node/827364"
+        },
+        {
+          "kind": "reported",
+          "source": "The Edge",
+          "text": "Three quarters of the money goes to the founders' vehicle and Dymon Asia Private Equity; KK Mart itself gets RM115.5 million for new stores, distribution centres and digital spending.",
+          "url": "https://theedgemalaysia.com/node/827364"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "This is mainly a sell-down that gives a private equity backer an exit, priced before most of the KLCI's slide; how it trades is a live test of whether the window is open for the next PE-backed consumer float.",
+          "url": null
+        }
+      ],
+      "title": "Deal tape",
+      "trigger": "Main Market listing on 15 Dec"
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "The Star",
+      "time_myt": "13 Dec, 11:47",
+      "title": "Trump to host Xi for dinner; US hopes to extend trade truce",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/trump-to-host-xi-for-dinner-at-g20-summit-us-hopes-to-extend-trade-truce-with-china"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "12 Dec, 17:55",
+      "title": "Oil falls to lowest since August after US House Iran vote",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/12/hoping-for-better-times-oil-falls-to-lowest-since-aug-as-us-house-votes-to-curb-iran-war"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "12 Dec, 08:13",
+      "title": "Wall Street ends higher on a pause in tech selling and lower oil",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-nasdaq-sp-500-end-higher-pause-tech-selling-decline-oil"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "12 Dec",
+      "title": "Dollar gains against euro on rate outlook",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-dollar-gains-versus-euro-rate-outlook"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "12 Dec",
+      "title": "Daily par yield curve, December 2026",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "Euronext (Reuters)",
+      "time_myt": "11 Dec",
+      "title": "European shares hit two-week low as energy and banks sell off",
+      "url": "https://live.euronext.com/en/financial-news/european-shares-hit-two-week-low-energy-and-banks-lead-selloff"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "11 Dec, 22:01",
+      "title": "CPO futures close mostly lower on higher stocks",
+      "url": "https://www.bernama.com/en/market/news.php?id=2647001"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "11 Dec, 19:00",
+      "title": "Ringgit closes lower on Fed rate-hike expectations",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/11/ringgit-closes-lower-against-greenback-amid-fed-rate-hike-expectations"
+    },
+    {
+      "outlet": "The Edge",
+      "time_myt": "11 Dec, 18:45",
+      "title": "BOJ said to see conditions for more hikes after December",
+      "url": "https://theedgemalaysia.com/node/829397"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "11 Dec",
+      "title": "Bursa extends losing streak to nine days amid regional selloff",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/11/bursa-malaysia-extends-losing-streak-to-nine-days-amid-regional-selloff"
+    },
+    {
+      "outlet": "Business Today",
+      "time_myt": "11 Dec",
+      "title": "KLCI sheds 4.64 points at the close",
+      "url": "https://www.businesstoday.com.my/2026/12/11/bursa-extends-losses-into-close-klci-sheds-4-64-points/"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "11 Dec",
+      "title": "Chip curbs put Malaysia stocks on longest losing run since 2020",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/11/chip-curbs-put-malaysia-stocks-on-longest-losing-run-since-2020"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "11 Dec, 10:47",
+      "title": "Ringgit leads Asian currency losses as dollar nears 21-month high",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/11/ringgit-leads-asian-currency-losses-as-us-dollar-nears-21-month-high"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "11 Dec",
+      "title": "Daily exchange rates, 5pm",
+      "url": "https://data.bnm.gov.my/dataset/exchangerates_daily_1700.csv"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "11 Dec",
+      "title": "Benchmark government securities yields, daily",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "11 Dec",
+      "title": "MYOR daily, through 10 Dec",
+      "url": "https://data.bnm.gov.my/dataset/myor_daily.csv"
+    },
+    {
+      "outlet": "The Edge",
+      "time_myt": "1 Dec",
+      "title": "Anwar: Malaysia will not accept US curbs on others' chip investments",
+      "url": "https://theedgemalaysia.com/node/828007"
+    },
+    {
+      "outlet": "The Edge",
+      "time_myt": "Nov 2026",
+      "title": "KK Mart IPO terms and listing date",
+      "url": "https://theedgemalaysia.com/node/827364"
+    },
+    {
+      "outlet": "US Census Bureau",
+      "time_myt": "17 Nov",
+      "title": "Advance retail sales report and next release date",
+      "url": "https://www.census.gov/retail/marts/www/marts_current.pdf"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "5 Nov, 15:00",
+      "title": "Monetary Policy Statement, 5 Nov 2026",
+      "url": "https://www.bnm.gov.my/-/monetary-policy-statement-05112026"
+    },
+    {
+      "outlet": "DOSM",
+      "time_myt": "Dec 2026",
+      "title": "Release calendar, December 2026",
+      "url": "https://www.dosm.gov.my/portal-main/arc?search_year=2026&search_month=12"
+    },
+    {
+      "outlet": "Bank of Japan",
+      "time_myt": "Dec 2026",
+      "title": "Monetary Policy Meeting schedule",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Dec 2026",
+      "title": "Governing Council meeting calendar",
+      "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+    },
+    {
+      "outlet": "National Bureau of Statistics of China",
+      "time_myt": "2026",
+      "title": "2026 press release calendar",
+      "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
+    }
+  ],
+  "v": 1
+}
