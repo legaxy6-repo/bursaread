@@ -1,0 +1,213 @@
+{
+  "area": "gl",
+  "calendar": [
+    {
+      "event": "US producer prices (November)",
+      "region": "US",
+      "source": "Reuters (via The Business Times)",
+      "time_myt": "Tue 15 Dec, 21:30",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/precious-gold-holds-steady-inflation-data-focus",
+      "why": "A hot print supports more Fed hikes."
+    },
+    {
+      "event": "Trump-Xi meeting at the G20",
+      "region": "US",
+      "source": "The Straits Times",
+      "time_myt": "Tue 15 Dec (US time; Wed 16 Dec MYT)",
+      "url": "https://www.straitstimes.com/world/united-states/xi-trump-split-on-tariffs-ahead-of-trade-talks-at-g20-summit",
+      "why": "A truce extension eases tariff and chip risk."
+    },
+    {
+      "event": "ECB and Bank of England rate decisions",
+      "region": "EU",
+      "source": "European Central Bank",
+      "time_myt": "Thu 17 Dec",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "why": "Hikes are expected; guidance on 2027 matters."
+    },
+    {
+      "event": "Bank of Japan policy decision",
+      "region": "JP",
+      "source": "The Japan Times",
+      "time_myt": "Fri 18 Dec",
+      "url": "https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/",
+      "why": "A hike is priced at 98%; March guidance matters for the yen."
+    }
+  ],
+  "corrections": [],
+  "covers": "All areas: US Mon 14 Dec close, Europe and Asia Mon 14 Dec",
+  "date": "2026-12-15",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Straits Times)",
+      "status": "building",
+      "text": "Chip and AI stocks fell again in New York; Oracle reported after the close and Commerce Secretary Lutnick testifies on 17 Dec.",
+      "title": "AI funding and Nvidia scrutiny",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "status": "building",
+      "text": "The ECB, BoJ and BoE are expected to raise rates by 25bp this week, the BoE seen as a closer call.",
+      "title": "Central banks hiking",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/global-markets-asia-stocks-bounce-eyes-central-banks-and-nvidia"
+    },
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "status": "building",
+      "text": "Xi and Trump staked out opposing tariff views and meet on 15 Dec on extending the truce that expires on 10 Jan.",
+      "title": "US-China trade truce",
+      "url": "https://www.straitstimes.com/world/united-states/xi-trump-split-on-tariffs-ahead-of-trade-talks-at-g20-summit"
+    }
+  ],
+  "for_malaysia": "A weak US tech session and a hawkish central-bank week keep the dollar firm and bond yields high, which pressures the ringgit and MGS, while Asia's one-day bounce is too thin to offset the Wall Street fall for Bursa tech and E&E names. Oil near four-month lows is a drag on Petronas-linked earnings (commodities), and a Trump-Xi truce extension would be the main upside for Malaysian trade.",
+  "gaps": [
+    "Dollar index close not confirmed",
+    "Hang Seng and Nikkei closing levels not confirmed"
+  ],
+  "headline": "Wall Street fell more than 1% on renewed AI and Nvidia worries even as Asia bounced, with three central banks due to hike this week and Trump and Xi meeting on the trade truce.",
+  "numbers": [
+    {
+      "as_of": "Mon 14 Dec close",
+      "chg": -81.59,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 6984.58,
+      "pct": -1.15,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger"
+    },
+    {
+      "as_of": "Mon 14 Dec par yield curve, vs 4.88% on Fri 11 Dec",
+      "chg_bp": -2,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 4.86,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Mon 14 Dec close, vs 643.67 on Fri 11 Dec",
+      "chg": -1.51,
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 642.16,
+      "pct": -0.23,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/update-1-european-shares-edge-lower-miners-defence-stocks-drag-puma-tumbles"
+    },
+    {
+      "as_of": "Mon 14 Dec settle",
+      "chg": 0.01,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": 84.78,
+      "pct": 0.01,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-9-oil-steady-near-4-month-lows-forecasts-oil-surplus"
+    },
+    {
+      "as_of": "Mon 14 Dec intraday (spot at 0119 GMT); change not confirmed",
+      "chg": null,
+      "key": "gold",
+      "label": "Gold (US$/oz)",
+      "level": 3725.79,
+      "pct": null,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/precious-gold-holds-steady-inflation-data-focus"
+    }
+  ],
+  "numbers_note": "US stocks passed the 1% filter on the downside while Asia's bounce (Nikkei +1.9%) and a flat Stoxx 600 diverged; Brent was flat near four-month lows and gold was steady.",
+  "points": [
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "Reuters (via The Straits Times)",
+      "text": "Wall Street fell more than 1% as chipmakers dropped 3.1% on lingering doubts over Nvidia's export controls and AI financing; the S&P 500 lost 1.15% to 6,984.58.",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger"
+    },
+    {
+      "area": "cn",
+      "kind": "reported",
+      "source": "The Straits Times",
+      "text": "Xi urged 'unfettered trade' while Trump defended tariffs at the G20 opening; they meet on 15 Dec to discuss extending the trade truce that expires on 10 Jan.",
+      "url": "https://www.straitstimes.com/world/united-states/xi-trump-split-on-tariffs-ahead-of-trade-talks-at-g20-summit"
+    },
+    {
+      "area": "jp",
+      "kind": "reported",
+      "source": "The Japan Times",
+      "text": "Japan's Tankan hit a 35-year high of 27 for large manufacturers, and the BoJ is priced at 98% to hike on Friday.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/"
+    },
+    {
+      "area": "eu",
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "European shares edged 0.2% lower to 642.16, with the ECB expected to hike a quarter-point on Thursday.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/update-1-european-shares-edge-lower-miners-defence-stocks-drag-puma-tumbles"
+    }
+  ],
+  "published_at": "2026-12-15T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Tue 15 Dec 06:36",
+      "title": "Oracle backlog falls despite new contracts",
+      "url": "https://www.businesstimes.com.sg/companies-markets/oracles-contracted-backlog-falls-despite-us42-billion-new-deals"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Tue 15 Dec 06:23",
+      "title": "US stocks close lower with chip stocks as AI concerns linger",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Tue 15 Dec 06:20",
+      "title": "Oil steady near four-month lows on surplus forecasts",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-9-oil-steady-near-4-month-lows-forecasts-oil-surplus"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Tue 15 Dec 06:14",
+      "title": "European shares edge lower as miners and defence stocks drag",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/update-1-european-shares-edge-lower-miners-defence-stocks-drag-puma-tumbles"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Tue 15 Dec 03:00",
+      "title": "Xi and Trump split on tariffs ahead of G20 trade talks",
+      "url": "https://www.straitstimes.com/world/united-states/xi-trump-split-on-tariffs-ahead-of-trade-talks-at-g20-summit"
+    },
+    {
+      "outlet": "The Japan Times",
+      "time_myt": "Mon 14 Dec 13:25",
+      "title": "Tankan shows business confidence at highest levels since 1991",
+      "url": "https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Mon 14 Dec 11:36",
+      "title": "Gold holds steady with inflation data in focus",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/precious-gold-holds-steady-inflation-data-focus"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Mon 14 Dec 09:31",
+      "title": "Asia stocks bounce, eyes on central banks and Nvidia",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/global-markets-asia-stocks-bounce-eyes-central-banks-and-nvidia"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Mon 14 Dec",
+      "title": "Daily par yield curve, December 2026",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    }
+  ],
+  "v": 1
+}

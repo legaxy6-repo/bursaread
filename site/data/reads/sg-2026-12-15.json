@@ -1,0 +1,124 @@
+{
+  "area": "sg",
+  "calendar": [
+    {
+      "event": "Singapore opens after Wall Street's 1% fall",
+      "region": "SG",
+      "source": "Reuters (via The Straits Times)",
+      "time_myt": "Tue 15 Dec, early morning",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger",
+      "why": "A chip and bank sell-off in New York would test Monday's rebound."
+    },
+    {
+      "event": "ECB rate decision",
+      "region": "EU",
+      "source": "The Business Times",
+      "time_myt": "Thu 17 Dec",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/update-1-european-shares-edge-lower-miners-defence-stocks-drag-puma-tumbles",
+      "why": "A hike would feed global rate pressure on Singapore banks and Reits."
+    }
+  ],
+  "corrections": [],
+  "covers": "SGX Mon 14 Dec close",
+  "date": "2026-12-15",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "status": "building",
+      "text": "Analysts say S-Reits were the 'most unloved sector' in 2026, down 18% year to date versus the STI up 7%, with financing the main 2027 challenge in a new hike cycle.",
+      "title": "S-Reits and rates",
+      "url": "https://www.businesstimes.com.sg/companies-markets/reits-property/interest-rates-cast-long-shadow-s-reits-domestic-assets-data-centres-favoured-2027"
+    },
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "status": "new",
+      "text": "Governments in Taiwan, South Korea and China have introduced stabilisation measures after repeated routs in AI-linked stocks; Reuters says investors doubt these will spur a recovery.",
+      "title": "Asia's AI trade under doubt",
+      "url": "https://www.straitstimes.com/business/doubt-abounds-in-asias-once-hot-ai-trade-as-governments-step-in"
+    }
+  ],
+  "for_malaysia": "Singapore's banks and S-Reits trade on the same global rate outlook as Malaysian banks and Reits, so the rebound is a small positive for Bursa financials (rates, sentiment). USD/SGD edging up 0.22% is a mild sign of dollar strength that also pressures the ringgit (currency).",
+  "gaps": [
+    "SORA not confirmed for Monday"
+  ],
+  "headline": "The Straits Times Index rebounded 0.9% to 4,821.84 as the three banks recovered some of Friday's losses.",
+  "numbers": [
+    {
+      "as_of": "Mon 14 Dec close",
+      "chg": 44.55,
+      "key": "sti",
+      "label": "Straits Times Index",
+      "level": 4821.84,
+      "pct": 0.93,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-rally-amid-mixed-regional-showing-sti-closes-0-9"
+    },
+    {
+      "as_of": "Mon 14 Dec cross of ECB reference rates (14:15 CET), vs 1.2961 on Fri 11 Dec",
+      "chg": 0.0028,
+      "key": "usdsgd",
+      "label": "USD/SGD (cross of ECB reference rates)",
+      "level": 1.2989,
+      "pct": 0.22,
+      "source": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    }
+  ],
+  "numbers_note": "The STI's 0.9% was below the 1% index filter and USD/SGD's 0.22% was within the currency filter: a bounce, not a new signal.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The STI gained 0.9% (44.55 points) to 4,821.84; Sembcorp led, up 3.9% to S$6.07. DBS rose 0.5% to S$62.41, OCBC 0.8% to S$25 and UOB 1.9% to S$34.43, while gainers beat losers 352 to 177 on S$1.6 billion turnover.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-rally-amid-mixed-regional-showing-sti-closes-0-9"
+    },
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "text": "Asian stocks rose as tech bounced after last week's sell-off, with Tokyo and Seoul leading and Singapore also higher; a sharp oil drop and hopes of easing in the Middle East also helped.",
+      "url": "https://www.straitstimes.com/business/asian-stocks-start-week-on-front-foot-as-tech-leads-gains"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "A 0.9% bounce after Friday's 2.7% fall leaves the STI below where it started last week; with Wall Street down more than 1% overnight, Monday's rebound is not yet a trend.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-15T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Mon 14 Dec 18:50",
+      "title": "Singapore shares rally amid mixed regional showing",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-rally-amid-mixed-regional-showing-sti-closes-0-9"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Mon 14 Dec 17:50",
+      "title": "Asian stocks start week on front foot as tech leads gains",
+      "url": "https://www.straitstimes.com/business/asian-stocks-start-week-on-front-foot-as-tech-leads-gains"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Mon 14 Dec 15:25",
+      "title": "Doubt abounds in Asia's AI trade as governments step in",
+      "url": "https://www.straitstimes.com/business/doubt-abounds-in-asias-once-hot-ai-trade-as-governments-step-in"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Mon 14 Dec 05:00",
+      "title": "Interest rates cast long shadow on S-Reits",
+      "url": "https://www.businesstimes.com.sg/companies-markets/reits-property/interest-rates-cast-long-shadow-s-reits-domestic-assets-data-centres-favoured-2027"
+    },
+    {
+      "outlet": "European Central Bank",
+      "time_myt": "Mon 14 Dec",
+      "title": "Euro reference exchange rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    }
+  ],
+  "v": 1
+}

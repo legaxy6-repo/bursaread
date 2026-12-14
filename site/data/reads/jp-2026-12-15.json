@@ -1,0 +1,169 @@
+{
+  "area": "jp",
+  "calendar": [
+    {
+      "event": "Tokyo market reaction to Wall Street's 1% fall and Oracle results",
+      "region": "JP",
+      "source": "Reuters (via The Straits Times)",
+      "time_myt": "Tue 15 Dec, early morning",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger",
+      "why": "A further chip sell-off in New York would test Monday's 1.9% bounce."
+    },
+    {
+      "event": "Bank of Japan policy decision",
+      "region": "JP",
+      "source": "The Japan Times",
+      "time_myt": "Fri 18 Dec",
+      "url": "https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/",
+      "why": "A hike is priced at 98%; the guidance on March decides the yen and JGB yields."
+    }
+  ],
+  "corrections": [],
+  "covers": "Tokyo Mon 14 Dec close (index level not confirmed)",
+  "date": "2026-12-15",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "status": "building",
+      "text": "A hike to 1.50% is priced at 98%, and the strongest Tankan since 1991 adds to the case.",
+      "title": "BoJ hike on 18 Dec",
+      "url": "https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/"
+    },
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "status": "building",
+      "text": "The yen is lingering near levels that led Japanese and US officials to jointly intervene earlier this year.",
+      "title": "Yen near the intervention line",
+      "url": "https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Straits Times)",
+      "status": "new",
+      "text": "Parliament passed the two-year food tax cut; Katayama pledged bond issuance that maintains market confidence.",
+      "title": "Food tax cut and fiscal strain",
+      "url": "https://www.straitstimes.com/asia/japan-passes-two-year-food-tax-cut-in-win-for-pm-takaichi"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "status": "building",
+      "text": "The Nikkei rose 1.9% on Monday after losing almost 4% last week.",
+      "title": "AI stocks rebound in Tokyo",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-rally-amid-mixed-regional-showing-sti-closes-0-9"
+    }
+  ],
+  "for_malaysia": "A BoJ hike and a yen near 162 per dollar mean a steadier yen would help Asian currencies including the ringgit through the carry channel, but intervention would be a sudden shock (currency, rates). A Nikkei tech rebound is a mild positive for Bursa's tech and E&E names (sentiment).",
+  "gaps": [
+    "Nikkei 225 and TOPIX closing levels not confirmed",
+    "JGB 10-year for Monday not yet published"
+  ],
+  "headline": "The Nikkei rebounded 1.9% as the Tankan hit a 35-year high, with a Bank of Japan hike on Friday almost fully priced and the yen near 162 per dollar.",
+  "numbers": [
+    {
+      "as_of": "Mon 14 Dec cross of ECB reference rates (14:15 CET), vs 161.201 on Fri 11 Dec",
+      "chg": 0.664,
+      "key": "usdjpy",
+      "label": "USD/JPY (cross of ECB reference rates)",
+      "level": 161.865,
+      "pct": 0.41,
+      "source": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Fri 11 Dec (Mon 14 Dec not yet published), vs 2.681% on Thu 10 Dec",
+      "chg_bp": -9.5,
+      "key": "jgb10",
+      "label": "JGB 10Y",
+      "level": 2.586,
+      "source": "Japan Ministry of Finance",
+      "unit": "%",
+      "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv"
+    },
+    {
+      "as_of": "Current rate (raised 18 Sep); decision due Fri 18 Dec",
+      "chg_bp": 0,
+      "key": "boj",
+      "label": "BoJ policy rate",
+      "level": 1.25,
+      "source": "The Japan Times",
+      "unit": "%",
+      "url": "https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/"
+    }
+  ],
+  "numbers_note": "The Nikkei's 1.9% passed the 1% filter; the yen's 0.41% weakening was just under the 0.5% currency filter but sits at the level officials have flagged. The JGB 10-year fell 9.5bp on Friday, a large move, with Monday's yield not yet published.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "Japan's Nikkei 225 rose 1.9% on Monday, after falling almost 4% last week (closing level not confirmed).",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-rally-amid-mixed-regional-showing-sti-closes-0-9"
+    },
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "text": "The BoJ's December tankan showed large manufacturers' sentiment at 27 versus 24 in September and a consensus of 26, the highest since 1991, driven by AI, semiconductor and data-centre demand; large non-manufacturers rose to 36 from 35.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/"
+    },
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "text": "Investors were pricing a 98% chance of a BoJ rate increase as of Monday morning (Totan ICAP); the policy meeting ends on Friday and a hike is 'almost a given'.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Straits Times)",
+      "text": "Parliament passed a two-year cut in the consumption tax on food to 1% from 8% from April 2027; Finance Minister Katayama said the government could keep bond issuance for the year from April 2027 at a level that maintains market confidence.",
+      "url": "https://www.straitstimes.com/asia/japan-passes-two-year-food-tax-cut-in-win-for-pm-takaichi"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "A strong Tankan and a hike priced at 98% make Friday's BoJ move a done deal; the real question is the signal for March and for fiscal strain after the tax cut, plus whether the yen at about 162 draws official action.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-15T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Mon 14 Dec 17:01",
+      "title": "Japan passes food tax cut for two years",
+      "url": "https://www.straitstimes.com/asia/japan-passes-two-year-food-tax-cut-in-win-for-pm-takaichi"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Mon 14 Dec 18:50",
+      "title": "Singapore shares rally amid mixed regional showing (regional index moves)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-rally-amid-mixed-regional-showing-sti-closes-0-9"
+    },
+    {
+      "outlet": "The Japan Times",
+      "time_myt": "Mon 14 Dec 13:25",
+      "title": "Tankan shows business confidence at highest levels since 1991",
+      "url": "https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/"
+    },
+    {
+      "outlet": "The Japan Times",
+      "time_myt": "Sat 12 Dec",
+      "title": "Yen hovers near levels strategists flag for intervention risks",
+      "url": "https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/"
+    },
+    {
+      "outlet": "European Central Bank",
+      "time_myt": "Mon 14 Dec",
+      "title": "Euro reference exchange rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "outlet": "Japan Ministry of Finance",
+      "time_myt": "Fri 11 Dec",
+      "title": "JGB interest rates",
+      "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv"
+    }
+  ],
+  "v": 1
+}

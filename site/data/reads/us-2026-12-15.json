@@ -1,0 +1,222 @@
+{
+  "area": "us",
+  "calendar": [
+    {
+      "event": "US producer prices (November)",
+      "region": "US",
+      "source": "Reuters (via The Business Times)",
+      "time_myt": "Tue 15 Dec, 21:30",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/precious-gold-holds-steady-inflation-data-focus",
+      "why": "A hot print backs more Fed hikes and pressures stocks; a soft one gives the bounce room."
+    },
+    {
+      "event": "Trump-Xi bilateral meeting at the G20",
+      "region": "US",
+      "source": "The Straits Times",
+      "time_myt": "Tue 15 Dec (US time; Wed 16 Dec MYT)",
+      "url": "https://www.straitstimes.com/world/united-states/xi-trump-split-on-tariffs-ahead-of-trade-talks-at-g20-summit",
+      "why": "A truce extension eases tariff risk; no extension or chip friction raises it before the 10 Jan expiry."
+    },
+    {
+      "event": "Commerce Secretary Lutnick testifies to senators on China's access to Nvidia chips",
+      "region": "US",
+      "source": "Reuters (via The Straits Times)",
+      "time_myt": "Thu 17 Dec",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger",
+      "why": "Shows whether export-control enforcement tightens, which matters for Oracle, Nvidia and Asian suppliers."
+    }
+  ],
+  "corrections": [
+    {
+      "now": "The cited story confirms the 50bp median and eight of 18 officials at 75bp, but does not mention Waller or Cook; that part is dropped.",
+      "source": "The Business Times (Reuters)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-holds-decline-stubborn-us-inflation-fuels-rate-hike-bets",
+      "was": "Waller and Cook repeated the Fed's 50bp-more-hikes message on Friday (cited to a Business Times gold story).",
+      "where": "US read, 14 Dec"
+    }
+  ],
+  "covers": "NYSE Mon 14 Dec close",
+  "date": "2026-12-15",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Straits Times)",
+      "status": "building",
+      "text": "Chip stocks fell again after last week's rout over Nvidia's financing-risk warning and Nscale pausing a West Virginia data centre; Commerce Secretary Lutnick faces senators on 17 Dec over China's access to Nvidia chips, and Oracle's results landed after the close.",
+      "title": "AI-funding fears and Nvidia scrutiny",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "building",
+      "text": "The Fed raised rates 25bp last week and signalled more increases in 2027; two incoming voting members warned that strong demand and firms passing on costs could fuel inflation, with US producer prices due Tuesday.",
+      "title": "Fed in hiking mode",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/precious-gold-holds-steady-inflation-data-focus"
+    },
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "status": "building",
+      "text": "Xi and Trump set out opposing views on tariffs at the G20 opening; they are due to discuss extending the trade truce, which expires on 10 Jan, on 15 Dec.",
+      "title": "Trump-Xi talks on trade truce",
+      "url": "https://www.straitstimes.com/world/united-states/xi-trump-split-on-tariffs-ahead-of-trade-talks-at-g20-summit"
+    }
+  ],
+  "for_malaysia": "Falling US chip and bank shares weigh on regional tech sentiment and Bursa's E&E names, while a 4.86% 10-year yield and 4.25% Fed target keep the dollar supported and the ringgit under pressure (currency, rates, sentiment). Oil near four-month lows trims Brent-linked earnings for Petronas and energy names (commodities).",
+  "gaps": [
+    "Dollar index close not confirmed"
+  ],
+  "headline": "Wall Street fell more than 1% as chip and AI stocks sold off again on Nvidia export-control doubts, with Oracle's results after the bell the next test.",
+  "numbers": [
+    {
+      "as_of": "Mon 14 Dec close",
+      "chg": -81.59,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 6984.58,
+      "pct": -1.15,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger"
+    },
+    {
+      "as_of": "Mon 14 Dec close",
+      "chg": -279.21,
+      "key": "nasdaq",
+      "label": "Nasdaq",
+      "level": 23308.75,
+      "pct": -1.18,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger"
+    },
+    {
+      "as_of": "Mon 14 Dec close",
+      "chg": -494.33,
+      "key": "dow",
+      "label": "Dow",
+      "level": 48499.55,
+      "pct": -1.01,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger"
+    },
+    {
+      "as_of": "Mon 14 Dec par yield curve, vs 4.74% on Fri 11 Dec",
+      "chg_bp": -2,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.72,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Mon 14 Dec par yield curve, vs 4.88% on Fri 11 Dec",
+      "chg_bp": -2,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 4.86,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Target range 4 to 4-1/4% after the 25bp hike listed on 10 Dec",
+      "chg_bp": 0,
+      "key": "fedfunds",
+      "label": "Fed funds target, upper bound",
+      "level": 4.25,
+      "source": "Federal Reserve",
+      "unit": "%",
+      "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
+    },
+    {
+      "as_of": "Mon 14 Dec settle",
+      "chg": 0.32,
+      "key": "wti",
+      "label": "WTI (US$/bbl)",
+      "level": 77.52,
+      "pct": 0.4,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-9-oil-steady-near-4-month-lows-forecasts-oil-surplus"
+    }
+  ],
+  "numbers_note": "Stocks passed the 1% filter (S&P 500 -1.15%, Nasdaq -1.18%, Dow -1.01%), reversing Friday's bounce; yields and oil were within the filter, so the selling was about AI funding, not rates.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Straits Times)",
+      "text": "The S&P 500 fell 1.15% to 6,984.58, the Nasdaq 1.18% to 23,308.75 and the Dow 1.01% to 48,499.55; chipmakers fell 3.1% and Nvidia fell 3.1%, with Reuters citing lingering doubts over its export controls after revelations about CEO Jensen Huang's ties to a tech executive suspected of links to Chinese intelligence. The bank index fell 2.3%, and Oracle rose 2.6% after the bell in the later Reuters update.",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "After the close Oracle said contracted backlog fell to US$638 billion from US$664 billion despite US$42 billion of new deals, partly because contracts were removed under a Commerce Department rule on AI-chip access for data centres serving major Chinese customers; it guided Q3 revenue growth of 36-40% (analysts 35.8%) and its shares rose about 1% in extended trading when Reuters filed. Quarterly free cash flow was negative US$24.4 billion.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/oracles-contracted-backlog-falls-despite-us42-billion-new-deals"
+    },
+    {
+      "kind": "reported",
+      "source": "US Treasury",
+      "text": "The 10-year Treasury par yield fell 2bp to 4.86%, its lowest close since 25 Nov, and the 2-year fell 2bp to 4.72%.",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "WTI settled at US$77.52 (+0.4%) and Brent at US$84.78, both near four-month lows: Opec reported Saudi Arabia cut output by more than 10% in November as tanker attacks near Hormuz continued, while forecasts of a 2027 crude surplus capped prices.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-9-oil-steady-near-4-month-lows-forecasts-oil-surplus"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "A bank-index drop of 2.3% and a chip-index drop of 3.1% in one session, with the Fed hiking, show the market is trading funding and rate risk together: AI names fall on financing doubts and the banks fall on credit and rate worries. Until the Nvidia and Oracle questions clear, rallies are fragile.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-15T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Tue 15 Dec 06:36",
+      "title": "Oracle backlog falls despite new contracts",
+      "url": "https://www.businesstimes.com.sg/companies-markets/oracles-contracted-backlog-falls-despite-us42-billion-new-deals"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Tue 15 Dec 06:23",
+      "title": "US stocks close lower with chip stocks as AI concerns linger",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Tue 15 Dec 06:20",
+      "title": "Oil steady near four-month lows on surplus forecasts",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-9-oil-steady-near-4-month-lows-forecasts-oil-surplus"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Tue 15 Dec 03:00",
+      "title": "Xi and Trump split on tariffs ahead of G20 trade talks",
+      "url": "https://www.straitstimes.com/world/united-states/xi-trump-split-on-tariffs-ahead-of-trade-talks-at-g20-summit"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Mon 14 Dec 11:36",
+      "title": "Gold holds steady with inflation data in focus",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/precious-gold-holds-steady-inflation-data-focus"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Mon 14 Dec",
+      "title": "Daily par yield curve, December 2026",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "n/a",
+      "title": "Open market operations: target rate history",
+      "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
+    }
+  ],
+  "v": 1
+}

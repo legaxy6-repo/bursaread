@@ -1,0 +1,161 @@
+{
+  "area": "eu",
+  "calendar": [
+    {
+      "event": "ECB policy decision",
+      "region": "EU",
+      "source": "European Central Bank",
+      "time_myt": "Thu 17 Dec",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "why": "A hike with a dovish signal on 2027 would ease euro pressure; a hawkish signal would extend it."
+    },
+    {
+      "event": "Bank of England policy decision",
+      "region": "UK",
+      "source": "Bank of England",
+      "time_myt": "Thu 17 Dec",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
+      "why": "A hold would surprise markets and lift or hurt sterling depending on the vote split."
+    }
+  ],
+  "corrections": [],
+  "covers": "Europe Mon 14 Dec close",
+  "date": "2026-12-15",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Bank of England",
+      "status": "building",
+      "text": "The BoE raised Bank Rate to 4% in November, says inflation is expected to reach about 5% by mid-2027, and next decides on 17 Dec.",
+      "title": "BoE decision due Thursday",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "new",
+      "text": "Barclays upgraded autos to neutral, its least bearish stance in five years, but the sector is down 20.2% in 2026 and Stellantis plans production cuts at nine plants in early 2027.",
+      "title": "European autos squeezed",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/update-1-european-shares-edge-lower-miners-defence-stocks-drag-puma-tumbles"
+    }
+  ],
+  "for_malaysia": "A weaker euro and sterling mean a stronger US dollar, which pressures the ringgit and Malaysian imports (currency), while higher ECB and BoE rates add to global bond yields that MGS follow (rates). Weak European autos and Puma-type warnings are minor sentiment signals for Malaysian exporters of auto components and sportswear.",
+  "gaps": [
+    "DAX and FTSE 100 closes not confirmed",
+    "Bund and Gilt 10-year yields not confirmed"
+  ],
+  "headline": "European shares edged 0.2% lower as miners and defence stocks fell, with the ECB and Bank of England both due to decide on Thursday.",
+  "numbers": [
+    {
+      "as_of": "Mon 14 Dec close, vs 643.67 on Fri 11 Dec",
+      "chg": -1.51,
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 642.16,
+      "pct": -0.23,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/update-1-european-shares-edge-lower-miners-defence-stocks-drag-puma-tumbles"
+    },
+    {
+      "as_of": "Mon 14 Dec ECB reference rate (14:15 CET), vs 1.0820 on Fri 11 Dec",
+      "chg": -0.0066,
+      "key": "eurusd",
+      "label": "EUR/USD",
+      "level": 1.0754,
+      "pct": -0.61,
+      "source": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Mon 14 Dec cross of ECB reference rates (14:15 CET), vs 1.2957 on Fri 11 Dec",
+      "chg": -0.0084,
+      "key": "gbpusd",
+      "label": "GBP/USD",
+      "level": 1.2873,
+      "pct": -0.65,
+      "source": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Current deposit facility rate (since 16 Sep 2026); decision due Thu 17 Dec",
+      "chg_bp": 0,
+      "key": "ecb",
+      "label": "ECB deposit rate",
+      "level": 2.5,
+      "source": "European Central Bank",
+      "unit": "%",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Current rate (raised 5 Nov 2026); next decision due Thu 17 Dec",
+      "chg_bp": 0,
+      "key": "boe",
+      "label": "BoE Bank Rate",
+      "level": 4,
+      "source": "Bank of England",
+      "unit": "%",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+    }
+  ],
+  "numbers_note": "The Stoxx 600 (-0.2%) was within the filter; the euro (-0.61%) and sterling (-0.65%) passed the 0.5% currency filter, pointing to dollar strength rather than a European shock.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The Stoxx 600 fell 0.2% to 642.16, after a two-week low on Friday; basic resources fell 2.7% and aerospace and defence 1.2%, while telecoms rose 1.6%. Puma fell 14.5% on a wider loss forecast and Stellantis fell 6% after saying it will cut production at nine plants in the first quarter of 2027.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/update-1-european-shares-edge-lower-miners-defence-stocks-drag-puma-tumbles"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The ECB is widely expected to deliver a quarter-point rate hike on Thursday, a week after the Fed's similar move; IG's Chris Beauchamp expects no full-blown dovish tilt but perhaps just enough to give investors a bit of hope.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/update-1-european-shares-edge-lower-miners-defence-stocks-drag-puma-tumbles"
+    },
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "text": "At the G20 UK Prime Minister Andy Burnham told Russia to end the war in Ukraine, while Putin said Russia is prepared to work with Ukraine, the US and Europe on a settlement.",
+      "url": "https://www.straitstimes.com/world/united-states/chinas-xi-calls-for-unfettered-trade-as-g20-summit-opens-under-trump-in-florida"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "The euro fell 0.61% to US$1.0754 and sterling 0.65% to US$1.2873 on ECB reference rates, both past the 0.5% filter; no catalyst reported for Monday's move. A stronger dollar after the Fed hike is the likely driver, and it keeps the euro near multi-month lows.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-15T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Tue 15 Dec 06:14",
+      "title": "European shares edge lower as miners and defence stocks drag",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/update-1-european-shares-edge-lower-miners-defence-stocks-drag-puma-tumbles"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Tue 15 Dec 03:12",
+      "title": "Xi calls for unfettered trade as G20 summit opens",
+      "url": "https://www.straitstimes.com/world/united-states/chinas-xi-calls-for-unfettered-trade-as-g20-summit-opens-under-trump-in-florida"
+    },
+    {
+      "outlet": "European Central Bank",
+      "time_myt": "Mon 14 Dec",
+      "title": "Euro reference exchange rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "outlet": "European Central Bank",
+      "time_myt": "n/a",
+      "title": "Key ECB interest rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "outlet": "Bank of England",
+      "time_myt": "n/a",
+      "title": "Interest rate (Bank Rate)",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+    }
+  ],
+  "v": 1
+}

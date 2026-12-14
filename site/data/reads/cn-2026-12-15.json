@@ -1,0 +1,150 @@
+{
+  "area": "cn",
+  "calendar": [
+    {
+      "event": "Trump-Xi bilateral meeting at the G20",
+      "region": "CN",
+      "source": "The Straits Times",
+      "time_myt": "Tue 15 Dec (US time; Wed 16 Dec MYT)",
+      "url": "https://www.straitstimes.com/world/united-states/xi-trump-split-on-tariffs-ahead-of-trade-talks-at-g20-summit",
+      "why": "A truce extension eases tariff risk for Chinese exporters; none, or new chip curbs, raises it."
+    },
+    {
+      "event": "Lutnick testifies on China's access to Nvidia chips",
+      "region": "CN",
+      "source": "Reuters (via The Straits Times)",
+      "time_myt": "Thu 17 Dec",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger",
+      "why": "Tighter enforcement would hit Chinese AI firms and could prompt Beijing's response."
+    }
+  ],
+  "corrections": [
+    {
+      "now": "The Straits Times attributes the 17% youth unemployment figure to analysts, not to the conference; it is not repeated here.",
+      "source": "The Straits Times",
+      "url": "https://www.straitstimes.com/asia/east-asia/jobs-incomes-and-ai-chinas-economic-priorities-for-2027-reflect-mounting-pressures",
+      "was": "Beijing's work conference cited youth unemployment of 17%.",
+      "where": "China & Hong Kong read, 14 Dec"
+    }
+  ],
+  "covers": "Hong Kong and Shanghai Mon 14 Dec close (index levels not confirmed)",
+  "date": "2026-12-15",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "status": "building",
+      "text": "Trump will have dinner with Xi on Tuesday night as G20 leaders meet in Miami, and the Business Times says the week brings plenty of G20 headlines.",
+      "title": "US-China trade truce talks",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/global-markets-asia-stocks-bounce-eyes-central-banks-and-nvidia"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Straits Times)",
+      "status": "building",
+      "text": "Doubts over Nvidia's export controls kept chip stocks falling on Wall Street, and Commerce Secretary Lutnick will explain China's access to some of Nvidia's best chips to senators on 17 Dec.",
+      "title": "Nvidia fallout tests US-China ties",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger"
+    },
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "status": "fading",
+      "text": "Last week's work conference put jobs and domestic demand first, with only moderate stimulus expected; no new policy news since.",
+      "title": "China 2027 policy tilt",
+      "url": "https://www.straitstimes.com/asia/east-asia/jobs-incomes-and-ai-chinas-economic-priorities-for-2027-reflect-mounting-pressures"
+    }
+  ],
+  "for_malaysia": "Trade-truce talks affect Malaysian exporters through tariff risk and regional supply chains (trade), and Chinese stimulus or tension moves the ringgit through sentiment toward Asian currencies. A weaker yuan cross is a small pressure on the ringgit (currency).",
+  "gaps": [
+    "Hang Seng and Shanghai closing levels not confirmed",
+    "CSI 300 and Shanghai Composite moves not confirmed",
+    "1-year LPR not confirmed this run"
+  ],
+  "headline": "Hong Kong rose 0.5% as Asia's tech rebound spread, while Xi and Trump opened the G20 with opposing views on tariffs ahead of Tuesday's truce talks.",
+  "numbers": [
+    {
+      "as_of": "Mon 14 Dec cross of ECB reference rates (14:15 CET), vs 6.6806 on Fri 11 Dec",
+      "chg": 0.0114,
+      "key": "usdcny",
+      "label": "USD/CNY (cross of ECB reference rates)",
+      "level": 6.692,
+      "pct": 0.17,
+      "source": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    }
+  ],
+  "numbers_note": "Only the Hang Seng (+0.5%) was reported and it did not pass the 1% filter; the yuan moved 0.17%, also within the filter. The signal is the G20 trade talks, not the index.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "Hong Kong's Hang Seng Index gained 0.5% on Monday, against a 1.9% rise in Japan's Nikkei and a 1.3% rise in South Korea's Kospi (index levels not confirmed).",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-rally-amid-mixed-regional-showing-sti-closes-0-9"
+    },
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "text": "At the G20 opening Xi urged 'unfettered trade' and said trade imbalances should be fixed by cooperation, not restrictions, straight after Trump defended tariffs as driving US investment; the two are due to discuss extending the trade truce, which expires on 10 Jan and caps US tariffs on Chinese goods at 20%.",
+      "url": "https://www.straitstimes.com/world/united-states/xi-trump-split-on-tariffs-ahead-of-trade-talks-at-g20-summit"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "Early Monday MSCI's Asia-Pacific index outside Japan rose 0.5% as investors hoped for a break in AI-driven selling; the Business Times noted Trump will dine with Xi on Tuesday night and Lutnick testifies on Thursday.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/global-markets-asia-stocks-bounce-eyes-central-banks-and-nvidia"
+    },
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "text": "China flagged a bigger role for state-backed investors in November to support a struggling market, as Taiwan and South Korea also activated stabilisation funds after repeated AI-stock routs.",
+      "url": "https://www.straitstimes.com/business/doubt-abounds-in-asias-once-hot-ai-trade-as-governments-step-in"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "A 0.5% Hang Seng gain after last week's roughly 4% regional drop is a partial bounce, not a recovery; Beijing's and Washington's chip and tariff decisions this week matter more than the day's index move.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-15T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Tue 15 Dec 06:23",
+      "title": "US stocks close lower with chip stocks as AI concerns linger",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Tue 15 Dec 03:00",
+      "title": "Xi and Trump split on tariffs ahead of G20 trade talks",
+      "url": "https://www.straitstimes.com/world/united-states/xi-trump-split-on-tariffs-ahead-of-trade-talks-at-g20-summit"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Mon 14 Dec 18:50",
+      "title": "Singapore shares rally amid mixed regional showing",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-rally-amid-mixed-regional-showing-sti-closes-0-9"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Mon 14 Dec 15:25",
+      "title": "Doubt abounds in Asia's AI trade as governments step in",
+      "url": "https://www.straitstimes.com/business/doubt-abounds-in-asias-once-hot-ai-trade-as-governments-step-in"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Mon 14 Dec 09:31",
+      "title": "Asia stocks bounce, eyes on central banks and Nvidia",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/global-markets-asia-stocks-bounce-eyes-central-banks-and-nvidia"
+    },
+    {
+      "outlet": "European Central Bank",
+      "time_myt": "Mon 14 Dec",
+      "title": "Euro reference exchange rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    }
+  ],
+  "v": 1
+}
