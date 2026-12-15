@@ -1,0 +1,10 @@
+plans/_TEMPLATE.md
+plans/_RULES.md
+.claude/KIT.md
+.claude/agents/builder.md
+.claude/agents/reviewer.md
+.claude/agents/researcher.md
+.claude/skills/plan/SKILL.md
+.claude/skills/build/SKILL.md
+.claude/skills/review/SKILL.md
+.claude/skills/research/SKILL.md
