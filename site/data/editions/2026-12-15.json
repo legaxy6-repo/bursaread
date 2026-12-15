@@ -1,0 +1,600 @@
+{
+  "bursa_date": "2026-12-14",
+  "calendar": [
+    {
+      "event": "China November activity data: industrial output and retail sales",
+      "region": "CN",
+      "source": "National Bureau of Statistics of China",
+      "time_myt": "Tue 15 Dec, 10:00",
+      "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html",
+      "why": "A soft print would weigh on the yuan and on demand expectations for Malaysian exports and commodities."
+    },
+    {
+      "event": "US producer prices (November)",
+      "region": "US",
+      "source": "Reuters (via The Business Times)",
+      "time_myt": "Tue 15 Dec, 21:30",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/precious-gold-holds-steady-inflation-data-focus",
+      "why": "A hot print backs more Fed hikes and a firmer dollar; a soft one eases pressure on the ringgit."
+    },
+    {
+      "event": "KK Mart lists on Bursa's Main Market",
+      "region": "MY",
+      "source": "The Star",
+      "time_myt": "Tue 15 Dec (time not stated)",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/04/kk-mart-ipo-oversubscribed-by-1133-times",
+      "why": "A debut under the 53 sen final price would signal a shut window for new floats."
+    },
+    {
+      "event": "Trump–Xi meeting at the G20 on the trade truce",
+      "region": "US",
+      "source": "The Straits Times",
+      "time_myt": "Wed 16 Dec MYT (Tue US time)",
+      "url": "https://www.straitstimes.com/world/united-states/xi-trump-split-on-tariffs-ahead-of-trade-talks-at-g20-summit",
+      "why": "An extension past 10 Jan eases tariff risk; a stumble hits the yuan, the ringgit and tech exporters."
+    },
+    {
+      "event": "US November retail sales",
+      "region": "US",
+      "source": "US Census Bureau",
+      "time_myt": "Wed 16 Dec, 21:30",
+      "url": "https://www.census.gov/retail/marts/www/marts_current.pdf",
+      "why": "A strong number backs more Fed hikes and the dollar; a weak one eases that."
+    },
+    {
+      "event": "ECB rate decision",
+      "region": "EU",
+      "source": "ECB",
+      "time_myt": "Thu 17 Dec",
+      "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+      "why": "A hike is widely expected, so the 2027 guidance is what moves the euro and EUR/MYR."
+    },
+    {
+      "event": "Bank of Japan policy decision",
+      "region": "JP",
+      "source": "The Japan Times",
+      "time_myt": "Fri 18 Dec",
+      "url": "https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/",
+      "why": "A hike to 1.50% is priced at 98%, so the guidance is what moves the yen and JPY/MYR."
+    },
+    {
+      "event": "DOSM November CPI and external trade",
+      "region": "MY",
+      "source": "DOSM",
+      "time_myt": "Fri 18 Dec (time not stated)",
+      "url": "https://www.dosm.gov.my/portal-main/arc?search_year=2026&search_month=12",
+      "why": "Trade shows whether E&E exports are holding up; a CPI surprise would change the talk on the OPR."
+    }
+  ],
+  "corrections": [],
+  "covers": "Bursa Mon 14 Dec close · Europe Mon 14 Dec · US Mon 14 Dec close",
+  "date": "2026-12-15",
+  "desk": {
+    "check": [
+      "The bank's own fixed-deposit and foreign-currency board rates for the tenure",
+      "The bank's buy and sell exchange rates, since that spread eats into any interest gap",
+      "BNM's latest OPR and today's 5pm middle rate",
+      "ECB decision on Thursday and Bank of Japan on Friday"
+    ],
+    "explain": "Ringgit deposit rates key off BNM's OPR, not the Fed: the OPR was held at 2.75% on 5 November, MYOR was 2.75% on 10 December and the 3-year MGS yield was flat at 3.36% on Monday. The US target range is now 4.00–4.25%, but the ECB's 2.5% deposit rate and the Bank of Japan's 1.25% policy rate are below Malaysia's today. A foreign-currency deposit's result in ringgit depends on the exchange rate as well as the interest: USD/MYR moved 0.18% on Monday alone, more than a month's worth of the 1.5-point US–Malaysia gap (about 0.125%). These are policy rates, not what any bank pays a depositor.",
+    "question": "The US has just raised rates and others may follow this week. Will my ringgit fixed-deposit rate go up, and does a foreign-currency deposit pay more?"
+  },
+  "fx": [
+    {
+      "as_of": "14 Dec, BNM 5pm middle",
+      "chg": 0.0075,
+      "key": "usdmyr",
+      "label": "USD/MYR",
+      "level": 4.175,
+      "pct": 0.18,
+      "source": "BNM",
+      "url": "https://api.data.gov.my/data-catalogue?id=exchangerates_daily_1700&sort=-date&limit=12"
+    },
+    {
+      "as_of": "14 Dec, BNM 5pm middle",
+      "chg": -0.0032,
+      "key": "sgdmyr",
+      "label": "SGD/MYR",
+      "level": 3.2146,
+      "pct": -0.1,
+      "source": "BNM",
+      "url": "https://api.data.gov.my/data-catalogue?id=exchangerates_daily_1700&sort=-date&limit=12"
+    },
+    {
+      "as_of": "14 Dec, BNM 5pm middle",
+      "chg": -0.0001,
+      "key": "cnymyr",
+      "label": "CNY/MYR",
+      "level": 0.624,
+      "pct": -0.02,
+      "source": "BNM",
+      "url": "https://api.data.gov.my/data-catalogue?id=exchangerates_daily_1700&sort=-date&limit=12"
+    },
+    {
+      "as_of": "14 Dec, BNM 5pm middle",
+      "chg": -0.0082,
+      "key": "audmyr",
+      "label": "AUD/MYR",
+      "level": 2.714,
+      "pct": -0.3,
+      "source": "BNM",
+      "url": "https://api.data.gov.my/data-catalogue?id=exchangerates_daily_1700&sort=-date&limit=12"
+    },
+    {
+      "as_of": "14 Dec, BNM 5pm middle",
+      "chg": -0.0202,
+      "key": "eurmyr",
+      "label": "EUR/MYR",
+      "level": 4.494,
+      "pct": -0.45,
+      "source": "BNM",
+      "url": "https://api.data.gov.my/data-catalogue?id=exchangerates_daily_1700&sort=-date&limit=12"
+    },
+    {
+      "as_of": "14 Dec, BNM 5pm middle",
+      "chg": -0.0234,
+      "key": "gbpmyr",
+      "label": "GBP/MYR",
+      "level": 5.3812,
+      "pct": -0.43,
+      "source": "BNM",
+      "url": "https://api.data.gov.my/data-catalogue?id=exchangerates_daily_1700&sort=-date&limit=12"
+    },
+    {
+      "as_of": "14 Dec, BNM 5pm middle",
+      "chg": -0.0071,
+      "key": "jpymyr100",
+      "label": "JPY/MYR (per 100)",
+      "level": 2.5804,
+      "pct": -0.27,
+      "source": "BNM",
+      "url": "https://api.data.gov.my/data-catalogue?id=exchangerates_daily_1700&sort=-date&limit=12"
+    },
+    {
+      "as_of": "Mon 14 Dec intraday (Asian trade); not a close",
+      "chg": null,
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 105.5,
+      "pct": null,
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/14/dollar-advances-as-traders-await-slew-of-key-central-bank-decisions"
+    }
+  ],
+  "gaps": [
+    "MYOR for 14 Dec not yet published",
+    "MGS 10Y did not trade 14 Dec; no spread",
+    "Dollar index close not confirmed; intraday shown",
+    "Gold close not confirmed; live Tuesday spot shown"
+  ],
+  "headline": "The KLCI fell a 10th day while Asia bounced, the ringgit slipped only against a firm dollar, and a Wall Street chip selloff then hit after Bursa had shut.",
+  "learn": {
+    "answer": "Lower: 4.1750 × 1.006875 ÷ 1.01125 is about 4.1569. A wider rate gap pushes the forward further below spot and says nothing about where spot will actually be.",
+    "body": "A forward fixes today the rate for buying dollars later, and it is not a forecast. It is roughly spot × (1 + ringgit rate × time) ÷ (1 + dollar rate × time). Using Monday's 4.1750 spot, the 2.75% OPR and the 4.25% top of the Fed range as stand-ins, a 3-month forward is 4.1750 × 1.006875 ÷ 1.010625, or about 4.1595. Dollars for later come out cheaper than spot because holding dollars in the meantime earns more interest. An importer who books it gives up any gain from a weaker dollar in return for certainty, and real quotes use market rates plus the bank's spread.",
+    "concept": "FX forwards and the rate gap",
+    "question": "If the top of the Fed range were 4.50% with the OPR and spot unchanged, would the 3-month forward be higher or lower?"
+  },
+  "markets": [
+    {
+      "as_of": "14 Dec close (range 1,520.51–1,535.42)",
+      "chg": -8.17,
+      "key": "klci",
+      "label": "FBM KLCI",
+      "level": 1523.67,
+      "pct": -0.53,
+      "source": "Bernama (via Malay Mail)",
+      "url": "https://www.malaymail.com/news/money/2026/12/14/bursa-malaysia-falls-for-10th-straight-session-ahead-of-fbm-klcis-expansion-to-50-stocks/247192"
+    },
+    {
+      "as_of": "Mon 14 Dec close",
+      "chg": -81.59,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 6984.58,
+      "pct": -1.15,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger"
+    },
+    {
+      "as_of": "Mon 14 Dec settle",
+      "chg": 0.01,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": 84.78,
+      "pct": 0.01,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-9-oil-steady-near-4-month-lows-forecasts-oil-surplus"
+    },
+    {
+      "as_of": "14 Dec close, Feb 2027 contract",
+      "chg": 34,
+      "key": "cpo_3m",
+      "label": "CPO 3rd month (RM/t)",
+      "level": 4297,
+      "pct": 0.8,
+      "source": "Bernama",
+      "url": "https://www.bernama.com/en/market/news.php?id=2648100"
+    },
+    {
+      "as_of": "Live spot, 15 Dec 07:16 MYT (intraday; not a close)",
+      "chg": null,
+      "key": "gold",
+      "label": "Gold (US$/oz)",
+      "level": 3662.32,
+      "pct": null,
+      "source": "Alpha Vantage",
+      "url": null
+    }
+  ],
+  "numbers_note": "Desk inference: the S&P 500 (−1.15%) is the move that matters; USD/MYR (+0.18%), US yields (−2bp), Brent (flat) and CPO (+0.80%) are noise, so this is an equity and AI-funding story, not a rates one.",
+  "one_thing": {
+    "steps": [
+      {
+        "fact": "The KLCI opened at 1,535.42, fell as low as 1,520.51 and closed 8.17 points down at 1,523.67, a 10th straight loss.",
+        "kind": "reported",
+        "node": "Bursa Mon",
+        "source": "Bernama (via Malay Mail)",
+        "url": "https://www.malaymail.com/news/money/2026/12/14/bursa-malaysia-falls-for-10th-straight-session-ahead-of-fbm-klcis-expansion-to-50-stocks/247192"
+      },
+      {
+        "fact": "Bursa fell while MSCI's Asia ex-Japan index rose 0.73%, Japan's Nikkei 1.94% and Korea's Kospi 1.32%.",
+        "kind": "reported",
+        "node": "Asia Mon",
+        "source": "The Star",
+        "url": "https://www.thestar.com.my/business/business-news/2026/12/14/selling-pressure-keeps-fbm-klci-in-the-red-for-10th-straight-day"
+      },
+      {
+        "fact": "At 6pm the ringgit eased to 4.1720/1765 per US dollar from 4.1700/1750 on lingering concern over a hawkish Fed, but gained against most other major currencies.",
+        "kind": "reported",
+        "node": "Ringgit Mon",
+        "source": "Bernama",
+        "url": "https://www.bernama.com/en/market/news.php?id=2648021"
+      },
+      {
+        "fact": "The STOXX 600 fell 0.2% to 642.16 as miners lost 2.7%, with a quarter-point ECB hike widely expected on Thursday.",
+        "kind": "reported",
+        "node": "Europe Mon",
+        "source": "Reuters (via The Business Times)",
+        "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/update-1-european-shares-edge-lower-miners-defence-stocks-drag-puma-tumbles"
+      },
+      {
+        "fact": "The S&P 500 fell 1.15% to 6,984.58 and chipmakers 3.1%, with lingering doubts over Nvidia's export controls.",
+        "kind": "reported",
+        "node": "US Mon",
+        "source": "Reuters (via The Straits Times)",
+        "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger"
+      },
+      {
+        "fact": "Oracle said its contracted backlog fell to US$638 billion from US$664 billion, with some contracts removed under a new US rule on access to advanced AI chips.",
+        "kind": "reported",
+        "node": "After US close",
+        "source": "Reuters (via Longbridge)",
+        "url": "https://longbridge.com/en/news/308723342"
+      },
+      {
+        "fact": "Split the dollar from the ringgit: USD/MYR rose 0.18% while the ringgit gained on the euro, pound, yen and Aussie, so Monday was not a ringgit sell-off. Bursa's weakness came with foreign selling and on an up day for Asia, and this morning it has to price a US chip fall it has not seen yet.",
+        "kind": "inference",
+        "node": "So what",
+        "source": "Desk inference",
+        "url": null
+      }
+    ],
+    "title": "Bursa missed Asia's bounce, then New York sold chips"
+  },
+  "published_at": "2026-12-15T07:19:39+08:00",
+  "rates": [
+    {
+      "as_of": "MPC 5 Nov 2026 (held)",
+      "chg_bp": 0,
+      "key": "opr",
+      "label": "OPR",
+      "level": 2.75,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://www.bnm.gov.my/-/monetary-policy-statement-05112026"
+    },
+    {
+      "as_of": "14 Dec rate not yet published; 10 Dec was 2.75%",
+      "chg_bp": null,
+      "key": "myor",
+      "label": "MYOR (overnight)",
+      "level": null,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/myor_daily.csv"
+    },
+    {
+      "as_of": "14 Dec close",
+      "chg_bp": 0,
+      "key": "mgs3",
+      "label": "MGS 3Y",
+      "level": 3.36,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "14 Dec close",
+      "chg_bp": 2,
+      "key": "mgs5",
+      "label": "MGS 5Y",
+      "level": 3.55,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "No 14 Dec trade; last trade 3.83% on 11 Dec",
+      "chg_bp": null,
+      "key": "mgs10",
+      "label": "MGS 10Y",
+      "level": null,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "Mon 14 Dec par yield curve, vs 4.74% on Fri 11 Dec",
+      "chg_bp": -2,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.72,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Mon 14 Dec par yield curve, vs 4.88% on Fri 11 Dec",
+      "chg_bp": -2,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 4.86,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Not calculated: no MGS 10Y trade on 14 Dec",
+      "chg_bp": null,
+      "key": "spread_bp",
+      "label": "MGS–UST 10Y spread",
+      "level": null,
+      "source": "Desk calc",
+      "unit": "bp",
+      "url": null
+    }
+  ],
+  "sections": [
+    {
+      "headline": "Foreign money turned seller again last week, and local buyers took the other side.",
+      "key": "flows",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "The Star",
+          "text": "Foreign investors sold a net RM631.5 million of Malaysian equities in the week to 11 Dec, led by financial services (RM229.6 million), industrials (RM121 million) and plantations (RM75.4 million).",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/14/offshore-funds-exit-bursa-malaysia-to-tune-of-rm6315mil-net"
+        },
+        {
+          "kind": "reported",
+          "source": "The Star",
+          "text": "Local institutions bought a net RM218.8 million and retail investors RM412.7 million.",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/14/offshore-funds-exit-bursa-malaysia-to-tune-of-rm6315mil-net"
+        },
+        {
+          "kind": "reported",
+          "source": "The Star",
+          "text": "MBSB counted US$8.62 billion of net foreign selling across the eight Asian markets it tracks, led by South Korea and Taiwan.",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/14/offshore-funds-exit-bursa-malaysia-to-tune-of-rm6315mil-net"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "Malaysia's share of the regional selling is small, so this reads as a global risk cut more than a verdict on Malaysia. Local buying has absorbed it without turning the index.",
+          "url": null
+        }
+      ],
+      "title": "Foreign flows",
+      "trigger": "MBSB weekly report: foreign net selling RM631.5m"
+    },
+    {
+      "headline": "The US chip-access rule has now shown up in a major cloud company's order book.",
+      "key": "chips_dc",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "Reuters (via The Straits Times)",
+          "text": "US chipmakers fell 3.1% on Monday, with Reuters citing lingering doubts over Nvidia's export controls.",
+          "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger"
+        },
+        {
+          "kind": "reported",
+          "source": "Reuters (via Longbridge)",
+          "text": "The US Commerce Department rule, issued in November, requires licences to supply advanced AI chips to overseas data centres that serve major Chinese customers; Oracle said removing affected contracts was one factor in its backlog figure.",
+          "url": "https://longbridge.com/en/news/308723342"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "For Johor and other Malaysian data centres the question is who the end customer is. A site built around a major Chinese client carries licence risk, which is an earnings question for the utility and construction names tied to it, not just sentiment.",
+          "url": null
+        }
+      ],
+      "title": "Chips & data centres",
+      "trigger": "US chip stocks −3.1%"
+    },
+    {
+      "headline": "KK Mart lists today at a final retail price of 53 sen, not the 55 sen at launch.",
+      "key": "deals",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "The Star",
+          "text": "The final retail price was cut to 53 sen from 55 sen, even though the Malaysian public portion was oversubscribed 11.33 times.",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/04/kk-mart-ipo-oversubscribed-by-1133-times"
+        },
+        {
+          "kind": "reported",
+          "source": "The Edge",
+          "text": "Under the launch terms, 75% of the money was to go to the founders' vehicle and Dymon Asia Private Equity, and RM115.5 million to KK Mart itself.",
+          "url": "https://theedgemalaysia.com/node/827364"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "The line to watch is 53 sen (yesterday's edition used the 55 sen launch price). A trimmed price in a 10-day slide suggests the window for a PE-backed consumer float is open, but at a discount.",
+          "url": null
+        }
+      ],
+      "title": "Deal tape",
+      "trigger": "Main Market listing today"
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "15 Dec, 06:23",
+      "title": "Wall Street falls with chip stocks as AI concerns linger",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "15 Dec, 06:20",
+      "title": "Oil steady near four-month lows on surplus forecasts",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-9-oil-steady-near-4-month-lows-forecasts-oil-surplus"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "15 Dec, 06:14",
+      "title": "European shares edge lower as miners and defence stocks drag",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/update-1-european-shares-edge-lower-miners-defence-stocks-drag-puma-tumbles"
+    },
+    {
+      "outlet": "Longbridge (Reuters)",
+      "time_myt": "15 Dec",
+      "title": "Oracle's contracted backlog falls despite new deals",
+      "url": "https://longbridge.com/en/news/308723342"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "15 Dec, 03:00",
+      "title": "Xi and Trump split on tariffs ahead of trade talks",
+      "url": "https://www.straitstimes.com/world/united-states/xi-trump-split-on-tariffs-ahead-of-trade-talks-at-g20-summit"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "15 Dec",
+      "title": "Daily par yield curve, December 2026",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "14 Dec, 21:14",
+      "title": "CPO futures end higher on stronger export estimates",
+      "url": "https://www.bernama.com/en/market/news.php?id=2648100"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "14 Dec, 17:26",
+      "title": "Selling pressure keeps KLCI in the red for a 10th day",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/14/selling-pressure-keeps-fbm-klci-in-the-red-for-10th-straight-day"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "14 Dec, 17:03",
+      "title": "Dollar advances ahead of central bank decisions",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/14/dollar-advances-as-traders-await-slew-of-key-central-bank-decisions"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "14 Dec",
+      "title": "Ringgit higher against most majors, eases against US dollar",
+      "url": "https://www.bernama.com/en/market/news.php?id=2648021"
+    },
+    {
+      "outlet": "Malay Mail",
+      "time_myt": "14 Dec",
+      "title": "Bursa falls for a 10th session before KLCI expands to 50 stocks",
+      "url": "https://www.malaymail.com/news/money/2026/12/14/bursa-malaysia-falls-for-10th-straight-session-ahead-of-fbm-klcis-expansion-to-50-stocks/247192"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "14 Dec",
+      "title": "Offshore funds sell a net RM631.5 million on Bursa",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/14/offshore-funds-exit-bursa-malaysia-to-tune-of-rm6315mil-net"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "14 Dec",
+      "title": "Daily exchange rates, 5pm (official open data)",
+      "url": "https://api.data.gov.my/data-catalogue?id=exchangerates_daily_1700&sort=-date&limit=12"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "14 Dec",
+      "title": "Benchmark government securities yields, daily",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "14 Dec",
+      "title": "MYOR daily series",
+      "url": "https://data.bnm.gov.my/dataset/myor_daily.csv"
+    },
+    {
+      "outlet": "The Japan Times",
+      "time_myt": "14 Dec, 13:25",
+      "title": "Tankan shows business confidence at highest since 1991",
+      "url": "https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "14 Dec, 11:36",
+      "title": "Gold steady with US inflation data in focus",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/precious-gold-holds-steady-inflation-data-focus"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "4 Dec",
+      "title": "KK Mart IPO oversubscribed 11.33 times, retail price cut to 53 sen",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/04/kk-mart-ipo-oversubscribed-by-1133-times"
+    },
+    {
+      "outlet": "The Edge",
+      "time_myt": "26 Nov",
+      "title": "KK Mart IPO terms and listing date",
+      "url": "https://theedgemalaysia.com/node/827364"
+    },
+    {
+      "outlet": "US Census Bureau",
+      "time_myt": "17 Nov",
+      "title": "Advance retail sales report and next release date",
+      "url": "https://www.census.gov/retail/marts/www/marts_current.pdf"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "5 Nov, 15:00",
+      "title": "Monetary Policy Statement, 5 November 2026",
+      "url": "https://www.bnm.gov.my/-/monetary-policy-statement-05112026"
+    },
+    {
+      "outlet": "DOSM",
+      "time_myt": "Dec 2026",
+      "title": "Release calendar, December 2026",
+      "url": "https://www.dosm.gov.my/portal-main/arc?search_year=2026&search_month=12"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Dec 2026",
+      "title": "Governing Council meeting calendar",
+      "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+    },
+    {
+      "outlet": "National Bureau of Statistics of China",
+      "time_myt": "2026",
+      "title": "2026 press release calendar",
+      "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
+    }
+  ],
+  "v": 1
+}
