@@ -218,5 +218,115 @@
       "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
     }
   ],
+  "us_open": {
+    "as_of": "09:45 ET / 22:45 MYT",
+    "board": [
+      {
+        "as_of": "~09:31 ET, vs Mon close 6,984.58",
+        "chg": null,
+        "key": "sp500",
+        "label": "S&P 500",
+        "level": null,
+        "pct": 0.5,
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+      },
+      {
+        "as_of": "~09:31 ET, vs Mon close 23,308.75",
+        "chg": null,
+        "key": "nasdaq",
+        "label": "Nasdaq",
+        "level": null,
+        "pct": 0.9,
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+      },
+      {
+        "as_of": "~09:31 ET, vs Mon close 48,499.55",
+        "chg": 113,
+        "key": "dow",
+        "label": "Dow",
+        "level": null,
+        "pct": 0.2,
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+      },
+      {
+        "as_of": "08:15 ET, vs Mon settle 84.78",
+        "chg": -0.84,
+        "key": "brent",
+        "label": "Brent (US$/bbl)",
+        "level": 83.94,
+        "pct": -0.99,
+        "source": "AP (via CMG Plus)",
+        "url": "https://www.cmg-plus.com/2026/12/15/before-the-bell-wall-street-looking-to-bounce-back-as-oracle-and-cloudflare-lead-the-way-in-premarket/"
+      },
+      {
+        "as_of": "09:47 ET spot; change vs prior close not confirmed",
+        "chg": null,
+        "key": "gold",
+        "label": "Gold (US$/oz)",
+        "level": 3687.37,
+        "pct": null,
+        "source": "Alpha Vantage",
+        "url": null
+      }
+    ],
+    "drivers": [
+      {
+        "kind": "reported",
+        "source": "CNBC",
+        "text": "Gap up: the three major averages opened in the green; shortly after 9:30am ET the Nasdaq was up 0.9%, the S&P 500 up 0.5% and the Dow up 113 points (0.2%), a bounce after Monday's 1%+ drops. Whether the first 15 minutes extended or faded the gap is not confirmed.",
+        "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+      },
+      {
+        "kind": "reported",
+        "source": "Reuters (via Yahoo Finance)",
+        "text": "Oracle's upbeat revenue forecast and US$42 billion of new hyperscaler contracts eased concerns over AI infrastructure financing that drove the recent selloff; Oracle was up 5.3% pre-market, with Micron up 2.2% and Broadcom up 1.7%.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-oracle-results-124422196.html"
+      },
+      {
+        "kind": "reported",
+        "source": "BLS",
+        "text": "November producer prices (8:30am ET): final demand fell 0.1% m/m and rose 5.7% y/y, with gasoline down 15.6% accounting for over 80% of the goods decline; the core measure excluding food, energy and trade services still rose 0.4% m/m (4.9% y/y). Energy cut the headline, but underlying pipeline inflation is still hot.",
+        "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
+      },
+      {
+        "kind": "reported",
+        "source": "Reuters (via Yahoo Finance)",
+        "text": "Nvidia's shares were muted after it suspended shipments of several AI chips to China, a move Reuters tied to US export-control scrutiny after CEO Jensen Huang's disclosure of relationships including with a Megaspeed executive suspected of ties to Chinese intelligence.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-oracle-results-124422196.html"
+      }
+    ],
+    "for_tomorrow": "If the gap holds into the close, Asia's chip-heavy markets (Korea, Taiwan, Japan) should open with relief after today's selling, and Bursa's E&E names may follow; but this is one-name relief on Oracle against a hot core PPI, so treat it as a bounce, not a turn. The ringgit gets little help: US yields are not falling, and a fade by the close would mean a weaker Asian open instead.",
+    "published_at": "2026-12-15T22:50:00+08:00",
+    "setup": "Wall Street opened higher, led by tech, as Oracle's upbeat guidance eased AI-funding worries, even though core producer prices ran hotter than forecast.",
+    "watch": [
+      {
+        "event": "Fed Governor Michelle Bowman and New York Fed President John Williams speak",
+        "region": "US",
+        "time_myt": "Tue 15 Dec, later in US session (time not confirmed)",
+        "why": "Hawkish talk after a hot core PPI would fade the open; a message that the hiking path is data-dependent would let the bounce hold."
+      },
+      {
+        "event": "Trump-Xi talks at the G20 near Miami",
+        "region": "US",
+        "time_myt": "Tue 15 Dec (US time; Wed 16 Dec MYT)",
+        "why": "A truce extension and chip-trade clarity would back the tech rebound; no progress would add to the Nvidia/China overhang."
+      },
+      {
+        "event": "November retail sales",
+        "region": "US",
+        "time_myt": "Wed 16 Dec, 21:30 (usual 8:30am ET release)",
+        "why": "A strong print strengthens 2027 hike bets and caps the rally; a weak one eases yields."
+      },
+      {
+        "event": "Commerce Secretary Lutnick testifies to senators on China's access to Nvidia chips",
+        "region": "US",
+        "time_myt": "Thu 17 Dec",
+        "why": "Tighter enforcement would renew pressure on chip names that rebounded today."
+      }
+    ]
+  },
   "v": 1
 }
