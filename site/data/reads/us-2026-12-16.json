@@ -1,0 +1,202 @@
+{
+  "area": "us",
+  "calendar": [
+    {
+      "event": "Trump-Xi trade talks and dinner at the G20",
+      "region": "US",
+      "source": "The Straits Times (Reuters)",
+      "time_myt": "Wed 16 Dec (Tue night, US time)",
+      "url": "https://www.straitstimes.com/asia/trump-xi-take-centre-stage-at-g20-as-trade-truce-nears-expiry",
+      "why": "A deal or a firm line on extending the trade truce, which expires on 10 Jan, would shift tariff and chip-curb expectations."
+    },
+    {
+      "event": "Commerce Secretary Lutnick testifies to senators on China's access to Nvidia chips",
+      "region": "US",
+      "source": "The Business Times (Reuters)",
+      "time_myt": "Thu 17 Dec",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asia-stocks-hit-3-week-low-oracle-fails-soothe-ai-worries",
+      "why": "Tougher export rules would add to pressure on chip stocks; a softer line would ease it."
+    }
+  ],
+  "corrections": [],
+  "covers": "NYSE Tue 15 Dec close",
+  "date": "2026-12-16",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "The Business Times (Reuters)",
+      "status": "building",
+      "text": "Oracle's forecast did not stop a broad fall, Nvidia is down 50.2% from its record and has paused some China shipments; Lutnick testifies on Thursday.",
+      "title": "AI-funding fears and Nvidia scrutiny",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/oracle-jumps-us-stocks-decline-oil-weighs"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times (Reuters)",
+      "status": "building",
+      "text": "Markets now price an 82.7% chance of a January hike; Williams said higher rates are likely needed in 2027, even as November producer prices fell 0.1% on the month.",
+      "title": "Fed in hiking mode",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/oracle-jumps-us-stocks-decline-oil-weighs"
+    },
+    {
+      "kind": "reported",
+      "source": "The Straits Times (Reuters)",
+      "status": "building",
+      "text": "Trump and Xi hold talks and a dinner on Tuesday night US time; the truce expires on 10 Jan and White House aides played down the chance of breakthroughs.",
+      "title": "Trump-Xi talks on the trade truce",
+      "url": "https://www.straitstimes.com/asia/trump-xi-take-centre-stage-at-g20-as-trade-truce-nears-expiry"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times (Reuters)",
+      "status": "new",
+      "text": "WTI settled at US$76.08, its lowest close since 5 Aug, as analysts expect inventories to build in 2027; energy was the worst S&P sector, down 2.4%.",
+      "title": "Oil at a four-month low",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-6-oil-prices-fall-four-month-low-demand-worries-outweigh-shipping-threats"
+    }
+  ],
+  "for_malaysia": "A stronger dollar and a falling oil price are the two US channels that matter: the dollar pressure weighs on the ringgit and Asian currencies, and oil at a four-month low is negative for Malaysia's oil-and-gas names and its export earnings. Sustained AI-stock weakness also hurts Bursa's electronics and technology exporters through sentiment.",
+  "gaps": [
+    "Dollar index close not confirmed"
+  ],
+  "headline": "Wall Street fell as Oracle's 9.9% jump failed to lift AI stocks, with the Dow down for a fifth day and now negative for 2026 and oil at a four-month low.",
+  "numbers": [
+    {
+      "as_of": "Tue 15 Dec close",
+      "chg": -91.12,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 6893.46,
+      "pct": -1.3,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/oracle-jumps-us-stocks-decline-oil-weighs"
+    },
+    {
+      "as_of": "Tue 15 Dec close",
+      "chg": -202.32,
+      "key": "nasdaq",
+      "label": "Nasdaq",
+      "level": 23106.43,
+      "pct": -0.87,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/oracle-jumps-us-stocks-decline-oil-weighs"
+    },
+    {
+      "as_of": "Tue 15 Dec close",
+      "chg": -786.04,
+      "key": "dow",
+      "label": "Dow",
+      "level": 47713.51,
+      "pct": -1.62,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/oracle-jumps-us-stocks-decline-oil-weighs"
+    },
+    {
+      "as_of": "Tue 15 Dec par yield curve, vs 4.72% on Mon 14 Dec",
+      "chg_bp": -5,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.67,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Tue 15 Dec par yield curve, vs 4.86% on Mon 14 Dec",
+      "chg_bp": -2,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 4.84,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Target range 4 to 4-1/4% after the 25bp hike on 9 Dec",
+      "chg_bp": 0,
+      "key": "fedfunds",
+      "label": "Fed funds target, upper bound",
+      "level": 4.25,
+      "source": "Federal Reserve",
+      "unit": "%",
+      "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
+    },
+    {
+      "as_of": "Tue 15 Dec settle",
+      "chg": -1.44,
+      "key": "wti",
+      "label": "WTI (US$/bbl)",
+      "level": 76.08,
+      "pct": -1.9,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-6-oil-prices-fall-four-month-low-demand-worries-outweigh-shipping-threats"
+    }
+  ],
+  "numbers_note": "Passing the filter: all three indices (Dow past 1%, S&P 500 past 1%), WTI (down 1.9%, a four-month low, short of the 3% filter but a multi-month level); the 10-year yield move (2bp) was noise, the 2-year (5bp) was a modest fall. The market is falling on rates and AI funding doubts together.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The Dow fell 1.62% to 47,713.51, the S&P 500 1.3% to 6,893.46 and the Nasdaq 0.87% to 23,106.43; all 11 S&P sectors fell. Oracle rose 9.9% on its forecast and US$42 billion of new Google and Meta contracts, but chip stocks gave up an early 2.7% gain to close down 0.5%. The Dow is down for 2026 for the first time and the S&P 500 is on track for a fourth straight monthly fall.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/oracle-jumps-us-stocks-decline-oil-weighs"
+    },
+    {
+      "kind": "reported",
+      "source": "CNA (Reuters)",
+      "text": "Nvidia halted shipments of several AI chips to China that meet US export rules, sources said, and its shares are now 50.2% below their early-October record close.",
+      "url": "https://www.channelnewsasia.com/east-asia/nvidia-halts-china-ai-chip-shipments-us-export-rulres-6716871"
+    },
+    {
+      "kind": "reported",
+      "source": "US Treasury",
+      "text": "The 2-year Treasury par yield fell 5bp to 4.67% and the 10-year 2bp to 4.84%.",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "Producer prices fell 0.1% in November and rose 5.7% from a year earlier (6.3% in October), but services costs rose. New York Fed president Williams said higher borrowing costs will likely be needed in 2027, and CME FedWatch put the odds of a January hike at 82.7%, from about 67% a week ago.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/oracle-jumps-us-stocks-decline-oil-weighs"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "A 9.9% jump in the one stock that reported good news barely moved the sector: the market is trading doubts about AI financing and returns, not single earnings beats, and rising Fed-hike odds add to the pressure.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-16T07:05:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times (Reuters)",
+      "time_myt": "05:38",
+      "title": "Oracle jumps but US stocks fall as oil weighs",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/oracle-jumps-us-stocks-decline-oil-weighs"
+    },
+    {
+      "outlet": "The Business Times (Reuters)",
+      "time_myt": "06:04",
+      "title": "Oil falls to four-month low",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-6-oil-prices-fall-four-month-low-demand-worries-outweigh-shipping-threats"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Tue 17:01",
+      "title": "Nvidia halts China shipments of some AI chips",
+      "url": "https://www.channelnewsasia.com/east-asia/nvidia-halts-china-ai-chip-shipments-us-export-rulres-6716871"
+    },
+    {
+      "outlet": "The Straits Times (Reuters)",
+      "time_myt": "Tue 15:08",
+      "title": "Trump and Xi take centre stage at G20 as truce nears expiry",
+      "url": "https://www.straitstimes.com/asia/trump-xi-take-centre-stage-at-g20-as-trade-truce-nears-expiry"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Tue",
+      "title": "Daily par yield curve, 15 Dec",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    }
+  ],
+  "v": 1
+}

@@ -1,0 +1,177 @@
+{
+  "area": "eu",
+  "calendar": [
+    {
+      "event": "ECB policy decision (a quarter-point hike widely expected)",
+      "region": "EU",
+      "source": "European Central Bank",
+      "time_myt": "Thu 17 Dec",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "why": "A hike with a hawkish outlook would support the euro; a cautious tone would add to its slide."
+    },
+    {
+      "event": "Bank of England policy decision (about 80% chance of a quarter-point hike priced)",
+      "region": "UK",
+      "source": "Bank of England",
+      "time_myt": "Thu 17 Dec",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
+      "why": "Cooler jobs data cast doubt on the hike; a surprise hold would hit sterling."
+    }
+  ],
+  "corrections": [
+    {
+      "now": "The Business Times (Reuters) gives 642.16 and a 0.2% fall, but no points change or Friday close",
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/update-1-european-shares-edge-lower-miners-defence-stocks-drag-puma-tumbles",
+      "was": "Stoxx 600 642.16, -1.51 points, from 643.67 on Fri 11 Dec",
+      "where": "Europe read, 15 Dec"
+    }
+  ],
+  "covers": "Europe Tue 15 Dec close",
+  "date": "2026-12-16",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "building",
+      "text": "The ECB is expected to hike a third time this year; markets price about 80% for a BoE hike after weaker UK jobs data.",
+      "title": "ECB and BoE decisions on Thursday",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-dollar-rises-slew-central-bank-meetings"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "new",
+      "text": "Banks fell 2.6% to a six-month low as tighter financial conditions and a slowing economy weigh, according to Swissquote's Ozkardeskaya.",
+      "title": "European banks sell off",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europes-stoxx-600-drop-over-1-bank-sector-losses-weak-data"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "fading",
+      "text": "No new news on the sector today beyond Puma's fall after the RBC downgrade.",
+      "title": "European autos squeezed",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europes-stoxx-600-drop-over-1-bank-sector-losses-weak-data"
+    }
+  ],
+  "for_malaysia": "A weaker euro and sterling and a stronger dollar add to pressure on Asian currencies including the ringgit; Europe's growth worries are a risk for Malaysian exports to the region, though the channel is slow.",
+  "gaps": [
+    "DAX and FTSE 100 closing levels not confirmed",
+    "Bund and Gilt 10-year yields not confirmed"
+  ],
+  "headline": "European shares fell 1.2% to a near three-week low as banks slid to a six-month low and the dollar hit its strongest against the euro in over 20 months.",
+  "numbers": [
+    {
+      "as_of": "Tue 15 Dec close (change as reported, points change not given)",
+      "chg": null,
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 634.71,
+      "pct": -1.2,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europes-stoxx-600-drop-over-1-bank-sector-losses-weak-data"
+    },
+    {
+      "as_of": "Tue 15 Dec ECB reference rate, vs 1.0754 on Mon 14 Dec",
+      "chg": -0.0021,
+      "key": "eurusd",
+      "label": "EUR/USD",
+      "level": 1.0733,
+      "pct": -0.2,
+      "source": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Tue 15 Dec cross of ECB reference rates, vs 1.2873 on Mon 14 Dec",
+      "chg": -0.0048,
+      "key": "gbpusd",
+      "label": "GBP/USD",
+      "level": 1.2825,
+      "pct": -0.37,
+      "source": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Current rate; decision due Thu 17 Dec",
+      "chg_bp": 0,
+      "key": "ecb",
+      "label": "ECB deposit rate",
+      "level": 2.5,
+      "source": "European Central Bank",
+      "unit": "%",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Current rate; decision due Thu 17 Dec",
+      "chg_bp": 0,
+      "key": "boe",
+      "label": "BoE Bank Rate",
+      "level": 4,
+      "source": "Bank of England",
+      "unit": "%",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+    }
+  ],
+  "numbers_note": "The Stoxx 600 (1.2%) and FTSE 100 (1.4%) passed the 1% filter; the euro and sterling moves were smaller than on Monday but both are multi-month lows.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The Stoxx 600 fell 1.2% to 634.71, its lowest close in almost three weeks and a fourth straight loss; the DAX fell 0.9% and the FTSE 100 1.4%. Banks fell 2.6% to a six-month low and energy 2%.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europes-stoxx-600-drop-over-1-bank-sector-losses-weak-data"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "German ZEW investor morale fell more than expected to 24.0 in December, German wholesale prices rose 8% from a year earlier in November, and Spain's harmonised inflation rate fell to 4.1%.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europes-stoxx-600-drop-over-1-bank-sector-losses-weak-data"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The euro fell 0.2% to 1.072 per dollar, its lowest since March 2025, and sterling hit a 20-month low after cooler-than-expected UK jobs data; markets price about an 80% chance of a Bank of England hike on Thursday and the ECB is expected to raise rates for a third time this year.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-dollar-rises-slew-central-bank-meetings"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "Puma fell a further 3.3% after RBC cut it to underperform.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europes-stoxx-600-drop-over-1-bank-sector-losses-weak-data"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "Banks led the fall because the market worries that fast rate rises will hurt growth and loan quality at the same time; a cooler UK jobs report and a weak ZEW make Thursday's ECB and BoE decisions harder to read.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-16T07:05:00+08:00",
+  "sources": [
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Wed 05:53",
+      "title": "Europe's Stoxx 600 drops over 1% on banks, weak data",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europes-stoxx-600-drop-over-1-bank-sector-losses-weak-data"
+    },
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Tue 21:05",
+      "title": "US dollar rises before central bank meetings",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-dollar-rises-slew-central-bank-meetings"
+    },
+    {
+      "outlet": "European Central Bank",
+      "time_myt": "Tue",
+      "title": "Euro reference rates, 15 Dec",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "outlet": "Bank of England",
+      "time_myt": "Tue",
+      "title": "Bank Rate",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+    }
+  ],
+  "v": 1
+}

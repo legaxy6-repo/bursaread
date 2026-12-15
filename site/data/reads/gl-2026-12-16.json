@@ -1,0 +1,223 @@
+{
+  "area": "gl",
+  "calendar": [
+    {
+      "event": "Trump-Xi trade talks and dinner at the G20",
+      "region": "US",
+      "source": "The Straits Times (Reuters)",
+      "time_myt": "Wed 16 Dec (Tue night, US time)",
+      "url": "https://www.straitstimes.com/asia/trump-xi-take-centre-stage-at-g20-as-trade-truce-nears-expiry",
+      "why": "A deal or a firm line on extending the trade truce, which expires on 10 Jan, would shift tariff and chip-curb expectations."
+    },
+    {
+      "event": "Commerce Secretary Lutnick testifies to senators on China's access to Nvidia chips",
+      "region": "US",
+      "source": "The Business Times (Reuters)",
+      "time_myt": "Thu 17 Dec",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asia-stocks-hit-3-week-low-oracle-fails-soothe-ai-worries",
+      "why": "Tougher export rules would add to pressure on chip stocks; a softer line would ease it."
+    },
+    {
+      "event": "ECB policy decision (a quarter-point hike widely expected)",
+      "region": "EU",
+      "source": "European Central Bank",
+      "time_myt": "Thu 17 Dec",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "why": "A hike with a hawkish outlook would support the euro; a cautious tone would add to its slide."
+    },
+    {
+      "event": "Bank of England policy decision (about 80% chance of a quarter-point hike priced)",
+      "region": "UK",
+      "source": "Bank of England",
+      "time_myt": "Thu 17 Dec",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
+      "why": "Cooler jobs data cast doubt on the hike; a surprise hold would hit sterling."
+    },
+    {
+      "event": "Bank of Japan policy decision (98% chance of a hike priced as of Monday)",
+      "region": "JP",
+      "source": "The Japan Times",
+      "time_myt": "Fri 18 Dec",
+      "url": "https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/",
+      "why": "A hold would be a surprise and could push the yen weaker beyond 162."
+    }
+  ],
+  "corrections": [],
+  "covers": "All areas: US and Europe Tue 15 Dec close, Asia Tue 15 Dec close",
+  "date": "2026-12-16",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "building",
+      "text": "Oracle's upbeat forecast did not lift AI stocks; Nvidia is 50.2% below its record and Asian tech fell again.",
+      "title": "AI funding doubts",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/oracle-jumps-us-stocks-decline-oil-weighs"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "building",
+      "text": "The Fed hiked last week, markets price a January hike at 82.7%, and the ECB, BoE and BoJ all decide this week.",
+      "title": "Central banks hiking",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/oracle-jumps-us-stocks-decline-oil-weighs"
+    },
+    {
+      "kind": "reported",
+      "source": "The Straits Times (Reuters)",
+      "status": "building",
+      "text": "Trump and Xi meet on Tuesday night US time; the truce expires on 10 Jan.",
+      "title": "US-China trade truce",
+      "url": "https://www.straitstimes.com/asia/trump-xi-take-centre-stage-at-g20-as-trade-truce-nears-expiry"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "new",
+      "text": "The dollar index hit its highest since March 2025 intraday while Brent and WTI fell to four-month lows.",
+      "title": "Strong dollar, weak oil",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-dollar-rises-slew-central-bank-meetings"
+    }
+  ],
+  "for_malaysia": "A strong dollar, falling oil and risk-off in Asian equities point to pressure on the ringgit, a mixed picture for MGS yields given lower oil but higher US rate-hike odds, and caution for Bursa's electronics and energy names.",
+  "gaps": [
+    "Nikkei, Hang Seng and dollar index levels not confirmed"
+  ],
+  "headline": "Stocks fell in the US, Europe and Asia as AI-funding doubts and rate-hike bets met a strong dollar and a four-month low in oil.",
+  "numbers": [
+    {
+      "as_of": "Tue 15 Dec close",
+      "chg": -91.12,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 6893.46,
+      "pct": -1.3,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/oracle-jumps-us-stocks-decline-oil-weighs"
+    },
+    {
+      "as_of": "Tue 15 Dec close (change as reported)",
+      "chg": null,
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 634.71,
+      "pct": -1.2,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europes-stoxx-600-drop-over-1-bank-sector-losses-weak-data"
+    },
+    {
+      "as_of": "Tue 15 Dec par yield curve, vs 4.86% on Mon 14 Dec",
+      "chg_bp": -2,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 4.84,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Tue 15 Dec settle",
+      "chg": -1.61,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": 83.17,
+      "pct": -1.9,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-6-oil-prices-fall-four-month-low-demand-worries-outweigh-shipping-threats"
+    },
+    {
+      "as_of": "Tue 15 Dec spot at 2.13pm GMT (10.13pm SGT), intraday",
+      "chg": null,
+      "key": "gold",
+      "label": "Gold (US$/oz)",
+      "level": 3680.07,
+      "pct": 0.4,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-pares-gains-inflation-fears-keep-fed-hike-bets-alive"
+    }
+  ],
+  "numbers_note": "Passing the filter: US and European indices, STI and Hang Seng moves near 1%, and oil at a four-month low; this is a broad fall rather than a single-market story.",
+  "points": [
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "Wall Street fell, with the Dow down for a fifth straight day: the Dow lost 1.62%, the S&P 500 1.3% and the Nasdaq 0.87%, even though Oracle rose 9.9%.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/oracle-jumps-us-stocks-decline-oil-weighs"
+    },
+    {
+      "area": "eu",
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "European shares fell 1.2% to a near three-week low as banks dropped 2.6%, and the euro hit its lowest since March 2025.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europes-stoxx-600-drop-over-1-bank-sector-losses-weak-data"
+    },
+    {
+      "area": "cn",
+      "kind": "reported",
+      "source": "The Straits Times (Reuters)",
+      "text": "China's November retail sales rose 0.5% and industrial output 4.6%, both below forecasts, and Hong Kong's Hang Seng fell 0.9%.",
+      "url": "https://www.straitstimes.com/asia/east-asia/chinas-economy-limps-towards-year-end-as-trade-risks-mount"
+    },
+    {
+      "area": "jp",
+      "kind": "reported",
+      "source": "The Japan Times",
+      "text": "The yen topped 162 per dollar for the first time since the July joint intervention, ahead of the Bank of Japan's decision on Friday.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/15/economy/us-dollar-tops-162/"
+    },
+    {
+      "area": "sg",
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The Straits Times Index fell 1.3% to 4,759.52 on bank losses, while the FBM KLCI fell 0.1%.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-retreat-regional-indices-end-red-sti-falls-1-3"
+    }
+  ],
+  "published_at": "2026-12-16T07:05:00+08:00",
+  "sources": [
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Wed 06:04",
+      "title": "Oil falls to four-month low",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-6-oil-prices-fall-four-month-low-demand-worries-outweigh-shipping-threats"
+    },
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Wed 05:53",
+      "title": "Europe's Stoxx 600 drops over 1%",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europes-stoxx-600-drop-over-1-bank-sector-losses-weak-data"
+    },
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Wed 05:38",
+      "title": "Oracle jumps but US stocks fall",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/oracle-jumps-us-stocks-decline-oil-weighs"
+    },
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Tue 22:04",
+      "title": "Gold pares gains as Fed hike bets stay alive",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-pares-gains-inflation-fears-keep-fed-hike-bets-alive"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Tue 18:24",
+      "title": "STI falls 1.3%",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-retreat-regional-indices-end-red-sti-falls-1-3"
+    },
+    {
+      "outlet": "The Straits Times (Reuters)",
+      "time_myt": "Tue 11:15",
+      "title": "China's economy limps towards year-end",
+      "url": "https://www.straitstimes.com/asia/east-asia/chinas-economy-limps-towards-year-end-as-trade-risks-mount"
+    },
+    {
+      "outlet": "The Japan Times",
+      "time_myt": "Tue 20:14",
+      "title": "Dollar tops ¥162",
+      "url": "https://www.japantimes.co.jp/business/2026/12/15/economy/us-dollar-tops-162/"
+    }
+  ],
+  "v": 1
+}

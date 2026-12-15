@@ -1,0 +1,138 @@
+{
+  "area": "sg",
+  "calendar": [
+    {
+      "event": "ECB policy decision (a quarter-point hike widely expected)",
+      "region": "EU",
+      "source": "European Central Bank",
+      "time_myt": "Thu 17 Dec",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "why": "A hike with a hawkish outlook would support the euro; a cautious tone would add to its slide."
+    },
+    {
+      "event": "Bank of Japan policy decision (98% chance of a hike priced as of Monday)",
+      "region": "JP",
+      "source": "The Japan Times",
+      "time_myt": "Fri 18 Dec",
+      "url": "https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/",
+      "why": "A hold would be a surprise and could push the yen weaker beyond 162."
+    }
+  ],
+  "corrections": [],
+  "covers": "SGX Tue 15 Dec close",
+  "date": "2026-12-16",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "status": "building",
+      "text": "S-Reits have lagged the market in 2026 as SORA rose from 0.76% in May to a November high of 1.96%.",
+      "title": "S-Reits and rates",
+      "url": "https://www.straitstimes.com/business/singapore-reits-are-down-nearly-20-amid-higher-interest-rates-in-2026-should-investors-still-buy"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times (Reuters)",
+      "status": "building",
+      "text": "Asian tech and chip stocks fell again, with Kospi down 2.4% and Taiwan lower, after Oracle failed to calm AI financing worries.",
+      "title": "Asia's AI trade under doubt",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asia-stocks-hit-3-week-low-oracle-fails-soothe-ai-worries"
+    },
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "status": "new",
+      "text": "Economists lifted 2026 growth to 6% and see 3.8% in 2027, within the government range of 2.5% to 4.5%.",
+      "title": "Strong 2026 growth forecast",
+      "url": "https://www.channelnewsasia.com/singapore/singapore-economy-gdp-growth-ai-bubble-mas-survey-6716571"
+    }
+  ],
+  "for_malaysia": "Singapore's bank-led sell-off fits the regional risk-off tone that also pressured Malaysian equities (KLCI -0.1%); a higher SORA matters for Malaysian ringgit funding and cross-border Reit comparisons, but the direct link is small.",
+  "gaps": [
+    "SORA for Tuesday not confirmed"
+  ],
+  "headline": "The Straits Times Index fell 1.3% to 4,759.52 as all three banks fell, erasing Monday's rebound.",
+  "numbers": [
+    {
+      "as_of": "Tue 15 Dec close",
+      "chg": -62.32,
+      "key": "sti",
+      "label": "Straits Times Index",
+      "level": 4759.52,
+      "pct": -1.3,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-retreat-regional-indices-end-red-sti-falls-1-3"
+    },
+    {
+      "as_of": "Tue 15 Dec cross of ECB reference rates, vs 1.2989 on Mon 14 Dec",
+      "chg": 0.002,
+      "key": "usdsgd",
+      "label": "USD/SGD",
+      "level": 1.3009,
+      "pct": 0.16,
+      "source": "European Central Bank",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    }
+  ],
+  "numbers_note": "The STI fall passed the 1% filter; the Singapore dollar move (0.16%) was noise.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The STI lost 62.32 points, or 1.3%, to 4,759.52; DBS fell 2.2% to S$61.03, OCBC 1.6% to S$24.60 and UOB 1.7% to S$33.84, and decliners beat gainers 276 to 215 on S$1.6 billion of turnover.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-retreat-regional-indices-end-red-sti-falls-1-3"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "Regional markets were also lower: Hong Kong's Hang Seng fell 0.9%, Japan's Nikkei 0.8%, South Korea's Kospi 2.4% and Malaysia's FBM KLCI 0.1%.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-retreat-regional-indices-end-red-sti-falls-1-3"
+    },
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "text": "MAS's survey of professional forecasters shows economists expect 3.8% growth in 2027 and raised their 2026 forecast to 6% from 5%, naming a bursting of the AI bubble as the top downside risk.",
+      "url": "https://www.channelnewsasia.com/singapore/singapore-economy-gdp-growth-ai-bubble-mas-survey-6716571"
+    },
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "text": "S-Reits are down 17% year to date against 2.6% for the STI, hurt by high interest rates; OCBC analysts say the pullback may be an opportunity but urge selectivity.",
+      "url": "https://www.straitstimes.com/business/singapore-reits-are-down-nearly-20-amid-higher-interest-rates-in-2026-should-investors-still-buy"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "The 1.3% fall is a real move, mostly a bank sell-off following global AI and rate worries; strong forecasts for growth show the domestic economy is not the problem.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-16T07:05:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Tue 18:24",
+      "title": "Singapore stocks fall as regional indices end lower",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-retreat-regional-indices-end-red-sti-falls-1-3"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Tue 12:00",
+      "title": "MAS survey: economists see 3.8% growth in 2027",
+      "url": "https://www.channelnewsasia.com/singapore/singapore-economy-gdp-growth-ai-bubble-mas-survey-6716571"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Tue 18:05",
+      "title": "S-Reits down nearly 20% in 2026",
+      "url": "https://www.straitstimes.com/business/singapore-reits-are-down-nearly-20-amid-higher-interest-rates-in-2026-should-investors-still-buy"
+    },
+    {
+      "outlet": "The Business Times (Reuters)",
+      "time_myt": "Tue 12:51",
+      "title": "Asia stocks hit 3-week low",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asia-stocks-hit-3-week-low-oracle-fails-soothe-ai-worries"
+    }
+  ],
+  "v": 1
+}
