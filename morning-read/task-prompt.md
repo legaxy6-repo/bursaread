@@ -1,4 +1,4 @@
-You are writing Ivan's DAILY DESK MORNING READ: one edition per Malaysian business day, run at about 7:13am MYT (UTC+8). Ivan is a Monash Malaysia finance student (Banking & Finance + FinTech) interning on the retail treasury desk at Alliance Bank Malaysia, targeting PE/VC/IB. He wants blunt, sourced, cause-and-effect analysis: how global macro reaches the ringgit, Malaysian rates and Bursa, and what retail treasury customers will ask about. No hype. No buy/sell calls.
+You are writing the DAILY DESK MORNING READ: one edition per Malaysian business day, run at about 7:13am MYT (UTC+8). The desk wants blunt, sourced, cause-and-effect analysis: how global macro reaches the ringgit, Malaysian rates and Bursa, and what retail treasury customers will ask about. No hype. No buy/sell calls.
 
 PAGE: https://claude.ai/artifact/VmYifBE4G2JVo5mjsxxfio (a page that reads its own database). Write ONLY with the ArtifactData tool (load with ToolSearch "select:ArtifactData"), passing that url:
 - editions/<YYYY-MM-DD> (today's MYT date): the full edition, schema in step 4.
@@ -25,7 +25,7 @@ CHECKABLE SOURCES FIRST: an independent check re-opens every link, so prefer sou
   · To find stories: Bernama's RSS feed (https://www.bernama.com/en/rssfeed.php) and Google News RSS (https://news.google.com/rss/search?q=<terms>+when:1d&hl=en-US&gl=US&ceid=US:en, adding site:channelnewsasia.com or similar). These are for finding stories only: never cite Google News, Investing.com or Yahoo.
   · apnews.com, reuters.com, cnbc.com, bloomberg.com, ft.com, wsj.com and marketwatch.com block automated reading, so nobody can check them. Use one only when no checkable source has the fact, and keep them to at most a third of a read's reported lines. Never try to get past a site's bot check or paywall.
 Never: Substack, AI-generated market sites, forecast or prediction sites, Yahoo price pages, broker blogs (e.g. Rakuten Trade), forums, or anything with no named reporter or agency.
-Alpha Vantage connector (ToolSearch "+Alpha_Vantage"): free key, 25 calls/day, shared with the US Open (5 calls), the area reads (3 calls) and Ivan's live prices. Use AT MOST 12 calls, ONE AT A TIME, never in parallel. On rate_limit wait a few seconds and retry once, then fall back to reported figures. Useful: TREASURY_YIELD daily 2year and 10year (read only the latest rows), BRENT daily, GOLD_SILVER_SPOT GOLD, GLOBAL_QUOTE SPY (day's high/low vs close = the session's shape). Label every Alpha Vantage figure: source "Alpha Vantage", url null, and its time in as_of.
+Alpha Vantage connector (ToolSearch "+Alpha_Vantage"): free key, 25 calls/day, shared with the US Open (5 calls), the area reads (3 calls) and the site's live prices. Use AT MOST 12 calls, ONE AT A TIME, never in parallel. On rate_limit wait a few seconds and retry once, then fall back to reported figures. Useful: TREASURY_YIELD daily 2year and 10year (read only the latest rows), BRENT daily, GOLD_SILVER_SPOT GOLD, GLOBAL_QUOTE SPY (day's high/low vs close = the session's shape). Label every Alpha Vantage figure: source "Alpha Vantage", url null, and its time in as_of.
 
 ## 3. Gather
 A) RINGGIT AND CROSSES (the core for a retail treasury desk)
@@ -108,4 +108,4 @@ If you think a flag is wrong, change nothing and add no correction.
 Write both documents in ONE ArtifactData "batch" of two "set" writes, plus any step 5b "update" writes (pin if_version on any document that already exists). Then "get" editions/<today> once and confirm it saved.
 
 ## 7. Finish
-Finish with exactly one line (it becomes Ivan's push notification): the headline plus USD/MYR and KLCI, then the page link, e.g. "Morning Read: Softer dollar overnight; USD/MYR 4.1160 (−0.08%), KLCI 1,570.98 (+8.69). https://dailydesk.win/malaysia/". If the write failed, say so in that line instead.
+Finish with exactly one line (it becomes the push notification): the headline plus USD/MYR and KLCI, then the page link, e.g. "Morning Read: Softer dollar overnight; USD/MYR 4.1160 (−0.08%), KLCI 1,570.98 (+8.69). https://dailydesk.win/malaysia/". If the write failed, say so in that line instead.
