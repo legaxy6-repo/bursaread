@@ -1,0 +1,188 @@
+{
+  "area": "gl",
+  "calendar": [
+    {
+      "event": "European Central Bank interest rate decision",
+      "region": "EU",
+      "source": "Reuters (via The Business Times)",
+      "time_myt": "Thu 17 Dec",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-slide-soft-eurozone-pmi-data-adds-growth-fears",
+      "why": "A quarter-point hike is expected."
+    },
+    {
+      "event": "Bank of England interest rate decision",
+      "region": "UK",
+      "source": "Reuters (via CNA)",
+      "time_myt": "Thu 17 Dec",
+      "url": "https://www.channelnewsasia.com/business/trading-day-stocks-bounce-back-dollar-surges-6721571",
+      "why": "A hold or hike would reset the sterling path."
+    },
+    {
+      "event": "Bank of Japan policy decision",
+      "region": "JP",
+      "source": "Reuters (via The Business Times)",
+      "time_myt": "Fri 18 Dec",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/dollar-scales-fresh-highs-fed-rate-hike-bets-swedish-crown-slides",
+      "why": "A hike is expected; a hold would surprise the yen."
+    }
+  ],
+  "corrections": [],
+  "covers": "All areas: US Wed 16 Dec close, Europe and Asia Wed 16 Dec",
+  "date": "2026-12-17",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "status": "building",
+      "text": "Chip stocks bounced on a Trump-Xi pledge, but Nvidia is still about 50% below its record and AI financing worries remain.",
+      "title": "Chips and the AI trade",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-stocks-rally-powered-tech-shares"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "status": "building",
+      "text": "The Fed hiked on 9 Dec with a January hike priced at 82.7%; the ECB, BoE and BoJ all decide this week and the dollar is at a 21-month high.",
+      "title": "Central banks tightening",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-stocks-rally-powered-tech-shares"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "status": "building",
+      "text": "Chip cooperation was agreed at the G20 dinner but the 10 Jan truce deadline is unresolved.",
+      "title": "US-China trade truce",
+      "url": "https://www.businesstimes.com.sg/international/china-says-trump-vowed-cooperate-chips-during-xi-dinner"
+    }
+  ],
+  "for_malaysia": "A dollar index at a 21-month high and a 10-year Treasury yield at 4.90% are the main pressure on the ringgit and MGS yields; the KLCI's 0.7% fall on Wednesday lagged Singapore, and the chip rebound is the one supportive signal for Malaysian electronics names.",
+  "gaps": [
+    "Nikkei level not confirmed",
+    "Hang Seng level not confirmed",
+    "Brent settle given only as approximate"
+  ],
+  "headline": "Wall Street rebounded on chip stocks and a Trump-Xi chip pledge, while Europe fell for a fifth day and the dollar hit a 21-month high before ECB, BoE and BoJ decisions.",
+  "numbers": [
+    {
+      "as_of": "Wed 16 Dec close",
+      "chg": 80.61,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 6974.07,
+      "pct": 1.17,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-stocks-rally-powered-tech-shares"
+    },
+    {
+      "as_of": "Wed 16 Dec close",
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 629.03,
+      "pct": -0.9,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-slide-soft-eurozone-pmi-data-adds-growth-fears"
+    },
+    {
+      "as_of": "Wed 16 Dec par yield curve, vs 4.84% on Tue 15 Dec",
+      "chg_bp": 6,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 4.9,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Wed 16 Dec intraday (highest since March 2025)",
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 106.28,
+      "pct": 0.4,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/dollar-scales-fresh-highs-fed-rate-hike-bets-swedish-crown-slides"
+    },
+    {
+      "as_of": "Wed 16 Dec settle, approximate (\"around US$86\")",
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": 86,
+      "source": "Bloomberg (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-rebounds-amid-fresh-gulf-attacks-signs-sell-overdone"
+    },
+    {
+      "as_of": "Wed 16 Dec intraday (8.36am GMT, spot)",
+      "key": "gold",
+      "label": "Gold (US$/oz)",
+      "level": 3671.5,
+      "pct": -0.9,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-falls-firm-dollar-sticky-inflation-keeps-fed-hikes-focus"
+    }
+  ],
+  "numbers_note": "The S&P 500 and Nasdaq gains passed the 1% filter and the 10-year Treasury yield rose 6bp; Europe and Hong Kong fell less than 1%, so the day was a US-led bounce rather than a global one.",
+  "points": [
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The S&P 500 gained 1.17% and the Nasdaq 1.48% as semiconductor stocks jumped 6% on reports Trump told Xi the US would export more chips to China.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-stocks-rally-powered-tech-shares"
+    },
+    {
+      "area": "cn",
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "text": "Trump and Xi agreed to cooperate on chips, but the Chinese readout did not say whether the trade truce expiring on 10 Jan will be extended.",
+      "url": "https://www.businesstimes.com.sg/international/china-says-trump-vowed-cooperate-chips-during-xi-dinner"
+    },
+    {
+      "area": "eu",
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The Stoxx 600 fell 0.9% to a three-week low, its fifth straight loss, as the eurozone composite PMI slowed to 51.3.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-slide-soft-eurozone-pmi-data-adds-growth-fears"
+    },
+    {
+      "area": "jp",
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The dollar rose as much as 0.2% to 162.06 yen before an expected Bank of Japan rate hike on Friday.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/dollar-scales-fresh-highs-fed-rate-hike-bets-swedish-crown-slides"
+    },
+    {
+      "area": "sg",
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The STI slipped 0.1% to 4,754.8, while the KLCI fell 0.7% and the Hang Seng 0.8%.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-dip-dfi-retail-drops-sti-down-0-1"
+    }
+  ],
+  "published_at": "2026-12-17T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 17 Dec 06:09",
+      "title": "US stocks rally",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-stocks-rally-powered-tech-shares"
+    },
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Thu 17 Dec 06:17",
+      "title": "European shares slide",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-slide-soft-eurozone-pmi-data-adds-growth-fears"
+    },
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Wed 16 Dec",
+      "title": "Dollar scales fresh highs",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/dollar-scales-fresh-highs-fed-rate-hike-bets-swedish-crown-slides"
+    },
+    {
+      "outlet": "Bloomberg (via The Business Times)",
+      "time_myt": "Wed 16 Dec",
+      "title": "Trump and Xi agree on chips",
+      "url": "https://www.businesstimes.com.sg/international/china-says-trump-vowed-cooperate-chips-during-xi-dinner"
+    }
+  ],
+  "v": 1
+}

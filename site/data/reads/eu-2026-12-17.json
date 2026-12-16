@@ -1,0 +1,141 @@
+{
+  "area": "eu",
+  "calendar": [
+    {
+      "event": "European Central Bank interest rate decision",
+      "region": "EU",
+      "source": "Reuters (via The Business Times)",
+      "time_myt": "Thu 17 Dec",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-slide-soft-eurozone-pmi-data-adds-growth-fears",
+      "why": "A quarter-point hike is expected; a pause or a hint of an end to hikes would be a surprise for the euro."
+    },
+    {
+      "event": "Bank of England interest rate decision",
+      "region": "UK",
+      "source": "Reuters (via CNA)",
+      "time_myt": "Thu 17 Dec",
+      "url": "https://www.channelnewsasia.com/business/trading-day-stocks-bounce-back-dollar-surges-6721571",
+      "why": "Cooler-than-feared inflation has cut the rate path priced for 2027."
+    }
+  ],
+  "corrections": [],
+  "covers": "Europe Wed 16 Dec close",
+  "date": "2026-12-17",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "status": "building",
+      "text": "The ECB is widely expected to hike a quarter-point; UK inflation holding at 3.6% lowered the rate path priced for 2027.",
+      "title": "ECB and BoE decisions on Thursday",
+      "url": "https://www.channelnewsasia.com/business/trading-day-stocks-bounce-back-dollar-surges-6721571"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "new",
+      "text": "Luxury stocks fell 3.1% to four-year lows on downgrades and weaker US and China demand.",
+      "title": "Luxury sell-off",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-slide-soft-eurozone-pmi-data-adds-growth-fears"
+    }
+  ],
+  "for_malaysia": "Weak European growth plus a strong dollar is a rates and currency story for Malaysia: a firmer dollar weighs on the ringgit, while soft European demand and luxury weakness point to slower end-demand for Malaysian exporters.",
+  "gaps": [
+    "DAX and FTSE 100 closes not confirmed",
+    "EUR/USD not confirmed",
+    "Bund and gilt yields not confirmed",
+    "ECB deposit rate not confirmed"
+  ],
+  "headline": "European shares fell for a fifth straight session to a three-week low as soft eurozone business data added to growth fears before Thursday's ECB decision.",
+  "numbers": [
+    {
+      "as_of": "Wed 16 Dec close",
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 629.03,
+      "pct": -0.9,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-slide-soft-eurozone-pmi-data-adds-growth-fears"
+    },
+    {
+      "as_of": "Wed 16 Dec intraday (April 2025 low)",
+      "key": "gbpusd",
+      "label": "GBP/USD",
+      "level": 1.2774,
+      "pct": -0.5,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/dollar-scales-fresh-highs-fed-rate-hike-bets-swedish-crown-slides"
+    },
+    {
+      "as_of": "Current rate (page updated 5 Nov); decision due Thu 17 Dec",
+      "chg_bp": 0,
+      "key": "boe",
+      "label": "BoE Bank Rate",
+      "level": 4,
+      "source": "Bank of England",
+      "unit": "%",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+    }
+  ],
+  "numbers_note": "The Stoxx 600 (-0.9%) was just under the 1% filter, but luxury (-3.1%) and sterling (-0.5%) passed their own thresholds; the story is a hiking cycle meeting slower growth.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The Stoxx 600 fell 0.9% to 629.03, its lowest since 26 Nov and a fifth straight loss, as the eurozone composite PMI slowed to 51.3 in December, still above the 50 mark.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-slide-soft-eurozone-pmi-data-adds-growth-fears"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "Luxury stocks fell 3.1% to four-year lows on analyst downgrades and signs of weakening demand in the US and China.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-slide-soft-eurozone-pmi-data-adds-growth-fears"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "UK inflation unexpectedly held at 3.6% in November, and sterling slipped 0.5% to US$1.2774, a new April 2025 low.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/dollar-scales-fresh-highs-fed-rate-hike-bets-swedish-crown-slides"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "After the UK inflation data the market-implied Bank of England rate for next December fell to about 4.50% from 4.90% two weeks ago.",
+      "url": "https://www.channelnewsasia.com/business/trading-day-stocks-bounce-back-dollar-surges-6721571"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The ECB is widely expected to raise rates by a quarter-point on Thursday; Sweden's central bank held at 2%.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-slide-soft-eurozone-pmi-data-adds-growth-fears"
+    }
+  ],
+  "published_at": "2026-12-17T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Thu 17 Dec 06:17",
+      "title": "European shares slide on soft eurozone PMI",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-slide-soft-eurozone-pmi-data-adds-growth-fears"
+    },
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Wed 16 Dec 20:40",
+      "title": "Dollar scales fresh highs",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/dollar-scales-fresh-highs-fed-rate-hike-bets-swedish-crown-slides"
+    },
+    {
+      "outlet": "Reuters (via CNA)",
+      "time_myt": "Thu 17 Dec 06:04",
+      "title": "Trading Day: stocks bounce back",
+      "url": "https://www.channelnewsasia.com/business/trading-day-stocks-bounce-back-dollar-surges-6721571"
+    },
+    {
+      "outlet": "Bank of England",
+      "time_myt": "Wed 16 Dec",
+      "title": "Bank Rate",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+    }
+  ],
+  "v": 1
+}

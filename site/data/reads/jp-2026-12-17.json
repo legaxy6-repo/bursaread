@@ -1,0 +1,128 @@
+{
+  "area": "jp",
+  "calendar": [
+    {
+      "event": "Bank of Japan policy decision (meeting 17-18 Dec)",
+      "region": "JP",
+      "source": "Reuters (via The Business Times)",
+      "time_myt": "Fri 18 Dec",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/dollar-scales-fresh-highs-fed-rate-hike-bets-swedish-crown-slides",
+      "why": "A hike is expected; a hold would be a surprise and could push the yen weaker."
+    }
+  ],
+  "corrections": [],
+  "covers": "Tokyo Wed 16 Dec close (index levels not confirmed)",
+  "date": "2026-12-17",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "building",
+      "text": "Markets expect the Bank of Japan to raise rates on Friday; the dollar is near 162 yen, close to its strongest since July.",
+      "title": "BoJ decision on Friday",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/dollar-scales-fresh-highs-fed-rate-hike-bets-swedish-crown-slides"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "status": "fading",
+      "text": "MSCI Asia Pacific bounced from an eight-month low on Wednesday after sliding almost 2% earlier.",
+      "title": "Asia AI-stock selling",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asian-stocks-bounce-8-month-low-us-futures"
+    }
+  ],
+  "for_malaysia": "A weak yen and a Bank of Japan hike affect Malaysia through regional currency sentiment and funding costs: a surprise hold could keep the dollar strong against Asian currencies including the ringgit, while a hike tends to lift Japanese yields and tighten global liquidity at the margin.",
+  "gaps": [
+    "Nikkei and TOPIX closing levels not confirmed",
+    "BoJ policy rate not confirmed",
+    "Size of expected BoJ hike not confirmed"
+  ],
+  "headline": "The yen weakened to about 162 per dollar and the Nikkei fell 0.3% ahead of a Bank of Japan decision on Friday that markets expect to be a hike.",
+  "numbers": [
+    {
+      "as_of": "Wed 16 Dec intraday (day high)",
+      "key": "usdjpy",
+      "label": "USD/JPY",
+      "level": 162.06,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/dollar-scales-fresh-highs-fed-rate-hike-bets-swedish-crown-slides"
+    },
+    {
+      "as_of": "Tue 15 Dec (Wed 16 Dec not yet published), vs 2.591% on Mon 14 Dec",
+      "chg_bp": 3,
+      "key": "jgb10",
+      "label": "JGB 10Y",
+      "level": 2.621,
+      "source": "Ministry of Finance (Japan)",
+      "unit": "%",
+      "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv"
+    }
+  ],
+  "numbers_note": "The Nikkei's 0.3% dip is noise; the yen at 162 and a 10-year yield 3bp higher are the signals ahead of the Bank of Japan decision.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The dollar rose as much as 0.2% to 162.06 yen, near its strongest since July, before an expected Bank of Japan rate hike on Friday.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/dollar-scales-fresh-highs-fed-rate-hike-bets-swedish-crown-slides"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "Japan's Nikkei 225 fell 0.3% on Wednesday, ahead of the Bank of Japan's policy meeting.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-dip-dfi-retail-drops-sti-down-0-1"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "text": "At 1.38pm Tokyo time the Topix was down 0.8%, in a day when the MSCI Asia Pacific index reversed most of an almost 2% decline.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asian-stocks-bounce-8-month-low-us-futures"
+    },
+    {
+      "kind": "reported",
+      "source": "Ministry of Finance (Japan)",
+      "text": "The Japan 10-year government bond yield was 2.621% on Tuesday 15 Dec, up 3.0bp from 2.591% a day earlier.",
+      "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv"
+    },
+    {
+      "kind": "reported",
+      "source": "Bank of Japan",
+      "text": "The Bank of Japan's policy meeting runs 17 to 18 December.",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+    }
+  ],
+  "published_at": "2026-12-17T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Wed 16 Dec 20:40",
+      "title": "Dollar scales fresh highs on Fed rate hike bets",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/dollar-scales-fresh-highs-fed-rate-hike-bets-swedish-crown-slides"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Wed 16 Dec 18:35",
+      "title": "Singapore shares dip; regional indices",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-dip-dfi-retail-drops-sti-down-0-1"
+    },
+    {
+      "outlet": "Bloomberg (via The Business Times)",
+      "time_myt": "Wed 16 Dec 11:30",
+      "title": "Asian stocks bounce off 8-month low",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asian-stocks-bounce-8-month-low-us-futures"
+    },
+    {
+      "outlet": "Ministry of Finance (Japan)",
+      "time_myt": "Tue 15 Dec",
+      "title": "JGB yield table",
+      "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv"
+    },
+    {
+      "outlet": "Bank of Japan",
+      "time_myt": "Wed 16 Dec",
+      "title": "Monetary policy meeting schedule",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+    }
+  ],
+  "v": 1
+}

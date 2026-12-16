@@ -1,0 +1,100 @@
+{
+  "area": "cn",
+  "calendar": [],
+  "corrections": [],
+  "covers": "Hong Kong Wed 16 Dec close; Shanghai Wed 16 Dec midday (intraday); index levels not confirmed",
+  "date": "2026-12-17",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "status": "building",
+      "text": "The dinner produced chip cooperation language but no word on extending the truce that expires 10 Jan.",
+      "title": "US-China trade truce talks",
+      "url": "https://www.businesstimes.com.sg/international/china-says-trump-vowed-cooperate-chips-during-xi-dinner"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "building",
+      "text": "Home prices are still falling, though the annual decline slowed to 2.2% from 2.4% in October.",
+      "title": "China's demand weakness",
+      "url": "https://www.businesstimes.com.sg/property/chinas-home-prices-slide-again-despite-big-city-gains"
+    }
+  ],
+  "for_malaysia": "China's chip talks matter for Malaysia as a trade-channel story: easier US chip exports to China would help the regional electronics supply chain, while a failed truce extension on 10 Jan would hit export sentiment. Weak Chinese home prices keep demand-side commodity support limited.",
+  "gaps": [
+    "Hang Seng, Shanghai and CSI 300 closing levels not confirmed",
+    "USD/CNY not confirmed",
+    "1-year LPR not confirmed"
+  ],
+  "headline": "Trump and Xi agreed to cooperate on chips at their G20 dinner, but no trade deal or truce extension was announced, and Hong Kong stocks fell 0.8%.",
+  "numbers": [],
+  "numbers_note": "Moves were small: the Hang Seng fell 0.8%, under the 1% filter, and the Shanghai Composite was roughly flat intraday; the chip headline is policy news worth watching, not a market mover yet.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "text": "Trump and Xi agreed to cooperate on chips after their dinner on Tuesday, and Trump said the US was willing to export more chips to China, according to China's readout; the readout did not say whether the trade truce due to expire on 10 Jan will be extended.",
+      "url": "https://www.businesstimes.com.sg/international/china-says-trump-vowed-cooperate-chips-during-xi-dinner"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "Hong Kong's Hang Seng lost 0.8% on Wednesday.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-dip-dfi-retail-drops-sti-down-0-1"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "text": "At 1.38pm Tokyo time the Shanghai Composite was down 0.1% and the Hang Seng 0.8%; trading picked up in some ETFs favoured by the so-called national team as stock gauges reversed declines.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asian-stocks-bounce-8-month-low-us-futures"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "China's new-home prices fell 0.1% in November from October and 2.2% from a year earlier, the slowest annual fall since October 2025.",
+      "url": "https://www.businesstimes.com.sg/property/chinas-home-prices-slide-again-despite-big-city-gains"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The G20 summit produced no major deals to address trade tensions, and Xi is shifting focus to domestic matters ahead of the 2027 Communist Party congress.",
+      "url": "https://www.businesstimes.com.sg/international/global/g20-takeaways-ai-anxiety-putins-virtual-return-trump-branded-diplomacy-rekindled-xi-bromance"
+    }
+  ],
+  "published_at": "2026-12-17T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "Bloomberg (via The Business Times)",
+      "time_myt": "Wed 16 Dec 19:23",
+      "title": "Trump and Xi agree to cooperate on chips",
+      "url": "https://www.businesstimes.com.sg/international/china-says-trump-vowed-cooperate-chips-during-xi-dinner"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Wed 16 Dec 18:35",
+      "title": "Singapore shares dip; regional indices",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-dip-dfi-retail-drops-sti-down-0-1"
+    },
+    {
+      "outlet": "Bloomberg (via The Business Times)",
+      "time_myt": "Wed 16 Dec 11:30",
+      "title": "Asian stocks bounce off 8-month low",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asian-stocks-bounce-8-month-low-us-futures"
+    },
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Wed 16 Dec 16:54",
+      "title": "China home prices slide again",
+      "url": "https://www.businesstimes.com.sg/property/chinas-home-prices-slide-again-despite-big-city-gains"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Wed 16 Dec 09:26",
+      "title": "G20 takeaways",
+      "url": "https://www.businesstimes.com.sg/international/global/g20-takeaways-ai-anxiety-putins-virtual-return-trump-branded-diplomacy-rekindled-xi-bromance"
+    }
+  ],
+  "v": 1
+}

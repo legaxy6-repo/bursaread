@@ -1,0 +1,185 @@
+{
+  "area": "us",
+  "calendar": [],
+  "corrections": [],
+  "covers": "NYSE Wed 16 Dec close",
+  "date": "2026-12-17",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "status": "building",
+      "text": "Tech led the rebound on reports of looser chip exports to China, but Nvidia is still about 50% below its record; Semafor reported Nvidia is the supplier behind a US$15.7 billion Oracle financing facility and gave Amazon nearly a year to pay.",
+      "title": "Chips, Nvidia and the AI trade",
+      "url": "https://www.channelnewsasia.com/business/trading-day-stocks-bounce-back-dollar-surges-6721571"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "status": "building",
+      "text": "January hike odds rose to 82.7%; Fed vice-chair for supervision Bowman said incoming data will shape her view, and the dollar hit a 21-month high.",
+      "title": "Fed in hiking mode",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-stocks-rally-powered-tech-shares"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "status": "building",
+      "text": "Beijing says Trump and Xi agreed to cooperate on chips; the Chinese readout did not say whether the trade truce, due to expire 10 Jan, will be extended.",
+      "title": "Trump-Xi talks and the 10 Jan truce deadline",
+      "url": "https://www.businesstimes.com.sg/international/china-says-trump-vowed-cooperate-chips-during-xi-dinner"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "status": "fading",
+      "text": "Oil rebounded about 3% on Wednesday after Tuesday's four-month low; Brent settled around US$86.",
+      "title": "Oil at a four-month low",
+      "url": "https://www.channelnewsasia.com/business/trading-day-stocks-bounce-back-dollar-surges-6721571"
+    }
+  ],
+  "for_malaysia": "Higher US yields (10Y 4.90%) and a dollar at a 21-month high are the channel that matters for the ringgit and MGS; a chip-led Nasdaq rebound is mildly supportive for sentiment toward Malaysia's semiconductor and E&E names, but one up day does not undo the AI-financing worry.",
+  "gaps": [
+    "WTI settle not confirmed",
+    "Dow and S&P sector detail not confirmed"
+  ],
+  "headline": "Wall Street rebounded, with the S&P 500 up 1.17% and the Nasdaq 1.48%, as chip stocks surged on reports Trump told Xi the US would export more chips to China.",
+  "numbers": [
+    {
+      "as_of": "Wed 16 Dec close",
+      "chg": 80.61,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 6974.07,
+      "pct": 1.17,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-stocks-rally-powered-tech-shares"
+    },
+    {
+      "as_of": "Wed 16 Dec close",
+      "chg": 342.07,
+      "key": "nasdaq",
+      "label": "Nasdaq",
+      "level": 23448.5,
+      "pct": 1.48,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-stocks-rally-powered-tech-shares"
+    },
+    {
+      "as_of": "Wed 16 Dec close",
+      "chg": 202.91,
+      "key": "dow",
+      "label": "Dow",
+      "level": 47916.42,
+      "pct": 0.43,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-stocks-rally-powered-tech-shares"
+    },
+    {
+      "as_of": "Wed 16 Dec par yield curve, vs 4.67% on Tue 15 Dec",
+      "chg_bp": 4,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.71,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Wed 16 Dec par yield curve, vs 4.84% on Tue 15 Dec",
+      "chg_bp": 6,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 4.9,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Wed 16 Dec intraday (highest since March 2025)",
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 106.28,
+      "pct": 0.4,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/dollar-scales-fresh-highs-fed-rate-hike-bets-swedish-crown-slides"
+    },
+    {
+      "as_of": "Target range 4 to 4-1/4% after the 25bp hike on 9 Dec",
+      "chg_bp": 0,
+      "key": "fedfunds",
+      "label": "Fed funds target, upper bound",
+      "level": 4.25,
+      "source": "Federal Reserve",
+      "unit": "%",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    }
+  ],
+  "numbers_note": "The S&P 500 (+1.17%), Nasdaq (+1.48%) and 10-year yield (+6bp) all passed the desk filter; the chip jump looks like a policy-headline bounce within a 50%-off-the-high Nvidia, not a change in the AI-funding worry.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The Dow rose 0.43% to 47,916.42, the S&P 500 1.17% to 6,974.07 and the Nasdaq 1.48% to 23,448.50, the biggest gains for the S&P 500 and Nasdaq since 27 Nov; the Philadelphia semiconductor index jumped 6% and Nvidia closed 3.4% higher.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-stocks-rally-powered-tech-shares"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The rally followed media reports that Trump told Xi on Tuesday the US was willing to export more chips to China; Nvidia is still about 50% below its October record close.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-stocks-rally-powered-tech-shares"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "Traders priced an 82.7% chance of a Fed hike of at least 25bp in January (CME FedWatch), up from 74.1% a week earlier, after New York Fed president Williams said higher borrowing costs would be needed.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-stocks-rally-powered-tech-shares"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "The dollar rose 0.8% to a fresh 21-month high and the euro hit its lowest since March last year, as bets grew that the gap between US and other countries' interest rates will widen.",
+      "url": "https://www.channelnewsasia.com/business/trading-day-stocks-bounce-back-dollar-surges-6721571"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "US retail sales were unchanged in November, as expected, as lower petrol prices offset strong gains elsewhere; core retail sales rose 0.7% against 0.4% forecast.",
+      "url": "https://www.businesstimes.com.sg/international/us-retail-sales-unchanged-november-expected"
+    }
+  ],
+  "published_at": "2026-12-17T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "Thu 17 Dec 05:00",
+      "title": "US stocks rally on chip shares",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-stocks-rally-powered-tech-shares"
+    },
+    {
+      "outlet": "Reuters (via CNA)",
+      "time_myt": "Thu 17 Dec 06:04",
+      "title": "Trading Day: stocks bounce, dollar surges",
+      "url": "https://www.channelnewsasia.com/business/trading-day-stocks-bounce-back-dollar-surges-6721571"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Wed 16 Dec",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Wed 16 Dec",
+      "title": "US retail sales flat in November",
+      "url": "https://www.businesstimes.com.sg/international/us-retail-sales-unchanged-november-expected"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "Wed 16 Dec",
+      "title": "FOMC statement 9 Dec",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    }
+  ],
+  "v": 1
+}

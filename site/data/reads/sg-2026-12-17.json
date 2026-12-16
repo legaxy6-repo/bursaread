@@ -1,0 +1,79 @@
+{
+  "area": "sg",
+  "calendar": [],
+  "corrections": [],
+  "covers": "SGX Wed 16 Dec close",
+  "date": "2026-12-17",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "status": "building",
+      "text": "Asian stocks bounced from an eight-month low on Wednesday, but the earlier near-2% slide shows how fragile sentiment is.",
+      "title": "Asia's AI trade under doubt",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asian-stocks-bounce-8-month-low-us-futures"
+    }
+  ],
+  "for_malaysia": "Singapore was flat while the KLCI fell 0.7%, so the day's weakness was Malaysia-specific as much as regional; the channel to watch is sentiment, with Singapore banks steady.",
+  "gaps": [
+    "USD/SGD not confirmed",
+    "SORA not confirmed",
+    "Singapore data calendar not confirmed"
+  ],
+  "headline": "The Straits Times Index slipped 0.1% to 4,754.8, a quiet day after Tuesday's 1.3% fall, with the three banks mixed.",
+  "numbers": [
+    {
+      "as_of": "Wed 16 Dec close",
+      "chg": -4.72,
+      "key": "sti",
+      "label": "Straits Times Index",
+      "level": 4754.8,
+      "pct": -0.1,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-dip-dfi-retail-drops-sti-down-0-1"
+    }
+  ],
+  "numbers_note": "The STI's 0.1% move is noise and below the filter; the regional picture (KLCI -0.7%, Hang Seng -0.8%) was weaker than Singapore.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The STI lost 0.1%, or 4.72 points, to finish at 4,754.8; DFI Retail fell 4% and was the worst performer.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-dip-dfi-retail-drops-sti-down-0-1"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "OCBC rose 0.6% to S$24.75 and UOB 0.5% to S$34, while DBS fell 0.4% to S$60.80.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-dip-dfi-retail-drops-sti-down-0-1"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "Regionally, the Hang Seng lost 0.8%, Malaysia's FBM KLCI declined 0.7% and Japan's Nikkei fell 0.3%.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-dip-dfi-retail-drops-sti-down-0-1"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "text": "MSCI Asia Pacific reversed most of an almost 2% decline on Wednesday, bouncing from an eight-month low.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asian-stocks-bounce-8-month-low-us-futures"
+    }
+  ],
+  "published_at": "2026-12-17T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Wed 16 Dec 18:35",
+      "title": "Singapore shares dip as DFI Retail drops",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-dip-dfi-retail-drops-sti-down-0-1"
+    },
+    {
+      "outlet": "Bloomberg (via The Business Times)",
+      "time_myt": "Wed 16 Dec 11:30",
+      "title": "Asian stocks bounce off 8-month low",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asian-stocks-bounce-8-month-low-us-futures"
+    }
+  ],
+  "v": 1
+}
