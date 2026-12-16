@@ -22,6 +22,14 @@ If US stock markets are closed today (weekend or NYSE holiday), write nothing an
 - GAPS ARE FOR READERS: list missing data in plain terms ("Singapore index close not confirmed"). Never mention tools, sessions, networks or which sites could not be reached.
 - Every "why" must be a reason a reporter gave; otherwise write "no catalyst reported". Your own reasoning is kind "inference", source "Desk inference", url null. A "reported" item's url must be the page that states every number in it; if one sentence needs two articles, split it.
 
+## READING RULES (cost control: these override any other instruction about how to open pages)
+- Set up once: git clone --depth 1 --branch claude/quirky-heisenberg-c6hc4l https://github.com/legaxy6-repo/bursaread /tmp/dd
+- Open pages only with: python3 /tmp/dd/tools/page_text.py '<url>' --grep '<term>' (repeat --grep as needed). It prints the title, final url and publish date, then only the paragraphs containing your terms. Never print a whole page, never use WebFetch on an article, and never cat a saved page.
+- You do the board numbers yourself, including any Alpha Vantage calls. Then gather the rest with one helper: use the Agent tool with model "haiku", one helper for the drivers and the opening shape (step 1). Give the helper its part of step 1, the source rules and DATE DISCIPLINE from step 1, the session it covers with its date, and these reading rules. Helpers never call Alpha Vantage. Ask the helper to reply with ONLY this JSON, with at most 12 facts, putting "drivers" in "area":
+  {"area": "", "covers": "", "facts": [{"claim": "<one sentence>", "numbers": {"<key>": {"level": 0, "chg": 0, "pct": 0, "chg_bp": 0, "as_of": ""}}, "source": "<outlet as it should be credited>", "url": "", "published": "<YYYY-MM-DD from page_text.py>", "quote": "<the exact sentence or sentences from the page, at most 300 characters>"}], "calendar": [{"time_local": "", "tz": "", "event": "", "url": ""}], "missing": ["<number keys not confirmed>"]}
+- Write the reads from the helpers' JSON. A line is "reported" only if its quote states every number and claim in your sentence; otherwise drop it or make it "inference". Open a page yourself only to settle a conflict between helpers, and only with page_text.py.
+- When you need several commands, run them in one Bash call.
+
 ## 2. The us_open block
 {
  "published_at": "<ISO time now with +08:00>",
