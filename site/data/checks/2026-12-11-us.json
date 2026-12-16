@@ -1,0 +1,80 @@
+{
+  "checked_at": "2026-12-12T00:05:00+08:00",
+  "date": "2026-12-11",
+  "docs": [
+    {
+      "doc": "reads/us-2026-12-11",
+      "errors": 1,
+      "items": 9,
+      "part": "us_open",
+      "published_at": "2026-12-11T22:55:00+08:00",
+      "status": "flagged",
+      "unverifiable": 2,
+      "verified": 6,
+      "warnings": 3
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+      "detail": "The Treasury table confirms the numbers (10Y 4.93% on 10 Dec vs 4.92% on 9 Dec; 2Y 4.78% both days), but it is a data table and does not say the rout 'was not a rates shock'. That conclusion should be labelled Desk inference.",
+      "doc": "reads/us-2026-12-11",
+      "item": "Treasuries were calm going into today: the 10Y par yield closed Thursday at 4.93% (+1bp) and the 2Y at 4.78% (unchanged), so the rout was not a rates shock.",
+      "part": "us_open",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "us_open.drivers[2]"
+    },
+    {
+      "checked_url": "https://www.devdiscourse.com/article/international/4020144-us-stocks-snapshot-wall-st-opens-muted-as-chip-recovery-met-with-ai-rate-hike-risks",
+      "detail": "The figure matches Reuters' opening snapshot, but it is an opening level rather than a close and its as_of does not say intraday.",
+      "doc": "reads/us-2026-12-11",
+      "item": "S&P 500 7,035.73, -10.8 (-0.15%), as of 'Fri 11 Dec open (Reuters snapshot)'",
+      "key": "sp500",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[0]"
+    },
+    {
+      "checked_url": null,
+      "detail": "A mid-session spot price, not a closing value, and its as_of does not say intraday.",
+      "doc": "reads/us-2026-12-11",
+      "item": "Gold US$3,713.13/oz, as of '09:46 ET spot'",
+      "key": "gold",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[2]"
+    },
+    {
+      "checked_url": null,
+      "detail": "Reuters supplies more than half of this section's reported items; the rest is the US Treasury table.",
+      "doc": "reads/us-2026-12-11",
+      "item": "US open section: 3 of 5 reported items come from Reuters (two syndicated copies plus the board row)",
+      "part": "us_open",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    }
+  ],
+  "run": "us_open",
+  "summary": "The US open section's index, Treasury and calendar figures match their sources; one sentence draws a conclusion the Treasury table doesn't state, and the oil and pre-market stock moves can't be confirmed because the cited page now shows a later version of the story.",
+  "unverifiable": [
+    {
+      "doc": "reads/us-2026-12-11",
+      "item": "Oil fell more than 5% after the US House passed an Iran resolution; Micron +2.9%, Broadcom +1.4%, Dell -6%, RH -6.9%; Warsh 'too high'",
+      "part": "us_open",
+      "reason": "The page at that address has since been replaced by Reuters' later opening snapshot, which contains none of these details; the earlier futures version could not be found, so these claims can't be confirmed or ruled out.",
+      "where": "us_open.drivers[1]"
+    },
+    {
+      "doc": "reads/us-2026-12-11",
+      "item": "Gold (US$/oz) 3,713.13, 09:46 ET spot",
+      "part": "us_open",
+      "reason": "live data feed, no page to check",
+      "where": "us_open.board[2]"
+    }
+  ],
+  "v": 1
+}

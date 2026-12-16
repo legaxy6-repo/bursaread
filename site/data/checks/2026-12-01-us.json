@@ -1,0 +1,102 @@
+{
+  "checked_at": "2026-12-01T23:49:24+08:00",
+  "date": "2026-12-01",
+  "docs": [
+    {
+      "doc": "reads/us-2026-12-01",
+      "errors": 0,
+      "items": 12,
+      "part": "us_open",
+      "published_at": "2026-12-01T22:48:00+08:00",
+      "status": "flagged",
+      "unverifiable": 2,
+      "verified": 9,
+      "warnings": 6
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": "https://www.thestandard.com.hk/finance/article/350172/SP-500-Nasdaq-open-higher-as-AI-stocks-continue-to-recover",
+      "detail": "An opening level, not a closing value, but its as_of does not say intraday. The figures match the Reuters story exactly.",
+      "doc": "reads/us-2026-12-01",
+      "item": "S&P 500 7,368.47, +23.7 (+0.32%), as of 09:30 ET open",
+      "key": "sp500",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[0]"
+    },
+    {
+      "checked_url": "https://www.thestandard.com.hk/finance/article/350172/SP-500-Nasdaq-open-higher-as-AI-stocks-continue-to-recover",
+      "detail": "An opening level, not a closing value, but its as_of does not say intraday. The figures match the Reuters story exactly.",
+      "doc": "reads/us-2026-12-01",
+      "item": "Nasdaq 24,566.44, +87.2 (+0.36%), as of 09:30 ET open",
+      "key": "nasdaq",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[1]"
+    },
+    {
+      "checked_url": "https://www.wptf.com/2026/12/01/wall-street-poised-to-open-with-gains-after-logging-third-straight-losing-month/",
+      "detail": "A morning price, not a settlement, but its as_of does not say intraday. The figure matches AP.",
+      "doc": "reads/us-2026-12-01",
+      "item": "Brent US$92.04, +1.60, as of 08:10 ET",
+      "key": "brent",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[2]"
+    },
+    {
+      "checked_url": null,
+      "detail": "A live spot price, not a closing value, but its as_of does not say intraday.",
+      "doc": "reads/us-2026-12-01",
+      "item": "Gold US$3,635.55, as of 09:46 ET (spot)",
+      "key": "gold",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[3]"
+    },
+    {
+      "checked_url": "https://www.wptf.com/2026/12/01/wall-street-poised-to-open-with-gains-after-logging-third-straight-losing-month/",
+      "detail": "AP, Reuters and CNA all say the interview is on Tuesday, but none of them gives a start time, so 'from about 22:00' MYT is not supported by a source.",
+      "doc": "reads/us-2026-12-01",
+      "item": "Jensen Huang's closed-door, under-oath interview with House committees; Tue 1 Dec, from about 22:00",
+      "part": "us_open",
+      "problem": "calendar",
+      "severity": "warning",
+      "where": "us_open.watch[0]"
+    },
+    {
+      "checked_url": null,
+      "detail": "Reuters supplies more than half of the section's reported items; the other 2 come from AP.",
+      "doc": "reads/us-2026-12-01",
+      "item": "US open section: 3 of 5 reported items cite Reuters (2 via The Standard, 1 via Yerepouni Daily News)",
+      "part": "us_open",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    }
+  ],
+  "run": "us_open",
+  "summary": "US open: 9 of 12 items match their sources and none is wrong. The S&P 500, Nasdaq, Brent, Nvidia and Treasury-yield figures all match Reuters and AP. 2 couldn't be checked (gold from a live feed, Marvell's results date) and there are 6 minor warnings on labelling, one unsourced start time and source mix.",
+  "unverifiable": [
+    {
+      "doc": "reads/us-2026-12-01",
+      "item": "Gold US$3,635.55 spot, 09:46 ET",
+      "part": "us_open",
+      "reason": "Live data feed, no page to check. The Reuters story says only 'around $3,650', which is not the same figure.",
+      "where": "us_open.board[3]"
+    },
+    {
+      "doc": "reads/us-2026-12-01",
+      "item": "Marvell Technology earnings, after the US close; Wed 2 Dec, after 05:00",
+      "part": "us_open",
+      "reason": "None of the linked stories mentions Marvell's results date, so the event could not be checked. The time conversion (16:00 New York = 05:00 MYT next day) is right.",
+      "where": "us_open.watch[2]"
+    }
+  ],
+  "v": 1
+}

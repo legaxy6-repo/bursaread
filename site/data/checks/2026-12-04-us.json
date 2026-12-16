@@ -1,0 +1,68 @@
+{
+  "checked_at": "2026-12-04T23:49:15+08:00",
+  "date": "2026-12-04",
+  "docs": [
+    {
+      "doc": "reads/us-2026-12-04",
+      "errors": 2,
+      "items": 7,
+      "part": "us_open",
+      "published_at": "2026-12-04T22:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 2,
+      "verified": 3,
+      "warnings": 1
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": "https://whtc.com/2026/12/04/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns/",
+      "detail": "The Reuters story (dated 4 Dec 2026) now gives 7:09 a.m. ET figures: Nasdaq 100 E-minis down 1.72%, S&P 500 E-minis down 0.54%, Dow E-minis up 0.17%; AMD down 5.5% and Nvidia down 3.1%. The 04:55 ET figures (2.19%, 0.97%, 6.3%, 4.3%) are not on the page. The WSJ report about OpenAI's Q4 revenue targets is on the page.",
+      "doc": "reads/us-2026-12-04",
+      "item": "At 04:55 ET Nasdaq 100 futures were down 2.19% and S&P 500 futures 0.97%; AMD fell 6.3% and Nvidia 4.3% before the bell.",
+      "part": "us_open",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "us_open.drivers[0]"
+    },
+    {
+      "checked_url": "https://whtc.com/2026/12/04/sp-500-futures-trim-losses-after-november-jobs-data/",
+      "detail": "The Reuters story confirms the jobs figures, the poll expectations and the 8:31 a.m. ET futures moves (Dow +0.21%, S&P 500 -0.41%, Nasdaq 100 -1.38%), but it does not forecast the shape of the open. That part should be labelled Desk inference.",
+      "doc": "reads/us-2026-12-04",
+      "item": "That points to a gap down for tech, a gap up for the Dow, and a smaller fall than overnight.",
+      "part": "us_open",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "us_open.drivers[2]"
+    },
+    {
+      "checked_url": null,
+      "detail": "2 of the 4 reported drivers (the BLS release and the Bloomberg story) could not be opened for checking, more than a third of the section.",
+      "doc": "reads/us-2026-12-04",
+      "item": "US open drivers",
+      "part": "us_open",
+      "problem": "low_verifiability",
+      "severity": "warning",
+      "where": "read"
+    }
+  ],
+  "run": "us_open",
+  "summary": "US open check: 3 of 7 items match their sources; two driver lines go beyond their Reuters pages (early futures and stock moves not on the page, and an opening forecast the story does not make), and two could not be opened.",
+  "unverifiable": [
+    {
+      "doc": "reads/us-2026-12-04",
+      "item": "BLS: nonfarm payrolls fell 6,000 in November and unemployment eased to 4.0% from 4.1%...",
+      "part": "us_open",
+      "reason": "The BLS site blocks automated reading. The -6,000 payrolls and the 4% jobless rate match the Reuters story, and BLS's own data series shows unemployment at 4.0% in November from 4.1% in October; the revisions and the hourly earnings figures could not be checked.",
+      "where": "us_open.drivers[1]"
+    },
+    {
+      "doc": "reads/us-2026-12-04",
+      "item": "Treasuries gained after the payrolls drop... Treasury's official 10-year closed at 5.08% on 3 Dec, the 2-year at 4.86%.",
+      "part": "us_open",
+      "reason": "Bloomberg's page blocks automated reading. The 3 Dec closes (10Y 5.08%, 2Y 4.86%) match the US Treasury's daily yield curve, which is a different page from the one cited.",
+      "where": "us_open.drivers[3]"
+    }
+  ],
+  "v": 1
+}

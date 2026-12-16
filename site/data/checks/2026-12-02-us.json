@@ -1,0 +1,109 @@
+{
+  "checked_at": "2026-12-02T23:49:12+08:00",
+  "date": "2026-12-02",
+  "docs": [
+    {
+      "doc": "reads/us-2026-12-02",
+      "errors": 1,
+      "items": 12,
+      "part": "us_open",
+      "published_at": "2026-12-02T22:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 3,
+      "verified": 8,
+      "warnings": 5
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": "https://kelo.com/2026/12/02/us-private-payrolls-increase-moderately-in-november-adp-says/",
+      "detail": "The figures (76,000; 80,000 forecast; October revised to 67,000 from 86,000; NFP +90,000; 4.1%) all match the Reuters story. But the story does not mention the Fed; the closest it says is that economists cautioned against putting too much weight on the report. \"Not enough to move the Fed debate\" should be marked Desk inference.",
+      "doc": "reads/us-2026-12-02",
+      "item": "ADP private payrolls rose 76,000 in November... Not enough to move the Fed debate; Friday's BLS report is expected to show NFP +90,000",
+      "part": "us_open",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "us_open.drivers[2]"
+    },
+    {
+      "checked_url": "https://www.thestandard.com.hk/finance/article/350287/SP-500-Nasdaq-open-lower-as-AI-rebound-fizzles-Fed-in-focus",
+      "detail": "This is an opening (not closing) figure but its as_of does not say \"intraday\".",
+      "doc": "reads/us-2026-12-02",
+      "item": "S&P 500 7,390.68, -13.5 (-0.18%), as_of 09:30 ET open",
+      "key": "sp500",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[0]"
+    },
+    {
+      "checked_url": "https://www.thestandard.com.hk/finance/article/350287/SP-500-Nasdaq-open-lower-as-AI-rebound-fizzles-Fed-in-focus",
+      "detail": "This is an opening (not closing) figure but its as_of does not say \"intraday\".",
+      "doc": "reads/us-2026-12-02",
+      "item": "Nasdaq 24,681.47, -118.6 (-0.48%), as_of 09:30 ET open",
+      "key": "nasdaq",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[1]"
+    },
+    {
+      "checked_url": "https://www.thestandard.com.hk/finance/article/350287/SP-500-Nasdaq-open-lower-as-AI-rebound-fizzles-Fed-in-focus",
+      "detail": "This is an opening (not closing) figure but its as_of does not say \"intraday\".",
+      "doc": "reads/us-2026-12-02",
+      "item": "Dow 50,952.09, +16.8 (+0.03%), as_of 09:30 ET open",
+      "key": "dow",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[2]"
+    },
+    {
+      "checked_url": null,
+      "detail": "This is an opening (not closing) figure but its as_of does not say \"intraday\".",
+      "doc": "reads/us-2026-12-02",
+      "item": "Gold US$3,655.01, as_of spot 2 Dec 14:47 (provider timestamp)",
+      "key": "gold",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[3]"
+    },
+    {
+      "checked_url": null,
+      "detail": "More than half of this section's reported items rely on one outlet (Reuters), and four rest on a single Reuters opening-bell story.",
+      "doc": "reads/us-2026-12-02",
+      "item": "US open: 5 of 6 reported items come from Reuters (4 via The Standard, 1 via KELO)",
+      "part": "us_open",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    }
+  ],
+  "run": "us_open",
+  "summary": "US open: the opening index levels, changes and ADP figures match their Reuters sources; one line adds a Fed judgement the ADP story does not make, opening figures are not labelled intraday, and the Nvidia item and gold price could not be checked.",
+  "unverifiable": [
+    {
+      "doc": "reads/us-2026-12-02",
+      "item": "Gold (US$/oz) 3,655.01",
+      "part": "us_open",
+      "reason": "live data feed, no page to check",
+      "where": "us_open.board[3]"
+    },
+    {
+      "doc": "reads/us-2026-12-02",
+      "item": "Nvidia is the AI-side catalyst: lawmakers ... say Huang acknowledged some Nvidia chips had been diverted to China",
+      "part": "us_open",
+      "reason": "the CNBC page blocks automated reading",
+      "where": "us_open.drivers[1]"
+    },
+    {
+      "doc": "reads/us-2026-12-02",
+      "item": "Jensen Huang's public Senate Banking Committee hearing, Thu 3 Dec",
+      "part": "us_open",
+      "reason": "no source link given and the hearing is not on any page checked",
+      "where": "us_open.watch[1]"
+    }
+  ],
+  "v": 1
+}

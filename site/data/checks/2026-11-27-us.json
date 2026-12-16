@@ -1,22 +1,94 @@
 {
-  "checked_at": "2026-11-27T16:07:00+08:00",
+  "checked_at": "2026-11-27T23:55:00+08:00",
   "date": "2026-11-27",
   "docs": [
     {
       "doc": "reads/us-2026-11-27",
       "errors": 0,
-      "items": 0,
+      "items": 8,
       "part": "us_open",
-      "published_at": null,
-      "status": "missing",
-      "unverifiable": 0,
-      "verified": 0,
-      "warnings": 0
+      "published_at": "2026-11-27T22:49:00+08:00",
+      "status": "flagged",
+      "unverifiable": 4,
+      "verified": 4,
+      "warnings": 4
     }
   ],
-  "flags": [],
+  "flags": [
+    {
+      "checked_url": null,
+      "detail": "This is a mid-session spot price, not a closing value, but its time stamp does not say \"intraday\".",
+      "doc": "reads/us-2026-11-27",
+      "item": "Gold (US$/oz) 3630, as of 09:48 ET spot",
+      "key": "gold",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[1]"
+    },
+    {
+      "checked_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611",
+      "detail": "This row matches the US Treasury's official 25 Nov close (4.85%, down 6bp from 4.91% on 24 Nov). The morning part of the same US read shows a different 10-year figure for 25 Nov (4.866%, -3bp, a mid-session CNBC reading), so the page carries two 10-year numbers for the same day. The Treasury figure here is the correct close.",
+      "doc": "reads/us-2026-11-27",
+      "item": "UST 10Y 4.85%, -6bp, Wed 25 Nov close (official)",
+      "key": "ust10",
+      "part": "us_open",
+      "problem": "owner_mismatch",
+      "severity": "warning",
+      "where": "us_open.board[0]"
+    },
+    {
+      "checked_url": null,
+      "detail": "Both reported drivers cite the same Dow Jones story carried by MarketScreener; only the 10-year row has a second source (US Treasury).",
+      "doc": "reads/us-2026-11-27",
+      "item": "US open: 2 of 3 reported items come from one Dow Jones story on MarketScreener",
+      "part": "us_open",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    },
+    {
+      "checked_url": "https://www.marketscreener.com/news/stock-futures-jump-as-ai-trade-set-for-rebound-update-ce7851d9df8ff521",
+      "detail": "The MarketScreener page behind both drivers refuses automated reading, so the futures moves, Nvidia, Kospi, gold, silver, yield and Fed-pricing figures could not be confirmed by anyone.",
+      "doc": "reads/us-2026-11-27",
+      "item": "US open: 2 of 3 reported items could not be checked",
+      "part": "us_open",
+      "problem": "low_verifiability",
+      "severity": "warning",
+      "where": "read"
+    }
+  ],
   "run": "us_open",
-  "summary": "The US open section for 27 Nov had not been written when this check ran, so there was nothing to check.",
-  "unverifiable": [],
+  "summary": "The US open note's 10-year Treasury row matches the official Treasury data and the half-day close time converts correctly, but the two news-based drivers could not be opened, so most of the opening figures are unconfirmed; four minor warnings, no errors.",
+  "unverifiable": [
+    {
+      "doc": "reads/us-2026-11-27",
+      "item": "AI rebound: Nasdaq futures up about 2%, S&P 500 futures up 1.4%, Dow futures up 1.2%, Nvidia up over 3%, Kospi +4.3%, gold +3.6%",
+      "part": "us_open",
+      "reason": "The site blocks automated reading (access denied).",
+      "where": "drivers[0]"
+    },
+    {
+      "doc": "reads/us-2026-11-27",
+      "item": "10-year yield rose more than 5.5bp to above 4.90%; 2-year toward 4.70%; 99% chance of a December hike (LSEG)",
+      "part": "us_open",
+      "reason": "The site blocks automated reading (access denied).",
+      "where": "drivers[1]"
+    },
+    {
+      "doc": "reads/us-2026-11-27",
+      "item": "Gold (US$/oz) 3630, 09:48 ET spot",
+      "part": "us_open",
+      "reason": "Live data feed, no page to check; the only reported gold figure (futures about US$3,660) is on a page that could not be read and is a different contract.",
+      "where": "us_open.board[1]"
+    },
+    {
+      "doc": "reads/us-2026-11-27",
+      "item": "Fed blackout begins Sat 28 Nov",
+      "part": "us_open",
+      "reason": "The date rests on the MarketScreener story, which could not be read.",
+      "where": "watch[1]"
+    }
+  ],
   "v": 1
 }

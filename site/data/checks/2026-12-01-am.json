@@ -1,0 +1,232 @@
+{
+  "checked_at": "2026-12-01T07:53:00+08:00",
+  "date": "2026-12-01",
+  "docs": [
+    {
+      "doc": "editions/2026-12-01",
+      "errors": 0,
+      "items": 38,
+      "part": "main",
+      "published_at": "2026-12-01T07:20:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 34,
+      "warnings": 4
+    },
+    {
+      "doc": "closes/2026-11-30",
+      "errors": 0,
+      "items": 13,
+      "part": "main",
+      "published_at": null,
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 13,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/us-2026-12-01",
+      "errors": 0,
+      "items": 16,
+      "part": "main",
+      "published_at": "2026-12-01T06:55:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 14,
+      "warnings": 2
+    },
+    {
+      "doc": "reads/cn-2026-12-01",
+      "errors": 0,
+      "items": 10,
+      "part": "main",
+      "published_at": "2026-12-01T06:55:00+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 10,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/jp-2026-12-01",
+      "errors": 0,
+      "items": 9,
+      "part": "main",
+      "published_at": "2026-12-01T06:55:00+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 9,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/sg-2026-12-01",
+      "errors": 0,
+      "items": 7,
+      "part": "main",
+      "published_at": "2026-12-01T06:55:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 6,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/eu-2026-12-01",
+      "errors": 1,
+      "items": 13,
+      "part": "main",
+      "published_at": "2026-12-01T06:55:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 12,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/gl-2026-12-01",
+      "errors": 3,
+      "items": 16,
+      "part": "main",
+      "published_at": "2026-12-01T06:55:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 11,
+      "warnings": 2
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks",
+      "detail": "The Reuters story on The Straits Times confirms the AI recovery and that Huang meets lawmakers behind closed doors on 1 Dec, but it does not say the interview will be under oath. That is in the Reuters story on CNA (nvidia-ceo-jensen-huangs-congressional-interview-be-under-oath).",
+      "doc": "reads/gl-2026-12-01",
+      "item": "AI stocks extended their recovery on Wall Street, while Huang's congressional interview on Tuesday will be under oath.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[1]"
+    },
+    {
+      "checked_url": "https://www.channelnewsasia.com/singapore/us-tariffs-singapore-rejects-claims-lawrence-wong-6592371",
+      "detail": "The CNA story supports Singapore contesting the tariff of up to 20%, but it says nothing about the US warning on Chinese rules. That is in the AFP story on FMT (us-warns-recent-beijing-rules-make-china-riskier-for-firms).",
+      "doc": "reads/gl-2026-12-01",
+      "item": "Singapore said it will vigorously contest a proposed US tariff of up to 20%, and Washington warned firms that new Chinese rules raise the ri",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[2]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-log-modest-november-loss-ai-concerns-spanish-elections-focus",
+      "detail": "The Reuters story on The Business Times gives the close of 643.92 and says European shares 'ended flat', but it does not give Friday's 643.85 or the +0.07 change.",
+      "doc": "reads/eu-2026-12-01",
+      "item": "Stoxx 600 643.92, +0.07, +0.01% (vs Fri 643.85)",
+      "key": "stoxx600",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "numbers[0]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-log-modest-november-loss-ai-concerns-spanish-elections-focus",
+      "detail": "Same as the Europe read: the page gives 643.92 and 'ended flat', but not Friday's 643.85 or the +0.07 change. The figure does match the Europe read.",
+      "doc": "reads/gl-2026-12-01",
+      "item": "Stoxx 600 643.92, +0.07, +0.01% (vs Fri 643.85)",
+      "key": "stoxx600",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "numbers[3]"
+    },
+    {
+      "checked_url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv",
+      "detail": "BNM's benchmark yield data was updated at 18:51 on 30 Nov and has 30 Nov closes: MGS 3Y 3.36% (0bp), 5Y 3.58% (+3bp), 10Y 3.80% (+1bp). With UST 10Y at 4.93%, the MGS–UST 10Y spread would be -113bp (+2bp from -115bp). The closes row is blank for these too.",
+      "doc": "editions/2026-12-01",
+      "item": "MGS closing yields for 30 Nov not yet published by BNM (MGS 3Y, 5Y, 10Y and the spread left blank)",
+      "part": "main",
+      "problem": "number_differs",
+      "severity": "warning",
+      "where": "gaps[0]"
+    },
+    {
+      "checked_url": null,
+      "detail": "No reported item in the edition gives the Fed funds rate (upper bound 4.00% now). The US read does, from the Federal Reserve page, so it could be added as a reported point.",
+      "doc": "editions/2026-12-01",
+      "item": "With the OPR at 2.75%, a Fed hike to a 4.25% upper bound would widen the policy gap to 150bp.",
+      "part": "main",
+      "problem": "inference_mislabelled",
+      "severity": "warning",
+      "where": "sections[1].points[3]"
+    },
+    {
+      "checked_url": "https://www.channelnewsasia.com/business/nvidia-ceo-jensen-huangs-congressional-interview-be-under-oath-6594001",
+      "detail": "The Reuters story on CNA says Tuesday's interview will be under oath but gives no start time, so 'from about 22:00' MYT is not on the page. No linked story gives a time.",
+      "doc": "editions/2026-12-01",
+      "item": "Jensen Huang's closed-door interview with House committees, under oath; Tue 1 Dec, from about 22:00",
+      "part": "main",
+      "problem": "calendar",
+      "severity": "warning",
+      "where": "calendar[0]"
+    },
+    {
+      "checked_url": "https://www.channelnewsasia.com/business/nvidia-ceo-jensen-huangs-congressional-interview-be-under-oath-6594001",
+      "detail": "The Reuters story on CNA says Tuesday's interview will be under oath but gives no start time, so 'from about 22:00' MYT is not on the page. No linked story gives a time.",
+      "doc": "reads/us-2026-12-01",
+      "item": "Jensen Huang's closed-door interview with House committees, under oath; Tue 1 Dec, from about 22:00",
+      "part": "main",
+      "problem": "calendar",
+      "severity": "warning",
+      "where": "calendar[0]"
+    },
+    {
+      "checked_url": "https://www.channelnewsasia.com/business/nvidia-ceo-jensen-huangs-congressional-interview-be-under-oath-6594001",
+      "detail": "The Reuters story on CNA says Tuesday's interview will be under oath but gives no start time, so 'from about 22:00' MYT is not on the page. No linked story gives a time.",
+      "doc": "reads/gl-2026-12-01",
+      "item": "Jensen Huang's closed-door interview with House committees, under oath; Tue 1 Dec, from about 22:00",
+      "part": "main",
+      "problem": "calendar",
+      "severity": "warning",
+      "where": "calendar[0]"
+    },
+    {
+      "checked_url": "https://www.freemalaysiatoday.com/category/business/2026/11/30/dollar-hovers-near-20-month-high-on-ai-rally-hawkish-fed-bets",
+      "detail": "The Reuters story on FMT says this week's JOLTS, ISM, ADP and payrolls reports will be watched, but it does not give the date or time of the ISM or JOLTS releases. The 23:00 MYT conversion of a 10am New York release is right for US winter time.",
+      "doc": "editions/2026-12-01",
+      "item": "ISM manufacturing (November) and JOLTS job openings (October); Tue 1 Dec, 23:00",
+      "part": "main",
+      "problem": "calendar",
+      "severity": "warning",
+      "where": "calendar[1]"
+    },
+    {
+      "checked_url": "https://www.freemalaysiatoday.com/category/business/2026/11/30/dollar-hovers-near-20-month-high-on-ai-rally-hawkish-fed-bets",
+      "detail": "The Reuters story on FMT says this week's JOLTS, ISM, ADP and payrolls reports will be watched, but it does not give the date or time of the ISM or JOLTS releases. The 23:00 MYT conversion of a 10am New York release is right for US winter time.",
+      "doc": "reads/us-2026-12-01",
+      "item": "ISM manufacturing (November) and JOLTS job openings (October); Tue 1 Dec, 23:00",
+      "part": "main",
+      "problem": "calendar",
+      "severity": "warning",
+      "where": "calendar[1]"
+    },
+    {
+      "checked_url": "https://www.freemalaysiatoday.com/category/business/2026/11/30/dollar-hovers-near-20-month-high-on-ai-rally-hawkish-fed-bets",
+      "detail": "The Reuters story on FMT says this week's JOLTS, ISM, ADP and payrolls reports will be watched, but it does not give the date or time of the ISM or JOLTS releases. The 23:00 MYT conversion of a 10am New York release is right for US winter time.",
+      "doc": "reads/gl-2026-12-01",
+      "item": "ISM manufacturing (November) and JOLTS job openings (October); Tue 1 Dec, 23:00",
+      "part": "main",
+      "problem": "calendar",
+      "severity": "warning",
+      "where": "calendar[1]"
+    },
+    {
+      "checked_url": null,
+      "detail": "No reported item in the Singapore read says the STI has few chip stocks; it is stated as fact. The Business Times close story lists banks, Jardine Matheson and Seatrium but does not describe the index's make-up.",
+      "doc": "reads/sg-2026-12-01",
+      "item": "A flat STI on a strong Asian day is not a warning sign by itself: the index has few chip stocks, so it missed the tech rebound",
+      "part": "main",
+      "problem": "inference_mislabelled",
+      "severity": "warning",
+      "where": "points[2]"
+    }
+  ],
+  "run": "am",
+  "summary": "109 of 122 items match their sources, including all seven ringgit rates against BNM's 5pm figures; 4 errors (two Global developments join facts from two different stories, and the Stoxx 600's +0.07 change is not on the cited page in the Europe and Global reads) and 9 warnings, among them BNM's 30 Nov MGS yields, which were published but left blank.",
+  "unverifiable": [],
+  "v": 1
+}

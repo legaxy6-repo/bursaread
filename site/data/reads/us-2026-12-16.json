@@ -198,5 +198,109 @@
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
     }
   ],
+  "us_open": {
+    "as_of": "Opening prints, 09:30–09:45 ET / 22:30–22:45 MYT (gold 10:01 ET; Brent 08:30 ET)",
+    "board": [
+      {
+        "as_of": "09:30 ET (open)",
+        "chg": 36.1,
+        "key": "sp500",
+        "label": "S&P 500",
+        "level": 6929.51,
+        "pct": 0.52,
+        "source": "Reuters (via The Business Times)",
+        "url": "https://www.businesstimes.com.sg/companies-markets/us-wall-street-opens-higher-ai-sector-recovers"
+      },
+      {
+        "as_of": "09:30 ET (open)",
+        "chg": 243.1,
+        "key": "nasdaq",
+        "label": "Nasdaq",
+        "level": 23349.53,
+        "pct": 1.05,
+        "source": "Reuters (via The Business Times)",
+        "url": "https://www.businesstimes.com.sg/companies-markets/us-wall-street-opens-higher-ai-sector-recovers"
+      },
+      {
+        "as_of": "09:30 ET (open)",
+        "chg": 54.1,
+        "key": "dow",
+        "label": "Dow",
+        "level": 47767.64,
+        "pct": 0.11,
+        "source": "Reuters (via The Business Times)",
+        "url": "https://www.businesstimes.com.sg/companies-markets/us-wall-street-opens-higher-ai-sector-recovers"
+      },
+      {
+        "as_of": "08:30 ET (before the open)",
+        "chg": 2.35,
+        "key": "brent",
+        "label": "Brent (US$/bbl)",
+        "level": 85.52,
+        "pct": 2.8,
+        "source": "Reuters (via Euronext)",
+        "url": "https://live.euronext.com/en/financial-news/oil-prices-rise-almost-3-middle-east-tanker-attacks"
+      },
+      {
+        "as_of": "10:01 ET; change vs 15 Dec daily price",
+        "chg": -50.19,
+        "key": "gold",
+        "label": "Gold (US$/oz)",
+        "level": 3645.45,
+        "pct": -1.36,
+        "source": "Alpha Vantage",
+        "url": null
+      }
+    ],
+    "drivers": [
+      {
+        "kind": "reported",
+        "source": "Reuters (via The Business Times)",
+        "text": "Gap up, tech-led: at the opening bell the S&P 500 was up 0.52% at 6,929.51, the Nasdaq up 1.05% at 23,349.53 and the Dow up 0.11% at 47,767.64. Reuters' reason: AI-linked stocks rebounded after the previous session's declines, with retail sales also being weighed.",
+        "url": "https://www.businesstimes.com.sg/companies-markets/us-wall-street-opens-higher-ai-sector-recovers"
+      },
+      {
+        "kind": "reported",
+        "source": "Reuters (via KELO)",
+        "text": "Rates are still the drag. Reuters says the flat retail print was in line with expectations, but fears about borrowing costs lingered: Tuesday's data showed producer inflation still elevated, reinforcing expectations of further Fed hikes after last week's consumer inflation data.",
+        "url": "https://kelo.com/2026/12/16/us-stock-futures-rise-as-ai-trade-recovers-data-on-tap/"
+      },
+      {
+        "kind": "reported",
+        "source": "US Census Bureau",
+        "text": "November retail sales were $748.7bn, virtually unchanged from October (±0.4%) and up 6.2% from a year earlier (±0.7%), not adjusted for prices. October's monthly gain was revised to 0.3% from 0.2%.",
+        "url": "https://www.census.gov/retail/sales.html"
+      },
+      {
+        "kind": "reported",
+        "source": "Federal Reserve",
+        "text": "Starting point for any further hike: the Fed raised its target range by 25bp to 4–4¼% on 9 December.",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+      }
+    ],
+    "for_tomorrow": "Desk inference: if the Nasdaq holds, Asian tech and Bursa's tech names get a better lead tomorrow, but the small Dow gain makes this too narrow to call a broad risk-on signal, and follow-through after the first prints is not yet confirmed. Hike expectations argue against much relief for the ringgit; firmer Brent helps Malaysian oil and gas names while adding to the inflation problem.",
+    "published_at": "2026-12-16T23:03:00+08:00",
+    "setup": "Wall Street opened higher, led by the Nasdaq (+1.05%) as AI-linked stocks rebounded from the previous session's fall, while the Dow managed only +0.11% and November retail sales came in flat.",
+    "watch": [
+      {
+        "event": "EIA weekly petroleum report (10:30 ET)",
+        "region": "US",
+        "time_myt": "Wed 16 Dec, 23:30",
+        "why": "Brent was up 2.8% before the open on tanker attacks and an industry report of a surprise crude draw (Reuters). An official draw would support that move and add to inflation worries; a build would undercut it."
+      },
+      {
+        "event": "US cash close (16:00 ET)",
+        "region": "US",
+        "time_myt": "Thu 17 Dec, 05:00",
+        "why": "A close with the Nasdaq holding its roughly 1% gain and the Dow joining in would confirm a real rebound. A faded Nasdaq or a red Dow would say this was only a bounce in AI names."
+      },
+      {
+        "event": "Weekly jobless claims (usual Thursday 08:30 ET slot)",
+        "region": "US",
+        "time_myt": "Thu 17 Dec, 21:30",
+        "why": "Low claims would reinforce the case for further Fed hikes and test the tech bounce; a clear rise would ease it."
+      }
+    ]
+  },
   "v": 1
 }

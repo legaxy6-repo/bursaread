@@ -1,0 +1,257 @@
+{
+  "checked_at": "2026-12-04T07:53:55+08:00",
+  "date": "2026-12-04",
+  "docs": [
+    {
+      "doc": "editions/2026-12-04",
+      "errors": 3,
+      "items": 40,
+      "part": "main",
+      "published_at": "2026-12-04T07:21:00+08:00",
+      "status": "flagged",
+      "unverifiable": 2,
+      "verified": 33,
+      "warnings": 2
+    },
+    {
+      "doc": "closes/2026-12-03",
+      "errors": 0,
+      "items": 12,
+      "part": "main",
+      "published_at": null,
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 12,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/us-2026-12-04",
+      "errors": 0,
+      "items": 17,
+      "part": "main",
+      "published_at": "2026-12-04T06:53:22+08:00",
+      "status": "flagged",
+      "unverifiable": 2,
+      "verified": 15,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/cn-2026-12-04",
+      "errors": 0,
+      "items": 8,
+      "part": "main",
+      "published_at": "2026-12-04T06:53:22+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 8,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/jp-2026-12-04",
+      "errors": 1,
+      "items": 10,
+      "part": "main",
+      "published_at": "2026-12-04T06:53:22+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 9,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/sg-2026-12-04",
+      "errors": 1,
+      "items": 10,
+      "part": "main",
+      "published_at": "2026-12-04T06:53:22+08:00",
+      "status": "flagged",
+      "unverifiable": 1,
+      "verified": 8,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/eu-2026-12-04",
+      "errors": 1,
+      "items": 9,
+      "part": "main",
+      "published_at": "2026-12-04T06:53:22+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 8,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/gl-2026-12-04",
+      "errors": 2,
+      "items": 17,
+      "part": "main",
+      "published_at": "2026-12-04T06:53:22+08:00",
+      "status": "flagged",
+      "unverifiable": 1,
+      "verified": 14,
+      "warnings": 0
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-nvidia-huang-6603466",
+      "detail": "The Reuters Wall Street story on CNA supports the S&P 500, Nvidia and chip-index figures, but it does not report Huang saying chips are being smuggled, nor tie the flat close to it; it says senators confronted him over his affair and asked whether Nvidia processors ended up in China. The smuggling remark is in the AFP story on CNA (nvidia-jensen-huang-us-senate-ai-chips-6602891).",
+      "doc": "editions/2026-12-04",
+      "item": "Wall Street ended flat (S&P 500 +0.06% to 7,405.98) after Jensen Huang told senators Nvidia chips are being smuggled; Nvidia fell 0.8%…",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "one_thing.steps[5]"
+    },
+    {
+      "checked_url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv",
+      "detail": "BNM's benchmark yield file was updated at 6:30pm on 3 Dec and already shows the 3 Dec close: MGS 10Y 3.82%, unchanged (0bp). The level matches, but +3bp is the 2 Dec move, and the 3 Dec close was published before the edition, so the gaps line 'MGS yields … for 3 Dec not yet published' does not hold. With the 3 Dec MGS close and the 5.08% UST 10Y on the board, the spread would be about −126bp.",
+      "doc": "editions/2026-12-04",
+      "item": "MGS 10Y 3.82% (+3bp), 2 Dec close (latest published; 3 Dec not out by 7:20am 4 Dec)",
+      "key": "mgs10",
+      "part": "main",
+      "problem": "number_differs",
+      "severity": "error",
+      "where": "rates[4]"
+    },
+    {
+      "checked_url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv",
+      "detail": "BNM's data (updated 6:30pm on 3 Dec) shows the 3 Dec MGS 5Y close at 3.58%, unchanged (0bp). The level matches; the +1bp change belongs to 2 Dec. (The MGS 3Y row, 3.37% unchanged, happens to match the 3 Dec close as well.)",
+      "doc": "editions/2026-12-04",
+      "item": "MGS 5Y 3.58% (+1bp), 2 Dec close (latest published; 3 Dec not out by 7:20am 4 Dec)",
+      "key": "mgs5",
+      "part": "main",
+      "problem": "number_differs",
+      "severity": "error",
+      "where": "rates[3]"
+    },
+    {
+      "checked_url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-nvidia-huang-6603466",
+      "detail": "The Reuters Wall Street story on CNA gives Nvidia −0.8% and the chip index +3.9%, but it does not mention Huang's smuggling admission or Asian chip stocks. The admission is in the AFP story on CNA; the Asian chip rally is in The Business Times STI report.",
+      "doc": "reads/gl-2026-12-04",
+      "item": "Huang's admission did not sink chips: Nvidia fell 0.8% but the chip index rose 3.9% and Asian chip stocks rallied.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[1]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europes-stoxx-600-ends-slightly-higher-defence-tech-offset-financials-slide",
+      "detail": "The Business Times copy of the Reuters report gives the 656.67 close but only says 'slightly higher'; the 0.1% rise is in the Reuters world markets story on CNA (stocks-rise-bitcoin-tumbles-encryption-worries-6600866), as the row's own label notes.",
+      "doc": "reads/gl-2026-12-04",
+      "item": "Stoxx 600 656.67, +0.1%, Thu 3 Dec close",
+      "key": "stoxx600",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "numbers[3]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europes-stoxx-600-ends-slightly-higher-defence-tech-offset-financials-slide",
+      "detail": "The Business Times copy of the Reuters report gives the 656.67 close but only says 'slightly higher'; the 0.1% rise is in the Reuters world markets story on CNA (stocks-rise-bitcoin-tumbles-encryption-worries-6600866), as the row's own label notes.",
+      "doc": "reads/eu-2026-12-04",
+      "item": "Stoxx 600 656.67, +0.1%, Thu 3 Dec close",
+      "key": "stoxx600",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "numbers[0]"
+    },
+    {
+      "checked_url": "https://www.channelnewsasia.com/business/dollar-climbs-fed-rate-hike-expectations-safe-haven-boost-6600766",
+      "detail": "Both figures are on the page, and it reports Katayama's agreement with Bessent, but it does not say the dollar eased after or because of the call; it reports the two side by side.",
+      "doc": "reads/jp-2026-12-04",
+      "item": "The dollar eased to 160.73 yen from Wednesday's four-month high of 161.47 after Katayama's call with Bessent.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[1]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-rise-amid-mixed-regional-showing-sti-0-8",
+      "detail": "Every Business Times figure matches (STI +0.8%, 42.09 points, 5,014.84; Seatrium +4%; OCBC +1.3%). The bracketed 5,020.14 (+0.95%) is not on this page; it is The Star's figure (fbm-klci-falls-for-third-straight-day-breaches-1600-level), quoted correctly but from another page.",
+      "doc": "reads/sg-2026-12-04",
+      "item": "The STI gained 0.8% (42.09 points) to 5,014.84; IG said the move was driven by the region… (The Star gave 5,020.14, +0.95%.)",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "points[0]"
+    },
+    {
+      "checked_url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv",
+      "detail": "BNM's benchmark yield file already holds the 3 Dec MGS closes, posted at 6:30pm on 3 Dec, so only the 3 Dec MYOR is still due on 4 Dec.",
+      "doc": "editions/2026-12-04",
+      "item": "BNM publishes MYOR and MGS closing yields for 3 Dec, Fri 4 Dec, time not stated",
+      "part": "main",
+      "problem": "calendar",
+      "severity": "warning",
+      "where": "calendar[1]"
+    },
+    {
+      "checked_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "detail": "The cited key interest rates page shows the current rates but not the next meeting date. The ECB's meeting calendar does list a monetary policy meeting on 16–17 Dec with a press conference on 17 Dec, so the date is right but the cited page does not show it.",
+      "doc": "editions/2026-12-04",
+      "item": "ECB decision, Thu 17 Dec, time not stated",
+      "part": "main",
+      "problem": "calendar",
+      "severity": "warning",
+      "where": "calendar[3]"
+    },
+    {
+      "checked_url": null,
+      "detail": "More than half of the read's reported items come from one outlet (Reuters).",
+      "doc": "reads/us-2026-12-04",
+      "item": "US read: 11 of 16 reported items are Reuters copies (9 via CNA, 2 via The Business Times)",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    }
+  ],
+  "run": "am",
+  "summary": "107 of 123 items match their sources, including all seven ringgit rates against BNM's 5pm figures, the OPR, the KLCI, CPO, Brent and every ECB cross; 8 errors: the edition's MGS 5Y and 10Y changes are 2 Dec moves although BNM had already posted 3 Dec closes (both unchanged), two lines credit Huang's smuggling remark to the Reuters Wall Street story rather than AFP, the Stoxx 600 0.1% rise and a Star STI figure sit on other pages than cited, and the Japan read ties the yen's rebound to the Katayama–Bessent call, which its source does not; 3 warnings and 6 items couldn't be checked.",
+  "unverifiable": [
+    {
+      "doc": "editions/2026-12-04",
+      "item": "Gold US$3,729.85, live spot 3 Dec 23:17 (intraday)",
+      "part": "main",
+      "reason": "Live data feed with no page to check, and no cited page in this read gives the same figure.",
+      "where": "markets[4]"
+    },
+    {
+      "doc": "editions/2026-12-04",
+      "item": "US November jobs report, Fri 4 Dec 21:30 MYT",
+      "part": "main",
+      "reason": "The BLS site blocks automated reading. The time converts correctly (8:30am New York), and the Reuters and Business Times stories confirm the report is due Friday.",
+      "where": "calendar[0]"
+    },
+    {
+      "doc": "reads/us-2026-12-04",
+      "item": "Initial jobless claims fell 10,000 to 181,000 in the week to 28 Nov",
+      "part": "main",
+      "reason": "The Labor Department site blocks automated reading. The Reuters dollar story on CNA gives the same 181,000 and 10,000 figures.",
+      "where": "developments[0]"
+    },
+    {
+      "doc": "reads/us-2026-12-04",
+      "item": "US November jobs report, Fri 4 Dec 21:30 MYT",
+      "part": "main",
+      "reason": "The BLS site blocks automated reading; the time converts correctly.",
+      "where": "calendar[0]"
+    },
+    {
+      "doc": "reads/gl-2026-12-04",
+      "item": "US November jobs report, Fri 4 Dec 21:30 MYT",
+      "part": "main",
+      "reason": "The BLS site blocks automated reading; the time converts correctly.",
+      "where": "calendar[0]"
+    },
+    {
+      "doc": "reads/sg-2026-12-04",
+      "item": "SORA 1.4008% (+3.51bp), value date 2 Dec",
+      "part": "main",
+      "reason": "The MAS statistics page only shows figures after a date range is chosen, so the cited page shows no figure to check.",
+      "where": "numbers[2]"
+    }
+  ],
+  "v": 1
+}

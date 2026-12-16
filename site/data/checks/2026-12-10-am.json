@@ -1,0 +1,228 @@
+{
+  "checked_at": "2026-12-10T07:51:45+08:00",
+  "date": "2026-12-10",
+  "docs": [
+    {
+      "doc": "editions/2026-12-10",
+      "errors": 0,
+      "items": 44,
+      "part": "main",
+      "published_at": "2026-12-10T07:18:41+08:00",
+      "status": "clean",
+      "unverifiable": 1,
+      "verified": 43,
+      "warnings": 0
+    },
+    {
+      "doc": "closes/2026-12-09",
+      "errors": 0,
+      "items": 18,
+      "part": "main",
+      "published_at": null,
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 18,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/us-2026-12-10",
+      "errors": 2,
+      "items": 18,
+      "part": "main",
+      "published_at": "2026-12-10T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 15,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/cn-2026-12-10",
+      "errors": 2,
+      "items": 9,
+      "part": "main",
+      "published_at": "2026-12-10T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 7,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/jp-2026-12-10",
+      "errors": 1,
+      "items": 12,
+      "part": "main",
+      "published_at": "2026-12-10T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 11,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/sg-2026-12-10",
+      "errors": 0,
+      "items": 8,
+      "part": "main",
+      "published_at": "2026-12-10T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 7,
+      "warnings": 2
+    },
+    {
+      "doc": "reads/eu-2026-12-10",
+      "errors": 1,
+      "items": 12,
+      "part": "main",
+      "published_at": "2026-12-10T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 11,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/gl-2026-12-10",
+      "errors": 2,
+      "items": 17,
+      "part": "main",
+      "published_at": "2026-12-10T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 14,
+      "warnings": 1
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": "https://www.channelnewsasia.com/world/us-fed-inflation-interest-rates-trump-pressure-6659911",
+      "detail": "The AFP story on CNA confirms the hike, that it follows September's, and at least two more increases projected for 2027, but it does not mention Thursday's CPI release. That part is in the Reuters story on CNA (fed-raises-interest-rates-us-stocks-wall-street-warsh-6660121) and the Business Times Fed story.",
+      "doc": "reads/us-2026-12-10",
+      "item": "Second hike of 2026 delivered; projections point to two more in 2027, and November CPI on Thursday tests that path.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[0]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/nvidia-files-latest-quarterly-report-final-sec-deadline-cuts-jensen-huangs-salary-us1",
+      "detail": "The Business Times (Bloomberg) story confirms the 10-Q filing before the 9 Dec deadline and the US$1 base salary, but gives no share-price move. The 2.3% rise is in the Reuters market wrap on CNA (fed-raises-interest-rates-us-stocks-wall-street-warsh-6660121).",
+      "doc": "reads/us-2026-12-10",
+      "item": "Nvidia filed its delayed 10-Q before the final SEC deadline on 9 Dec and Huang will take a US$1 base salary; shares rose 2.3% on the day.",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "developments[1]"
+    },
+    {
+      "checked_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+      "detail": "The yields match the Treasury curve (10Y 5.01 to 4.92, 2Y 4.83 to 4.78). But the line is marked as inference while citing US Treasury with a link, mixing a reported figure and a Desk view in one item. It should be split into a reported line and a 'Desk inference' line with no link.",
+      "doc": "reads/us-2026-12-10",
+      "item": "The 10-year Treasury yield fell 9bp to 4.92% and the 2-year fell 5bp to 4.78%; no reporter gave a reason... Desk inference: ...",
+      "part": "main",
+      "problem": "inference_mislabelled",
+      "severity": "warning",
+      "where": "points[4]"
+    },
+    {
+      "checked_url": "https://www.channelnewsasia.com/world/eu-tools-import-curbs-china-trade-war-risk-6658736",
+      "detail": "The cited AFP story on CNA covers only the EU import-curb tools. The US car-ban bill is in a separate CNA story (us-house-approves-chinese-car-ban-bill-fate-uncertain-in-senate-6660111), and US chip curbs are not on this page.",
+      "doc": "reads/cn-2026-12-10",
+      "item": "A US bill to bar Chinese cars and new EU emergency import-curb tools landed on the same day, on top of US chip curbs.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[0]"
+    },
+    {
+      "checked_url": "https://www.japantimes.co.jp/business/2026/12/09/china-producer-price-ease/",
+      "detail": "The Japan Times (AFP-Jiji) says November CPI came in at 0.6%, the lowest since July's 0.5%, so it fell from October rather than staying at 0.6%. The PPI part matches.",
+      "doc": "reads/cn-2026-12-10",
+      "item": "PPI at 5.3% is the first easing since July, even as the Middle East conflict keeps energy costs high; consumer inflation stays at 0.6%.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[1]"
+    },
+    {
+      "checked_url": "https://www.japantimes.co.jp/business/2026/12/09/economy/yen-defense-playbook-rewrite/",
+      "detail": "The Japan Times (Bloomberg) story confirms the rewritten playbook and the record ¥27 trillion, but has no USD/JPY level. The 161.2 figure comes from the ECB reference rates page (175.38 yen per euro / 1.0880 dollars per euro = 161.19).",
+      "doc": "reads/jp-2026-12-10",
+      "item": "USD/JPY edged up to about 161.2 on the ECB cross, while the Japan Times says authorities have rewritten their intervention playbook after...",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "developments[1]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-end-higher-defence-boost-ahead-fed-rate-decision",
+      "detail": "The Business Times (Reuters) story says the ECB is widely expected to raise rates by a quarter point next week, but gives no deposit-rate level. The 2.5% current rate is on the ECB data page, not this one.",
+      "doc": "reads/eu-2026-12-10",
+      "item": "Markets now expect a quarter-point rise next week, with the deposit rate at 2.5%.",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "developments[0]"
+    },
+    {
+      "checked_url": "https://www.channelnewsasia.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-6660076",
+      "detail": "The cited Reuters story on CNA is about Broadcom only: its first-quarter forecast of about US$38.7bn beat the US$37.21bn estimate. Tokyo Electron's near-9% fall and the Nvidia worries are in the Reuters story on The Star (asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh).",
+      "doc": "reads/gl-2026-12-10",
+      "item": "Tokyo Electron slid nearly 9% in morning trade on Nvidia filing and testimony worries, while Broadcom's forecast beat estimates after...",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[1]"
+    },
+    {
+      "checked_url": "https://www.channelnewsasia.com/world/eu-tools-import-curbs-china-trade-war-risk-6658736",
+      "detail": "The cited AFP story on CNA covers only the EU tools. The US House car-ban bill is in a separate CNA story (us-house-approves-chinese-car-ban-bill-fate-uncertain-in-senate-6660111).",
+      "doc": "reads/gl-2026-12-10",
+      "item": "A US House bill to ban Chinese cars and new EU import-curb tools landed the same day.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[3]"
+    },
+    {
+      "checked_url": null,
+      "detail": "Marked as Desk inference but states facts. No reported line in the Global read covers the BoJ poll, the ECB expectation or this being the second hike of 2026. They are reported in the Japan and Europe reads and in the CNA Fed stories.",
+      "doc": "reads/gl-2026-12-10",
+      "item": "The Fed delivered its second hike of 2026 and signalled more; economists unanimously expect the BoJ to hike on 17–18 Dec and the ECB is...",
+      "part": "main",
+      "problem": "inference_mislabelled",
+      "severity": "warning",
+      "where": "developments[0]"
+    },
+    {
+      "checked_url": null,
+      "detail": "Marked as Desk inference but states as fact that Anwar–Wong talks on a joint response took place last week. No reported line in this read supports it.",
+      "doc": "reads/sg-2026-12-10",
+      "item": "No new step reported this session after last week's Anwar–Wong talks on a joint response.",
+      "part": "main",
+      "problem": "inference_mislabelled",
+      "severity": "warning",
+      "where": "developments[1]"
+    },
+    {
+      "checked_url": null,
+      "detail": "The Business Times supplies 4 of the 7 reported items (points[0], points[2], developments[0], numbers[0]), more than half.",
+      "doc": "reads/sg-2026-12-10",
+      "item": "4 of 7 reported items are from The Business Times",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    }
+  ],
+  "run": "am",
+  "summary": "Morning check: all market figures, ringgit rates, MGS yields and Treasury yields match their sources; 8 lines in the area reads cite a page that doesn't contain part of what they say (mostly a detail taken from a different story), and 4 labels need tidying.",
+  "unverifiable": [
+    {
+      "doc": "editions/2026-12-10",
+      "item": "Gold (US$/oz) 3818.64, live spot, intraday",
+      "part": "main",
+      "reason": "live data feed, no page to check",
+      "where": "markets[4]"
+    }
+  ],
+  "v": 1
+}
