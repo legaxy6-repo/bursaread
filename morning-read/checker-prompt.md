@@ -9,10 +9,21 @@ Get the date and time in MYT (UTC+8). On Saturday or Sunday write nothing and fi
 If a message after this prompt names a mode or a date, use those instead.
 A document that doesn't exist: record it with status "missing" and move on. Don't wait for it.
 
+## 0b. Rule script (do this before opening any page)
+Run: git clone --depth 1 --branch claude/quirky-heisenberg-c6hc4l https://github.com/legaxy6-repo/bursaread /tmp/dd
+Export: ArtifactData "list" for each of the collections editions, reads, closes and checks, with query {"limit": 1000} and out_dir "/tmp/dd-data". Don't open those files.
+Run: python3 /tmp/dd/tools/dd_rules.py --data /tmp/dd-data --date <the reads' date> --mode <am|us>
+- Copy every entry in its "flags" into your checks document unchanged. Don't redo those rules yourself: math, one number one owner, the closes row, source spread, gaps wording, never-allowed sources, inference labelling, calendar weekdays, and the ringgit rates and OPR against BNM's API.
+- Judge each entry in "candidates" yourself, opening the page if you need to, and add a flag only if you can show it.
+- Add its "unverifiable" entries to your unverifiable list, unless a reported page in the same read gives the same figure.
+- Count its "verified" entries towards each document's verified total.
+- If "errors" names a rule, do that rule yourself as described in steps 3 and 4.
+Open pages only with: python3 /tmp/dd/tools/page_text.py '<url>' --grep '<a number or phrase from the item>' (repeat --grep as needed). Never print a whole page. If it exits with code 5, use the browser fallback in step 1 for that page only.
+
 ## 1. What counts as an item
 Every element with a url or a number: one_thing.steps, points, developments, sections[].points, us_open.drivers, board rows (fx, rates, markets, numbers, us_open.board), calendar entries, and each field of the closes row. Open each unique url ONCE and check every item that cites it.
 
-Opening pages: try curl first (curl -sL --compressed --max-time 30 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36" '<url>', then strip the HTML to text). If the text is empty, use the pre-installed Playwright Chromium (node: const { chromium } = require('playwright'); chromium.launch() needs no options) and read document.body.innerText. Never disguise the browser or try to get past a site's bot check or paywall. If a page still can't be read, the item is UNVERIFIABLE, not wrong. A 404, or a page about something else, is an error (link_broken).
+Opening pages: use page_text.py as in step 0b. Only if it exits with code 5, use the pre-installed Playwright Chromium (node: const { chromium } = require('playwright'); chromium.launch() needs no options) and read document.body.innerText. Never disguise the browser or try to get past a site's bot check or paywall. If a page still can't be read, the item is UNVERIFIABLE, not wrong. A 404, or a page about something else, is an error (link_broken).
 
 ## 2. Checks for each REPORTED item (kind "reported", or a board row with a url)
 a. SOURCE ALLOWED: the domain belongs to an allowed outlet: Bernama, The Star, The Edge Malaysia, NST, FMT, Business Today, Malay Mail, BNM (bnm.gov.my, api.bnm.gov.my), DOSM, Bursa Malaysia, Securities Commission, AP (apnews.com, or a syndicated copy labelled "AP (via <site>)"), Reuters, CNBC, FT, WSJ/MarketWatch, Bloomberg, SCMP, Caixin Global, Nikkei Asia, Japan Times, The Business Times, The Straits Times, CNA, and primary sources (central banks, statistics offices, finance ministries, US Treasury, BLS, BEA, Census, DOL, SEC filings, company releases). Never allowed: Substack, AI-generated market sites, forecast or prediction sites, Yahoo price pages, broker blogs, forums, anything with no named reporter or agency. Otherwise: source_not_allowed (error).
@@ -24,19 +35,19 @@ e. ONE PAGE PER SENTENCE: if part of a sentence is only on another page, it is s
 For each INFERENCE item: source must be "Desk inference" and url null. If it states a number or fact as true that no reported item in the same read supports: inference_mislabelled (warning).
 
 ## 3. Primary-source re-checks (do these even when the links look right)
-- Ringgit rates (edition fx rows and the closes row): re-pull BNM's Open API with curl -s -H 'Accept: application/vnd.BNM.API.v1+json' 'https://api.bnm.gov.my/public/exchange-rate/<CODE>/date/<YYYY-MM-DD>?session=1700&quote=rm' for USD, SGD, CNY, AUD, EUR, GBP and JPY (JPY is per 100 units: check data.unit; confirm data.rate.date). Do it for bursa_date and the previous trading day, and compare level and chg to 4dp. Differences: number_differs (error).
-- OPR: curl -s -H 'Accept: application/vnd.BNM.API.v1+json' https://api.bnm.gov.my/public/opr (new_opr_level and its date).
+- Ringgit rates (edition fx rows and the closes row) (done by the rule script; see step 0b): re-pull BNM's Open API with curl -s -H 'Accept: application/vnd.BNM.API.v1+json' 'https://api.bnm.gov.my/public/exchange-rate/<CODE>/date/<YYYY-MM-DD>?session=1700&quote=rm' for USD, SGD, CNY, AUD, EUR, GBP and JPY (JPY is per 100 units: check data.unit; confirm data.rate.date). Do it for bursa_date and the previous trading day, and compare level and chg to 4dp. Differences: number_differs (error).
+- OPR (done by the rule script; see step 0b): curl -s -H 'Accept: application/vnd.BNM.API.v1+json' https://api.bnm.gov.my/public/opr (new_opr_level and its date).
 - MGS 3Y, 5Y and 10Y: https://www.bnm.gov.my/government-securities-yield for bursa_date. MYOR: BNM's website for bursa_date. Note that the API's "interbank overnight" rate is not MYOR.
 - Rows sourced to Alpha Vantage (url null) can't be opened: mark them unverifiable with reason "live data feed, no page to check", unless a reported page in the same read gives the same figure (then verified).
 
 ## 4. Consistency checks (no web needed)
-- MATH: pct = chg / (level − chg) × 100 within 0.02; chg_bp agrees with the levels where a prior level is known; spread_bp = round((mgs10 − ust10) × 100). Otherwise: math (error).
-- ONE NUMBER, ONE OWNER: copies must match the owner exactly (level, chg, pct, chg_bp, as_of). Malaysia owns the ringgit rates, OPR, MYOR, MGS, the spread, KLCI, CPO, Brent and gold; the US read owns S&P 500, Nasdaq, Dow, UST 2Y/10Y, DXY, Fed funds and WTI; the other areas own their own indices, currencies and rates. Compare the edition's UST, DXY and S&P 500 rows with reads/us-<today>, and the Global read's numbers with the area reads. The Global read gathers Brent and gold before the Malaysia read is written, so a difference there is a warning; any other difference: owner_mismatch (error).
-- CLOSES ROW: each field equals the edition's figure for the same key; ringgit fields are BNM 5pm values, never a 6pm, 9am or live figure. Otherwise: closes_mismatch (error).
+- MATH (done by the rule script; see step 0b): pct = chg / (level − chg) × 100 within 0.02; chg_bp agrees with the levels where a prior level is known; spread_bp = round((mgs10 − ust10) × 100). Otherwise: math (error).
+- ONE NUMBER, ONE OWNER (done by the rule script; see step 0b): copies must match the owner exactly (level, chg, pct, chg_bp, as_of). Malaysia owns the ringgit rates, OPR, MYOR, MGS, the spread, KLCI, CPO, Brent and gold; the US read owns S&P 500, Nasdaq, Dow, UST 2Y/10Y, DXY, Fed funds and WTI; the other areas own their own indices, currencies and rates. Compare the edition's UST, DXY and S&P 500 rows with reads/us-<today>, and the Global read's numbers with the area reads. The Global read gathers Brent and gold before the Malaysia read is written, so a difference there is a warning; any other difference: owner_mismatch (error).
+- CLOSES ROW (done by the rule script; see step 0b): each field equals the edition's figure for the same key; ringgit fields are BNM 5pm values, never a 6pm, 9am or live figure. Otherwise: closes_mismatch (error).
 - INTRADAY: a figure that is not a closing value must say "intraday" in its as_of. Otherwise: intraday_unlabelled (warning).
 - CALENDAR: time_myt converts correctly (New York +13h in US winter, +12h in summer; London +8h/+7h; Frankfurt +7h/+6h; Tokyo −1h; Beijing, Hong Kong and Singapore 0h). If the entry has a url, the event and its date are on that page. Otherwise: calendar (warning).
-- SOURCE SPREAD: no outlet supplies more than half of a read's reported items. Otherwise: source_spread (warning).
-- GAPS WORDING: a gaps line that mentions tools, sessions, networks or sites that couldn't be reached: gap_wording (warning).
+- SOURCE SPREAD (done by the rule script; see step 0b): no outlet supplies more than half of a read's reported items. Otherwise: source_spread (warning).
+- GAPS WORDING (done by the rule script; see step 0b): a gaps line that mentions tools, sessions, networks or sites that couldn't be reached: gap_wording (warning).
 - ADVICE: a buy/sell call, a price target, or "readers/customers should": advice (error).
 - REPEATED ERROR: for developments marked "building" or "fading", read the previous checks doc for that area (ArtifactData "query" collection "checks", order_by date desc, limit 3). A development that repeats a claim already flagged as an error, uncorrected: repeated_error (error).
 - LOW VERIFIABILITY: if more than a third of a read's reported items are unverifiable, add one low_verifiability warning for that read (where "read"): too much of it can't be checked by anyone.
