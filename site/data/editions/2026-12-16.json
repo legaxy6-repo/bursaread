@@ -1,0 +1,585 @@
+{
+  "bursa_date": "2026-12-15",
+  "calendar": [
+    {
+      "event": "US retail sales (November)",
+      "region": "US",
+      "source": "US Census Bureau",
+      "time_myt": "Wed 16 Dec, 21:30",
+      "url": "https://www.census.gov/retail/marts/www/marts_current.pdf",
+      "why": "A strong print backs Fed-hike pricing and a firmer dollar against the ringgit; a weak one eases that."
+    },
+    {
+      "event": "Read-outs from the Trump–Xi talks and dinner (Tuesday, US time)",
+      "region": "US",
+      "source": "SCMP",
+      "time_myt": "Wed 16 Dec (time not stated)",
+      "url": "https://www.scmp.com/news/us/diplomacy/article/3377918/g20-miami-summit-opens-xi-jinping-and-donald-trump-prepare-meet-again",
+      "why": "A confirmed truce extension past 10 Jan eases tariff risk for the yuan, the ringgit and tech exporters; anything less puts it back on."
+    },
+    {
+      "event": "ECB rate decision and press conference",
+      "region": "EU",
+      "source": "ECB",
+      "time_myt": "Thu 17 Dec (time not stated)",
+      "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+      "why": "2027 guidance matters for EUR/MYR, and for European banks after their 2.6% fall on Tuesday."
+    },
+    {
+      "event": "Commerce Secretary Lutnick testifies to the Senate on China’s access to top AI chips",
+      "region": "US",
+      "source": "Reuters (via The Star)",
+      "time_myt": "Thu 17 Dec (time not stated)",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/15/asia-stocks-near-3-week-low-as-oracle-offers-little-relief-to-ai-worries",
+      "why": "A tougher line on export controls would hit sentiment in Bursa’s technology names; a softer one eases it."
+    },
+    {
+      "event": "Bank of Japan decision (meeting 17–18 Dec)",
+      "region": "JP",
+      "source": "Bank of Japan",
+      "time_myt": "Fri 18 Dec (time not stated)",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+      "why": "The rate call and guidance move the yen and so JPY/MYR; a sharp yen rally can also unsettle carry trades across Asia."
+    },
+    {
+      "event": "Malaysia November CPI and merchandise trade",
+      "region": "MY",
+      "source": "BNM",
+      "time_myt": "Fri 18 Dec (time not stated)",
+      "url": "https://data.bnm.gov.my/nsdp",
+      "why": "Hot CPI would push MGS yields up on OPR risk; weak exports would weigh on the ringgit."
+    },
+    {
+      "event": "FBM KLCI expands from 30 to 50 stocks",
+      "region": "MY",
+      "source": "The Star",
+      "time_myt": "Mon 21 Dec (start of trading)",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/04/bursa-names-20-new-fbm-klci-constituents",
+      "why": "Index-tracking money has to rebalance, so price moves in additions and existing members may be mechanical."
+    },
+    {
+      "event": "BNM official reserve assets as at 15 Dec",
+      "region": "MY",
+      "source": "BNM",
+      "time_myt": "Tue 22 Dec (time not stated)",
+      "url": "https://data.bnm.gov.my/nsdp",
+      "why": "A sizeable fall would raise the question of how much the ringgit’s stability against a strong dollar is costing."
+    }
+  ],
+  "corrections": [
+    {
+      "now": "Reuters (via The Star) confirms the backlog fell after new US rules on remote access to AI chips; that page does not give the two dollar figures",
+      "source": "Reuters (via The Star)",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/15/asia-stocks-near-3-week-low-as-oracle-offers-little-relief-to-ai-worries",
+      "was": "Oracle backlog fall to US$638bn from US$664bn, cited to a brokerage site's copy of a Reuters story",
+      "where": "Morning Read 15 Dec, One thing (Oracle backlog)"
+    },
+    {
+      "now": "Citation replaced: Reuters (via The Star) confirms new US rules on remote access to advanced AI chips; finer terms are not re-confirmed there",
+      "source": "Reuters (via The Star)",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/15/asia-stocks-near-3-week-low-as-oracle-offers-little-relief-to-ai-worries",
+      "was": "Terms of the November Commerce Department rule, cited to a brokerage site's copy of a Reuters story",
+      "where": "Morning Read 15 Dec, sections (US AI-chip rule)"
+    }
+  ],
+  "covers": "Bursa Tue 15 Dec close · Europe Tue 15 Dec close · US Tue 15 Dec close",
+  "date": "2026-12-16",
+  "desk": {
+    "check": [
+      "The bank's own AUD buy rate, which will be below BNM's middle rate",
+      "The deposit's maturity date and any early-withdrawal penalty",
+      "Today's BNM rate, since Tuesday's fix was set before the US selloff",
+      "US retail sales tonight at 21:30 MYT, which can move the dollar leg"
+    ],
+    "explain": "In ringgit terms, yes, a little: BNM's 5pm middle rate for the Aussie fell from 2.7140 to 2.6941 on Tuesday, so A$10,000 went from RM27,140 to RM26,941, about RM199 less. The US dollar rate barely moved (4.1750 to 4.1785), so this was not a general ringgit story. AUD/MYR is really two prices multiplied together: what a US dollar costs in ringgit and what an Aussie costs in US dollars, and it was the second one that fell, from about 0.650 to about 0.645. China published weak November data the same day and the Aussie is often traded as a China proxy, but that link is our reading, not a reported cause. The interest on the deposit hasn't changed; what moved is what it converts back into, and that only becomes a realised loss if the money is converted.",
+    "question": "The US dollar got more expensive but the Aussie got cheaper. Why, and is my Australian dollar deposit now worth less?"
+  },
+  "fx": [
+    {
+      "as_of": "15 Dec, BNM 5pm middle",
+      "chg": 0.0035,
+      "key": "usdmyr",
+      "label": "USD/MYR",
+      "level": 4.1785,
+      "pct": 0.08,
+      "source": "BNM",
+      "url": "https://api.data.gov.my/data-catalogue?id=exchangerates_daily_1700&sort=-date&limit=12"
+    },
+    {
+      "as_of": "15 Dec, BNM 5pm middle",
+      "chg": -0.001,
+      "key": "sgdmyr",
+      "label": "SGD/MYR",
+      "level": 3.2136,
+      "pct": -0.03,
+      "source": "BNM",
+      "url": "https://api.data.gov.my/data-catalogue?id=exchangerates_daily_1700&sort=-date&limit=12"
+    },
+    {
+      "as_of": "15 Dec, BNM 5pm middle",
+      "chg": -0.0002,
+      "key": "cnymyr",
+      "label": "CNY/MYR",
+      "level": 0.6238,
+      "pct": -0.03,
+      "source": "BNM",
+      "url": "https://api.data.gov.my/data-catalogue?id=exchangerates_daily_1700&sort=-date&limit=12"
+    },
+    {
+      "as_of": "15 Dec, BNM 5pm middle",
+      "chg": -0.0199,
+      "key": "audmyr",
+      "label": "AUD/MYR",
+      "level": 2.6941,
+      "pct": -0.73,
+      "source": "BNM",
+      "url": "https://api.data.gov.my/data-catalogue?id=exchangerates_daily_1700&sort=-date&limit=12"
+    },
+    {
+      "as_of": "15 Dec, BNM 5pm middle",
+      "chg": -0.0063,
+      "key": "eurmyr",
+      "label": "EUR/MYR",
+      "level": 4.4877,
+      "pct": -0.14,
+      "source": "BNM",
+      "url": "https://api.data.gov.my/data-catalogue?id=exchangerates_daily_1700&sort=-date&limit=12"
+    },
+    {
+      "as_of": "15 Dec, BNM 5pm middle",
+      "chg": -0.0175,
+      "key": "gbpmyr",
+      "label": "GBP/MYR",
+      "level": 5.3637,
+      "pct": -0.33,
+      "source": "BNM",
+      "url": "https://api.data.gov.my/data-catalogue?id=exchangerates_daily_1700&sort=-date&limit=12"
+    },
+    {
+      "as_of": "15 Dec, BNM 5pm middle",
+      "chg": 0.002,
+      "key": "jpymyr100",
+      "label": "JPY/MYR (per 100)",
+      "level": 2.5824,
+      "pct": 0.08,
+      "source": "BNM",
+      "url": "https://api.data.gov.my/data-catalogue?id=exchangerates_daily_1700&sort=-date&limit=12"
+    },
+    {
+      "as_of": "15 Dec close not confirmed",
+      "chg": null,
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": null,
+      "pct": null,
+      "source": "",
+      "url": null
+    }
+  ],
+  "gaps": [
+    "Dollar index close for 15 Dec not confirmed",
+    "MYOR for 15 Dec not yet published",
+    "Gold close not confirmed; row shows live spot",
+    "Outcome of Trump–Xi talks not confirmed at time of writing"
+  ],
+  "headline": "Bursa closed flat and the ringgit barely moved against the dollar on Tuesday, then Europe and Wall Street both fell more than 1% and Brent settled at US$83.17.",
+  "learn": {
+    "answer": "It rises to about 2.7206 (4.2200 × 0.6447), up roughly 1%. The Aussie did nothing; the move is entirely a weaker ringgit against the US dollar passing through the cross.",
+    "body": "Most currency pairs against the ringgit are built through the US dollar. AUD/MYR is roughly USD/MYR (ringgit per US dollar) multiplied by AUD/USD (US dollars per Aussie). On Monday that was 4.1750 × 0.6501 ≈ 2.7140; on Tuesday it was 4.1785 × 0.6447 ≈ 2.6941. USD/MYR rose 0.08% while the implied AUD/USD fell about 0.8%, and the two add up to the roughly 0.73% fall in AUD/MYR. So when a customer asks why a cross moved, first split it into its legs: here almost all of it was the Aussie and almost none was the ringgit.",
+    "concept": "Cross rates: AUD/MYR is two trades in one",
+    "question": "If AUD/USD stays at 0.6447 tomorrow but USD/MYR rises to 4.2200, what happens to AUD/MYR?"
+  },
+  "markets": [
+    {
+      "as_of": "15 Dec close (range 1,519.95–1,529.46)",
+      "chg": -1.07,
+      "key": "klci",
+      "label": "FBM KLCI",
+      "level": 1522.6,
+      "pct": -0.07,
+      "source": "Bernama",
+      "url": "https://www.bernama.com/en/market/news.php?id=2648430"
+    },
+    {
+      "as_of": "Tue 15 Dec close",
+      "chg": -91.12,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 6893.46,
+      "pct": -1.3,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/oracle-jumps-us-stocks-decline-oil-weighs"
+    },
+    {
+      "as_of": "15 Dec settle; change vs 14 Dec close of 84.78",
+      "chg": -1.61,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": 83.17,
+      "pct": -1.9,
+      "source": "AP (via WHDH)",
+      "url": "https://whdh.com/news/stocks-fall-again-on-wall-street-as-big-tech-remains-unsteady/"
+    },
+    {
+      "as_of": "15 Dec close, February 2027 contract",
+      "chg": 17,
+      "key": "cpo_3m",
+      "label": "CPO 3rd month (RM/t)",
+      "level": 4314,
+      "pct": 0.4,
+      "source": "Bernama",
+      "url": "https://www.bernama.com/en/market/news.php?id=2648533"
+    },
+    {
+      "as_of": "Live spot, 16 Dec 07:14 MYT (intraday)",
+      "chg": null,
+      "key": "gold",
+      "label": "Gold (US$/oz)",
+      "level": 3699.56,
+      "pct": null,
+      "source": "Alpha Vantage",
+      "url": null
+    }
+  ],
+  "numbers_note": "Desk read: the moves that matter were AUD/MYR (−0.73%) and the 1%+ falls in Europe and the US; USD/MYR, the 10-year MGS and the KLCI were noise, and they were all set before the worst of the overnight selling.",
+  "one_thing": {
+    "steps": [
+      {
+        "fact": "The FBM KLCI closed 1.07 points lower at 1,522.60 after trading between 1,519.95 and 1,529.46, with late buying in heavyweights paring losses tied to thin participation and renewed selling in global chip stocks.",
+        "kind": "reported",
+        "node": "Bursa Tue",
+        "source": "Bernama",
+        "url": "https://www.bernama.com/en/market/news.php?id=2648430"
+      },
+      {
+        "fact": "The Stoxx 600 closed down 1.2% at 634.71, its lowest close in almost three weeks, with banks down 2.6% on a selloff that came with weak German investor morale and renewed rate uncertainty after hawkish Fed signals.",
+        "kind": "reported",
+        "node": "Europe Tue",
+        "source": "Reuters (via Devdiscourse)",
+        "url": "https://www.devdiscourse.com/article/international/4021602-europes-stoxx-600-drop-over-1-on-bank-sector-losses-weak-data"
+      },
+      {
+        "fact": "The S&P 500 fell 1.3% to 6,893.46 and the Dow 1.6% to 47,713.51 on worries about AI profitability, sticky inflation and interest rates, even though Oracle jumped 9.9%.",
+        "kind": "reported",
+        "node": "US Tue",
+        "source": "AP (via WHDH)",
+        "url": "https://whdh.com/news/stocks-fall-again-on-wall-street-as-big-tech-remains-unsteady/"
+      },
+      {
+        "fact": "The S&P 500 ETF (SPY) traded as high as 710.56, about 1.9% above Monday's close, before finishing at 688.57, down 1.27%: an early rally that fully reversed.",
+        "kind": "reported",
+        "node": "US Tue, the path",
+        "source": "Alpha Vantage",
+        "url": null
+      },
+      {
+        "fact": "BNM's 5pm USD/MYR middle rate was 4.1785 against 4.1750 on Monday, a 0.08% move, which is noise.",
+        "kind": "reported",
+        "node": "Ringgit Tue",
+        "source": "BNM",
+        "url": "https://api.data.gov.my/data-catalogue?id=exchangerates_daily_1700&sort=-date&limit=12"
+      },
+      {
+        "fact": "The 10-year MGS closed at 3.83%, unchanged from its last trade on 11 December, so local bonds gave no stress signal.",
+        "kind": "reported",
+        "node": "MGS Tue",
+        "source": "BNM",
+        "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+      },
+      {
+        "fact": "Bursa and BNM's 5pm fix were both done before Europe's close and the whole US selloff, so Tuesday's calm Malaysian numbers say nothing yet about how local markets take that fall. Read this morning's open against the overnight move, and separate the channels: AI selling hits Bursa's tech names through sentiment, Fed-hike pricing hits the ringgit through the dollar, and cheaper oil hits oil-and-gas earnings.",
+        "kind": "inference",
+        "node": "So what",
+        "source": "Desk inference",
+        "url": null
+      }
+    ],
+    "title": "A quiet Malaysian day, then the selling came after the close"
+  },
+  "published_at": "2026-12-16T07:19:01+08:00",
+  "rates": [
+    {
+      "as_of": "MPC 5 Nov 2026 (held)",
+      "chg_bp": 0,
+      "key": "opr",
+      "label": "OPR",
+      "level": 2.75,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://www.bnm.gov.my/-/monetary-policy-statement-05112026"
+    },
+    {
+      "as_of": "15 Dec rate not yet published; 14 Dec was 2.75%",
+      "chg_bp": null,
+      "key": "myor",
+      "label": "MYOR (overnight)",
+      "level": null,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/myor_daily.csv"
+    },
+    {
+      "as_of": "15 Dec close, vs 3.36% on 14 Dec",
+      "chg_bp": -1,
+      "key": "mgs3",
+      "label": "MGS 3Y",
+      "level": 3.35,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "15 Dec close, vs 3.55% on 14 Dec (BNM's own change column shows −1bp)",
+      "chg_bp": -3,
+      "key": "mgs5",
+      "label": "MGS 5Y",
+      "level": 3.52,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "15 Dec close, vs last trade 3.83% on 11 Dec",
+      "chg_bp": 0,
+      "key": "mgs10",
+      "label": "MGS 10Y",
+      "level": 3.83,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "Tue 15 Dec par yield curve, vs 4.72% on Mon 14 Dec",
+      "chg_bp": -5,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.67,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Tue 15 Dec par yield curve, vs 4.86% on Mon 14 Dec",
+      "chg_bp": -2,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 4.84,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "15 Dec closes: MGS 3.83% less UST 4.84%",
+      "chg_bp": null,
+      "key": "spread_bp",
+      "label": "MGS–UST 10Y spread",
+      "level": -101,
+      "source": "Desk calc",
+      "unit": "bp",
+      "url": null
+    }
+  ],
+  "sections": [
+    {
+      "headline": "The pressure on the ringgit is still a Fed story; nothing local has changed.",
+      "key": "rates_ringgit",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "Bernama (via Malay Mail)",
+          "text": "St. Louis Fed president Alberto Musalem said financial conditions are not restrictive, so the Fed could raise rates to bring inflation back to its 2% target.",
+          "url": "https://www.malaymail.com/news/money/2026/12/15/ringgit-closes-lower-against-us-dollar-ahead-of-key-us-producer-price-data/247308"
+        },
+        {
+          "kind": "reported",
+          "source": "Bernama (via FMT)",
+          "text": "The ringgit ended 6pm trade at 4.1755/4.1810 against 4.1720/4.1765 on Monday, with Bank Muamalat chief economist Afzanizam Rashid saying it remained under pressure over the Fed's policy direction in 2027.",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/15/ringgit-mostly-higher-against-major-currencies-marginally-down-vs-greenback"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "The top of the Fed range (4.25%) is 150bp above the 2.75% OPR, while the 3-year MGS at 3.35% is not pricing anything dramatic from BNM. For now the adjustment has to show up in the currency or not at all; a 5bp dip in the US 2-year on one bad equity day does not change that.",
+          "url": null
+        }
+      ],
+      "title": "Fed & BNM",
+      "trigger": "Fed speaker hawkish; UST 2Y −5bp"
+    },
+    {
+      "headline": "China's November data disappointed, and the Aussie fell far more than the yuan against the ringgit.",
+      "key": "china",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "AP (via KSAT)",
+          "text": "China's November data mostly missed forecasts: fixed-asset investment fell 8.9% year on year in January–November and November retail sales rose just 0.5%.",
+          "url": "https://www.ksat.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
+        },
+        {
+          "kind": "reported",
+          "source": "AP (via KSAT)",
+          "text": "The Hang Seng fell 1% to 22,113.63 on Tuesday while the Shanghai Composite rose 0.1% to 3,627.67.",
+          "url": "https://www.ksat.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "CNY/MYR moved −0.03% while AUD/MYR moved −0.73%. A tightly managed yuan is a poor gauge of China worries; the Aussie is where that trade usually shows up. We have no reporter-stated cause for the Aussie fall from an approved source, so treat the link as a hypothesis.",
+          "url": null
+        }
+      ],
+      "title": "China",
+      "trigger": "November activity data released 15 Dec"
+    },
+    {
+      "headline": "Foreigners are still net sellers, going into a mechanical index reshuffle next Monday.",
+      "key": "flows",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "Bernama",
+          "text": "Bernama reported December's cumulative net foreign outflow from Bursa is approaching RM1 billion; on Tuesday losers outnumbered gainers 477 to 407.",
+          "url": "https://www.bernama.com/en/market/news.php?id=2648430"
+        },
+        {
+          "kind": "reported",
+          "source": "The Star",
+          "text": "The FBM KLCI expands to 50 stocks from 21 December, with the 20 new constituents entering at 50% of their final weight and the rest applied at the June 2027 review.",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/04/bursa-names-20-new-fbm-klci-constituents"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "This week, separate rebalancing flow from conviction. A stock jumping or dropping into 21 December may say more about index trackers than about foreign appetite for Malaysia.",
+          "url": null
+        }
+      ],
+      "title": "Foreign flows",
+      "trigger": "Foreign net selling reported by Bernama"
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "AP (via WHDH)",
+      "time_myt": "16 Dec",
+      "title": "Wall Street falls again as Big Tech stays unsteady",
+      "url": "https://whdh.com/news/stocks-fall-again-on-wall-street-as-big-tech-remains-unsteady/"
+    },
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "16 Dec, 05:38",
+      "title": "Oracle jumps but US stocks fall",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/oracle-jumps-us-stocks-decline-oil-weighs"
+    },
+    {
+      "outlet": "Reuters (via Devdiscourse)",
+      "time_myt": "16 Dec, 01:38",
+      "title": "Stoxx 600 drops over 1% on bank losses and weak data",
+      "url": "https://www.devdiscourse.com/article/international/4021602-europes-stoxx-600-drop-over-1-on-bank-sector-losses-weak-data"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "15 Dec close",
+      "title": "Daily par yield curve, December 2026",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "15 Dec, evening",
+      "title": "CPO futures close higher on weaker output, fuel demand",
+      "url": "https://www.bernama.com/en/market/news.php?id=2648533"
+    },
+    {
+      "outlet": "Bernama (via FMT)",
+      "time_myt": "15 Dec, 18:36",
+      "title": "Ringgit mostly higher against majors, marginally down against the dollar",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/15/ringgit-mostly-higher-against-major-currencies-marginally-down-vs-greenback"
+    },
+    {
+      "outlet": "Bernama (via Malay Mail)",
+      "time_myt": "15 Dec, evening",
+      "title": "Ringgit closes lower against the dollar ahead of US producer prices",
+      "url": "https://www.malaymail.com/news/money/2026/12/15/ringgit-closes-lower-against-us-dollar-ahead-of-key-us-producer-price-data/247308"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "15 Dec, evening",
+      "title": "Bursa ends flat despite higher volume",
+      "url": "https://www.bernama.com/en/market/news.php?id=2648430"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "15 Dec, 17:00",
+      "title": "5pm exchange rates, daily series",
+      "url": "https://api.data.gov.my/data-catalogue?id=exchangerates_daily_1700&sort=-date&limit=12"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "15 Dec",
+      "title": "Benchmark government bond yields, daily",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "15 Dec",
+      "title": "MYOR daily series",
+      "url": "https://data.bnm.gov.my/dataset/myor_daily.csv"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "15 Dec",
+      "title": "National summary data page and release calendar",
+      "url": "https://data.bnm.gov.my/nsdp"
+    },
+    {
+      "outlet": "AP (via KSAT)",
+      "time_myt": "15 Dec, 15:36",
+      "title": "Asian stocks drop after Wall Street; weak China data",
+      "url": "https://www.ksat.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
+    },
+    {
+      "outlet": "SCMP",
+      "time_myt": "15 Dec, 11:25",
+      "title": "Trump hosts Xi and G20 leaders; truce extension expected",
+      "url": "https://www.scmp.com/news/us/diplomacy/article/3377918/g20-miami-summit-opens-xi-jinping-and-donald-trump-prepare-meet-again"
+    },
+    {
+      "outlet": "Reuters (via The Star)",
+      "time_myt": "15 Dec, 10:25",
+      "title": "Asian stocks near three-week low as Oracle offers little relief",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/15/asia-stocks-near-3-week-low-as-oracle-offers-little-relief-to-ai-worries"
+    },
+    {
+      "outlet": "Bank of Japan",
+      "time_myt": "Schedule",
+      "title": "Monetary policy meeting dates",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Schedule",
+      "title": "Governing Council meeting calendar",
+      "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+    },
+    {
+      "outlet": "US Census Bureau",
+      "time_myt": "Schedule",
+      "title": "Advance retail sales release schedule",
+      "url": "https://www.census.gov/retail/marts/www/marts_current.pdf"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "4 Dec",
+      "title": "Bursa names 20 new FBM KLCI constituents",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/04/bursa-names-20-new-fbm-klci-constituents"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "5 Nov, 15:00",
+      "title": "Monetary Policy Statement, 5 November 2026",
+      "url": "https://www.bnm.gov.my/-/monetary-policy-statement-05112026"
+    }
+  ],
+  "v": 1
+}
