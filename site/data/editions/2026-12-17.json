@@ -1,0 +1,589 @@
+{
+  "bursa_date": "2026-12-16",
+  "calendar": [
+    {
+      "event": "Bank of Japan policy meeting, day 1 of 2",
+      "region": "JP",
+      "source": "Bank of Japan",
+      "time_myt": "Thu 17 Dec, time not stated",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+      "why": "A firmer yen after Friday's outcome would lift JPY/MYR; dollar/yen is already above 162."
+    },
+    {
+      "event": "ECB rate decision and press conference; a 25bp hike is widely expected",
+      "region": "EU",
+      "source": "European Central Bank",
+      "time_myt": "Thu 17 Dec, time not stated",
+      "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+      "why": "With a hike expected, guidance matters more: a soft tone would weigh on the euro and EUR/MYR and can add to dollar strength."
+    },
+    {
+      "event": "Bank of England rate decision (markets priced about a one-in-five chance of a hike as of Wednesday)",
+      "region": "EU",
+      "source": "Reuters (via CNA)",
+      "time_myt": "Thu 17 Dec, time not stated",
+      "url": "https://www.channelnewsasia.com/business/trading-day-stocks-bounce-back-dollar-surges-6721571",
+      "why": "A surprise hike would push GBP/MYR up; a hold with dovish guidance would extend the pound's softness."
+    },
+    {
+      "event": "Philadelphia Fed business index, December",
+      "region": "US",
+      "source": "Reuters (via CNA)",
+      "time_myt": "Thu 17 Dec, time not stated",
+      "url": "https://www.channelnewsasia.com/business/trading-day-stocks-bounce-back-dollar-surges-6721571",
+      "why": "A strong print feeds January hike pricing, the dollar and US yields; a weak one is the ringgit's easier outcome."
+    },
+    {
+      "event": "DOSM November CPI and external trade, listed for release no later than 18 Dec",
+      "region": "MY",
+      "source": "DOSM",
+      "time_myt": "Fri 18 Dec, time not stated",
+      "url": "https://www.dosm.gov.my/portal-main/arc",
+      "why": "An inflation surprise would change how the market prices BNM against a hiking Fed; exports test whether the E&E cycle is still supporting the ringgit."
+    },
+    {
+      "event": "Bank of Japan decision, day 2 of 2",
+      "region": "JP",
+      "source": "Bank of Japan",
+      "time_myt": "Fri 18 Dec, time not stated",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+      "why": "The outcome and guidance set the yen leg for JPY/MYR and can shift the broader dollar."
+    }
+  ],
+  "corrections": [
+    {
+      "now": "Figures stand; the story is on The Business Times",
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europes-stoxx-600-drop-over-1-bank-sector-losses-weak-data",
+      "was": "Stoxx 600 close of 634.71 (−1.2%) cited to a copy on Devdiscourse, which is not an allowed outlet",
+      "where": "Morning Read 16 Dec, Europe step"
+    },
+    {
+      "now": "The AP page supports the US$83.17 settle and the 1.9% fall only; the dollar change should not be attributed to it",
+      "source": "AP (via WHDH)",
+      "url": "https://whdh.com/news/stocks-fall-again-on-wall-street-as-big-tech-remains-unsteady/",
+      "was": "Brent change of −US$1.61 versus 84.78, presented against an AP link that states neither number",
+      "where": "Morning Read 16 Dec, Brent row"
+    },
+    {
+      "now": "Fixed-asset investment −8.9% (January–November) and November retail sales +0.5% confirmed",
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/asia/east-asia/chinas-economy-limps-towards-year-end-as-trade-risks-mount",
+      "was": "China's November data cited to an AP link that was later replaced by a different story",
+      "where": "Morning Read 16 Dec, China section"
+    },
+    {
+      "now": "Levels withdrawn as unconfirmed; The Business Times reports a 0.9% Hang Seng fall that day",
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-retreat-regional-indices-end-red-sti-falls-1-3",
+      "was": "Hang Seng 22,113.63 (−1%) and Shanghai Composite 3,627.67 (+0.1%) on Tue 15 Dec",
+      "where": "Morning Read 16 Dec, China section"
+    }
+  ],
+  "covers": "Bursa Wed 16 Dec close · Europe Wed 16 Dec close · US Wed 16 Dec close",
+  "date": "2026-12-17",
+  "desk": {
+    "check": [
+      "The bank's own live selling rate for the currency and amount; 6pm interbank levels are not a customer rate",
+      "Whether BNM has posted its 16 Dec 5pm middle rates, which were not out at time of writing",
+      "Tonight's ECB and Bank of England decisions, which can move EUR/MYR and GBP/MYR",
+      "Friday's Bank of Japan decision if the customer holds or needs yen"
+    ],
+    "explain": "A ringgit rate is always a price against one other currency, so it can rise against one and fall against another on the same day. At 6pm on Wednesday a pound cost about RM5.342 to RM5.347, down from RM5.362 to RM5.369, and a euro was slightly cheaper too. The dollar was slightly dearer at RM4.1795 to RM4.1835, from RM4.1755 to RM4.1810. The reason is mostly on the dollar's side: markets expect more US rate hikes, so the dollar has been rising against many currencies at once, including the euro and the pound. When the dollar gains more on them than it does on the ringgit, the ringgit looks strong against Europe and soft against America.",
+    "question": "The ringgit went up against the pound and the euro yesterday, so why did my US dollars still cost more?"
+  },
+  "fx": [
+    {
+      "as_of": "16 Dec, BNM 5pm middle not yet published",
+      "chg": null,
+      "key": "usdmyr",
+      "label": "USD/MYR",
+      "level": null,
+      "pct": null,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "16 Dec, BNM 5pm middle not yet published",
+      "chg": null,
+      "key": "sgdmyr",
+      "label": "SGD/MYR",
+      "level": null,
+      "pct": null,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "16 Dec, BNM 5pm middle not yet published",
+      "chg": null,
+      "key": "cnymyr",
+      "label": "CNY/MYR",
+      "level": null,
+      "pct": null,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "16 Dec, BNM 5pm middle not yet published",
+      "chg": null,
+      "key": "audmyr",
+      "label": "AUD/MYR",
+      "level": null,
+      "pct": null,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "16 Dec, BNM 5pm middle not yet published",
+      "chg": null,
+      "key": "eurmyr",
+      "label": "EUR/MYR",
+      "level": null,
+      "pct": null,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "16 Dec, BNM 5pm middle not yet published",
+      "chg": null,
+      "key": "gbpmyr",
+      "label": "GBP/MYR",
+      "level": null,
+      "pct": null,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "16 Dec, BNM 5pm middle not yet published",
+      "chg": null,
+      "key": "jpymyr100",
+      "label": "JPY/MYR (per 100)",
+      "level": null,
+      "pct": null,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "Wed 16 Dec intraday (highest since March 2025)",
+      "chg": null,
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 106.28,
+      "pct": 0.4,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/dollar-scales-fresh-highs-fed-rate-hike-bets-swedish-crown-slides"
+    }
+  ],
+  "gaps": [
+    "BNM 5pm ringgit rates for 16 Dec not yet published",
+    "MYOR for 16 Dec not confirmed",
+    "MGS 3Y, 5Y, 10Y and MGS–UST spread not confirmed",
+    "Dollar index close not confirmed; intraday level shown",
+    "Gold close not confirmed; live spot shown"
+  ],
+  "headline": "Wall Street's chip-led bounce came after Bursa had closed 0.65% lower, but it came with a 21-month-high dollar and a 4.90% US 10-year yield, which is the harder half of the story for the ringgit.",
+  "learn": {
+    "answer": "GBP/MYR rises about 1%, because GBP/MYR = GBP/USD × USD/MYR and only the first leg moved. Nothing changed about the ringgit against the dollar; this is a sterling story that shows up in a ringgit price.",
+    "body": "At 6pm on Wednesday USD/MYR had a midpoint of about 4.1815, up from 4.1783, so the ringgit was about 0.08% weaker against the dollar. GBP/MYR's midpoint was about 5.3448, down from 5.3653, so the ringgit was about 0.38% stronger against the pound. Divide one by the other and you get GBP/USD: 5.3448 / 4.1815 is about 1.2782, against about 1.2841 a day earlier. That means the pound fell roughly 0.46% against the dollar, and most of the ringgit's apparent strength against sterling was sterling's weakness. A desk reads a cross such as GBP/MYR as two trades stacked together: GBP/USD times USD/MYR. So before explaining any cross, ask which leg moved.",
+    "concept": "Cross rates: one ringgit, many prices",
+    "question": "Tonight the Bank of England surprises with a hike and GBP/USD jumps 1%, while USD/MYR does not move at all. Roughly what happens to GBP/MYR, and did anything change about the ringgit?"
+  },
+  "markets": [
+    {
+      "as_of": "16 Dec close",
+      "chg": -9.92,
+      "key": "klci",
+      "label": "FBM KLCI",
+      "level": 1512.68,
+      "pct": -0.65,
+      "source": "Bernama (via The Star)",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/16/bursa-malaysia-ends-lower-as-external-headwinds-dampen-recovery-prospects"
+    },
+    {
+      "as_of": "Wed 16 Dec close",
+      "chg": 80.61,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 6974.07,
+      "pct": 1.17,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-stocks-rally-powered-tech-shares"
+    },
+    {
+      "as_of": "16 Dec, as reported by AP at the US close",
+      "chg": null,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": 86.18,
+      "pct": 3.6,
+      "source": "AP (via WHDH)",
+      "url": "https://whdh.com/news/wall-street-rallies-to-its-best-day-in-weeks-as-ai-chip-stocks-lead-the-way/"
+    },
+    {
+      "as_of": "16 Dec close, March 2027 contract (third month rolled from February)",
+      "chg": 70,
+      "key": "cpo_3m",
+      "label": "CPO 3rd month (RM/t)",
+      "level": 4459,
+      "pct": 1.59,
+      "source": "Bernama",
+      "url": "https://www.bernama.com/en/market/news.php?id=2648947"
+    },
+    {
+      "as_of": "17 Dec 07:19 MYT, intraday (live spot); change vs live spot at 07:14 MYT on 16 Dec",
+      "chg": -31.22,
+      "key": "gold",
+      "label": "Gold (US$/oz)",
+      "level": 3668.34,
+      "pct": -0.84,
+      "source": "Alpha Vantage",
+      "url": null
+    }
+  ],
+  "numbers_note": "Brent (+3.6%), the S&P 500 (+1.17%), the US 10-year (+6bp) and the KLCI (−0.65%) were real moves; the ringgit's change against the dollar at 6pm was small, and CPO's +1.59% on its own contract sits under the desk's 2% bar.",
+  "one_thing": {
+    "steps": [
+      {
+        "fact": "The FBM KLCI fell 9.92 points (0.65%) to 1,512.68 after trading between 1,507.67 and 1,520.04, with losers beating gainers 580 to 382.",
+        "kind": "reported",
+        "node": "Bursa Wed",
+        "source": "Bernama (via The Star)",
+        "url": "https://www.thestar.com.my/business/business-news/2026/12/16/bursa-malaysia-ends-lower-as-external-headwinds-dampen-recovery-prospects"
+      },
+      {
+        "fact": "The ringgit firmed to 4.1690 per US dollar early on a soft US producer price print, lost it as the pair climbed to 4.1860, and was 4.1795/4.1835 at 6pm against 4.1755/4.1810 on Tuesday.",
+        "kind": "reported",
+        "node": "Ringgit Wed",
+        "source": "Bernama (via FMT)",
+        "url": "https://www.freemalaysiatoday.com/category/business/2026/12/16/ringgit-ends-higher-against-major-currencies-eases-marginally-vs-us-dollar"
+      },
+      {
+        "fact": "The Stoxx 600 fell 0.9% to 629.03, a fifth straight loss, as soft eurozone business data added to growth worries ahead of an expected ECB rate hike.",
+        "kind": "reported",
+        "node": "Europe Wed",
+        "source": "The Business Times",
+        "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-slide-soft-eurozone-pmi-data-adds-growth-fears"
+      },
+      {
+        "fact": "The S&P 500 climbed 1.2% after flipping between modest losses and gains early on; Nvidia was up as much as 3.9%, briefly turned negative and still closed up 3.4%.",
+        "kind": "reported",
+        "node": "US Wed",
+        "source": "AP (via WHDH)",
+        "url": "https://whdh.com/news/wall-street-rallies-to-its-best-day-in-weeks-as-ai-chip-stocks-lead-the-way/"
+      },
+      {
+        "fact": "In the same session the dollar rose 0.8% to a fresh 21-month high and long-end US Treasury yields rose 6bp.",
+        "kind": "reported",
+        "node": "Dollar and yields",
+        "source": "Reuters (via CNA)",
+        "url": "https://www.channelnewsasia.com/business/trading-day-stocks-bounce-back-dollar-surges-6721571"
+      },
+      {
+        "fact": "When stocks rise and the dollar and US yields rise with them, do not read it as broad risk-on for the ringgit: a chip headline can lift Bursa's tech names at the open while the rate gap keeps pressure on USD/MYR and on foreign appetite for Malaysian assets.",
+        "kind": "inference",
+        "node": "So what",
+        "source": "Desk inference",
+        "url": null
+      }
+    ],
+    "title": "A relief rally in stocks, not in rates or the dollar"
+  },
+  "published_at": "2026-12-17T07:21:26+08:00",
+  "rates": [
+    {
+      "as_of": "MPC 5 Nov 2026 (held)",
+      "chg_bp": 0,
+      "key": "opr",
+      "label": "OPR",
+      "level": 2.75,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://www.bnm.gov.my/-/monetary-policy-statement-05112026"
+    },
+    {
+      "as_of": "16 Dec, not confirmed",
+      "chg_bp": null,
+      "key": "myor",
+      "label": "MYOR (overnight)",
+      "level": null,
+      "source": "BNM",
+      "unit": "%",
+      "url": null
+    },
+    {
+      "as_of": "16 Dec, not confirmed",
+      "chg_bp": null,
+      "key": "mgs3",
+      "label": "MGS 3Y",
+      "level": null,
+      "source": "BNM",
+      "unit": "%",
+      "url": null
+    },
+    {
+      "as_of": "16 Dec, not confirmed",
+      "chg_bp": null,
+      "key": "mgs5",
+      "label": "MGS 5Y",
+      "level": null,
+      "source": "BNM",
+      "unit": "%",
+      "url": null
+    },
+    {
+      "as_of": "16 Dec, not confirmed",
+      "chg_bp": null,
+      "key": "mgs10",
+      "label": "MGS 10Y",
+      "level": null,
+      "source": "BNM",
+      "unit": "%",
+      "url": null
+    },
+    {
+      "as_of": "Wed 16 Dec par yield curve, vs 4.67% on Tue 15 Dec",
+      "chg_bp": 4,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.71,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Wed 16 Dec par yield curve, vs 4.84% on Tue 15 Dec",
+      "chg_bp": 6,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 4.9,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "16 Dec, not confirmed",
+      "chg_bp": null,
+      "key": "spread_bp",
+      "label": "MGS–UST 10Y spread",
+      "level": null,
+      "source": "Desk calc",
+      "unit": "bp",
+      "url": null
+    }
+  ],
+  "sections": [
+    {
+      "headline": "The bounce in US stocks did nothing to soften US rate expectations.",
+      "key": "rates_ringgit",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "AP (via WHDH)",
+          "text": "The US 10-year Treasury yield rose to 4.90% from 4.84% late Tuesday, though it remains below the 5.08% it reached earlier this month.",
+          "url": "https://whdh.com/news/wall-street-rallies-to-its-best-day-in-weeks-as-ai-chip-stocks-lead-the-way/"
+        },
+        {
+          "kind": "reported",
+          "source": "The Business Times",
+          "text": "Traders priced an 82.7% chance of a Fed hike of at least 25bp in January, up from 74.1% a week earlier, according to CME FedWatch.",
+          "url": "https://www.businesstimes.com.sg/companies-markets/us-stocks-rally-powered-tech-shares"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "BNM held the OPR at 2.75% on 5 Nov while US yields have stayed high. As long as that gap is expected to widen, the carry argument favours the dollar, and a better day for stocks does not change it.",
+          "url": null
+        }
+      ],
+      "title": "Fed & BNM",
+      "trigger": "UST 10Y +6bp; January Fed hike odds at 82.7%"
+    },
+    {
+      "headline": "Foreigners were selling Bursa into the decline.",
+      "key": "flows",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "Bernama (via The Star)",
+          "text": "Rakuten Trade's Thong Pak Leng told Bernama that net foreign outflows rose to RM395 million on Tuesday, taking December's cumulative net foreign selling to RM1.38 billion.",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/16/bursa-malaysia-ends-lower-as-external-headwinds-dampen-recovery-prospects"
+        },
+        {
+          "kind": "reported",
+          "source": "The Star",
+          "text": "The week before was already negative: MBSB Research counted RM631.5 million of net foreign selling in Malaysian equities in the week ended 11 Dec.",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/14/offshore-funds-exit-bursa-malaysia-to-tune-of-rm6315mil-net"
+        },
+        {
+          "kind": "reported",
+          "source": "The Star",
+          "text": "In that same week local institutions were net buyers of RM218.8 million and retail investors net buyers of RM412.7 million.",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/14/offshore-funds-exit-bursa-malaysia-to-tune-of-rm6315mil-net"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "Domestic buyers can absorb foreign supply without stopping the index falling. For the ringgit, equity outflows are a source of dollar demand, but one day's RM395 million is too small to explain the currency by itself.",
+          "url": null
+        }
+      ],
+      "title": "Foreign flows",
+      "trigger": "Net foreign selling of RM395m reported for Tue 15 Dec"
+    },
+    {
+      "headline": "Oil bounced hard off a four-month low and palm rose with a production story of its own.",
+      "key": "oil_palm",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "AP (via WHDH)",
+          "text": "Brent crude rose 3.6% to US$86.18 a barrel, a day after touching its lowest level in four months.",
+          "url": "https://whdh.com/news/wall-street-rallies-to-its-best-day-in-weeks-as-ai-chip-stocks-lead-the-way/"
+        },
+        {
+          "kind": "reported",
+          "source": "Bloomberg (via The Business Times)",
+          "text": "Among the latest Gulf attacks, two foreign vessels were reported targeted by drones in Iraqi waters and a tanker was struck by an unknown projectile east of Saudi Arabia's Ras Al Khafji.",
+          "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-rebounds-amid-fresh-gulf-attacks-signs-sell-overdone"
+        },
+        {
+          "kind": "reported",
+          "source": "Bernama",
+          "text": "CPO futures ended higher on expectations of seasonally weaker production, with the March 2027 contract, now the third month, up RM70 to RM4,459 a tonne.",
+          "url": "https://www.bernama.com/en/market/news.php?id=2648947"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "Compare the same contract before reading the CPO row: the third month rolled from February to March, so the jump from Tuesday's RM4,314 overstates Wednesday's actual RM70 move.",
+          "url": null
+        }
+      ],
+      "title": "Oil & palm",
+      "trigger": "Brent +3.6%"
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "DOSM",
+      "time_myt": "17 Dec, checked",
+      "title": "Advance release calendar: November CPI and trade",
+      "url": "https://www.dosm.gov.my/portal-main/arc"
+    },
+    {
+      "outlet": "Bank of Japan",
+      "time_myt": "17 Dec, checked",
+      "title": "Monetary policy meeting schedule",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+    },
+    {
+      "outlet": "Bloomberg (via The Business Times)",
+      "time_myt": "17 Dec, 06:37",
+      "title": "Oil rebounds as Gulf attacks continue",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-rebounds-amid-fresh-gulf-attacks-signs-sell-overdone"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "17 Dec, 06:17",
+      "title": "European shares fall on soft eurozone data",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-slide-soft-eurozone-pmi-data-adds-growth-fears"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "17 Dec, 06:09",
+      "title": "Chip shares power a Wall Street rebound",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-stocks-rally-powered-tech-shares"
+    },
+    {
+      "outlet": "Reuters (via CNA)",
+      "time_myt": "17 Dec, 06:04",
+      "title": "Market wrap: stocks bounce, dollar surges",
+      "url": "https://www.channelnewsasia.com/business/trading-day-stocks-bounce-back-dollar-surges-6721571"
+    },
+    {
+      "outlet": "AP (via WHDH)",
+      "time_myt": "17 Dec, 05:59",
+      "title": "AI chip stocks lead Wall Street to best day in weeks",
+      "url": "https://whdh.com/news/wall-street-rallies-to-its-best-day-in-weeks-as-ai-chip-stocks-lead-the-way/"
+    },
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "17 Dec",
+      "title": "Dollar hits fresh highs on Fed hike bets",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/dollar-scales-fresh-highs-fed-rate-hike-bets-swedish-crown-slides"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "16 Dec, 21:16",
+      "title": "Palm oil futures rise on weaker output outlook",
+      "url": "https://www.bernama.com/en/market/news.php?id=2648947"
+    },
+    {
+      "outlet": "Bernama (via The Star)",
+      "time_myt": "16 Dec, 20:50",
+      "title": "Bursa closes lower amid foreign selling",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/16/bursa-malaysia-ends-lower-as-external-headwinds-dampen-recovery-prospects"
+    },
+    {
+      "outlet": "Bernama (via FMT)",
+      "time_myt": "16 Dec, 18:34",
+      "title": "Ringgit slips vs dollar, gains vs other majors",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/16/ringgit-ends-higher-against-major-currencies-eases-marginally-vs-us-dollar"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "16 Dec",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "15 Dec, 18:24",
+      "title": "Singapore and regional stocks close lower",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-retreat-regional-indices-end-red-sti-falls-1-3"
+    },
+    {
+      "outlet": "Reuters (via The Straits Times)",
+      "time_myt": "15 Dec, 11:15",
+      "title": "China's November activity data",
+      "url": "https://www.straitstimes.com/asia/east-asia/chinas-economy-limps-towards-year-end-as-trade-risks-mount"
+    },
+    {
+      "outlet": "European Central Bank",
+      "time_myt": "15 Dec, checked",
+      "title": "Governing Council meeting calendar",
+      "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+    },
+    {
+      "outlet": "AP (via WHDH)",
+      "time_myt": "16 Dec",
+      "title": "Wall Street falls again as Big Tech stays unsteady",
+      "url": "https://whdh.com/news/stocks-fall-again-on-wall-street-as-big-tech-remains-unsteady/"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "16 Dec, 05:53",
+      "title": "Stoxx 600 falls on bank losses and weak data",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europes-stoxx-600-drop-over-1-bank-sector-losses-weak-data"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "14 Dec, 19:03",
+      "title": "Weekly foreign fund flows on Bursa",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/14/offshore-funds-exit-bursa-malaysia-to-tune-of-rm6315mil-net"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "5 Nov",
+      "title": "Monetary Policy Statement, November 2026",
+      "url": "https://www.bnm.gov.my/-/monetary-policy-statement-05112026"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "Data page",
+      "title": "Exchange rates",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    }
+  ],
+  "v": 1
+}
