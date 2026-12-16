@@ -302,32 +302,237 @@ def rule_closes(sels, docs, date, mode, out):
                  item="fx_basis {}".format(cl.get("fx_basis")))
 
 
+def _same(a, b):
+    if a is None and b is None:
+        return True
+    if isnum(a) and isnum(b):
+        return num_eq(a, b)
+    if isinstance(a, str) and isinstance(b, str):
+        return s_eq(a, b)
+    return a == b
+
+
 def rule_owner(sels, docs, date, mode, out):
-    pass
+    if mode != "am":
+        return
+    for sel in sels:
+        if sel["data"] is None:
+            continue
+        for where, r in rows(sel):
+            key = r["key"]
+            owner = OWNER.get(key)
+            if owner is None or owner == sel["area"]:
+                continue
+            if owner == "my":
+                owner_doc, od = "editions/" + date, docs.get("editions", {}).get(date)
+            else:
+                owner_doc, od = "reads/{}-{}".format(owner, date), docs.get("reads", {}).get("{}-{}".format(owner, date))
+            orow = find_row(od, key)
+            if orow is None:
+                continue
+            diffs = ["{} {} here, {} in {}".format(f, r.get(f), orow.get(f), owner_doc)
+                     for f in ("level", "chg", "pct", "chg_bp", "as_of") if not _same(r.get(f), orow.get(f))]
+            if diffs:
+                sev = "warning" if sel["area"] == "gl" and key in ("brent", "gold") else "error"
+                add_flag(out, sel, where, "owner_mismatch", sev, "; ".join(diffs), item=row_item(r), key=key)
+
+
+_VIA = re.compile(r"^(.*?)\s*\(via [^)]*\)$")
 
 
 def rule_spread(sels, docs, date, mode, out):
-    pass
+    for sel in sels:
+        if sel["data"] is None:
+            continue
+        counts, first = {}, {}
+        total = 0
+        for _where, it, _t in texts(sel):
+            if it.get("kind") != "reported":
+                continue
+            src = it.get("source")
+            outlet = src.strip() if isinstance(src, str) else ""
+            m = _VIA.match(outlet)
+            if m:
+                outlet = m.group(1)
+            low = outlet.lower()
+            first.setdefault(low, outlet)
+            counts[low] = counts.get(low, 0) + 1
+            total += 1
+        if total >= 4:
+            top = max(counts, key=lambda k: counts[k])  # first outlet seen wins a tie
+            if counts[top] > total / 2:
+                add_flag(out, sel, "read", "source_spread", "warning",
+                         "More than half of this read's reported lines come from one outlet.",
+                         item="{}: {} of {} reported lines".format(first[top], counts[top], total))
+
+
+_GAP_WORDS = re.compile(r"\b(tools?|sessions?|network|proxy|blocked|fetch(ed)?|webfetch|websearch|curl|playwright|api|"
+                        r"time[d ]?out|rate.?limit|unreachable|could(n't| not) (reach|access|open)|403|404|"
+                        r"paywall(ed)?)\b", re.I)
 
 
 def rule_gaps(sels, docs, date, mode, out):
-    pass
+    for sel in sels:
+        data = sel["data"]
+        if data is None:
+            continue
+        if sel["part"] == "us_open":
+            name, lst = "us_open.gaps", (data.get("us_open") or {}).get("gaps")
+        else:
+            name, lst = "gaps", data.get("gaps")
+        if not isinstance(lst, list):
+            continue
+        for i, g in enumerate(lst):
+            if isinstance(g, str) and _GAP_WORDS.search(g):
+                add_flag(out, sel, "{}[{}]".format(name, i), "gap_wording", "warning",
+                         "Gaps lines say what is missing, not why a tool failed.", item=g)
+
+
+ALLOWED = ("bernama.com thestar.com.my theedgemalaysia.com nst.com.my freemalaysiatoday.com businesstoday.com.my "
+           "malaymail.com bnm.gov.my dosm.gov.my bursamalaysia.com sc.com.my apnews.com reuters.com cnbc.com ft.com "
+           "wsj.com marketwatch.com bloomberg.com scmp.com caixinglobal.com nikkei.com japantimes.co.jp "
+           "businesstimes.com.sg straitstimes.com channelnewsasia.com federalreserve.gov treasury.gov bls.gov bea.gov "
+           "census.gov dol.gov sec.gov ecb.europa.eu europa.eu bankofengland.co.uk ons.gov.uk boj.or.jp mof.go.jp "
+           "stat.go.jp mas.gov.sg singstat.gov.sg mti.gov.sg pbc.gov.cn stats.gov.cn mof.gov.my").split()
+BANNED = ("substack.com yahoo.com investing.com news.google.com reddit.com i3investor.com klsescreener.com x.com "
+          "twitter.com tiktok.com youtube.com facebook.com medium.com tradingview.com polymarket.com kalshi.com "
+          "rakutentrade.my").split()
+
+
+def _host_in(host, domains):
+    return any(host == d or host.endswith("." + d) for d in domains)
+
+
+def _items(sel):
+    """Rows and text items of a doc as (where, item, display, key)."""
+    for where, r in rows(sel):
+        yield where, r, row_item(r), r["key"]
+    for where, it, t in texts(sel):
+        yield where, it, t, None
 
 
 def rule_domains(sels, docs, date, mode, out):
-    pass
+    for sel in sels:
+        if sel["data"] is None:
+            continue
+        for where, it, disp, key in _items(sel):
+            url = it.get("url")
+            if not isinstance(url, str) or not url.strip():
+                continue
+            try:
+                host = (urllib.parse.urlparse(url.strip()).hostname or "").lower()
+            except ValueError:
+                host = ""
+            if host.startswith("www."):
+                host = host[4:]
+            if not host:
+                continue
+            if _host_in(host, BANNED):
+                add_flag(out, sel, where, "source_not_allowed", "error",
+                         "{} is a source the desk never uses.".format(host), item=disp, key=key, checked_url=url)
+            elif not _host_in(host, ALLOWED):
+                add_candidate(out, sel, where, disp, "domain",
+                              "not on the allowed list; flag only if it isn't a primary source")
 
 
 def rule_format(sels, docs, date, mode, out):
-    pass
+    for sel in sels:
+        if sel["data"] is None:
+            continue
+        for where, r in rows(sel):
+            url, src = r.get("url"), r.get("source")
+            if isinstance(url, str) and url.strip() and not url.startswith("https://"):
+                add_candidate(out, sel, where, row_item(r), "format", "link is not https")
+            # a row with no figure at all has nothing to verify
+            if not any(isnum(r.get(f)) for f in ("level", "chg", "pct", "chg_bp")):
+                continue
+            if url is None and s_eq(src, "Alpha Vantage"):
+                out["unverifiable"].append({"doc": sel["doc"], "part": sel["part"], "where": where,
+                                            "item": row_item(r), "reason": "live data feed, no page to check"})
+            elif url is None and not (s_eq(src, "Alpha Vantage") or s_eq(src, "Desk calc")):
+                add_candidate(out, sel, where, row_item(r), "format", "number has no link")
+        for where, it, t in texts(sel):
+            url, kind = it.get("url"), it.get("kind")
+            if isinstance(url, str) and url.strip() and not url.startswith("https://"):
+                add_candidate(out, sel, where, t, "format", "link is not https")
+            if kind == "reported" and not (isinstance(url, str) and url.strip()):
+                add_candidate(out, sel, where, t, "format", "reported line has no link")
+            elif kind == "inference" and (url is not None or not s_eq(it.get("source"), "Desk inference")):
+                add_flag(out, sel, where, "inference_mislabelled", "warning",
+                         "Inference lines carry source 'Desk inference' and no link.", item=t)
+
+
+_MON = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
+_DAY = ("Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun")
+_DAY_FULL = ("Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday")
+# "time not stated" is the writers' standard wording for an event with no known time (see the writer prompts).
+_TIME = re.compile(r"^(Mon|Tue|Wed|Thu|Fri|Sat|Sun) (\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)"
+                   r"(?:, (?:(\d{1,2}):(\d{2})|time not stated))?$")
 
 
 def rule_calendar(sels, docs, date, mode, out):
-    pass
+    doc_y, doc_m = int(date[:4]), int(date[5:7])
+    for sel in sels:
+        data = sel["data"]
+        if data is None:
+            continue
+        if sel["part"] == "us_open":
+            name, lst = "us_open.watch", (data.get("us_open") or {}).get("watch")
+        else:
+            name, lst = "calendar", data.get("calendar")
+        if not isinstance(lst, list):
+            continue
+        for i, ev in enumerate(lst):
+            if not isinstance(ev, dict) or not isinstance(ev.get("time_myt"), str):
+                continue
+            where, t = "{}[{}]".format(name, i), ev["time_myt"].strip()
+            item = clip("{} {}".format(t, ev.get("event", "")))
+            m = _TIME.match(t)
+            if not m:
+                add_candidate(out, sel, where, item, "calendar", "time_myt isn't in 'Ddd D Mon, HH:MM' form")
+                continue
+            wd, day, mon = m.group(1), int(m.group(2)), _MON.index(m.group(3)) + 1
+            year = doc_y + (1 if doc_m == 12 and mon == 1 else -1 if doc_m == 1 and mon == 12 else 0)
+            try:
+                actual = dt.date(year, mon, day).weekday()
+            except ValueError:
+                add_candidate(out, sel, where, item, "calendar", "{} {} {} isn't a real date".format(day, m.group(3), year))
+                continue
+            if _DAY[actual] != wd:
+                add_flag(out, sel, where, "calendar", "warning",
+                         "{} {} {} is a {}".format(day, m.group(3), year, _DAY_FULL[actual]), item=item)
+
+
+_ADVICE = re.compile(r"\b(should (buy|sell|hold|consider)|price target|target price|we recommend|"
+                     r"(readers|customers|investors) should|time to (buy|sell)|good time to (buy|sell))\b", re.I)
+
+
+def _free_text(sel):
+    d = sel["data"]
+    out = []
+    if sel["part"] == "us_open":
+        uo = d.get("us_open")
+        if isinstance(uo, dict):
+            out += [("us_open.setup", uo.get("setup")), ("us_open.for_tomorrow", uo.get("for_tomorrow"))]
+    else:
+        desk, learn = d.get("desk"), d.get("learn")
+        out += [("headline", d.get("headline")), ("numbers_note", d.get("numbers_note")),
+                ("for_malaysia", d.get("for_malaysia")),
+                ("desk.question", desk.get("question") if isinstance(desk, dict) else None),
+                ("desk.explain", desk.get("explain") if isinstance(desk, dict) else None),
+                ("learn.body", learn.get("body") if isinstance(learn, dict) else None),
+                ("learn.answer", learn.get("answer") if isinstance(learn, dict) else None)]
+    out += [(w, t) for w, _it, t in texts(sel)]
+    return [(w, t) for w, t in out if isinstance(t, str)]
 
 
 def rule_advice(sels, docs, date, mode, out):
-    pass
+    for sel in sels:
+        if sel["data"] is None:
+            continue
+        for where, text in _free_text(sel):
+            for m in _ADVICE.finditer(text):
+                add_candidate(out, sel, where, text[max(0, m.start() - 60):], "advice", "may read as advice")
 
 
 def rule_bnm(sels, docs, date, mode, out):

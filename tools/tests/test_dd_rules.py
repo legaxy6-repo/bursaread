@@ -204,5 +204,180 @@ class TestCloses(Base):
         self.assertEqual([x["where"] for x in flags(self.d.run(), "closes_mismatch")], ["closes.klci_chg"])
 
 
+def read(area, **kw):
+    d = {"v": 1, "area": area, "date": DATE, "headline": "A day.", "points": [], "numbers": [],
+         "developments": [], "calendar": [], "gaps": []}
+    d.update(kw)
+    return d
+
+
+def point(text="A line.", source="Reuters (via CNA)", kind="reported", url=SRC):
+    return {"text": text, "source": source, "kind": kind, "url": url}
+
+
+def cands(out, rule):
+    return [c for c in out["candidates"] if c["rule"] == rule]
+
+
+class TestOwner(Base):
+    def test_global_copy_with_different_pct_is_an_error(self):
+        self.d.put("editions", DATE, base_edition())
+        self.d.put("reads", "us-" + DATE, read("us", numbers=[row("sp500", 7297.07, None, -1.47)]))
+        self.d.put("reads", "gl-" + DATE, read("gl", numbers=[row("sp500", 7297.07, None, -1.40)]))
+        f = flags(self.d.run(), "owner_mismatch")
+        self.assertEqual(len(f), 1)
+        self.assertEqual((f[0]["doc"], f[0]["where"], f[0]["severity"]), ("reads/gl-" + DATE, "numbers[0]", "error"))
+        self.assertEqual(f[0]["detail"], "pct -1.4 here, -1.47 in reads/us-" + DATE)
+
+    def test_identical_copy_is_clean(self):
+        self.d.put("reads", "us-" + DATE, read("us", numbers=[row("sp500", 7297.07, None, -1.47)]))
+        self.d.put("reads", "gl-" + DATE, read("gl", numbers=[row("sp500", 7297.07, None, -1.47)]))
+        self.assertEqual(flags(self.d.run(), "owner_mismatch"), [])
+
+    def test_global_brent_differs_is_a_warning(self):
+        ed = base_edition()
+        ed["markets"].append(row("brent", 91.63, -1.3, -1.4))
+        self.d.put("editions", DATE, ed)
+        self.d.put("reads", "gl-" + DATE, read("gl", numbers=[row("brent", 92.0, -1.3, -1.4)]))
+        f = flags(self.d.run(), "owner_mismatch")
+        self.assertEqual([(x["severity"], x["key"]) for x in f], [("warning", "brent")])
+
+    def test_edition_copy_of_us_number_is_an_error_and_missing_owner_is_skipped(self):
+        ed = base_edition()
+        ed["markets"].append(row("sp500", 7297.07, None, -1.47))
+        self.d.put("editions", DATE, ed)
+        self.assertEqual(flags(self.d.run(), "owner_mismatch"), [])       # no US read to compare with
+        self.d.put("reads", "us-" + DATE, read("us", numbers=[row("sp500", 7297.07, None, -1.0)]))
+        f = flags(self.d.run(), "owner_mismatch")
+        self.assertEqual([(x["doc"], x["severity"]) for x in f], [("editions/" + DATE, "error")])
+
+
+class TestSpread(Base):
+    def put_points(self, sources):
+        self.d.put("reads", "us-" + DATE, read("us", points=[point(source=s) for s in sources]))
+
+    def test_three_of_five_from_one_outlet(self):
+        self.put_points(["Reuters (via CNA)", "reuters (via The Star)", "AP", "Reuters", "CNA"])
+        f = flags(self.d.run(), "source_spread")
+        self.assertEqual(len(f), 1)
+        self.assertEqual((f[0]["where"], f[0]["severity"], f[0]["item"]), ("read", "warning",
+                                                                          "Reuters: 3 of 5 reported lines"))
+
+    def test_five_lines_from_different_outlets(self):
+        self.put_points(["Reuters (via CNA)", "AP (via The Star)", "Bloomberg (via The Business Times)", "CNA",
+                         "Reuters (via The Straits Times)"])
+        self.assertEqual(flags(self.d.run(), "source_spread"), [])
+
+    def test_fewer_than_four_lines_never_flagged(self):
+        self.put_points(["CNA", "CNA", "CNA"])
+        self.assertEqual(flags(self.d.run(), "source_spread"), [])
+
+
+class TestGaps(Base):
+    def test_gap_wording(self):
+        self.d.put("reads", "us-" + DATE, read("us", gaps=["WebFetch blocked on cnbc.com",
+                                                          "Singapore index close not confirmed"]))
+        f = flags(self.d.run(), "gap_wording")
+        self.assertEqual([(x["where"], x["severity"]) for x in f], [("gaps[0]", "warning")])
+
+
+class TestDomains(Base):
+    def test_banned_allowed_and_unknown(self):
+        pts = [point(url="https://finance.yahoo.com/quote/X"), point(url="https://www.channelnewsasia.com/x"),
+               point(url="https://example.org/x"), point(url="https://notyahoo.com/x")]
+        self.d.put("reads", "us-" + DATE, read("us", points=pts))
+        out = self.d.run()
+        f = flags(out, "source_not_allowed")
+        self.assertEqual([(x["where"], x["severity"], x["checked_url"]) for x in f],
+                         [("points[0]", "error", "https://finance.yahoo.com/quote/X")])
+        self.assertEqual(sorted(c["where"] for c in cands(out, "domain")), ["points[2]", "points[3]"])
+        self.assertEqual(cands(out, "domain")[0]["why"], "not on the allowed list; flag only if it isn't a primary source")
+
+    def test_row_urls_are_checked_and_carry_the_key(self):
+        ed = base_edition()
+        ed["markets"][0]["url"] = "https://www.investing.com/indices/klci"
+        self.d.put("editions", DATE, ed)
+        f = flags(self.d.run(), "source_not_allowed")
+        self.assertEqual([(x["where"], x["key"]) for x in f], [("markets[0]", "klci")])
+
+
+class TestFormat(Base):
+    def test_inference_with_url_is_mislabelled(self):
+        pts = [point(kind="inference", source="Desk inference", url=None),
+               point(kind="inference", source="Desk inference", url=SRC),
+               point(kind="inference", source="Reuters", url=None)]
+        self.d.put("reads", "us-" + DATE, read("us", points=pts))
+        f = flags(self.d.run(), "inference_mislabelled")
+        self.assertEqual([(x["where"], x["severity"]) for x in f], [("points[1]", "warning"), ("points[2]", "warning")])
+
+    def test_link_and_row_candidates(self):
+        pts = [point(url="http://www.channelnewsasia.com/x"), point(url=None)]
+        nums = [row("sp500", 1.0, 0.1, 10.0, source="Alpha Vantage", url=None),
+                row("nasdaq", 1.0, source="Someone", url=None),
+                row("dow", 1.0, source="Desk calc", url=None),
+                row("wti", None, source="", url=None)]
+        self.d.put("reads", "us-" + DATE, read("us", points=pts, numbers=nums))
+        out = self.d.run()
+        got = sorted((c["where"], c["why"]) for c in cands(out, "format"))
+        self.assertEqual(got, [("numbers[1]", "number has no link"), ("points[0]", "link is not https"),
+                               ("points[1]", "reported line has no link")])
+        self.assertEqual([(u["where"], u["reason"]) for u in out["unverifiable"]],
+                         [("numbers[0]", "live data feed, no page to check")])
+
+
+class TestCalendar(Base):
+    def cal(self, date, time_myt):
+        d = Data()
+        self.addCleanup(d.close)
+        d.put("reads", "us-" + date, read("us", date=date, calendar=[{"time_myt": time_myt, "event": "E"}]))
+        return d.run(date=date)
+
+    def test_right_weekday(self):
+        out = self.cal("2026-12-07", "Mon 7 Dec, 10:00")
+        self.assertEqual((flags(out, "calendar"), cands(out, "calendar")), ([], []))
+
+    def test_wrong_weekday(self):
+        f = flags(self.cal("2026-12-07", "Tue 7 Dec, 10:00"), "calendar")
+        self.assertEqual([(x["where"], x["severity"], x["detail"]) for x in f],
+                         [("calendar[0]", "warning", "7 Dec 2026 is a Monday")])
+
+    def test_year_rollover(self):
+        out = self.cal("2026-12-30", "Fri 8 Jan")
+        self.assertEqual((flags(out, "calendar"), cands(out, "calendar")), ([], []))
+
+    def test_odd_form_is_a_candidate(self):
+        out = self.cal("2026-12-07", "7 Dec 10am")
+        self.assertEqual(flags(out, "calendar"), [])
+        self.assertEqual([c["why"] for c in cands(out, "calendar")], ["time_myt isn't in 'Ddd D Mon, HH:MM' form"])
+
+    def test_time_not_stated_is_still_weekday_checked(self):
+        out = self.cal("2026-12-07", "Mon 7 Dec, time not stated")
+        self.assertEqual((flags(out, "calendar"), cands(out, "calendar")), ([], []))
+        self.assertEqual(len(flags(self.cal("2026-12-07", "Wed 7 Dec, time not stated"), "calendar")), 1)
+
+    def test_us_open_watch_is_checked(self):
+        self.d.put("reads", "us-" + DATE, read("us", us_open={"watch": [{"time_myt": "Tue 7 Dec, 23:00",
+                                                                       "event": "E"}]}))
+        f = flags(self.d.run(mode="us"), "calendar")
+        self.assertEqual([x["where"] for x in f], ["us_open.watch[0]"])
+
+
+class TestAdvice(Base):
+    def test_advice_candidate(self):
+        ed = base_edition()
+        ed["desk"] = {"question": "q", "explain": "Customers should buy gold now.", "check": []}
+        self.d.put("editions", DATE, ed)
+        out = self.d.run()
+        c = cands(out, "advice")
+        self.assertEqual([(x["where"], x["why"]) for x in c], [("desk.explain", "may read as advice")])
+        self.assertEqual(flags(out), [])
+
+    def test_text_items_and_clean_text(self):
+        self.d.put("reads", "us-" + DATE, read("us", points=[point("Analysts set a price target of 5."),
+                                                            point("Stocks fell."),
+                                                            point("Strategists consider it a bargain.")]))
+        self.assertEqual([c["where"] for c in cands(self.d.run(), "advice")], ["points[0]"])
+
+
 if __name__ == "__main__":
     unittest.main()
