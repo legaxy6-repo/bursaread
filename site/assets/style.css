@@ -368,3 +368,8 @@ body { margin: 0; }
 .dd-tag-warn { border-style: dashed; color: var(--muted); }
 .dd-row .dd-tag-flag { color: var(--board-ink); }
 .dd-row .dd-tag-warn { color: var(--board-muted); border-color: var(--board-muted); }
+
+/* RM100k page */
+.dd-coach-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin-top: 0.5rem; }
+.dd-coach-actions a.dd-btn { text-decoration: none; display: inline-flex; align-items: center; }
+#coach-numbers { width: 100%; min-height: 12rem; font: 400 var(--s-xs)/1.5 var(--f-mono); background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 12px; padding: 0.75rem; }

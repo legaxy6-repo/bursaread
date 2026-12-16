@@ -182,6 +182,119 @@ def canon(rows, date, aid):
     return out
 
 
+
+# ---------- the RM100k coach page ----------
+COACH = [
+    ("growth", "1", "Growth", "Are Malaysia's and the world's economies speeding up or slowing down?",
+     ["klci", "sp500", "brent", "cpo_3m"],
+     ["Pick one: speeding up, steady or slowing. Which two numbers below back you?",
+      "Is the market already pricing your view in? A falling KLCI on a growth upgrade says something different from one on a downgrade.",
+      "Which release in the next three months would prove you wrong?"]),
+    ("rates", "2", "Rates", "Where are Bank Negara's OPR and the Fed's rate heading over the next year?",
+     ["opr", "mgs3", "mgs10", "fedfunds", "ust2", "ust10"],
+     ["Next OPR move: cut, hold or hike? Compare the MGS 3-year yield with the OPR to see what the market expects.",
+      "Do the same for the Fed: what is the US 2-year saying against the Fed funds rate?",
+      "Falling yields lift bond prices. How much of your RM100k rests on that one call?"]),
+    ("ringgit", "3", "Ringgit", "Over the next year, would you rather hold ringgit or US dollar assets?",
+     ["usdmyr", "sgdmyr", "cnymyr", "spread_bp", "dxy"],
+     ["Is the MGS–UST spread pulling money toward Malaysia or away from it?",
+      "Which matters most for the ringgit right now: the Fed, China, or oil and palm oil?",
+      "If the ringgit moves 5% against you, what happens to your foreign-stock bucket?"]),
+    ("split", "4", "Split", "How would you divide RM100k across cash, bonds, Malaysian stocks and foreign stocks?",
+     [],
+     ["Write the four amounts so they add up to RM100,000.",
+      "Tie each bucket to one of your first three answers.",
+      "For each bucket, name the one thing that would make you cut it."]),
+]
+
+
+def coach_latest(key):
+    """Newest owner-read row for a number, with the row from about a week before it."""
+    aid = OWNER.get(key)
+    if not aid:
+        return None, None, None, None
+    dates = sorted(READS.get(aid, {}), reverse=True)
+    hit = None
+    for d in dates:
+        r = owner_row(key, d)
+        if r:
+            hit = (d, r)
+            break
+    if not hit:
+        return None, None, None, None
+    d0, r0 = hit
+    try:
+        cut = (dt.date.fromisoformat(d0) - dt.timedelta(days=7)).isoformat()
+    except ValueError:
+        return d0, r0, None, None
+    for d in dates:
+        if d <= cut:
+            r = owner_row(key, d)
+            if r:
+                return d0, r0, d, r
+    return d0, r0, None, None
+
+
+def coach_week(key, r0, d1, r1):
+    if not r1:
+        return "no reading a week earlier"
+    a, b = float(r0["level"]), float(r1["level"])
+    was = f"vs {fmt(b, DP.get(key, 2))}{s(r1.get('unit'))} in the {day(d1)} read"
+    if key == "spread_bp":
+        return f"{was}: {sgn(a - b, 0, 'bp')}"
+    if s(r0.get("unit")) == "%" or key in MOVE["bp"] or key in ("opr", "fedfunds"):
+        return f"{was}: {sgn(round((a - b) * 100), 0, 'bp')}"
+    if b == 0:
+        return was
+    return f"{was}: {sgn((a / b - 1) * 100, 2, '%')}"
+
+
+def coach_body(prefix):
+    COACH_URL = safe_url(CONFIG.get("coach_url"))
+    copy_lines, cards = [], ""
+    for qid, n, title, question, keys, asks in COACH:
+        rows, missing = "", []
+        for k in keys:
+            d0, r0, d1, r1 = coach_latest(k)
+            if not r0:
+                missing.append(GLOSS.get(k, (k,))[0])
+                continue
+            wk = coach_week(k, r0, d1, r1)
+            asof = s(r0.get("as_of"))
+            rows += board_row(dict(r0, as_of=(asof + " · " if asof else "") + wk), f"c{qid}-")
+            dp = DP.get(k, 2)
+            copy_lines.append(f"{s(r0.get('label')) or k}: {fmt(r0.get('level'), dp)}{s(r0.get('unit'))}"
+                              f" ({asof or day(d0)}; {wk}; source {s(r0.get('source')) or 'not given'})")
+        board = ""
+        if rows:
+            miss = (f'<p>Not in the latest reads: {E(", ".join(missing))}.</p>' if missing else "")
+            board = (f'<div class="dd-board"><div class="dd-bgroup"><h3>{E(title)} · this week</h3>{rows}</div>'
+                     f'<div class="dd-board-foot"><p>Each number links to the page the desk took it from. The week change compares with the closest read at least seven days earlier, whose figure is shown.</p>{miss}</div></div>')
+        lis = "".join(f"<li>{E(a)}</li>" for a in asks)
+        cards += section(f"q-{qid}", f"Question {n} · {title}", question,
+                         board + f'<h3>Ask yourself</h3><ul class="dd-list">{lis}</ul>')
+    cal = []
+    for aid in ("my", "us"):
+        dates = sorted(READS.get(aid, {}), reverse=True)
+        if dates:
+            cal += [c for c in arr(READS[aid][dates[0]].get("calendar")) if isinstance(c, dict)]
+    stamp = max((max(READS[a]) for a in ("my", "us") if READS.get(a)), default="")
+    copy_text = (f"Daily Desk numbers, latest reads as of {day(stamp, True)}:\n" if stamp else "Daily Desk numbers:\n") + "\n".join(copy_lines)
+    talk = (f'<a class="dd-btn" href="{E(COACH_URL)}" target="_blank" rel="noopener">Talk it through with Claude ↗</a>'
+            if COACH_URL else '<span class="dd-live-status">The chat link isn\'t set yet.</span>')
+    head = (f'<div class="dd-coach-actions">{talk}<button type="button" class="dd-btn" id="coach-copy">Copy this week\'s numbers</button>'
+            f'<p class="dd-live-status" id="coach-copy-status" aria-live="polite">Copy the numbers, then paste them into the chat so it argues from the same facts as this page.</p></div>'
+            f'<textarea id="coach-numbers" hidden readonly>{E(copy_text)}</textarea>')
+    intro = section("coach-how", "The RM100k question", "Build the answer top down",
+                    '<p>Take a position on each question, write down what would prove it wrong, then argue it out in the chat. '
+                    'Your calls are saved there, so you can see how your view changes week to week. Education, not advice: nothing here is a buy or sell call.</p>' + head)
+    out = intro + cards
+    cl = cal_list(cal)
+    if cl:
+        out += section("coach-cal", "Coming up", "Releases that could change your answers", cl)
+    return out
+
+
 # ---------- the independent check ----------
 CHECKS = [c for c in load_dir("checks") if isinstance(c.get("date"), str)]
 CHECK_START = "2026-11-27"
@@ -688,6 +801,7 @@ def shell(path, title, desc, body, active, kicker, h1, covers="", live=False, re
   <div class="dd-wrapx dd-bar-row">
     <a class="dd-brand" href="{E(href(prefix, ''))}">{E(SITE)} <small>MY</small></a>
     <nav class="dd-bar-links" aria-label="Site">
+      <a href="{E(href(prefix, 'rm100k/'))}"{' aria-current="page"' if active == 'rm100k' else ''}>RM100k</a>
       <a href="{E(href(prefix, 'archive/'))}"{nav_arch}>Archive</a>
       <a href="{E(href(prefix, 'about/'))}"{nav_about}>How it works</a>
       <a href="{E(href(prefix, 'glossary/'))}"{' aria-current="page"' if active == 'glossary' else ''}>Glossary</a>
@@ -802,6 +916,12 @@ def build():
                               day(gl["date"], True) if gl else SITE, covers_line("gl", gl) if gl else E(TAGLINE), live=True,
                               read_date=gl["date"] if gl else "", kind="latest"))
     urls.insert(0, "")
+
+    # the RM100k coach
+    write("rm100k/index.html", shell("rm100k/index.html", f"The RM100k question · {SITE}",
+                                     "Four questions, top down, for building a view on what to do with RM100k.",
+                                     coach_body("../"), "rm100k", "The RM100k question", "What would you do with RM100k?"))
+    urls.append("rm100k/")
 
     # archive
     blocks = ""

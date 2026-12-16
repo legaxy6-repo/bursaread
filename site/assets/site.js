@@ -76,4 +76,15 @@
     var note = document.getElementById("news-note");
     if (note) note.textContent = "Sign-ups open soon. Nothing was stored.";
   });
+  /* RM100k page: copy this week's numbers for the chat */
+  var cb = document.getElementById("coach-copy");
+  if (cb) cb.addEventListener("click", function () {
+    var src = document.getElementById("coach-numbers"), st = document.getElementById("coach-copy-status");
+    var text = src ? src.value : "";
+    function say(m) { if (st) st.textContent = m; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { say("Copied. Paste it into This week's numbers in the chat."); },
+        function () { src.hidden = false; src.select(); say("Couldn't copy automatically. The numbers are selected below: copy them by hand."); });
+    } else { src.hidden = false; src.select(); say("Couldn't copy automatically. The numbers are selected below: copy them by hand."); }
+  });
 })();
