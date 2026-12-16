@@ -1,0 +1,269 @@
+{
+  "checked_at": "2026-12-17T07:55:23+08:00",
+  "date": "2026-12-17",
+  "docs": [
+    {
+      "doc": "editions/2026-12-17",
+      "errors": 0,
+      "items": 39,
+      "part": "main",
+      "published_at": "2026-12-17T07:21:26+08:00",
+      "status": "flagged",
+      "unverifiable": 1,
+      "verified": 38,
+      "warnings": 1
+    },
+    {
+      "doc": "closes/2026-12-16",
+      "errors": 0,
+      "items": 7,
+      "part": "main",
+      "published_at": "2026-12-17T07:21:32+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 7,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/us-2026-12-17",
+      "errors": 4,
+      "items": 16,
+      "part": "main",
+      "published_at": "2026-12-17T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 12,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/cn-2026-12-17",
+      "errors": 0,
+      "items": 7,
+      "part": "main",
+      "published_at": "2026-12-17T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 7,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/jp-2026-12-17",
+      "errors": 0,
+      "items": 10,
+      "part": "main",
+      "published_at": "2026-12-17T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 10,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/sg-2026-12-17",
+      "errors": 0,
+      "items": 6,
+      "part": "main",
+      "published_at": "2026-12-17T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 6,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/eu-2026-12-17",
+      "errors": 2,
+      "items": 12,
+      "part": "main",
+      "published_at": "2026-12-17T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 10,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/gl-2026-12-17",
+      "errors": 2,
+      "items": 17,
+      "part": "main",
+      "published_at": "2026-12-17T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 15,
+      "warnings": 2
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": "https://www.channelnewsasia.com/business/trading-day-stocks-bounce-back-dollar-surges-6721571",
+      "detail": "The CNA (Reuters) page covers the dollar, Semafor's Oracle and Amazon reports and investors buying back tech, but not reports of looser chip exports to China or Nvidia being about 50% below its record. Those are in The Business Times Wall Street story. The same Nvidia 'below its record' figure was cited to a page that did not carry it in the 16 Dec check.",
+      "doc": "reads/us-2026-12-17",
+      "item": "Tech led the rebound on reports of looser chip exports to China, but Nvidia is still about 50% below its record; Semafor reported…",
+      "part": "main",
+      "problem": "repeated_error",
+      "severity": "error",
+      "where": "developments[0]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/us-stocks-rally-powered-tech-shares",
+      "detail": "The Business Times Wall Street story gives the 82.7% odds and Bowman's comment, but does not mention the dollar's 21-month high. That is in the Reuters story on The Business Times (dollar scales fresh highs) and on the CNA market wrap.",
+      "doc": "reads/us-2026-12-17",
+      "item": "January hike odds rose to 82.7%; Bowman said incoming data will shape her view, and the dollar hit a 21-month high.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[1]"
+    },
+    {
+      "checked_url": "https://www.channelnewsasia.com/business/trading-day-stocks-bounce-back-dollar-surges-6721571",
+      "detail": "The CNA page says only 'oil +3 per cent'. The US$86 Brent settle and the rebound from a four-month low are in The Business Times oil story and AP, not on this page.",
+      "doc": "reads/us-2026-12-17",
+      "item": "Oil rebounded about 3% on Wednesday after Tuesday's four-month low; Brent settled around US$86.",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "developments[3]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/us-stocks-rally-powered-tech-shares",
+      "detail": "The cited Business Times page gives 82.7% and 74.1%, and says Williams suggested the Fed was less likely to keep a gradual pace of tightening, but it does not link the rise in odds to Williams or quote him on higher borrowing costs. His comment on higher costs is in the Business Times dollar story.",
+      "doc": "reads/us-2026-12-17",
+      "item": "Traders priced an 82.7% chance of a Fed hike in January, up from 74.1% a week earlier, after New York Fed president Williams said higher bor",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "points[2]"
+    },
+    {
+      "checked_url": null,
+      "detail": "The Business Times supplies 6 of the 9 reported items in the US read, more than half.",
+      "doc": "reads/us-2026-12-17",
+      "item": "Reported items by outlet",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    },
+    {
+      "checked_url": "https://www.channelnewsasia.com/business/trading-day-stocks-bounce-back-dollar-surges-6721571",
+      "detail": "The CNA page gives UK inflation at 3.6% and the implied Bank of England rate falling to about 4.50% from 4.90%, but does not say the ECB is widely expected to hike a quarter-point. That is in The Business Times (Reuters) Europe story.",
+      "doc": "reads/eu-2026-12-17",
+      "item": "The ECB is widely expected to hike a quarter-point; UK inflation holding at 3.6% lowered the rate path priced for 2027.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[0]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-slide-soft-eurozone-pmi-data-adds-growth-fears",
+      "detail": "The cited page says Sweden's central bank held its rate steady but does not give the 2% level. The 2% figure is in The Business Times dollar story.",
+      "doc": "reads/eu-2026-12-17",
+      "item": "The ECB is widely expected to raise rates by a quarter-point on Thursday; Sweden's central bank held at 2%.",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "points[4]"
+    },
+    {
+      "checked_url": null,
+      "detail": "The Business Times supplies 6 of the 7 reported items in the Europe read, more than half.",
+      "doc": "reads/eu-2026-12-17",
+      "item": "Reported items by outlet",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/us-stocks-rally-powered-tech-shares",
+      "detail": "The Business Times page supports the chip rebound, the Trump-Xi chip reports and Nvidia about 50% below its October high, but it does not mention AI financing worries. Those are in the CNA market wrap (Nvidia's Oracle facility).",
+      "doc": "reads/gl-2026-12-17",
+      "item": "Chip stocks bounced on a Trump-Xi pledge, but Nvidia is still about 50% below its record and AI financing worries remain.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[0]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/us-stocks-rally-powered-tech-shares",
+      "detail": "The Business Times Wall Street page gives the 82.7% January odds but not the 9 Dec hike, the ECB, BoE and BoJ meetings or the dollar's 21-month high. These are on other pages (the Fed statement, the dollar story and the CNA wrap). The 16 Dec check flagged the same kind of line for citing a page that did not carry the central-bank meetings.",
+      "doc": "reads/gl-2026-12-17",
+      "item": "The Fed hiked on 9 Dec with a January hike priced at 82.7%; the ECB, BoE and BoJ all decide this week and the dollar is at a 21-month high.",
+      "part": "main",
+      "problem": "repeated_error",
+      "severity": "error",
+      "where": "developments[1]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-falls-firm-dollar-sticky-inflation-keeps-fed-hikes-focus",
+      "detail": "The figure matches its Reuters page. The edition's gold row shows US$3,668.34 (live spot at 07:19 MYT on 17 Dec). Both are intraday and taken at different times; the Global read gathers gold earlier.",
+      "doc": "reads/gl-2026-12-17",
+      "item": "Gold US$3,671.50 (Wed 16 Dec intraday, 8.36am GMT spot)",
+      "key": "gold",
+      "part": "main",
+      "problem": "owner_mismatch",
+      "severity": "warning",
+      "where": "numbers[5]"
+    },
+    {
+      "checked_url": null,
+      "detail": "The Business Times supplies all 8 reported items in the Global read.",
+      "doc": "reads/gl-2026-12-17",
+      "item": "Reported items by outlet",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    },
+    {
+      "checked_url": null,
+      "detail": "The Business Times supplies all 7 reported items in the China read.",
+      "doc": "reads/cn-2026-12-17",
+      "item": "Reported items by outlet",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    },
+    {
+      "checked_url": null,
+      "detail": "The Business Times supplies 5 of the 7 reported items in the Japan read, more than half.",
+      "doc": "reads/jp-2026-12-17",
+      "item": "Reported items by outlet",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    },
+    {
+      "checked_url": null,
+      "detail": "The Business Times supplies all 5 reported items in the Singapore read.",
+      "doc": "reads/sg-2026-12-17",
+      "item": "Reported items by outlet",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    },
+    {
+      "checked_url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+      "detail": "The ECB calendar page confirms the 17 Dec meeting and press conference, but not that a 25bp hike is expected. That expectation is in The Business Times (Reuters) Europe story.",
+      "doc": "editions/2026-12-17",
+      "item": "ECB rate decision and press conference; a 25bp hike is widely expected",
+      "part": "main",
+      "problem": "calendar",
+      "severity": "warning",
+      "where": "calendar[1]"
+    }
+  ],
+  "run": "am",
+  "summary": "Every ringgit rate, the OPR, Treasury yields, JGB yield, index closes and the closes row match BNM, the US Treasury, the Japanese Ministry of Finance and the cited reports (BNM's 16 Dec 5pm rates were not yet published, as the edition says); 8 lines say more than the page they link, mostly facts that sit on a different Business Times or CNA page, 8 smaller warnings, and 1 gold price could not be checked.",
+  "unverifiable": [
+    {
+      "doc": "editions/2026-12-17",
+      "item": "Gold US$3,668.34, -31.22 (-0.84%), live spot 17 Dec 07:19 MYT",
+      "part": "main",
+      "reason": "live data feed, no page to check",
+      "where": "markets[4]"
+    }
+  ],
+  "v": 1
+}
