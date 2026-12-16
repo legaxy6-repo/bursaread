@@ -1,6 +1,6 @@
 # Build brief: an interactive finance-education platform run by Claude agents
 
-> **How to use this (Ivan, delete this box before pasting)**
+> **How to use this (delete this box before pasting)**
 > 1. Fill in every `[FILL: …]` field. Leave a field as is if you're unsure; the builder will ask.
 > 2. Start a **fresh** Claude Code session with the repo `legaxy6-repo/bursaread` attached, and paste everything below the line. A fresh session costs far less than continuing a long one.
 > 3. Work **one phase per session**. At the end of each session the builder updates `HANDOVER.md`; the next session starts by reading it.
@@ -16,12 +16,11 @@ Two goals pull against each other, and I want both:
 - **Teach me while you build.** Explain each important decision in one or two sentences of cause and effect, so I understand *why*, not just *what*.
 - **Save me time and money.** Keep replies short, give one recommendation rather than a survey of options, and ask me **one** question only when a decision is expensive to redo.
 
-## 1. Who I am and why this exists
+## 1. Why this exists
 
-- I'm Ivan, a Monash University Malaysia student (Banking & Finance + FinTech), interning on the retail treasury desk at Alliance Bank Malaysia, and aiming for PE, VC or investment banking.
 - **The problem:** people new to finance in Malaysia don't know where to start. The news is scattered, and most finance content is hype or stock tips. Nobody explains, in plain cause and effect, how the Fed, US yields, the dollar, oil, palm oil and China reach the ringgit, Malaysian rates and Bursa.
 - **The platform:** a daily, verified, sourced read of the world's markets, plus a short daily prompt that makes readers think, a place to discuss it, and a tutor that answers questions about that day's read only. Readers should finish each day understanding one mechanism better, not just knowing more headlines.
-- **Status:** personal, non-commercial project for now. Audience in the first phase: [FILL: e.g. me plus 10–30 invited friends and classmates]. Public launch target: [FILL: date or "not before employer and compliance checks"].
+- **Status:** personal, non-commercial project for now. Audience in the first phase: [FILL: e.g. 10–30 invited readers]. Public launch target: [FILL: date or "not before employer and compliance checks"].
 - **Monthly budget for model and hosting costs:** [FILL: e.g. US$20]. Treat it as a hard ceiling.
 
 ## 2. What already exists (read before proposing anything; don't rebuild what works)
@@ -114,7 +113,7 @@ Quizzes tacked on after reading, streaks, points, return leaderboards, trading s
   - an opinion on whether something suits a particular person
 - **When a user asks for advice,** the tutor declines in one sentence and turns the question into the mechanism behind it. For example: *"I can't tell you whether to buy, but here's what moves that price…"*
 - A plain-language "education, not advice" notice appears on every page and at the start of every tutor chat.
-- **Before any public launch:** check Alliance Bank's policy on public market commentary. Never use or hint at confidential bank information.
+- **Before any public launch:** check any applicable employer policy on public market commentary. Never use or hint at confidential information from any employer.
 
 ### 4.3 Privacy (Personal Data Protection Act 2010)
 - Collect the minimum: email and a display name. No sensitive personal data.
