@@ -3,6 +3,8 @@ import os
 import sys
 import tempfile
 import unittest
+import urllib.error
+from unittest import mock
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 import dd_rules  # noqa: E402
@@ -46,9 +48,9 @@ class Data:
         with open(os.path.join(d, doc_id + ".json"), "w", encoding="utf-8") as f:
             json.dump({"id": doc_id, "data": doc} if envelope else doc, f)
 
-    def run(self, date=DATE, mode="am"):
+    def run(self, date=DATE, mode="am", bnm=False):
         docs, errors = dd_rules.load_docs(self.dir)
-        out = dd_rules.run(docs, date, mode, bnm=False, timeout=1)
+        out = dd_rules.run(docs, date, mode, bnm=bnm, timeout=1)
         out["errors"] = errors + out["errors"]
         return out
 
@@ -377,6 +379,187 @@ class TestAdvice(Base):
                                                             point("Stocks fell."),
                                                             point("Strategists consider it a bargain.")]))
         self.assertEqual([c["where"] for c in cands(self.d.run(), "advice")], ["points[0]"])
+
+
+API = "https://api.bnm.gov.my/public/exchange-rate/{}/date/{}?session=1700&quote=rm"
+
+
+def bnm_body(rate, date, unit=1, code="USD"):
+    return {"data": {"currency_code": code, "unit": unit, "rate": {"date": date, "middle_rate": rate}}}
+
+
+class FakeBnm:
+    """Stands in for dd_rules.fetch_json: canned bodies by url, None (an HTTP 404) for anything else."""
+
+    def __init__(self, bodies, raises=None):
+        self.bodies, self.raises, self.calls = bodies, raises, []
+
+    def __call__(self, url, timeout):
+        self.calls.append(url)
+        if self.raises:
+            raise self.raises
+        return self.bodies.get(url)
+
+
+class TestBnm(Base):
+    def run_bnm(self, bodies, raises=None):
+        fake = FakeBnm(bodies, raises)
+        with mock.patch.object(dd_rules, "fetch_json", fake):
+            out = self.d.run(bnm=True)
+        return out, fake
+
+    def usd(self, m0=4.1845, prev=4.1725):
+        b = {API.format("USD", "2026-12-04"): bnm_body(m0, "2026-12-04")}
+        if prev is not None:
+            b[API.format("USD", "2026-12-01")] = bnm_body(prev, "2026-12-01")
+        return b
+
+    def test_previous_rate_is_found_on_the_fourth_day_back(self):
+        self.d.put("editions", DATE, base_edition())
+        out, fake = self.run_bnm(self.usd())
+        self.assertEqual(out["flags"], [])
+        self.assertEqual(out["errors"], [])
+        self.assertEqual(out["verified"], [{"doc": "editions/" + DATE, "part": "main", "where": "fx[0]",
+                                            "key": "usdmyr", "source": "BNM API"}])
+        usd_days = [u.split("/date/")[1][:10] for u in fake.calls if "/USD/" in u]
+        self.assertEqual(usd_days, ["2026-12-04", "2026-12-03", "2026-12-02", "2026-12-01"])
+        self.assertIn("bnm", out["rules_run"])
+
+    def test_look_back_stops_after_seven_days(self):
+        self.d.put("editions", DATE, base_edition())
+        out, fake = self.run_bnm(self.usd(prev=None))
+        usd_days = [u.split("/date/")[1][:10] for u in fake.calls if "/USD/" in u]
+        self.assertEqual(usd_days, ["2026-12-04"] + ["2026-12-0%d" % d for d in (3, 2, 1)] +
+                         ["2026-11-30", "2026-11-29", "2026-11-28", "2026-11-27"])
+        self.assertEqual(out["flags"], [])  # no previous rate: the level is checked, the change is not
+        self.assertEqual(len(out["verified"]), 1)
+
+    def test_jpy_unit_100_is_used_as_is_and_other_units_are_converted(self):
+        ed = base_edition()
+        ed["fx"].append(row("jpymyr100", 2.5976, 0.0, 0.0))
+        self.d.put("editions", DATE, ed)
+        jpy = {API.format("JPY", "2026-12-04"): bnm_body(2.5976, "2026-12-04", unit=100, code="JPY"),
+               API.format("JPY", "2026-12-03"): bnm_body(2.5976, "2026-12-03", unit=100, code="JPY")}
+        out, _ = self.run_bnm(jpy)
+        self.assertEqual([v["key"] for v in out["verified"]], ["jpymyr100"])
+        self.assertEqual(out["flags"], [])
+        per_unit = {API.format("JPY", "2026-12-04"): bnm_body(0.025976, "2026-12-04", unit=1, code="JPY"),
+                    API.format("JPY", "2026-12-03"): bnm_body(0.025976, "2026-12-03", unit=1, code="JPY")}
+        out, _ = self.run_bnm(per_unit)
+        self.assertEqual([v["key"] for v in out["verified"]], ["jpymyr100"])
+
+    def test_level_off_by_0_0002_is_flagged(self):
+        self.d.put("editions", DATE, base_edition())
+        out, _ = self.run_bnm(self.usd(m0=4.1847, prev=4.1727))
+        f = flags(out, "number_differs")
+        self.assertEqual(len(f), 1)
+        self.assertEqual((f[0]["where"], f[0]["key"], f[0]["severity"]), ("fx[0]", "usdmyr", "error"))
+        self.assertEqual(f[0]["detail"], "BNM 5pm middle for 2026-12-04 is 4.1847; the read says 4.1845")
+        self.assertEqual(f[0]["checked_url"], API.format("USD", "2026-12-04"))
+        self.assertEqual(out["verified"], [])
+
+    def test_change_differs(self):
+        self.d.put("editions", DATE, base_edition())
+        out, _ = self.run_bnm(self.usd(prev=4.1800))
+        f = flags(out, "number_differs")
+        self.assertEqual(len(f), 1)
+        self.assertEqual(f[0]["detail"], "BNM change vs 2026-12-01 is +0.0045; the read says 0.012")
+
+    def test_a_dated_other_than_asked_is_ignored(self):
+        self.d.put("editions", DATE, base_edition())
+        out, _ = self.run_bnm({API.format("USD", "2026-12-04"): bnm_body(4.1845, "2026-12-03")})
+        self.assertEqual((out["flags"], out["verified"], out["errors"]), ([], [], []))
+
+    def test_timeout_is_an_error_not_a_flag(self):
+        self.d.put("editions", DATE, base_edition())
+        out, _ = self.run_bnm({}, raises=TimeoutError("timed out"))
+        self.assertEqual(out["flags"], [])
+        self.assertEqual(out["verified"], [])
+        self.assertIn("bnm: USD 2026-12-04: timed out", out["errors"])
+
+    def test_one_failing_rule_does_not_stop_the_others(self):
+        self.d.put("editions", DATE, base_edition())
+        with mock.patch.object(dd_rules, "rule_math", side_effect=ValueError("boom")):
+            with mock.patch.object(dd_rules, "RULES", [("math", dd_rules.rule_math)] + dd_rules.RULES[1:]):
+                out = self.d.run()
+        self.assertIn("math: boom", out["errors"])
+        self.assertIn("advice", out["rules_run"])
+
+    def test_closes_fields_are_checked(self):
+        c = base_closes()
+        c["audmyr"] = 2.7000
+        self.d.put("editions", DATE, base_edition())
+        self.d.put("closes", BURSA, c)
+        bodies = self.usd()
+        bodies[API.format("AUD", "2026-12-04")] = bnm_body(2.7519, "2026-12-04", code="AUD")
+        bodies[API.format("AUD", "2026-12-03")] = bnm_body(2.7647, "2026-12-03", code="AUD")
+        out, _ = self.run_bnm(bodies)
+        self.assertEqual([(f["doc"], f["where"]) for f in flags(out, "number_differs")],
+                         [("closes/" + BURSA, "closes.audmyr")])
+        self.assertNotIn("key", flags(out, "number_differs")[0])
+        ok = sorted((v["doc"], v["where"]) for v in out["verified"])
+        self.assertEqual(ok, [("closes/" + BURSA, "closes.usdmyr"), ("editions/" + DATE, "fx[0]"),
+                              ("editions/" + DATE, "fx[1]")])
+
+    def test_opr(self):
+        ed = base_edition()
+        ed["rates"].insert(0, row("opr", 2.75, chg_bp=0, unit="%"))
+        self.d.put("editions", DATE, ed)
+        opr = {"https://api.bnm.gov.my/public/opr": {"data": {"new_opr_level": 2.75, "date": "2026-11-05"}}}
+        out, _ = self.run_bnm(opr)
+        self.assertEqual(out["flags"], [])
+        self.assertEqual([v["key"] for v in out["verified"]], ["opr"])
+        opr["https://api.bnm.gov.my/public/opr"]["data"]["new_opr_level"] = 3.0
+        out, _ = self.run_bnm(opr)
+        self.assertEqual([f["detail"] for f in flags(out, "number_differs")],
+                         ["BNM's OPR is 3.0; the read says 2.75"])
+
+    def test_us_mode_never_calls_the_api(self):
+        self.d.put("reads", "us-" + DATE, read("us", us_open={"board": []}))
+        fake = FakeBnm({})
+        with mock.patch.object(dd_rules, "fetch_json", fake):
+            self.d.run(mode="us", bnm=True)
+        self.assertEqual(fake.calls, [])
+
+
+class TestFetchJson(unittest.TestCase):
+    class Resp:
+        def __init__(self, body):
+            self.body = body
+
+        def read(self):
+            return self.body.encode()
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+    def http_error(self, code):
+        return urllib.error.HTTPError("u", code, "x", {}, None)
+
+    def test_ok_sends_the_headers(self):
+        with mock.patch("urllib.request.urlopen", return_value=self.Resp('{"data": {"a": 1}}')) as m:
+            self.assertEqual(dd_rules.fetch_json("https://api.bnm.gov.my/public/opr", 7), {"data": {"a": 1}})
+        req = m.call_args[0][0]
+        self.assertEqual(req.get_header("Accept"), "application/vnd.BNM.API.v1+json")
+        self.assertEqual(req.get_header("User-agent"), "curl/8.5.0")
+        self.assertEqual(m.call_args[1]["timeout"], 7)
+
+    def test_404_and_no_data_give_none(self):
+        with mock.patch("urllib.request.urlopen", side_effect=self.http_error(404)):
+            self.assertIsNone(dd_rules.fetch_json("https://example.test/x", 1))
+        with mock.patch("urllib.request.urlopen", return_value=self.Resp('{"message": "No records found."}')):
+            self.assertIsNone(dd_rules.fetch_json("https://example.test/x", 1))
+
+    def test_other_errors_raise(self):
+        with mock.patch("urllib.request.urlopen", side_effect=self.http_error(500)):
+            with self.assertRaises(urllib.error.HTTPError):
+                dd_rules.fetch_json("https://example.test/x", 1)
+        with mock.patch("urllib.request.urlopen", side_effect=TimeoutError("t")):
+            with self.assertRaises(TimeoutError):
+                dd_rules.fetch_json("https://example.test/x", 1)
 
 
 if __name__ == "__main__":

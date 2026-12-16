@@ -535,8 +535,102 @@ def rule_advice(sels, docs, date, mode, out):
                 add_candidate(out, sel, where, text[max(0, m.start() - 60):], "advice", "may read as advice")
 
 
+BNM_API = "https://api.bnm.gov.my/public"
+BNM_CURRENCIES = (("USD", "usdmyr", 1), ("SGD", "sgdmyr", 1), ("CNY", "cnymyr", 1), ("AUD", "audmyr", 1),
+                  ("EUR", "eurmyr", 1), ("GBP", "gbpmyr", 1), ("JPY", "jpymyr100", 100))
+_FAILED = object()
+
+
 def rule_bnm(sels, docs, date, mode, out):
-    pass
+    if mode != "am":
+        return
+    timeout = _CFG["timeout"]
+    ed_sel = next((s for s in sels if _kind(s) == "editions"), None)
+    cl_sel = next((s for s in sels if _kind(s) == "closes"), None)
+    ed = ed_sel["data"] if ed_sel else None
+    d0 = ed.get("bursa_date") if isinstance(ed, dict) else None
+    if not isinstance(d0, str):
+        return
+    d0_date = dt.datetime.strptime(d0, "%Y-%m-%d").date()
+    cl = cl_sel["data"] if cl_sel else None
+    memo = {}
+
+    def rate(code, unit, d):
+        """BNM's 5pm middle rate for one day, per `unit` units; None if there is none; _FAILED on an error."""
+        if (code, d) not in memo:
+            try:
+                j = fetch_json("{}/exchange-rate/{}/date/{}?session=1700&quote=rm".format(BNM_API, code, d), timeout)
+                v = None
+                data = j.get("data") if isinstance(j, dict) else None
+                rt = data.get("rate") if isinstance(data, dict) else None
+                if isinstance(rt, dict) and rt.get("date") == d and isnum(rt.get("middle_rate")):
+                    v = rt["middle_rate"]
+                    if isnum(data.get("unit")) and data["unit"] != unit and data["unit"] != 0:
+                        v = v * (unit / data["unit"])
+                memo[(code, d)] = v
+            except Exception as e:
+                out["errors"].append("bnm: {} {}: {}".format(code, d, e))
+                memo[(code, d)] = _FAILED
+        return memo[(code, d)]
+
+    def check(sel, where, key, claimed_level, claimed_chg, m0, m1, prev_date, source_word, url):
+        """Compare a level (and a change) with BNM; flag the differences or note a verified figure."""
+        flagged = False
+        if isnum(claimed_level) and abs(claimed_level - round(m0, 4)) > 0.00005:
+            add_flag(out, sel, where, "number_differs", "error",
+                     "BNM 5pm middle for {} is {:.4f}; the {} says {}".format(d0, m0, source_word, claimed_level),
+                     item="{} {}".format(key, claimed_level), key=key if sel is ed_sel else None,
+                     checked_url=url)
+            flagged = True
+        if isnum(claimed_chg) and m1 is not None and abs(claimed_chg - round(m0 - m1, 4)) > 0.00005:
+            add_flag(out, sel, where, "number_differs", "error",
+                     "BNM change vs {} is {:+.4f}; the {} says {}".format(prev_date, m0 - m1, source_word,
+                                                                          claimed_chg),
+                     item="{} {}".format(key, claimed_chg), key=key if sel is ed_sel else None, checked_url=url)
+            flagged = True
+        if not flagged and isnum(claimed_level):
+            out["verified"].append({"doc": sel["doc"], "part": sel["part"], "where": where, "key": key,
+                                    "source": "BNM API"})
+
+    for code, key, unit in BNM_CURRENCIES:
+        m0 = rate(code, unit, d0)
+        if m0 is None or m0 is _FAILED:
+            continue
+        url = "{}/exchange-rate/{}/date/{}?session=1700&quote=rm".format(BNM_API, code, d0)
+        m1, prev_date = None, None
+        for k in range(1, 8):  # the previous rate: look back at most 7 days
+            pd = (d0_date - dt.timedelta(days=k)).isoformat()
+            v = rate(code, unit, pd)
+            if v is _FAILED:
+                break
+            if v is not None:
+                m1, prev_date = v, pd
+                break
+        row = find_row(ed, key, ("fx",))
+        if row is not None:
+            check(ed_sel, "fx[{}]".format(row_index(ed, key, "fx")), key, row.get("level"), row.get("chg"),
+                  m0, m1, prev_date, "read", url)
+        if isinstance(cl, dict) and isnum(cl.get(key)):
+            check(cl_sel, "closes." + key, key, cl.get(key), None, m0, m1, prev_date, "history row", url)
+
+    opr = find_row(ed, "opr", ("rates",))
+    if opr is not None and isnum(opr.get("level")):
+        url = BNM_API + "/opr"
+        try:
+            j = fetch_json(url, timeout)
+            data = j.get("data") if isinstance(j, dict) else None
+            lvl = data.get("new_opr_level") if isinstance(data, dict) else None
+            if isnum(lvl):
+                where = "rates[{}]".format(row_index(ed, "opr", "rates"))
+                if abs(opr["level"] - lvl) > 1e-9:
+                    add_flag(out, ed_sel, where, "number_differs", "error",
+                             "BNM's OPR is {}; the read says {}".format(lvl, opr["level"]),
+                             item=row_item(opr), key="opr", checked_url=url)
+                else:
+                    out["verified"].append({"doc": ed_sel["doc"], "part": ed_sel["part"], "where": where,
+                                            "key": "opr", "source": "BNM API"})
+        except Exception as e:
+            out["errors"].append("bnm: opr: {}".format(e))
 
 
 RULES = [("math", rule_math), ("closes", rule_closes), ("owner", rule_owner), ("spread", rule_spread),
@@ -545,7 +639,20 @@ RULES = [("math", rule_math), ("closes", rule_closes), ("owner", rule_owner), ("
 
 
 def fetch_json(url, timeout):
-    raise NotImplementedError
+    """GET a BNM API url. None on HTTP 404 or a body without "data"; any other failure raises."""
+    req = urllib.request.Request(url, headers={"Accept": "application/vnd.BNM.API.v1+json",
+                                               "User-Agent": "curl/8.5.0"})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            body = resp.read().decode("utf-8")
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            return None
+        raise
+    j = json.loads(body)
+    if not isinstance(j, dict) or "data" not in j:
+        return None
+    return j
 
 
 # ---------- run ----------
