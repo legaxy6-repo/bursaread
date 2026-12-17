@@ -29,7 +29,17 @@ Builds the site from `site/data` and pushes to the live branch if anything chang
 "Published N pages for DATE", "NOCHANGE", or an error. If the build fails it pushes nothing, so the last good
 site stays live. It never forces a push.
 
-    usage: bash tools/publish.sh [REPO_DIR] [YYYY-MM-DD]
+    usage: bash tools/publish.sh [REPO_DIR] [YYYY-MM-DD] [--expect am|us|auto]
+
+With `--expect` it adds a second line, `MISSING: a, b`, only when a document that should exist today is
+absent (see dd_expect.py). It fetches and pushes nothing extra. On a Malaysian or NYSE holiday the writers
+write nothing on purpose, so a MISSING line that day is expected.
+
+## dd_expect.py
+Lists the documents that should exist for a date but don't: the edition, its closes row, the six area reads
+and the morning check (`am`), or the US Open block and its check (`us`). `auto` picks by Malaysia time.
+
+    usage: python3 tools/dd_expect.py --data DIR --date YYYY-MM-DD --mode {am,us,auto}
 
 ## Tests
 No network is used.
