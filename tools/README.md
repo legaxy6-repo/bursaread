@@ -24,6 +24,13 @@ paragraphs that contain your terms. Exit codes: 0 ok, 3 HTTP status 400 or more,
 
 For csv, json and plain text it splits on blank lines, or on lines when there are none.
 
+## publish.sh
+Builds the site from `site/data` and pushes to the live branch if anything changed. It prints one line:
+"Published N pages for DATE", "NOCHANGE", or an error. If the build fails it pushes nothing, so the last good
+site stays live. It never forces a push.
+
+    usage: bash tools/publish.sh [REPO_DIR] [YYYY-MM-DD]
+
 ## Tests
 No network is used.
 
