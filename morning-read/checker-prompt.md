@@ -18,6 +18,7 @@ Run: python3 /tmp/dd/tools/dd_rules.py --data /tmp/dd-data --date <the reads' da
 - Add its "unverifiable" entries to your unverifiable list, unless a reported page in the same read gives the same figure.
 - Count its "verified" entries towards each document's verified total.
 - If "errors" names a rule, do that rule yourself as described in steps 3 and 4.
+- If the clone or the script is refused or fails, don't try another way to run it. Skip the rest of 0b, do steps 3 and 4 yourself in full, open pages with curl (curl -sL --compressed --max-time 30 -A "Mozilla/5.0" '<url>', then strip the HTML to text) or the browser fallback in step 1, and end your finish line with "(rules checked by hand)".
 Open pages only with: python3 /tmp/dd/tools/page_text.py '<url>' --grep '<a number or phrase from the item>' (repeat --grep as needed). Never print a whole page. If it exits with code 5, use the browser fallback in step 1 for that page only.
 
 ## 1. What counts as an item
