@@ -1,0 +1,111 @@
+{
+  "area": "gl",
+  "calendar": [
+    {
+      "event": "Bank of Japan policy decision",
+      "region": "JP",
+      "source": "The Japan Times",
+      "time_myt": "Fri 18 Dec (time not confirmed)",
+      "url": "https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/",
+      "why": "A hold or hawkish hint would move the yen and JGB yields."
+    }
+  ],
+  "corrections": [],
+  "covers": "All areas: US Thu 17 Dec rates, ECB and BoE Thu 17 Dec decisions; most Thursday market closes not confirmed",
+  "date": "2026-12-18",
+  "developments": [
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "status": "building",
+      "text": "The Fed hiked on 9 Dec and the ECB on 17 Dec, the BoE held 5-4 and the BoJ is expected to hike today.",
+      "title": "Central banks tightening",
+      "url": null
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "status": "fading",
+      "text": "Asian stocks bounced from an eight-month low on Wednesday after sliding almost 2% earlier.",
+      "title": "Asia AI-stock doubt",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asian-stocks-bounce-8-month-low-us-futures"
+    }
+  ],
+  "for_malaysia": "Desk inference: rate rises at the Fed and ECB, with the BoJ next, keep global yields firm, which pressures the ringgit and MGS yields through the rates channel; today's BoJ decision is the nearest swing factor for Asian currencies.",
+  "gaps": [
+    "Thursday closes for US, Asia and Europe stocks not confirmed",
+    "Dollar index, Brent and gold not confirmed"
+  ],
+  "headline": "Central banks led the world's day: the ECB hiked to 2.75%, the Bank of England held 5-4, the US 10-year yield reached 4.99% and the BoJ decides today.",
+  "numbers": [
+    {
+      "as_of": "Thu 17 Dec par yield curve, vs 4.90% on Wed 16 Dec",
+      "chg_bp": 9,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 4.99,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    }
+  ],
+  "numbers_note": "Desk inference: only the US 10-year was confirmed; its 9bp rise passes the filter, while equity and currency strips are missing.",
+  "points": [
+    {
+      "area": "eu",
+      "kind": "reported",
+      "source": "European Central Bank",
+      "text": "The ECB raised its deposit rate 25bp to 2.75% and said it is not pre-committing to a rate path.",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+    },
+    {
+      "area": "eu",
+      "kind": "reported",
+      "source": "Bank of England",
+      "text": "The Bank of England held Bank Rate at 4% by 5-4, with four members voting to raise it, and said February is possible.",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+    },
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "US Treasury",
+      "text": "The US 10-year Treasury yield rose to 4.99% from 4.90%, and the 2-year to 4.81% from 4.71%.",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "area": "jp",
+      "kind": "reported",
+      "source": "The Japan Times",
+      "text": "The Bank of Japan was widely expected to raise rates at its decision due today.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/"
+    }
+  ],
+  "published_at": "2026-12-18T07:05:00+08:00",
+  "sources": [
+    {
+      "outlet": "European Central Bank",
+      "time_myt": "Thu 17 Dec",
+      "title": "Monetary policy decisions",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+    },
+    {
+      "outlet": "Bank of England",
+      "time_myt": "Thu 17 Dec",
+      "title": "Monetary Policy Summary",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Fri 18 Dec",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "The Japan Times",
+      "time_myt": "Sat 12 Dec",
+      "title": "Yen and BoJ expectations",
+      "url": "https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/"
+    }
+  ],
+  "v": 1
+}

@@ -1,0 +1,208 @@
+{
+  "checked_at": "2026-12-18T07:38:48+08:00",
+  "date": "2026-12-18",
+  "docs": [
+    {
+      "doc": "editions/2026-12-18",
+      "errors": 0,
+      "items": 42,
+      "part": "main",
+      "published_at": "2026-12-18T07:22:15+08:00",
+      "status": "clean",
+      "unverifiable": 1,
+      "verified": 41,
+      "warnings": 0
+    },
+    {
+      "doc": "closes/2026-12-17",
+      "errors": 0,
+      "items": 13,
+      "part": "main",
+      "published_at": null,
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 13,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/us-2026-12-18",
+      "errors": 0,
+      "items": 8,
+      "part": "main",
+      "published_at": "2026-12-18T07:05:00+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 8,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/cn-2026-12-18",
+      "errors": 0,
+      "items": 3,
+      "part": "main",
+      "published_at": "2026-12-18T07:05:00+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 3,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/jp-2026-12-18",
+      "errors": 4,
+      "items": 8,
+      "part": "main",
+      "published_at": "2026-12-18T07:05:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 4,
+      "warnings": 2
+    },
+    {
+      "doc": "reads/sg-2026-12-18",
+      "errors": 0,
+      "items": 1,
+      "part": "main",
+      "published_at": "2026-12-18T07:05:00+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 1,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/eu-2026-12-18",
+      "errors": 1,
+      "items": 7,
+      "part": "main",
+      "published_at": "2026-12-18T07:05:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 6,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/gl-2026-12-18",
+      "errors": 1,
+      "items": 8,
+      "part": "main",
+      "published_at": "2026-12-18T07:05:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 7,
+      "warnings": 2
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": null,
+      "detail": "The Japan Times supplies 4 of the 6 reported lines in the Japan read, more than half.",
+      "doc": "reads/jp-2026-12-18",
+      "item": "The Japan Times: 4 of 6 reported lines",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    },
+    {
+      "checked_url": "https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/",
+      "detail": "The content matches The Japan Times story, but it was published on 12 Dec 2026 (Katayama spoke on Friday 11 Dec), not for the 17 Dec session, yet the development is marked new and does not say it is earlier news.",
+      "doc": "reads/jp-2026-12-18",
+      "item": "Finance Minister Katayama said Japan will act decisively when necessary; Evercore said intervention is likely but lacks support from rate...",
+      "part": "main",
+      "problem": "wrong_date",
+      "severity": "error",
+      "where": "developments[1]"
+    },
+    {
+      "checked_url": "https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/",
+      "detail": "The quote matches The Japan Times, but the story was published on 12 Dec 2026 and the comments were made on Friday 11 Dec. The line does not say it is earlier news.",
+      "doc": "reads/jp-2026-12-18",
+      "item": "Finance Minister Satsuki Katayama said Japan would not hesitate to take decisive action whenever necessary, in comments on the yen.",
+      "part": "main",
+      "problem": "wrong_date",
+      "severity": "error",
+      "where": "points[1]"
+    },
+    {
+      "checked_url": "https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/",
+      "detail": "The cited Japan Times story is dated 12 Dec 2026 and says only that a hike is widely expected 'next week'; it gives no 18 Dec date. the CNA (Reuters) story of 18 Dec cited in today's edition (bank-japan-raise-rates-31-year-high) does give the Friday decision and the expected hike to 1.5%.",
+      "doc": "reads/jp-2026-12-18",
+      "item": "The Bank of Japan was widely expected to raise rates at its meeting this week, with the decision due Fri 18 Dec.",
+      "part": "main",
+      "problem": "wrong_date",
+      "severity": "error",
+      "where": "points[0]"
+    },
+    {
+      "checked_url": "https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/",
+      "detail": "The cited Japan Times story is dated 12 Dec 2026 and says a hike is expected 'next week', without the day. the CNA (Reuters) story of 18 Dec cited in today's edition (bank-japan-raise-rates-31-year-high) does give the Friday decision and the expected hike to 1.5%.",
+      "doc": "reads/jp-2026-12-18",
+      "item": "The decision is due today and a hike is widely expected.",
+      "part": "main",
+      "problem": "wrong_date",
+      "severity": "error",
+      "where": "developments[0]"
+    },
+    {
+      "checked_url": "https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/",
+      "detail": "The cited Japan Times story is dated 12 Dec 2026 and says a hike is expected 'next week', without the day. the CNA (Reuters) story of 18 Dec cited in today's edition (bank-japan-raise-rates-31-year-high) does give the Friday decision and the expected hike to 1.5%.",
+      "doc": "reads/gl-2026-12-18",
+      "item": "The Bank of Japan was widely expected to raise rates at its decision due today.",
+      "part": "main",
+      "problem": "wrong_date",
+      "severity": "error",
+      "where": "points[3]"
+    },
+    {
+      "checked_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "detail": "The ECB page confirms the 25bp rise to 2.75% and that it is not pre-committing, but it says nothing about the Bank of England. The 5-4 hold and February are on the Bank of England's December Monetary Policy Summary, cited elsewhere in this read.",
+      "doc": "reads/eu-2026-12-18",
+      "item": "The ECB hiked 25bp to 2.75% without pre-committing; the BoE held 5-4 and left February open.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[0]"
+    },
+    {
+      "checked_url": "https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/",
+      "detail": "The Japan Times story (12 Dec) says only that the decision is 'next week'; it does not give 18 Dec. The date is right per CNA's 18 Dec story, but not on the cited page.",
+      "doc": "reads/jp-2026-12-18",
+      "item": "Fri 18 Dec (time not confirmed) Bank of Japan policy decision",
+      "part": "main",
+      "problem": "calendar",
+      "severity": "warning",
+      "where": "calendar[0]"
+    },
+    {
+      "checked_url": "https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/",
+      "detail": "The Japan Times story (12 Dec) says only that the decision is 'next week'; it does not give 18 Dec.",
+      "doc": "reads/gl-2026-12-18",
+      "item": "Fri 18 Dec (time not confirmed) Bank of Japan policy decision",
+      "part": "main",
+      "problem": "calendar",
+      "severity": "warning",
+      "where": "calendar[0]"
+    },
+    {
+      "checked_url": null,
+      "detail": "No reported line in the Global read gives the Fed's 9 Dec hike; it is in the US read (Federal Reserve statement of 9 Dec), not in this read.",
+      "doc": "reads/gl-2026-12-18",
+      "item": "The Fed hiked on 9 Dec and the ECB on 17 Dec, the BoE held 5-4 and the BoJ is expected to hike today.",
+      "part": "main",
+      "problem": "inference_mislabelled",
+      "severity": "warning",
+      "where": "developments[0]"
+    }
+  ],
+  "run": "am",
+  "summary": "Every ringgit rate, the OPR, Treasury and JGB yields, the ECB and Bank of England decisions, the KLCI, CPO and S&P 500 closes and the closes row match BNM, the official sources and the cited reports; 5 Japan and Global lines rest on a 12 Dec Japan Times story rather than a current one, 1 Europe line puts the Bank of England's decision on the ECB's page, 4 smaller warnings, and 1 gold price could not be checked.",
+  "unverifiable": [
+    {
+      "doc": "editions/2026-12-18",
+      "item": "Gold (US$/oz) 3691.93",
+      "part": "main",
+      "reason": "live data feed, no page to check",
+      "where": "markets[4]"
+    }
+  ],
+  "v": 1
+}

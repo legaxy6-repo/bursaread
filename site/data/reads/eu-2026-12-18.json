@@ -1,0 +1,92 @@
+{
+  "area": "eu",
+  "calendar": [],
+  "corrections": [],
+  "covers": "ECB and BoE decisions Thu 17 Dec (market closes not confirmed)",
+  "date": "2026-12-18",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "European Central Bank",
+      "status": "building",
+      "text": "The ECB hiked 25bp to 2.75% without pre-committing; the BoE held 5-4 and left February open.",
+      "title": "ECB and BoE decisions",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "fading",
+      "text": "Luxury stocks fell to four-year lows on Wednesday on downgrades and weaker US and China demand.",
+      "title": "Luxury sell-off",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-slide-soft-eurozone-pmi-data-adds-growth-fears"
+    }
+  ],
+  "for_malaysia": "Desk inference: the ECB joining the Fed in hiking keeps global rates rising, which tends to pressure the ringgit and MGS yields through the rates channel; Europe is also a key Malaysian export market.",
+  "gaps": [
+    "Stoxx 600, DAX and FTSE 100 closes not confirmed",
+    "EUR/USD and GBP/USD not confirmed",
+    "Bund and Gilt 10Y yields not confirmed",
+    "Reaction of European shares to the decisions not confirmed"
+  ],
+  "headline": "The ECB raised its deposit rate 25bp to 2.75% and the Bank of England held at 4% in a 5-4 vote with four members wanting a hike.",
+  "numbers": [
+    {
+      "as_of": "Decision Thu 17 Dec; effective 23 Dec 2026",
+      "chg_bp": 25,
+      "key": "ecb",
+      "label": "ECB deposit rate",
+      "level": 2.75,
+      "source": "European Central Bank",
+      "unit": "%",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+    },
+    {
+      "as_of": "Decision Thu 17 Dec, held 5-4",
+      "chg_bp": 0,
+      "key": "boe",
+      "label": "BoE Bank Rate",
+      "level": 4,
+      "source": "Bank of England",
+      "unit": "%",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+    }
+  ],
+  "numbers_note": "Desk inference: both are central-bank decisions, which pass the filter; the 5-4 split makes the BoE's February meeting live.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "European Central Bank",
+      "text": "The ECB raised its three key rates by 25bp, taking the deposit facility rate to 2.75% from 23 Dec 2026, and said it is not pre-committing to a rate path.",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+    },
+    {
+      "kind": "reported",
+      "source": "Bank of England",
+      "text": "The Bank of England held Bank Rate at 4% by 5-4, with four members voting for 4.25%, and said a further increase as soon as February is possible.",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+    },
+    {
+      "kind": "reported",
+      "source": "Bank of England",
+      "text": "UK CPI inflation was 3.6% in November, unchanged from October.",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+    }
+  ],
+  "published_at": "2026-12-18T07:05:00+08:00",
+  "sources": [
+    {
+      "outlet": "European Central Bank",
+      "time_myt": "Thu 17 Dec",
+      "title": "Monetary policy decisions",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+    },
+    {
+      "outlet": "Bank of England",
+      "time_myt": "Thu 17 Dec",
+      "title": "Monetary Policy Summary, December 2026",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+    }
+  ],
+  "v": 1
+}

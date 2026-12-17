@@ -1,0 +1,98 @@
+{
+  "area": "jp",
+  "calendar": [
+    {
+      "event": "Bank of Japan policy decision",
+      "region": "JP",
+      "source": "The Japan Times",
+      "time_myt": "Fri 18 Dec (time not confirmed)",
+      "url": "https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/",
+      "why": "A hike is expected; a hold or a hawkish hint would move the yen and JGB yields."
+    }
+  ],
+  "corrections": [],
+  "covers": "Tokyo Thu 17 Dec close (not confirmed)",
+  "date": "2026-12-18",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "status": "building",
+      "text": "The decision is due today and a hike is widely expected.",
+      "title": "BoJ decision on Friday",
+      "url": "https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/"
+    },
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "status": "new",
+      "text": "Finance Minister Katayama said Japan will act decisively when necessary; Evercore said intervention is likely but lacks support from rate differentials.",
+      "title": "Yen intervention risk",
+      "url": "https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "status": "fading",
+      "text": "Asian stocks bounced from an eight-month low on Wednesday after sliding almost 2% earlier.",
+      "title": "Asia AI-stock selling",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asian-stocks-bounce-8-month-low-us-futures"
+    }
+  ],
+  "for_malaysia": "Desk inference: a BoJ hike would narrow the yen's rate gap and could ease the carry trade through the currency channel; a weak yen near 162 competes with Malaysian exporters in Asia.",
+  "gaps": [
+    "Nikkei 225 and TOPIX Thursday closes not confirmed",
+    "USD/JPY Thursday close not confirmed",
+    "BoJ policy rate level not confirmed"
+  ],
+  "headline": "The Bank of Japan decides on rates today and is widely expected to hike; Thursday's Tokyo close was not confirmed.",
+  "numbers": [
+    {
+      "as_of": "Wed 16 Dec (Thu 17 Dec not yet published), vs 2.621% on Tue 15 Dec",
+      "chg_bp": -0.7,
+      "key": "jgb10",
+      "label": "JGB 10Y",
+      "level": 2.614,
+      "source": "Ministry of Finance Japan",
+      "unit": "%",
+      "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv"
+    }
+  ],
+  "numbers_note": "Desk inference: a 0.7bp move in the 10-year JGB is noise; the BoJ decision is the real test.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "text": "The Bank of Japan was widely expected to raise rates at its meeting this week, with the decision due Fri 18 Dec.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/"
+    },
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "text": "Finance Minister Satsuki Katayama said Japan would not hesitate to take decisive action whenever necessary, in comments on the yen.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/"
+    },
+    {
+      "kind": "reported",
+      "source": "Ministry of Finance Japan",
+      "text": "The 10-year JGB yield was 2.614% on Wed 16 Dec, against 2.621% on 15 Dec; the Thursday figure was not yet published.",
+      "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv"
+    }
+  ],
+  "published_at": "2026-12-18T07:05:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Japan Times",
+      "time_myt": "Sat 12 Dec",
+      "title": "Yen levels and intervention risk",
+      "url": "https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/"
+    },
+    {
+      "outlet": "Ministry of Finance Japan",
+      "time_myt": "Fri 18 Dec",
+      "title": "JGB yields CSV",
+      "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv"
+    }
+  ],
+  "v": 1
+}

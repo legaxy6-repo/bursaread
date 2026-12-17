@@ -1,0 +1,64 @@
+{
+  "area": "cn",
+  "calendar": [],
+  "corrections": [],
+  "covers": "Shanghai and Hong Kong Thu 17 Dec close (not confirmed)",
+  "date": "2026-12-18",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "status": "fading",
+      "text": "Beijing said Trump and Xi agreed to cooperate on chips at their dinner; the truce due to expire 10 Jan had no reported extension yet.",
+      "title": "US-China trade truce talks",
+      "url": "https://www.businesstimes.com.sg/international/china-says-trump-vowed-cooperate-chips-during-xi-dinner"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "fading",
+      "text": "Home prices kept falling in November, though the annual decline slowed.",
+      "title": "China's demand weakness",
+      "url": "https://www.businesstimes.com.sg/property/chinas-home-prices-slide-again-despite-big-city-gains"
+    }
+  ],
+  "for_malaysia": "Desk inference: the 10 Jan truce deadline is the main China risk for Malaysian exporters and the ringgit through the trade and sentiment channels, but no new news came in on it today.",
+  "gaps": [
+    "Shanghai, CSI 300 and Hang Seng Thursday closes not confirmed",
+    "USD/CNY not confirmed",
+    "1-year loan prime rate not confirmed"
+  ],
+  "headline": "China and Hong Kong closes for Thursday were not confirmed; the US-China trade truce, due to expire 10 Jan, remains the thing to watch.",
+  "numbers": [],
+  "numbers_note": "Desk inference: no Thursday index, yuan or loan prime rate figures were confirmed, so nothing can be tested against the filter; a survey forecast is opinion, not news.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "SCMP",
+      "text": "A South China Morning Post survey's median forecast midpoint for the Hang Seng was 24,000, about 9.3% above the index's 16 Dec close of 21,956.81.",
+      "url": "https://www.scmp.com/business/markets/article/3378345/hang-seng-index-expected-hit-27000-points-end-2027-survey"
+    }
+  ],
+  "published_at": "2026-12-18T07:05:00+08:00",
+  "sources": [
+    {
+      "outlet": "SCMP",
+      "time_myt": "Thu 17 Dec",
+      "title": "Survey of Hang Seng forecasts to end-2027",
+      "url": "https://www.scmp.com/business/markets/article/3378345/hang-seng-index-expected-hit-27000-points-end-2027-survey"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Wed 16 Dec",
+      "title": "Trump vowed chip cooperation at Xi dinner",
+      "url": "https://www.businesstimes.com.sg/international/china-says-trump-vowed-cooperate-chips-during-xi-dinner"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Wed 16 Dec",
+      "title": "China home prices slide again",
+      "url": "https://www.businesstimes.com.sg/property/chinas-home-prices-slide-again-despite-big-city-gains"
+    }
+  ],
+  "v": 1
+}

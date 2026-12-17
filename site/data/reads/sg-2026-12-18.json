@@ -1,0 +1,37 @@
+{
+  "area": "sg",
+  "calendar": [],
+  "corrections": [],
+  "covers": "SGX Thu 17 Dec close (not confirmed)",
+  "date": "2026-12-18",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "status": "fading",
+      "text": "Asian stocks bounced from an eight-month low on Wednesday after sliding almost 2% earlier.",
+      "title": "Asia's AI trade under doubt",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asian-stocks-bounce-8-month-low-us-futures"
+    }
+  ],
+  "for_malaysia": "Desk inference: with no confirmed Singapore data today there is no read-across to the ringgit or Bursa banks.",
+  "gaps": [
+    "Straits Times Index Thursday close not confirmed",
+    "USD/SGD not confirmed",
+    "SORA not confirmed"
+  ],
+  "headline": "Singapore's Thursday close was not confirmed, so this read stays short until the Straits Times Index level is sourced.",
+  "numbers": [],
+  "numbers_note": "Desk inference: no Singapore figures were confirmed, so nothing can be tested against the filter.",
+  "points": [],
+  "published_at": "2026-12-18T07:05:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Wed 16 Dec",
+      "title": "Asian stocks bounce from eight-month low",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asian-stocks-bounce-8-month-low-us-futures"
+    }
+  ],
+  "v": 1
+}

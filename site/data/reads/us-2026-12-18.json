@@ -1,0 +1,102 @@
+{
+  "area": "us",
+  "calendar": [],
+  "corrections": [],
+  "covers": "NYSE Thu 17 Dec close (Treasury yields and Fed rate only; index closes not confirmed)",
+  "date": "2026-12-18",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Federal Reserve",
+      "status": "building",
+      "text": "The Fed raised its target range to 4 to 4-1/4% on 9 Dec.",
+      "title": "Fed hiking cycle",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "kind": "reported",
+      "source": "US Treasury",
+      "status": "new",
+      "text": "The 10-year Treasury yield closed at 4.99% on Thursday after 4.90% on Wednesday.",
+      "title": "Yields approaching 5%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    }
+  ],
+  "for_malaysia": "Desk inference: a US 10-year near 5% narrows the yield cushion Malaysian government bonds offer foreign investors and tends to weigh on the ringgit through the rates channel; it is a headwind, not a verdict, until index and dollar moves are confirmed.",
+  "gaps": [
+    "S&P 500, Nasdaq and Dow closes not confirmed",
+    "Dollar index (DXY) not confirmed",
+    "WTI oil price not confirmed",
+    "Why yields jumped not confirmed"
+  ],
+  "headline": "US Treasury yields rose sharply on Thursday, the 10-year up 9bp to 4.99% and the 2-year up 10bp to 4.81%; stock-index closes were not confirmed.",
+  "numbers": [
+    {
+      "as_of": "Thu 17 Dec par yield curve, vs 4.71% on Wed 16 Dec",
+      "chg_bp": 10,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.81,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Thu 17 Dec par yield curve, vs 4.90% on Wed 16 Dec",
+      "chg_bp": 9,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 4.99,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Target range 4 to 4-1/4% since the 25bp hike on 9 Dec",
+      "chg_bp": 25,
+      "key": "fedfunds",
+      "label": "Fed funds target, upper bound",
+      "level": 4.25,
+      "source": "Federal Reserve",
+      "unit": "%",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    }
+  ],
+  "numbers_note": "Desk inference: the 10-year's 9bp move passes the 5-6bp filter and the 2-year's 10bp is larger, so Thursday was a real rates move, though its cause is not confirmed.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "US Treasury",
+      "text": "The US Treasury's par yield curve put the 2-year yield at 4.81% on Thu 17 Dec, up from 4.71%, and the 10-year at 4.99%, up from 4.90% on Wed 16 Dec.",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "kind": "reported",
+      "source": "Federal Reserve",
+      "text": "The Federal Reserve raised its target range by a quarter-point to 4 to 4-1/4% at its 9 Dec meeting, so the upper bound is 4.25%.",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "The 10-year yield now sits 1bp under 5%, a round-number level; no catalyst for Thursday's jump was confirmed, so treat the cause as unknown.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-18T07:05:00+08:00",
+  "sources": [
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Fri 18 Dec, 06:50",
+      "title": "Daily par yield curve, December 2026",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "Wed 9 Dec",
+      "title": "FOMC statement raising the target range",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    }
+  ],
+  "v": 1
+}
