@@ -98,5 +98,67 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
     }
   ],
+  "us_open": {
+    "as_of": "09:45 ET / 22:45 MYT (opening index levels not confirmed)",
+    "board": [
+      {
+        "as_of": "Thu 17 Dec close (today's par yield not yet published)",
+        "chg_bp": 9,
+        "key": "ust10",
+        "label": "UST 10Y",
+        "level": 4.99,
+        "source": "US Treasury",
+        "unit": "%",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+      },
+      {
+        "as_of": "09:47 ET (spot; change vs prior close not confirmed)",
+        "chg": null,
+        "key": "gold",
+        "label": "Gold (US$/oz)",
+        "level": 3633.77,
+        "pct": null,
+        "source": "Alpha Vantage",
+        "url": null
+      }
+    ],
+    "drivers": [
+      {
+        "kind": "reported",
+        "source": "Reuters (via CNA)",
+        "text": "Micron fell 6% in premarket trading after warning that tighter data-center regulations and weaker consumer markets could pressure demand; it guided second-quarter revenue to $68 billion, plus or minus $1.5 billion, against analyst estimates of $67.64 billion (LSEG).",
+        "url": "https://www.channelnewsasia.com/business/micron-slides-consumer-market-weakness-looming-data-center-regulations-cloud-outlook-6725541"
+      },
+      {
+        "kind": "reported",
+        "source": "Alpha Vantage",
+        "text": "The bar is high after Thursday: SPY, the S&P 500 ETF, closed at 719.14, up 3.30% from 696.15.",
+        "url": null
+      },
+      {
+        "kind": "reported",
+        "source": "Reuters (via CNA)",
+        "text": "The Bank of Japan raised its policy rate by 25bp to 1.5%, a 31-year high, in a 7-2 vote on Friday, a widely expected move.",
+        "url": "https://www.channelnewsasia.com/business/boj-raises-interest-rates-31-year-high-6724681"
+      },
+      {
+        "kind": "inference",
+        "source": "Desk inference",
+        "text": "Opening shape: with Micron down 6% premarket after a rally of this size, the chip complex looks set to open soft, a fade of Thursday's gain rather than a fresh leg. Index open levels and whether the first 15 minutes extended or faded the move are not confirmed.",
+        "url": null
+      }
+    ],
+    "for_tomorrow": "Desk inference: US markets are shut tomorrow, so this feeds Asia's next open on Monday. If the chip fade holds into the close, tech-heavy Asian markets start soft after Thursday's rally; with the US 10-year near 5% and the yen near 161 per dollar, the ringgit has no tailwind, and Bursa's tech-linked names are more exposed than the domestic banks. If the open recovers by the close, treat it as noise.",
+    "published_at": "2026-12-18T22:50:00+08:00",
+    "setup": "Wall Street is starting the day on the back foot as Micron's weak outlook cools the AI-chip rally that drove Thursday's big gain; opening index levels are not confirmed.",
+    "watch": [
+      {
+        "event": "University of Michigan final December consumer sentiment (10am ET)",
+        "region": "US",
+        "time_myt": "Fri 18 Dec, 23:00",
+        "why": "A jump in inflation expectations would feed the rate-hike worry behind the 10-year yield sitting near 5%; a soft reading would take pressure off yields and help the chip-led dip stay shallow."
+      }
+    ]
+  },
   "v": 1
 }
