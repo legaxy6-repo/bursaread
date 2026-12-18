@@ -41,6 +41,21 @@ and the morning check (`am`), or the US Open block and its check (`us`). `auto` 
 
     usage: python3 tools/dd_expect.py --data DIR --date YYYY-MM-DD --mode {am,us,auto}
 
+## dd_numbers.py
+Fetches the fixed-URL numbers the writers used to look up by hand, so they are exact and never left blank.
+Groups: `bnm` (USD, SGD, CNY, AUD, EUR, GBP per ringgit, JPY per 100, and the OPR), `ust` (UST 2Y and 10Y,
+US Treasury par yield curve), `ecb` (EUR/USD reference rate, deposit facility rate), `jgb` (JGB 10Y, Ministry
+of Finance Japan). It prints one JSON object: `numbers` (key, label, level, chg or chg_bp, pct, as_of, source,
+url, obs_date, prior_date) and `missing` (key, reason). Each group is fetched on its own, so one failing never
+stops the others. Exit 0 whenever it ran; exit 2 means a bad argument.
+
+    usage: python3 tools/dd_numbers.py [--asof YYYY-MM-DD] [--groups bnm,ust,ecb,jgb] [--timeout SECONDS]
+
+`--asof` is the newest date to use (default: today in Malaysia). Each row carries `obs_date`, so a writer can
+see which session it describes. BNM publishes the 5pm rates for a date only the next morning (about 09:45),
+so before that the newest BNM rate is the day before. SORA, the BoJ rate, USD/CNY and the Fed funds rate have
+no machine-readable source and stay with the writers.
+
 ## Tests
 No network is used.
 
