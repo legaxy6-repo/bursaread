@@ -123,6 +123,7 @@ class EcbTests(Patched):
         self.assertEqual((by["eurusd"]["level"], by["eurusd"]["chg"], by["eurusd"]["pct"]), (1.0711, 0.0007, 0.07))
         self.assertEqual(by["ecb"]["level"], 2.5)
         self.assertEqual(by["ecb"]["in_force_since"], "2026-09-16")
+        self.assertNotIn("obs_date", by["ecb"])  # the series only has rows on change dates
         self.assertEqual(by["ecb"]["chg_bp"], 25)
         self.assertIn("in force since 16 Sep 2026 (+25bp)", by["ecb"]["as_of"])
 

@@ -283,7 +283,7 @@ def group_ecb(asof):
         s = parse_ecb(get_ok(url))
         if not s:
             raise SourceError("the ECB returned no deposit rate observations")
-        d0, level = s[-1]
+        level = s[-1][1]
         i = len(s) - 1
         while i > 0 and s[i - 1][1] == level:  # walk back to the day this level began
             i -= 1
@@ -296,8 +296,9 @@ def group_ecb(asof):
             chg_bp = None
             as_of = "ECB deposit facility rate, unchanged since at least {} {} {}".format(
                 since.day, MONTHS[since.month - 1], since.year)
+        # no obs_date: this series has a row only on the days the rate changed, so the level is simply "in force"
         numbers.append({"key": "ecb", "label": "ECB deposit rate", "level": level, "unit": "%", "chg_bp": chg_bp,
-                        "obs_date": d0.isoformat(), "in_force_since": since.isoformat(), "as_of": as_of,
+                        "in_force_since": since.isoformat(), "as_of": as_of,
                         "source": "ECB", "url": ECB_RATES_PAGE})
     except SourceError as e:
         missing.append({"key": "ecb", "reason": str(e)})
