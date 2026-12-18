@@ -20,9 +20,8 @@ DATE DISCIPLINE: web search often returns the same date from a previous year, an
 ## READING RULES (cost control: these override any other instruction about how to open pages)
 - Set up once: git clone --depth 1 --branch claude/quirky-heisenberg-c6hc4l https://github.com/legaxy6-repo/bursaread /tmp/dd
 - Open pages only with: python3 /tmp/dd/tools/page_text.py '<url>' --grep '<term>' (repeat --grep as needed). It prints the title, final url and publish date, then only the paragraphs containing your terms. Never print a whole page, never use WebFetch on an article, and never cat a saved page.
-- You do the BNM API calls and the MGS, MYOR and OPR steps yourself (steps 3A and 3B), because those are fixed URLs. Then gather the rest with helpers: use the Agent tool with model "haiku", three helpers, all started in one message. (1) The overnight story: US, Europe and Asia closes and drivers (step 3D). (2) Bursa: the KLCI close, breadth, the main corporate or sector story, and CPO (steps 3C and 3D). (3) Today's calendar (step 3E) and the rotating-section triggers (step 3F). Give each helper its part of step 3, the source rules from step 2, DATE DISCIPLINE from step 1, the session it covers with its date, and these reading rules. Helpers never call Alpha Vantage. Ask each helper to reply with ONLY this JSON, with at most 12 facts, putting its part in "area":
-  {"area": "", "covers": "", "facts": [{"claim": "<one sentence>", "numbers": {"<key>": {"level": 0, "chg": 0, "pct": 0, "chg_bp": 0, "as_of": ""}}, "source": "<outlet as it should be credited>", "url": "", "published": "<YYYY-MM-DD from page_text.py>", "quote": "<the exact sentence or sentences from the page, at most 300 characters>"}], "calendar": [{"time_local": "", "tz": "", "event": "", "url": ""}], "missing": ["<number keys not confirmed>"]}
-- Write the reads from the helpers' JSON. A line is "reported" only if its quote states every number and claim in your sentence; otherwise drop it or make it "inference". Open a page yourself only to settle a conflict between helpers, and only with page_text.py.
+- You do the BNM API calls and the MGS, MYOR and OPR steps yourself (steps 3A and 3B), because those are fixed URLs. Then read the rest yourself, in this order: the overnight story (step 3D: US, Europe and Asia closes and drivers), Bursa (steps 3C and 3D: the KLCI close, breadth, the main corporate or sector story, and CPO), then today's calendar (step 3E) and the rotating-section triggers (step 3F). Don't use the Agent tool or any helper agents.
+- A line is "reported" only if the page you opened states every number and claim in your sentence; otherwise drop it or make it "inference". Open each page once and note what it says before you write.
 - When you need several commands, run them in one Bash call.
 
 ## 2. Sources
@@ -54,7 +53,7 @@ C) MARKETS
 - S&P 500 close (AP end-of-day wrap), Brent (AP/Reuters or Alpha Vantage), gold US$/oz.
 - CPO third-month futures close, RM/tonne: Bernama's CPO story for bursa_date (it appears after 9pm, so it is out by now).
 D) THE OVERNIGHT STORY: AP / Reuters / CNBC US end-of-day wraps (published after 4pm ET; read the full article for intraday swings and their timing), Fed, data and earnings drivers; Asia's close (AP/Reuters); Bursa's closing report and the day's main Malaysian corporate or sector story.
-E) TODAY'S CALENDAR, in MYT: Malaysian data (DOSM CPI, trade, IPI, GDP; BNM MPC, reserves, MGS/GII auctions), US data (ET to MYT: +13h in US winter, +12h in summer), China data, Fed/BNM speakers, major results, IPO listings. Give consensus only when a named source reports it.
+E) TODAY'S CALENDAR, in MYT, every row with a clock time (skip events with no published time): Malaysian data (DOSM CPI, trade, IPI, GDP; BNM MPC, reserves, MGS/GII auctions), US data (ET to MYT: +13h in US winter, +12h in summer), China data, Fed/BNM speakers, major results, IPO listings. Give consensus only when a named source reports it.
 F) ROTATING SECTIONS: include AT MOST 3, only ones that pass their trigger, most important first:
 - key "rates_ringgit", title "Fed & BNM": UST or MGS 10Y moved 5bp or more, USD/MYR 0.5% or more, a Fed or BNM decision, minutes or speech, or a reported shift in rate-cut expectations.
 - key "flows", title "Foreign flows": MBSB Investment Bank (ex-MIDF) weekly fund-flow report (usually Monday), or foreign net buying/selling reported by Bernama.
@@ -87,7 +86,7 @@ Plain-text strings, https-only urls, numbers as JSON numbers, null when unconfir
  "sources": [{"time_myt": "<e.g. 26 Nov, 17:40>", "outlet": "", "title": "<your own paraphrase>", "url": ""}],
  "corrections": [{"where": "<e.g. History 26 Nov, USD/MYR>", "was": "", "now": "", "source": "", "url": ""}]
 }
-Sizes: corrections only from step 5b (else []). one_thing 3–7 steps ending with ONE "So what" step (kind inference) that teaches the cause-and-effect lesson for the ringgit, rates or Bursa. Calendar max 8, in time order (today first, items with no stated time after the timed ones for that day). Sections 0–3, each 2–4 points. Sources = every url used in the edition, newest first.
+Sizes: corrections only from step 5b (else []). one_thing 3–7 steps ending with ONE "So what" step (kind inference) that teaches the cause-and-effect lesson for the ringgit, rates or Bursa. Calendar max 8, in time order, every row with a clock time in MYT from a named source; leave out any event whose time no source gives (never write "time not stated"). Sections 0–3, each 2–4 points. Sources = every url used in the edition, newest first.
 Learn: one concept today's story illustrates. Favour what a retail treasury desk uses: MYOR replacing KLIBOR, cross rates, carry and rate differentials, how US yields reach MGS and the ringgit, the dollar index, FX forwards and hedging, OPR transmission to deposit and loan rates, bond prices vs yields, foreign flows, gold vs real yields, CPO and the ringgit, intraday reversals.
 
 RULES FOR EVERY LINE
@@ -107,10 +106,10 @@ Use exactly the confirmed numbers from the edition (null where unconfirmed). Thi
 
 ## 5b. Corrections from the independent check
 An independent checker re-opens every source each morning and records flags in the collection "checks". Read the check of the previous edition: ArtifactData "query" collection "checks" with where date == <the date of the most recent editions doc before today>. For each flag with severity "error" whose doc is that edition or its closes row:
-- Never repeat the flagged claim or number today.
-- Re-verify it against the primary source (BNM's API or website) or the outlet. If the flag is right and it is a closes field, fix that field with an "update" write to closes/<that date>, pinned to its version, in your step 6 batch: that history feeds every chart. Never edit an old edition.
-- Add {"where": "<e.g. History 26 Nov, USD/MYR>", "was": "", "now": "", "source": "", "url": ""} to today's "corrections" list.
-If you think a flag is wrong, change nothing and add no correction.
+- Never repeat the flagged claim or number today, and don't re-open the page to carry it forward.
+- If it is a closes field, re-check that one figure against the primary source (BNM's API or website). If the flag is right, fix that field with an "update" write to closes/<that date>, pinned to its version, in your step 6 batch: that history feeds every chart. Never edit an old edition.
+- Add {"where": "<e.g. History 26 Nov, USD/MYR>", "was": "", "now": "<what the check's detail says the source says>", "source": "", "url": ""} to today's "corrections" list.
+If the check's detail shows a flag is wrong, change nothing and add no correction.
 
 ## 6. Write and confirm
 Write both documents in ONE ArtifactData "batch" of two "set" writes, plus any step 5b "update" writes (pin if_version on any document that already exists). Then "get" editions/<today> once and confirm it saved.

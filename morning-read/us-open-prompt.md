@@ -25,9 +25,8 @@ If US stock markets are closed today (weekend or NYSE holiday), write nothing an
 ## READING RULES (cost control: these override any other instruction about how to open pages)
 - Set up once: git clone --depth 1 --branch claude/quirky-heisenberg-c6hc4l https://github.com/legaxy6-repo/bursaread /tmp/dd
 - Open pages only with: python3 /tmp/dd/tools/page_text.py '<url>' --grep '<term>' (repeat --grep as needed). It prints the title, final url and publish date, then only the paragraphs containing your terms. Never print a whole page, never use WebFetch on an article, and never cat a saved page.
-- You do the board numbers yourself, including any Alpha Vantage calls. Then gather the rest with one helper: use the Agent tool with model "haiku", one helper for the drivers and the opening shape (step 1). Give the helper its part of step 1, the source rules and DATE DISCIPLINE from step 1, the session it covers with its date, and these reading rules. Helpers never call Alpha Vantage. Ask the helper to reply with ONLY this JSON, with at most 12 facts, putting "drivers" in "area":
-  {"area": "", "covers": "", "facts": [{"claim": "<one sentence>", "numbers": {"<key>": {"level": 0, "chg": 0, "pct": 0, "chg_bp": 0, "as_of": ""}}, "source": "<outlet as it should be credited>", "url": "", "published": "<YYYY-MM-DD from page_text.py>", "quote": "<the exact sentence or sentences from the page, at most 300 characters>"}], "calendar": [{"time_local": "", "tz": "", "event": "", "url": ""}], "missing": ["<number keys not confirmed>"]}
-- Write the reads from the helpers' JSON. A line is "reported" only if its quote states every number and claim in your sentence; otherwise drop it or make it "inference". Open a page yourself only to settle a conflict between helpers, and only with page_text.py.
+- You do the board numbers yourself, including any Alpha Vantage calls. Then read the drivers and the opening shape (step 1) yourself. Don't use the Agent tool or any helper agents.
+- A line is "reported" only if the page you opened states every number and claim in your sentence; otherwise drop it or make it "inference". Open each page once and note what it says before you write.
 - When you need several commands, run them in one Bash call.
 
 ## 2. The us_open block
@@ -42,7 +41,7 @@ If US stock markets are closed today (weekend or NYSE holiday), write nothing an
 }
 - drivers: 2–4 items, biggest first (overnight news, pre-market earnings, 8:30am data vs consensus, Fed speakers, geopolitics). Include the opening shape as one item: gap up, down or flat vs the prior close, and whether the first 15 minutes extended or faded it.
 - board: only what you can confirm, changes vs the prior close. For UST 10Y use "unit": "%" and "chg_bp" instead of chg/pct.
-- watch: at most 5, in time order.
+- watch: at most 5, in time order, each with a clock time in MYT from a named source (ET +13h in US winter, +12h in summer); leave out any event whose time no source gives.
 - No teaching section: the Malaysia read has one.
 
 ## 3. Write
