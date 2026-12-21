@@ -1,0 +1,139 @@
+{
+  "area": "us",
+  "calendar": [],
+  "corrections": [],
+  "covers": "NYSE Fri 18 Dec close (index closes not confirmed)",
+  "date": "2026-12-21",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "status": "building",
+      "text": "After the 9 Dec hike, markets imply an 83% chance of another hike on 27 Jan and are fully priced for a further 25bp by June, per Reuters.",
+      "title": "Fed hiking cycle",
+      "url": "https://www.channelnewsasia.com/business/shares-climb-in-asia-traders-wary-nvidia-inflation-6728621"
+    },
+    {
+      "kind": "reported",
+      "source": "US Treasury",
+      "status": "building",
+      "text": "The 10-year Treasury yield held at 4.98% on Friday after rising almost 10bp last week.",
+      "title": "Yields near 5%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "status": "new",
+      "text": "Trump said on Fri 18 Dec that Commerce Secretary Lutnick and Treasury Secretary Bessent had 'straightened out' their differences over Nvidia chip export restrictions to China.",
+      "title": "US curbs on Nvidia chips to China",
+      "url": "https://www.channelnewsasia.com/world/donald-trump-china-chip-export-dispute-6726536"
+    }
+  ],
+  "for_malaysia": "Treasury yields near 5% and further Fed hikes priced keep the dollar firm and give the ringgit little room, so MGS yields have less room to fall (rates, currency channels). A softer chip sector would weigh on Bursa's tech and export-linked names (sentiment channel).",
+  "gaps": [
+    "S&P 500, Nasdaq and Dow closes not confirmed",
+    "Dollar index close not confirmed",
+    "WTI settlement not confirmed"
+  ],
+  "headline": "Micron fell 7.5% on Friday, yet US stocks finished the week sharply higher, and the 10-year Treasury yield sat at 4.98%, just under 5%.",
+  "numbers": [
+    {
+      "as_of": "Fri 18 Dec par yield curve, vs 4.81% on Thu 17 Dec",
+      "chg_bp": 0,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.81,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Fri 18 Dec par yield curve, vs 4.99% on Thu 17 Dec",
+      "chg_bp": -1,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 4.98,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Target range 4 to 4-1/4% since the 25bp hike on 9 Dec",
+      "chg_bp": 25,
+      "key": "fedfunds",
+      "label": "Fed funds target, upper bound",
+      "level": 4.25,
+      "source": "Federal Reserve",
+      "unit": "%",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    }
+  ],
+  "numbers_note": "Only the 10-year yield sat near a round number (4.98%); the daily yield move was 1bp, which is noise, but the level is the story.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "Micron's shares fell 7.5% on Friday after the memory chipmaker warned of possible demand pressure from tighter data-center regulations and growing weakness in consumer markets.",
+      "url": "https://www.channelnewsasia.com/business/micron-slides-consumer-market-weakness-looming-data-center-regulations-cloud-outlook-6725541"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "For the week, the S&P 500 gained 3.33%, the Nasdaq 5.51% and the Dow 1.19%.",
+      "url": "https://www.channelnewsasia.com/business/shares-climb-in-asia-traders-wary-nvidia-inflation-6728621"
+    },
+    {
+      "kind": "reported",
+      "source": "US Treasury",
+      "text": "The 10-year Treasury yield was 4.98% on Fri 18 Dec, down 1bp on the day; the 2-year was unchanged at 4.81%.",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "kind": "reported",
+      "source": "Federal Reserve",
+      "text": "The Federal Reserve raised its target range by 1/4 point to 4 to 4-1/4% on 9 Dec, so the upper bound is 4.25%.",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "Micron's drop after a roughly 5% weekly Nasdaq gain shows how crowded the AI-chip trade is; one day of selling does not yet break the week's trend.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-21T14:45:00+08:00",
+  "sources": [
+    {
+      "outlet": "CNA (Reuters)",
+      "time_myt": "Mon 21 Dec 08:51",
+      "title": "Asian shares rise; Fed hike odds and weekly Wall Street gains",
+      "url": "https://www.channelnewsasia.com/business/shares-climb-in-asia-traders-wary-nvidia-inflation-6728621"
+    },
+    {
+      "outlet": "CNA (Reuters)",
+      "time_myt": "Fri 18 Dec 21:23",
+      "title": "Micron slides on demand warning",
+      "url": "https://www.channelnewsasia.com/business/micron-slides-consumer-market-weakness-looming-data-center-regulations-cloud-outlook-6725541"
+    },
+    {
+      "outlet": "CNA (Reuters)",
+      "time_myt": "Sat 19 Dec 09:47",
+      "title": "Trump says chip export dispute resolved",
+      "url": "https://www.channelnewsasia.com/world/donald-trump-china-chip-export-dispute-6726536"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Fri 18 Dec",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "Wed 9 Dec",
+      "title": "FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    }
+  ],
+  "v": 1
+}

@@ -1,0 +1,164 @@
+{
+  "area": "gl",
+  "calendar": [],
+  "corrections": [
+    {
+      "now": "That story says only 'next week'; the 18 Dec date is from Reuters via CNA",
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/boj-raises-interest-rates-31-year-high-6724681",
+      "was": "The BoJ decision date was cited to a Japan Times story dated 12 Dec",
+      "where": "Global read, 18 Dec"
+    }
+  ],
+  "covers": "All areas: US, Europe and Asia Fri 18 Dec (most index closes not confirmed)",
+  "date": "2026-12-21",
+  "developments": [
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "status": "building",
+      "text": "The Fed hiked on 9 Dec, the BoJ on 18 Dec and the ECB on 17 Dec, while the BoE held 5-4 and left February open.",
+      "title": "Central banks tightening",
+      "url": null
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "status": "new",
+      "text": "US chip export disputes and licensing rules are hitting China and Singapore, with a dispute over Nvidia exports to China and Singapore seeking clarity on licences.",
+      "title": "US chip export rules reach Asia",
+      "url": null
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "status": "new",
+      "text": "Brent jumped 6% last week, its first weekly gain in three weeks, as Iran attacked tankers and the Houthis attacked Saudi Arabia.",
+      "title": "Oil up on Middle East attacks",
+      "url": "https://www.channelnewsasia.com/business/oil-prices-rise-supply-worries-stoked-middle-east-attacks-6728671"
+    }
+  ],
+  "for_malaysia": "Higher US, Japanese and euro-area rates keep the dollar bid and cap how far the ringgit can recover, while oil near US$90 Brent helps Malaysia's export income but lifts inflation worries across the region. Bursa's tech and chip names carry the sentiment risk from Micron and the chip-licensing rows.",
+  "gaps": [
+    "Most index closes (US, Asia, Europe) not confirmed",
+    "Dollar index close not confirmed",
+    "Brent and gold are Monday intraday, not Friday closes"
+  ],
+  "headline": "Central banks stayed hawkish, with the BoJ hiked to 1.5%, the ECB to 2.75% and the Fed priced for another in January, while Micron's 7.5% drop dented the AI-chip rally.",
+  "numbers": [
+    {
+      "as_of": "Fri 18 Dec par yield curve, vs 4.99% on Thu 17 Dec",
+      "chg_bp": -1,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 4.98,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Mon 21 Dec intraday, Asian trading, up 0.6%",
+      "chg": 0.5,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": 90.53,
+      "pct": 0.6,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/shares-climb-in-asia-traders-wary-nvidia-inflation-6728621"
+    },
+    {
+      "as_of": "Mon 21 Dec intraday, Asian trading, flat",
+      "chg": 0,
+      "key": "gold",
+      "label": "Gold (US$/oz)",
+      "level": 3656,
+      "pct": 0,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/shares-climb-in-asia-traders-wary-nvidia-inflation-6728621"
+    }
+  ],
+  "numbers_note": "Only the 10-year yield and the BoJ and ECB decisions stand out; equity index closes were not confirmed, so no equity move can be judged.",
+  "points": [
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "US Treasury",
+      "text": "The 10-year Treasury yield was 4.98% on Fri 18 Dec, just under 5%; the 2-year was 4.81%.",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "area": "jp",
+      "kind": "reported",
+      "source": "The Japan Times",
+      "text": "The BoJ raised rates as expected on Friday with two dissenters, but the yen stayed weak beyond ¥160 per dollar as the Fed's hawkish signals fuelled a dollar rally.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/"
+    },
+    {
+      "area": "eu",
+      "kind": "reported",
+      "source": "ECB",
+      "text": "The ECB raised its deposit rate 25bp to 2.75% from 23 Dec, without pre-committing to a path.",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+    },
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "Micron's shares fell 7.5% on Friday after warning of demand pressure from data-center regulations and weak consumer markets.",
+      "url": "https://www.channelnewsasia.com/business/micron-slides-consumer-market-weakness-looming-data-center-regulations-cloud-outlook-6725541"
+    },
+    {
+      "area": "sg",
+      "kind": "reported",
+      "source": "CNA",
+      "text": "Singapore is among five economies under extra US licensing for advanced chip exports, and its minister says non-US firms lack clarity on the process.",
+      "url": "https://www.channelnewsasia.com/singapore/ai-chips-us-rules-josephine-teo-6725176"
+    }
+  ],
+  "published_at": "2026-12-21T14:45:00+08:00",
+  "sources": [
+    {
+      "outlet": "CNA (Reuters)",
+      "time_myt": "Mon 21 Dec 09:25",
+      "title": "Oil rises on Middle East attacks",
+      "url": "https://www.channelnewsasia.com/business/oil-prices-rise-supply-worries-stoked-middle-east-attacks-6728671"
+    },
+    {
+      "outlet": "CNA (Reuters)",
+      "time_myt": "Mon 21 Dec 08:51",
+      "title": "Asian shares rise; Fed odds",
+      "url": "https://www.channelnewsasia.com/business/shares-climb-in-asia-traders-wary-nvidia-inflation-6728621"
+    },
+    {
+      "outlet": "The Japan Times",
+      "time_myt": "Sat 19 Dec 09:21 JST",
+      "title": "Yen slips as Ueda struggles to out-hawk Fed",
+      "url": "https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/"
+    },
+    {
+      "outlet": "CNA (Reuters)",
+      "time_myt": "Fri 18 Dec 21:23",
+      "title": "Micron slides",
+      "url": "https://www.channelnewsasia.com/business/micron-slides-consumer-market-weakness-looming-data-center-regulations-cloud-outlook-6725541"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Mon 21 Dec 09:00",
+      "title": "Singapore AI chips and US rules",
+      "url": "https://www.channelnewsasia.com/singapore/ai-chips-us-rules-josephine-teo-6725176"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Thu 17 Dec",
+      "title": "Monetary policy decisions",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Fri 18 Dec",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    }
+  ],
+  "v": 1
+}

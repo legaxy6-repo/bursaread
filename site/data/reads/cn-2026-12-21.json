@@ -1,0 +1,44 @@
+{
+  "area": "cn",
+  "calendar": [],
+  "corrections": [],
+  "covers": "Shanghai and Hong Kong Fri 18 Dec close (not confirmed)",
+  "date": "2026-12-21",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "status": "new",
+      "text": "The White House says it has resolved internal differences over Nvidia chip exports to China, but no policy change was reported.",
+      "title": "US chip export curbs on China",
+      "url": "https://www.channelnewsasia.com/world/donald-trump-china-chip-export-dispute-6726536"
+    }
+  ],
+  "for_malaysia": "The chip-export row matters to Malaysia mainly through sentiment and the chip supply chain, since Malaysian back-end chip assemblers sell into both US and Chinese demand; no direct ringgit effect from today's items.",
+  "gaps": [
+    "Shanghai, CSI 300 and Hang Seng closes not confirmed",
+    "USD/CNY onshore close not confirmed",
+    "1-year LPR fixing not confirmed"
+  ],
+  "headline": "China and Hong Kong closes for Friday were not confirmed; the China-linked headline was Washington's dispute over Nvidia chip exports to China.",
+  "numbers": [],
+  "numbers_note": "No index or currency data confirmed, so nothing can be said about whether any move passed the desk's filter.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "Trump said on Fri 18 Dec that Commerce Secretary Lutnick and Treasury Secretary Bessent had 'straightened out' their differences over restrictions on Nvidia chip exports to China, a day after Lutnick blamed Bessent and the US trade representative for the decisions.",
+      "url": "https://www.channelnewsasia.com/world/donald-trump-china-chip-export-dispute-6726536"
+    }
+  ],
+  "published_at": "2026-12-21T14:45:00+08:00",
+  "sources": [
+    {
+      "outlet": "CNA (Reuters)",
+      "time_myt": "Sat 19 Dec 09:47",
+      "title": "Trump says chip export dispute resolved",
+      "url": "https://www.channelnewsasia.com/world/donald-trump-china-chip-export-dispute-6726536"
+    }
+  ],
+  "v": 1
+}

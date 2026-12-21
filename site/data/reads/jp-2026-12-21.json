@@ -1,0 +1,111 @@
+{
+  "area": "jp",
+  "calendar": [],
+  "corrections": [
+    {
+      "now": "The Japan Times story is dated 12 Dec; the remarks were made on Fri 11 Dec",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/",
+      "was": "Katayama's 'decisive action' remark on the yen was presented as new for the 17 Dec session",
+      "where": "Japan read, 18 Dec"
+    },
+    {
+      "now": "That story is dated 12 Dec and says only 'next week'; the 18 Dec date comes from Reuters via CNA",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/",
+      "was": "The BoJ decision was due on 18 Dec, cited to a Japan Times story",
+      "where": "Japan read, 18 Dec"
+    }
+  ],
+  "covers": "Tokyo Fri 18 Dec close (Nikkei and TOPIX closes not confirmed)",
+  "date": "2026-12-21",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "status": "building",
+      "text": "After the 25bp hike to 1.5%, Governor Ueda pledged to consider policy changes at every board meeting, per The Japan Times.",
+      "title": "BoJ tightening cycle",
+      "url": "https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/"
+    },
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "status": "new",
+      "text": "The yen has weakened past ¥160 per dollar, putting traders on alert; officials say the speed of moves, not a level, drives any intervention.",
+      "title": "Weak yen, intervention watch",
+      "url": "https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/"
+    }
+  ],
+  "for_malaysia": "A weaker yen and higher JGB yields matter for Malaysia through the ringgit's regional move against the dollar and cross-border carry (currency, rates channels); Japanese firms' costs for Malaysian exports are also affected.",
+  "gaps": [
+    "Nikkei 225 and TOPIX closes not confirmed",
+    "USD/JPY close not confirmed"
+  ],
+  "headline": "The Bank of Japan raised its policy rate 25bp to 1.5%, a 31-year high, in a 7-2 vote, but the yen still slipped past ¥160 per dollar as the Fed's hawkish tilt outweighed it.",
+  "numbers": [
+    {
+      "as_of": "Decision Fri 18 Dec, 7-2 vote",
+      "chg_bp": 25,
+      "key": "boj",
+      "label": "BoJ policy rate",
+      "level": 1.5,
+      "source": "Reuters (via CNA)",
+      "unit": "%",
+      "url": "https://www.channelnewsasia.com/business/boj-raises-interest-rates-31-year-high-6724681"
+    },
+    {
+      "as_of": "Fri 18 Dec close, MOF benchmark yield, vs 2.701% on Thu 17 Dec",
+      "chg_bp": 3.2,
+      "key": "jgb10",
+      "label": "JGB 10Y",
+      "level": 2.733,
+      "source": "Ministry of Finance Japan",
+      "unit": "%",
+      "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv"
+    }
+  ],
+  "numbers_note": "The 10-year JGB move of 3.2bp is below the 5-6bp filter, but the policy hike itself is a central-bank decision that qualifies.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "The BoJ raised its policy rate by 25bp to 1.5% on Fri 18 Dec in a 7-2 vote, with Toichiro Asada and Ayano Sato dissenting; reporters called it a 31-year high and a widely expected move.",
+      "url": "https://www.channelnewsasia.com/business/boj-raises-interest-rates-31-year-high-6724681"
+    },
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "text": "The yen stayed weak after the hike: analysts said the Fed's signalled hikes keep it vulnerable, hedge funds quadrupled their net short yen positions to 28,621 contracts, and Japanese bond yields rose on climbing oil prices.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/"
+    },
+    {
+      "kind": "reported",
+      "source": "Ministry of Finance Japan",
+      "text": "The 10-year JGB yield closed at 2.733% on Fri 18 Dec, up 3.2bp from 2.701%.",
+      "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv"
+    }
+  ],
+  "published_at": "2026-12-21T14:45:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Japan Times",
+      "time_myt": "Sat 19 Dec 09:21 JST",
+      "title": "Yen slips as Ueda struggles to out-hawk Fed",
+      "url": "https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/"
+    },
+    {
+      "outlet": "CNA (Reuters)",
+      "time_myt": "Fri 18 Dec 11:03",
+      "title": "BoJ raises rates to 31-year high",
+      "url": "https://www.channelnewsasia.com/business/boj-raises-interest-rates-31-year-high-6724681"
+    },
+    {
+      "outlet": "Ministry of Finance Japan",
+      "time_myt": "Fri 18 Dec",
+      "title": "JGB yields",
+      "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv"
+    }
+  ],
+  "v": 1
+}

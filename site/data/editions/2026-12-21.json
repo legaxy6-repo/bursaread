@@ -1,0 +1,497 @@
+{
+  "bursa_date": "2026-12-18",
+  "calendar": [
+    {
+      "event": "US personal income and outlays, including November PCE inflation",
+      "region": "US",
+      "source": "Finance Calendar (BEA schedule)",
+      "time_myt": "Wed 23 Dec, 21:30",
+      "url": "https://www.financecalendar.com/event/us-personal-income-and-outlays-pce-december-2026/",
+      "why": "Analysts expect core PCE +0.2% for November (annual 3.4%); a hotter print would lift January Fed hike odds above 83% and pressure the ringgit and MGS, a softer one would ease them."
+    }
+  ],
+  "corrections": [],
+  "covers": "Bursa Fri 18 Dec close · US Fri 18 Dec close · Asia Mon 21 Dec open (written midday Monday)",
+  "date": "2026-12-21",
+  "desk": {
+    "check": [
+      "The bank's own board rate and spread versus BNM's 5pm middle rate",
+      "BNM's latest published rate for the currency in question",
+      "Wednesday 21:30 MYT US PCE release as event risk for USD quotes",
+      "The current foreign-currency deposit and fixed-deposit rates offered, since the OPR is held at 2.75%"
+    ],
+    "explain": "USD/MYR was 4.18 on BNM's 5pm middle rate, down 0.16%, so the ringgit held steady against the dollar. AUD/MYR rose 0.78% to 2.7043, which means the Australian dollar gained on the US dollar; no reporter gave a reason for that move. SGD/MYR was flat at 3.2114 and CNY/MYR slipped 0.11%, so Friday was a day of small, uneven cross moves rather than a broad ringgit move. The dollar's firmness comes from US rate expectations: markets see an 83% chance of another Fed hike on 27 January, with US PCE inflation data due Wednesday night.",
+    "question": "The Fed keeps hiking and the dollar index is up eight weeks in a row, so why did my AUD quote jump almost 0.8% while USD/MYR barely moved?"
+  },
+  "fx": [
+    {
+      "as_of": "18 Dec, BNM 5pm middle",
+      "chg": -0.0065,
+      "key": "usdmyr",
+      "label": "USD/MYR",
+      "level": 4.18,
+      "pct": -0.16,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "18 Dec, BNM 5pm middle",
+      "chg": -0.0008,
+      "key": "sgdmyr",
+      "label": "SGD/MYR",
+      "level": 3.2114,
+      "pct": -0.02,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "18 Dec, BNM 5pm middle",
+      "chg": -0.0007,
+      "key": "cnymyr",
+      "label": "CNY/MYR",
+      "level": 0.6234,
+      "pct": -0.11,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "18 Dec, BNM 5pm middle",
+      "chg": 0.0208,
+      "key": "audmyr",
+      "label": "AUD/MYR",
+      "level": 2.7043,
+      "pct": 0.78,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "18 Dec, BNM 5pm middle",
+      "chg": 0.0001,
+      "key": "eurmyr",
+      "label": "EUR/MYR",
+      "level": 4.4799,
+      "pct": 0,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "18 Dec, BNM 5pm middle",
+      "chg": -0.0086,
+      "key": "gbpmyr",
+      "label": "GBP/MYR",
+      "level": 5.3422,
+      "pct": -0.16,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "18 Dec, BNM 5pm middle",
+      "chg": 0.0071,
+      "key": "jpymyr100",
+      "label": "JPY/MYR (per 100)",
+      "level": 2.5902,
+      "pct": 0.27,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "Fri 18 Dec close not confirmed",
+      "chg": null,
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": null,
+      "pct": null,
+      "source": null,
+      "url": null
+    }
+  ],
+  "gaps": [
+    "MGS yields and MYOR for 18 Dec not confirmed",
+    "Dollar index close for 18 Dec not confirmed",
+    "Brent and gold Friday closes not confirmed",
+    "Europe and Asia index closes not confirmed",
+    "MGS–UST 10Y spread not calculated"
+  ],
+  "headline": "The ringgit held near 4.18 and the KLCI snapped a 13-day losing streak on late heavyweight buying, while 83% Fed hike odds kept the dollar firm.",
+  "learn": {
+    "answer": "2.7043 ÷ 4.1800 ≈ 0.647. The same sum on Thursday's rates (2.6835 ÷ 4.1865) gives about 0.641, so AUD/USD rose roughly 0.9% while USD/MYR slipped only 0.16%.",
+    "body": "A cross rate is built from two pairs: AUD/MYR = AUD/USD × USD/MYR. On Friday BNM's 5pm USD/MYR was 4.18, down 0.16%, yet AUD/MYR jumped 0.78% to 2.7043. Dividing gives an implied AUD/USD of about 0.647, against about 0.641 the day before, so the Australian dollar rose roughly 0.9% against the US dollar while the ringgit itself barely moved. That is why a ringgit-dollar chart can look calm while a customer's AUD or SGD quote moves. No reporter gave a reason for the Australian dollar's jump, so treat it as unexplained. Banks quote customers their own board rates, which add a spread to the BNM middle rate.",
+    "concept": "Cross rates: how AUD/MYR moves when USD/MYR does not",
+    "question": "If USD/MYR is 4.1800 and AUD/MYR is 2.7043, what is the implied AUD/USD?"
+  },
+  "markets": [
+    {
+      "as_of": "Fri 18 Dec close",
+      "chg": 4.84,
+      "key": "klci",
+      "label": "FBM KLCI",
+      "level": 1516.48,
+      "pct": 0.32,
+      "source": "Bernama",
+      "url": "https://www.bernama.com/en/market/news.php?id=2649678"
+    },
+    {
+      "as_of": "Fri 18 Dec close",
+      "chg": 104.73,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7301.33,
+      "pct": 1.46,
+      "source": "Reuters (via FMT)",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/19/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally"
+    },
+    {
+      "as_of": "Fri 18 Dec settlement not confirmed",
+      "chg": null,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": null,
+      "pct": null,
+      "source": null,
+      "url": null
+    },
+    {
+      "as_of": "Fri 18 Dec close, March 2027 contract",
+      "chg": -62,
+      "key": "cpo_3m",
+      "label": "CPO 3rd month (RM/t)",
+      "level": 4553,
+      "pct": -1.34,
+      "source": "Bernama",
+      "url": "https://www.bernama.com/en/news.php?id=2649766"
+    },
+    {
+      "as_of": "Fri 18 Dec close not confirmed",
+      "chg": null,
+      "key": "gold",
+      "label": "Gold (US$/oz)",
+      "level": null,
+      "pct": null,
+      "source": null,
+      "url": null
+    }
+  ],
+  "numbers_note": "AUD/MYR (+0.78%) passed the 0.5% move filter with no catalyst reported; USD/MYR (-0.16%), UST 10Y (-1bp), the KLCI (+0.32%) and CPO (-1.34%) were noise or below the filter, so mostly a quiet session.",
+  "one_thing": {
+    "steps": [
+      {
+        "fact": "The FBM KLCI rose 4.84 points to 1,516.48, snapping a 13-session losing streak and closing at its intraday high after an intraday low of 1,503.45; decliners (461) still outnumbered gainers (405).",
+        "kind": "reported",
+        "node": "Bursa Fri",
+        "source": "FMT (Bernama)",
+        "url": "https://www.freemalaysiatoday.com/category/business/2026/12/18/bursa-malaysia-snaps-13-day-losing-streak-on-late-buying"
+      },
+      {
+        "fact": "The ringgit eased marginally to 4.1820/1870 per US dollar at 6pm from 4.1805/1845, after touching RM4.1718 earlier, while Bank Muamalat's chief economist said the DXY hovered below 106 as the ECB and BoE also stayed hawkish.",
+        "kind": "reported",
+        "node": "Ringgit Fri",
+        "source": "The Star (Bernama)",
+        "url": "https://www.thestar.com.my/business/2026/12/18/ringgit-ends-marginally-lower-vs-us-despite-boj039s-hawkish-stance"
+      },
+      {
+        "fact": "The Bank of Japan raised its benchmark rate 25bp to 1.50% on Friday, following a similar move by the European Central Bank the day before, while the US 10-year yield hovered near 5.0%.",
+        "kind": "reported",
+        "node": "Central banks",
+        "source": "Malay Mail (Bernama)",
+        "url": "https://www.malaymail.com/news/money/2026/12/18/bursa-malaysia-snaps-13-day-losing-streak-with-late-surge-on-heavyweight-buying/247736"
+      },
+      {
+        "fact": "The S&P 500 gained 1.46% to 7,301.33 and the Nasdaq 1.92% to 24,888.18, for weekly gains of 3.33% and 5.51%.",
+        "kind": "reported",
+        "node": "US Fri",
+        "source": "Reuters (via FMT)",
+        "url": "https://www.freemalaysiatoday.com/category/business/2026/12/19/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally"
+      },
+      {
+        "fact": "Markets imply an 83% chance of another Fed hike on 27 January and are fully priced for a further 25bp by June, with 2-year yields at 4.815% after rising 6bp last week.",
+        "kind": "reported",
+        "node": "Fed pricing",
+        "source": "Reuters (via CNA)",
+        "url": "https://www.channelnewsasia.com/business/shares-climb-in-asia-traders-wary-nvidia-inflation-6728621"
+      },
+      {
+        "fact": "Asian shares crept higher on Monday tracking Wall Street, while the dollar index has climbed eight straight weeks, the longest streak since July 2023.",
+        "kind": "reported",
+        "node": "Asia Mon",
+        "source": "Reuters (via CNA)",
+        "url": "https://www.channelnewsasia.com/business/shares-climb-in-asia-traders-wary-nvidia-inflation-6728621"
+      },
+      {
+        "fact": "The ringgit barely moved because the dollar's strength comes from US rate expectations, not a shock; Friday's KLCI gain came on late heavyweight buying that an analyst tied partly to index repositioning, not a reported change in foreign flows, so treat it as one up day in a weak trend until breadth and foreign selling turn.",
+        "kind": "inference",
+        "node": "So what",
+        "source": "Desk inference",
+        "url": null
+      }
+    ],
+    "title": "A firm dollar, a quiet ringgit and an index-driven KLCI bounce"
+  },
+  "published_at": "2026-12-21T14:55:00+08:00",
+  "rates": [
+    {
+      "as_of": "MPC 5 Nov 2026 (held)",
+      "chg_bp": 0,
+      "key": "opr",
+      "label": "OPR",
+      "level": 2.75,
+      "source": "BNM",
+      "unit": "%",
+      "url": null
+    },
+    {
+      "as_of": "Not confirmed for 18 Dec",
+      "chg_bp": null,
+      "key": "myor",
+      "label": "MYOR (overnight)",
+      "level": null,
+      "source": null,
+      "unit": "%",
+      "url": null
+    },
+    {
+      "as_of": "Not confirmed for 18 Dec",
+      "chg_bp": null,
+      "key": "mgs3",
+      "label": "MGS 3Y",
+      "level": null,
+      "source": null,
+      "unit": "%",
+      "url": null
+    },
+    {
+      "as_of": "Not confirmed for 18 Dec",
+      "chg_bp": null,
+      "key": "mgs5",
+      "label": "MGS 5Y",
+      "level": null,
+      "source": null,
+      "unit": "%",
+      "url": null
+    },
+    {
+      "as_of": "Not confirmed for 18 Dec",
+      "chg_bp": null,
+      "key": "mgs10",
+      "label": "MGS 10Y",
+      "level": null,
+      "source": null,
+      "unit": "%",
+      "url": null
+    },
+    {
+      "as_of": "Fri 18 Dec par yield curve, vs 4.81% on Thu 17 Dec",
+      "chg_bp": 0,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.81,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Fri 18 Dec par yield curve, vs 4.99% on Thu 17 Dec",
+      "chg_bp": -1,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 4.98,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Needs MGS 10Y, not confirmed",
+      "chg_bp": null,
+      "key": "spread_bp",
+      "label": "MGS–UST 10Y spread",
+      "level": null,
+      "source": null,
+      "unit": "bp",
+      "url": null
+    }
+  ],
+  "sections": [
+    {
+      "headline": "The Fed is priced to hike again in January, which keeps the dollar bid and the ringgit grinding near 4.18.",
+      "key": "rates_ringgit",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "Reuters (via CNA)",
+          "text": "Markets imply an 83% chance the Fed hikes again on 27 January and are fully priced for a further 25bp by June.",
+          "url": "https://www.channelnewsasia.com/business/shares-climb-in-asia-traders-wary-nvidia-inflation-6728621"
+        },
+        {
+          "kind": "reported",
+          "source": "Reuters (via CNA)",
+          "text": "Analysts expect core PCE to rise 0.2% in November on Wednesday, which would lift the annual rate to 3.4%; TD Securities said the bar is high for the Fed not to hike in January.",
+          "url": "https://www.channelnewsasia.com/business/shares-climb-in-asia-traders-wary-nvidia-inflation-6728621"
+        },
+        {
+          "kind": "reported",
+          "source": "US Treasury",
+          "text": "The US 10-year Treasury yield was 4.98% on Friday, down 1bp, and the 2-year was unchanged at 4.81%.",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "With the OPR held at 2.75% since the 5 Nov MPC and the Fed still hiking, the rate gap keeps leaning toward the dollar; Friday's 0.16% USD/MYR move is a grind, not a break.",
+          "url": null
+        }
+      ],
+      "title": "Fed & BNM",
+      "trigger": "Reported Fed hike odds of 83% for 27 Jan; Wednesday's PCE data due"
+    },
+    {
+      "headline": "The KLCI expands to 50 stocks today, and Friday's volume spike looks like repositioning while foreign selling continues.",
+      "key": "flows",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "Bernama",
+          "text": "Twenty new FBM KLCI constituents enter the index at a 50% weighting on 21 Dec 2026, which could trigger repositioning away from banking and utility stocks.",
+          "url": "https://bernama.com/en/news.php?id=2643552"
+        },
+        {
+          "kind": "reported",
+          "source": "Malay Mail (Bernama)",
+          "text": "An analyst said foreign selling remains apparent, with the year-to-date net outflow exceeding RM10 billion.",
+          "url": "https://www.malaymail.com/news/money/2026/12/18/wall-street-is-rallying-bursa-malaysia-isnt-quite-joining-the-party/247623"
+        },
+        {
+          "kind": "reported",
+          "source": "Bernama",
+          "text": "Friday's turnover rose to 2.98 billion units worth RM3.38 billion from 2.45 billion units worth RM1.84 billion, which Rakuten Trade's Thong Pak Leng said could partly reflect institutional repositioning ahead of the expansion.",
+          "url": "https://www.bernama.com/en/market/news.php?id=2649678"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "The volume jump is index mechanics, not fresh conviction: breadth was negative and foreigners are still net sellers for the year.",
+          "url": null
+        }
+      ],
+      "title": "Foreign flows",
+      "trigger": "Foreign net outflow above RM10bn year-to-date reported; KLCI expansion effective 21 Dec"
+    },
+    {
+      "headline": "Brent's 6% weekly jump on tanker attacks did not stop CPO ending Friday lower.",
+      "key": "oil_palm",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "Reuters (via CNA)",
+          "text": "Brent jumped 6% last week, its first weekly gain in three weeks, as Iran attacked tankers and the Houthis attacked Saudi Arabia; Brent was up 48 cents (0.53%) at $90.50 in intraday Asian trade on Monday.",
+          "url": "https://www.channelnewsasia.com/business/oil-prices-rise-supply-worries-stoked-middle-east-attacks-6728671"
+        },
+        {
+          "kind": "reported",
+          "source": "Bernama",
+          "text": "CPO futures ended the week lower on Friday, reversing earlier gains, tracking weaker soybean oil and crude oil; the March 2027 contract fell RM62 to RM4,553 a tonne.",
+          "url": "https://www.bernama.com/en/news.php?id=2649766"
+        },
+        {
+          "kind": "reported",
+          "source": "Bernama",
+          "text": "Traders disagree on next week: one sees sideways trading with a downward bias, while Iceberg X's David Ng sees consolidation with a cautiously bullish bias on weaker output and resilient exports.",
+          "url": "https://www.bernama.com/en/news.php?id=2649847"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "Oil's rise is a supply-risk premium; it only helps palm through biodiesel if it holds, and Friday showed palm followed crude's dip down.",
+          "url": null
+        }
+      ],
+      "title": "Oil & palm",
+      "trigger": "Brent +6% last week"
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "CNA (Reuters)",
+      "time_myt": "21 Dec, 09:25",
+      "title": "Oil rises on Middle East attacks",
+      "url": "https://www.channelnewsasia.com/business/oil-prices-rise-supply-worries-stoked-middle-east-attacks-6728671"
+    },
+    {
+      "outlet": "CNA (Reuters)",
+      "time_myt": "21 Dec, 08:51",
+      "title": "Asian shares edge up; Fed hike odds and inflation data in focus",
+      "url": "https://www.channelnewsasia.com/business/shares-climb-in-asia-traders-wary-nvidia-inflation-6728621"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "19 Dec, 11:45",
+      "title": "CPO futures seen sideways with downward bias next week",
+      "url": "https://www.bernama.com/en/news.php?id=2649847"
+    },
+    {
+      "outlet": "FMT (Reuters)",
+      "time_myt": "19 Dec, 05:53",
+      "title": "US stocks close higher for third day as Micron weighs on chips",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/19/stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "18 Dec, 21:11",
+      "title": "CPO futures end the week lower",
+      "url": "https://www.bernama.com/en/news.php?id=2649766"
+    },
+    {
+      "outlet": "Malay Mail (Bernama)",
+      "time_myt": "18 Dec, 18:29",
+      "title": "Bursa snaps 13-day losing streak on heavyweight buying",
+      "url": "https://www.malaymail.com/news/money/2026/12/18/bursa-malaysia-snaps-13-day-losing-streak-with-late-surge-on-heavyweight-buying/247736"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "18 Dec, 18:24",
+      "title": "Bursa closing report: KLCI snaps 13-day streak",
+      "url": "https://www.bernama.com/en/market/news.php?id=2649678"
+    },
+    {
+      "outlet": "FMT (Bernama)",
+      "time_myt": "18 Dec, evening",
+      "title": "Bursa snaps 13-day losing streak on late buying",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/18/bursa-malaysia-snaps-13-day-losing-streak-on-late-buying"
+    },
+    {
+      "outlet": "The Star (Bernama)",
+      "time_myt": "18 Dec, evening",
+      "title": "Ringgit ends marginally lower despite BoJ's hawkish stance",
+      "url": "https://www.thestar.com.my/business/2026/12/18/ringgit-ends-marginally-lower-vs-us-despite-boj039s-hawkish-stance"
+    },
+    {
+      "outlet": "Malay Mail (Bernama)",
+      "time_myt": "18 Dec, 10:00",
+      "title": "Bursa opens weaker as foreign selling persists",
+      "url": "https://www.malaymail.com/news/money/2026/12/18/wall-street-is-rallying-bursa-malaysia-isnt-quite-joining-the-party/247623"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "18 Dec",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "18 Dec",
+      "title": "Ringgit exchange rates, 5pm middle",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "4 Dec, 10:03",
+      "title": "Bursa opens higher; expanded KLCI lineup enters 21 Dec",
+      "url": "https://bernama.com/en/news.php?id=2643552"
+    },
+    {
+      "outlet": "Finance Calendar",
+      "time_myt": "Scheduled",
+      "title": "November PCE release date and time",
+      "url": "https://www.financecalendar.com/event/us-personal-income-and-outlays-pce-december-2026/"
+    }
+  ],
+  "v": 1
+}

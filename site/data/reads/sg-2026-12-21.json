@@ -1,0 +1,50 @@
+{
+  "area": "sg",
+  "calendar": [],
+  "corrections": [],
+  "covers": "SGX Fri 18 Dec close (not confirmed)",
+  "date": "2026-12-21",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "status": "new",
+      "text": "Teo said the priority is to ensure licensing requirements are met so access to chips in Singapore data centres continues.",
+      "title": "US chip licensing reaches Singapore",
+      "url": "https://www.channelnewsasia.com/singapore/ai-chips-us-rules-josephine-teo-6725176"
+    }
+  ],
+  "for_malaysia": "Johor and Malaysian data-centre operators compete with and depend on Singapore's chip access, so US licence rules are a trade and sentiment channel for Malaysia; no direct rate or ringgit effect today.",
+  "gaps": [
+    "Straits Times Index close not confirmed",
+    "USD/SGD close not confirmed",
+    "SORA fixing not confirmed"
+  ],
+  "headline": "Singapore's Friday close was not confirmed; the live story is new US licensing rules for advanced chips that now cover Singapore.",
+  "numbers": [],
+  "numbers_note": "No Singapore market data confirmed, so nothing can be filtered.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "text": "Since last month Singapore has been one of five economies subject to extra US licensing requirements for exports of advanced chips; Minister Josephine Teo said non-US firms have little information on the process and Singapore is seeking clarity.",
+      "url": "https://www.channelnewsasia.com/singapore/ai-chips-us-rules-josephine-teo-6725176"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "The licensing uncertainty hits Singapore's data-centre and chip-trading role more than its banks, which dominate the Straits Times Index.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-21T14:45:00+08:00",
+  "sources": [
+    {
+      "outlet": "CNA",
+      "time_myt": "Mon 21 Dec 09:00",
+      "title": "Singapore to keep building AI capabilities amid new US rules",
+      "url": "https://www.channelnewsasia.com/singapore/ai-chips-us-rules-josephine-teo-6725176"
+    }
+  ],
+  "v": 1
+}

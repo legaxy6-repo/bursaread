@@ -1,0 +1,115 @@
+{
+  "area": "eu",
+  "calendar": [],
+  "corrections": [
+    {
+      "now": "The ECB page covers only the ECB; the BoE hold is on the Bank of England's summary",
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "was": "One development combined the ECB hike and the BoE 5-4 hold under the ECB page",
+      "where": "Europe read, 18 Dec"
+    }
+  ],
+  "covers": "Europe Fri 18 Dec (market closes not confirmed); ECB and BoE decisions Thu 17 Dec",
+  "date": "2026-12-21",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "ECB",
+      "status": "building",
+      "text": "The ECB hiked 25bp to 2.75% without pre-committing; the new rate takes effect 23 Dec.",
+      "title": "ECB hike",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+    },
+    {
+      "kind": "reported",
+      "source": "Bank of England",
+      "status": "building",
+      "text": "The BoE held at 4% with four of nine voting to hike and said a February rise is possible.",
+      "title": "BoE leaning to hike",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+    }
+  ],
+  "for_malaysia": "European rate hikes support the euro and sterling against the dollar, a mild offset for the ringgit's basket; Europe's tighter policy also weighs on European demand for Malaysian electronics and palm-oil exports (trade channel).",
+  "gaps": [
+    "Stoxx 600, DAX and FTSE 100 closes not confirmed",
+    "GBP/USD close not confirmed",
+    "Bund and gilt 10-year yields not confirmed"
+  ],
+  "headline": "The ECB's 25bp hike to 2.75% (effective 23 Dec) and the Bank of England's 5-4 hold at 4% are the live central-bank stories; Friday's European closes were not confirmed.",
+  "numbers": [
+    {
+      "as_of": "ECB reference rate, Fri 18 Dec",
+      "chg": -0.0007,
+      "key": "eurusd",
+      "label": "EUR/USD",
+      "level": 1.0704,
+      "pct": -0.07,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+    },
+    {
+      "as_of": "ECB deposit facility rate, in force since 16 Sep 2026 (+25bp)",
+      "chg_bp": 25,
+      "key": "ecb",
+      "label": "ECB deposit rate",
+      "level": 2.5,
+      "source": "ECB",
+      "unit": "%",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Decision Thu 17 Dec, held 5-4",
+      "chg_bp": 0,
+      "key": "boe",
+      "label": "BoE Bank Rate",
+      "level": 4,
+      "source": "Bank of England",
+      "unit": "%",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+    }
+  ],
+  "numbers_note": "No move passed the filter (EUR/USD -0.07%); the decisions are the story.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "ECB",
+      "text": "The ECB raised its three key rates by 25bp, taking the deposit facility rate to 2.75% from 23 Dec 2026, and said it is not pre-committing to a rate path.",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+    },
+    {
+      "kind": "reported",
+      "source": "Bank of England",
+      "text": "The Bank of England held Bank Rate at 4% by 5-4, with four members voting for 4.25%, and said a further increase as soon as February is possible.",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+    },
+    {
+      "kind": "reported",
+      "source": "ECB",
+      "text": "EUR/USD was 1.0704 on the ECB reference rate on Fri 18 Dec, down 0.07%.",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+    }
+  ],
+  "published_at": "2026-12-21T14:45:00+08:00",
+  "sources": [
+    {
+      "outlet": "ECB",
+      "time_myt": "Thu 17 Dec",
+      "title": "Monetary policy decisions",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+    },
+    {
+      "outlet": "Bank of England",
+      "time_myt": "Thu 17 Dec",
+      "title": "Monetary Policy Summary, December 2026",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Fri 18 Dec",
+      "title": "Euro reference rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+    }
+  ],
+  "v": 1
+}

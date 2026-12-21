@@ -1,0 +1,213 @@
+{
+  "checked_at": "2026-12-21T14:46:44+08:00",
+  "date": "2026-12-21",
+  "docs": [
+    {
+      "doc": "editions/2026-12-21",
+      "errors": 1,
+      "items": 33,
+      "part": "main",
+      "published_at": "2026-12-21T14:55:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 28,
+      "warnings": 0
+    },
+    {
+      "doc": "closes/2026-12-18",
+      "errors": 0,
+      "items": 13,
+      "part": "main",
+      "published_at": null,
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 13,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/us-2026-12-21",
+      "errors": 1,
+      "items": 11,
+      "part": "main",
+      "published_at": "2026-12-21T14:45:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 9,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/cn-2026-12-21",
+      "errors": 0,
+      "items": 2,
+      "part": "main",
+      "published_at": "2026-12-21T14:45:00+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 2,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/jp-2026-12-21",
+      "errors": 1,
+      "items": 7,
+      "part": "main",
+      "published_at": "2026-12-21T14:45:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 6,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/sg-2026-12-21",
+      "errors": 0,
+      "items": 3,
+      "part": "main",
+      "published_at": "2026-12-21T14:45:00+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 2,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/eu-2026-12-21",
+      "errors": 0,
+      "items": 8,
+      "part": "main",
+      "published_at": "2026-12-21T14:45:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 8,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/gl-2026-12-21",
+      "errors": 1,
+      "items": 11,
+      "part": "main",
+      "published_at": "2026-12-21T14:45:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 8,
+      "warnings": 4
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": null,
+      "detail": "pct is 0.6 but chg/(level-chg) gives 0.56",
+      "doc": "reads/gl-2026-12-21",
+      "item": "Brent (US$/bbl) 90.53",
+      "key": "brent",
+      "part": "main",
+      "problem": "math",
+      "severity": "error",
+      "where": "numbers[1]"
+    },
+    {
+      "checked_url": null,
+      "detail": "level 90.53 here, None in editions/2026-12-21; chg 0.5 here, None in editions/2026-12-21; pct 0.6 here, None in editions/2026-12-21; as_of Mon 21 Dec intraday, Asian trading, up 0.6% here, Fri 18 Dec settlement not confirmed in editions/2026-12-21",
+      "doc": "reads/gl-2026-12-21",
+      "item": "Brent (US$/bbl) 90.53",
+      "key": "brent",
+      "part": "main",
+      "problem": "owner_mismatch",
+      "severity": "warning",
+      "where": "numbers[1]"
+    },
+    {
+      "checked_url": null,
+      "detail": "level 3656 here, None in editions/2026-12-21; chg 0 here, None in editions/2026-12-21; pct 0 here, None in editions/2026-12-21; as_of Mon 21 Dec intraday, Asian trading, flat here, Fri 18 Dec close not confirmed in editions/2026-12-21",
+      "doc": "reads/gl-2026-12-21",
+      "item": "Gold (US$/oz) 3656",
+      "key": "gold",
+      "part": "main",
+      "problem": "owner_mismatch",
+      "severity": "warning",
+      "where": "numbers[2]"
+    },
+    {
+      "checked_url": null,
+      "detail": "More than half of this read's reported lines come from one outlet.",
+      "doc": "reads/us-2026-12-21",
+      "item": "Reuters: 4 of 7 reported lines",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    },
+    {
+      "checked_url": null,
+      "detail": "More than half of this read's reported lines come from one outlet.",
+      "doc": "reads/jp-2026-12-21",
+      "item": "The Japan Times: 3 of 5 reported lines",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    },
+    {
+      "checked_url": null,
+      "detail": "More than half of this read's reported lines come from one outlet.",
+      "doc": "reads/eu-2026-12-21",
+      "item": "ECB: 3 of 5 reported lines",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    },
+    {
+      "checked_url": "https://www.financecalendar.com/event/us-personal-income-and-outlays-pce-december-2026/",
+      "detail": "The date and time are right (Wed 23 Dec, 8:30am New York = 21:30 MYT), but Finance Calendar is a data-reselling calendar site, not an allowed outlet or the primary source; the page itself credits the US Bureau of Economic Analysis, whose release schedule should be cited.",
+      "doc": "editions/2026-12-21",
+      "item": "US personal income and outlays, including November PCE inflation",
+      "part": "main",
+      "problem": "source_not_allowed",
+      "severity": "error",
+      "where": "calendar[0]"
+    },
+    {
+      "checked_url": "https://www.channelnewsasia.com/business/shares-climb-in-asia-traders-wary-nvidia-inflation-6728621",
+      "detail": "The 83%, 27 January and June figures are on the CNA (Reuters) page, but it does not mention a 9 Dec hike; that date is on the Federal Reserve's 9 Dec statement (monetary20261209a), cited elsewhere in the read.",
+      "doc": "reads/us-2026-12-21",
+      "item": "After the 9 Dec hike, markets imply an 83% chance of another hike on 27 Jan and are fully priced for a further 25bp by June, per Reuters.",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "developments[0]"
+    },
+    {
+      "checked_url": "https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/",
+      "detail": "The Japan Times story has Ueda's pledge and says the BoJ raised rates as expected, but gives neither 25bp nor 1.5%; those figures are on the CNA (Reuters) story 'BOJ raises interest rates to 31-year high' of 18 Dec.",
+      "doc": "reads/jp-2026-12-21",
+      "item": "After the 25bp hike to 1.5%, Governor Ueda pledged to consider policy changes at every board meeting, per The Japan Times.",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "developments[0]"
+    },
+    {
+      "checked_url": null,
+      "detail": "Labelled Desk inference but states facts; the Fed's 9 Dec hike and the BoE's 5-4 hold are not supported by any reported line in the Global read (they are in the US and Europe reads).",
+      "doc": "reads/gl-2026-12-21",
+      "item": "The Fed hiked on 9 Dec, the BoJ on 18 Dec and the ECB on 17 Dec, while the BoE held 5-4 and left February open.",
+      "part": "main",
+      "problem": "inference_mislabelled",
+      "severity": "warning",
+      "where": "developments[0]"
+    },
+    {
+      "checked_url": null,
+      "detail": "Labelled Desk inference but states facts; the Nvidia-to-China export dispute is not in any reported line of the Global read (it is reported in the US and China reads).",
+      "doc": "reads/gl-2026-12-21",
+      "item": "US chip export disputes and licensing rules are hitting China and Singapore, with a dispute over Nvidia exports to China and Singapore seeking clarity",
+      "part": "main",
+      "problem": "inference_mislabelled",
+      "severity": "warning",
+      "where": "developments[1]"
+    }
+  ],
+  "run": "am",
+  "summary": "76 of 88 items match their sources; 4 errors: the Global read's Brent change does not fit its own percentage, two reads cite a page for figures that sit on a different page (the Fed's 9 Dec hike, the BoJ's 25bp to 1.5%), and the PCE calendar entry cites a calendar site rather than the BEA.",
+  "unverifiable": [],
+  "v": 1
+}
