@@ -135,5 +135,77 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
     }
   ],
+  "us_open": {
+    "as_of": "09:45 ET / 22:45 MYT; index opening prints not confirmed, board uses pre-open and Asia-session figures",
+    "board": [
+      {
+        "as_of": "Fri 18 Dec par yield curve close (Mon 21 Dec not yet published)",
+        "chg_bp": -1,
+        "key": "ust10",
+        "label": "UST 10Y",
+        "level": 4.98,
+        "source": "US Treasury",
+        "unit": "%",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+      },
+      {
+        "as_of": "20:53 MYT / 07:53 ET, before the open",
+        "chg": null,
+        "key": "dxy",
+        "label": "Dollar index (DXY)",
+        "level": 106.14,
+        "pct": -0.3,
+        "source": "Reuters (via CNA)",
+        "url": "https://www.channelnewsasia.com/business/dollar-falls-market-awaits-inflation-data-minutes-later-week-6728596"
+      },
+      {
+        "as_of": "04:30 GMT / 12:30 SGT, Asia session",
+        "chg": 0.51,
+        "key": "brent",
+        "label": "Brent (US$/bbl)",
+        "level": 90.53,
+        "pct": 0.6,
+        "source": "Reuters (via The Straits Times)",
+        "url": "https://www.straitstimes.com/business/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty"
+      }
+    ],
+    "drivers": [
+      {
+        "kind": "inference",
+        "source": "Desk inference",
+        "text": "Opening shape (gap vs Friday's close, and whether the first 15 minutes extended or faded it) is not confirmed. The dollar's 0.3% dip on equity gains and gains in other AI-linked stocks in pre-market suggest a firm start, but that is inference, not a reported open.",
+        "url": null
+      },
+      {
+        "kind": "reported",
+        "source": "Reuters (via CNA)",
+        "text": "Anthropic's shares fell close to 2% in pre-market trading on Monday ahead of its inclusion in the Nasdaq 100, bucking gains in other AI-linked stocks; J.P. Morgan estimates about $12.8 billion of passive demand from the inclusion.",
+        "url": "https://www.channelnewsasia.com/business/anthropic-poised-fall-first-day-in-nasdaq-100-index-driven-support-put-test-6729646"
+      },
+      {
+        "kind": "reported",
+        "source": "Bernama (via Malay Mail)",
+        "text": "The ringgit ended Monday at 4.1845/1885 per US dollar from Friday's 4.1820/1870, after touching 4.1965 in the morning, as markets digested Malaysia's political developments.",
+        "url": "https://www.malaymail.com/news/money/2026/12/21/ringgit-ends-mixed-against-major-currencies-as-markets-digest-malaysias-political-developments/248035"
+      },
+      {
+        "kind": "reported",
+        "source": "Malay Mail",
+        "text": "The FBM KLCI eased 6.81 points, or 0.45%, to 1,509.67 at 5pm from Friday's 1,516.48, as weak buying interest, banking stock selling and domestic political developments weighed on sentiment.",
+        "url": "https://www.malaymail.com/news/money/2026/12/21/bursa-malaysia-falls-045pc-as-domestic-political-developments-weigh-on-sentiment/248031"
+      }
+    ],
+    "for_tomorrow": "Desk inference: the US open itself adds little, since its direction is unconfirmed and the dollar's 0.3% dip is small after eight straight weekly gains. Bursa and the ringgit tomorrow hinge on Malaysia's own political fallout (KLCI 1,509.67 and ringgit 4.1845/1885 today), with core PCE on Wednesday the next US catalyst.",
+    "published_at": "2026-12-21T22:55:00+08:00",
+    "setup": "The US day starts with a softer dollar and gains in AI-linked stocks in pre-market, but the S&P 500, Nasdaq and Dow opening moves could not be confirmed from a readable source, so the direction of the open is unconfirmed.",
+    "watch": [
+      {
+        "event": "Core PCE price index, the Fed's preferred inflation gauge (BEA next release: 23 Dec)",
+        "region": "US",
+        "time_myt": "Wed 23 Dec (release time not confirmed)",
+        "why": "A flat or softer print would weaken the case for more hikes (CME FedWatch shows about 85% odds of a January hike, per Reuters via The Straits Times); a hot print would keep the dollar firm and the ringgit under pressure."
+      }
+    ]
+  },
   "v": 1
 }

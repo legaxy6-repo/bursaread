@@ -1,22 +1,42 @@
 {
-  "checked_at": "2026-12-21T14:44:00+08:00",
+  "checked_at": "2026-12-21T23:45:00+08:00",
   "date": "2026-12-21",
   "docs": [
     {
       "doc": "reads/us-2026-12-21",
-      "errors": 0,
-      "items": 0,
+      "errors": 1,
+      "items": 8,
       "part": "us_open",
-      "published_at": null,
-      "status": "missing",
-      "unverifiable": 0,
-      "verified": 0,
+      "published_at": "2026-12-21T22:55:00+08:00",
+      "status": "flagged",
+      "unverifiable": 1,
+      "verified": 6,
       "warnings": 0
     }
   ],
-  "flags": [],
+  "flags": [
+    {
+      "checked_url": null,
+      "detail": "pct is 0.6 but chg/(level-chg) gives 0.57",
+      "doc": "reads/us-2026-12-21",
+      "item": "Brent (US$/bbl) 90.53",
+      "key": "brent",
+      "part": "us_open",
+      "problem": "math",
+      "severity": "error",
+      "where": "us_open.board[2]"
+    }
+  ],
   "run": "us_open",
-  "summary": "The US open section for 21 Dec had not been published when this check ran, so there was nothing to check.",
-  "unverifiable": [],
+  "summary": "The US open section for 21 Dec matches its sources: the 10-year Treasury yield (4.98%, down 1bp) matches the US Treasury's figures, and the dollar index, Brent, Anthropic, ringgit and KLCI lines match their reports; Brent's 0.6% gain is as Reuters reported it, but it works out to 0.57% from the 51-cent change, and the FedWatch odds in the watch list could not be traced to a page.",
+  "unverifiable": [
+    {
+      "doc": "reads/us-2026-12-21",
+      "item": "Wed 23 Dec: Core PCE price index (BEA next release: 23 Dec); CME FedWatch about 85% odds of a January hike, per Reuters via The Straits Times",
+      "part": "us_open",
+      "reason": "No link is given for this entry, and the one Straits Times page this read cites (the Brent oil report) does not mention FedWatch or the 85% odds, so the figure could not be traced to a page.",
+      "where": "watch[0]"
+    }
+  ],
   "v": 1
 }
