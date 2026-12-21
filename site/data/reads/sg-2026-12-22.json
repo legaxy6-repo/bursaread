@@ -1,0 +1,104 @@
+{
+  "area": "sg",
+  "calendar": [],
+  "corrections": [],
+  "covers": "SGX Mon 21 Dec close",
+  "date": "2026-12-22",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "status": "building",
+      "text": "Authorities say further legal action against Megaspeed may be announced within days, keeping data-centre chip flows in focus.",
+      "title": "US chip licensing reaches Singapore",
+      "url": "https://www.businesstimes.com.sg/singapore/singapore-authorities-have-found-basis-take-further-legal-action-against-megaspeed-shanmugam"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "status": "new",
+      "text": "The three local banks lost US$44 billion in value since mid-November on data-centre loan exposure, before Monday's rebound.",
+      "title": "Singapore banks' AI-lending worries",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/singapore-banks-suffer-us44-billion-rout-ai-lending-fears"
+    }
+  ],
+  "for_malaysia": "Singapore banks are a regional sentiment gauge: a rebound there eases pressure on Asian financials and, by sentiment, on Malaysian banks, which dominate the KLCI. Tighter data-centre chip licensing in Singapore could redirect projects toward Johor, a trade channel favourable to Malaysian data-centre builders but not to its chip importers.",
+  "gaps": [
+    "USD/SGD not confirmed",
+    "SORA not confirmed"
+  ],
+  "headline": "The Straits Times Index jumped 1.5% to 4,774.39 on Monday as bank shares rebounded from last week's rout, while Singapore's Megaspeed chip probe moved toward possible further legal action.",
+  "numbers": [
+    {
+      "as_of": "Mon 21 Dec close",
+      "chg": 68.96,
+      "key": "sti",
+      "label": "Straits Times Index",
+      "level": 4774.39,
+      "pct": 1.47,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-rise-banks-gain-sti-1-5"
+    }
+  ],
+  "numbers_note": "The STI's 1.5% gain passed the desk's 1% filter, but it follows a sharp fall and is a rebound, not a trend change.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The STI gained 1.5%, or 68.96 points, to finish at 4,774.39, led by DBS (+2.2% to S$60.61), UOB (+1.5%) and OCBC (+1.3%).",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-rise-banks-gain-sti-1-5"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The rebound follows a US$44 billion loss in market value at DBS, UOB and OCBC since the US tightened chip export rules in mid-November, on fears about loans to data-centre developers; one strategist said selling could extend into early 2027.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/singapore-banks-suffer-us44-billion-rout-ai-lending-fears"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "Law Minister Shanmugam said the Attorney-General's Chambers has found a legal basis for further action against Megaspeed and could announce it within days; the inspection could lead to criminal charges.",
+      "url": "https://www.businesstimes.com.sg/singapore/singapore-authorities-have-found-basis-take-further-legal-action-against-megaspeed-shanmugam"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "Total employment rose by 25,100 in Q3, more than double Q2's 11,400, but retrenchments picked up and PMET vacancies fell for a second straight quarter.",
+      "url": "https://www.businesstimes.com.sg/singapore/singapore-total-employment-growth-doubles-q3-retrenchments-also-pick"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "One day of 1.5% gains does not undo a bank sell-down this size; the Megaspeed outcome and US licensing rules decide whether the banks stabilise.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-22T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "18:28 (Mon 21 Dec)",
+      "title": "Singapore stocks rise as banks gain; STI up 1.5%",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-rise-banks-gain-sti-1-5"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "09:00 (Mon 21 Dec)",
+      "title": "Megaspeed: basis for further legal action",
+      "url": "https://www.businesstimes.com.sg/singapore/singapore-authorities-have-found-basis-take-further-legal-action-against-megaspeed-shanmugam"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "10:30 (Mon 21 Dec)",
+      "title": "Singapore employment rises in Q3",
+      "url": "https://www.businesstimes.com.sg/singapore/singapore-total-employment-growth-doubles-q3-retrenchments-also-pick"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "19:00 (Fri 18 Dec)",
+      "title": "Singapore banks suffer US$44 billion rout",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/singapore-banks-suffer-us44-billion-rout-ai-lending-fears"
+    }
+  ],
+  "v": 1
+}

@@ -1,0 +1,180 @@
+{
+  "area": "gl",
+  "calendar": [],
+  "corrections": [],
+  "covers": "All areas: US Mon 21 Dec close; Tokyo, Singapore, China and Hong Kong Mon 21 Dec; Europe Mon 21 Dec (closes not confirmed)",
+  "date": "2026-12-22",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "status": "building",
+      "text": "Both chambers passed the bill, hitting chip-equipment shares in Tokyo and keeping Singapore's data-centre banks in focus.",
+      "title": "US chip export curbs on China",
+      "url": "https://www.straitstimes.com/world/united-states/us-house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings"
+    },
+    {
+      "kind": "reported",
+      "source": "US Treasury",
+      "status": "building",
+      "text": "The 10-year Treasury yield is above 5% and the dollar index near 106 after eight weekly gains.",
+      "title": "Yields near 5% and strong dollar",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "status": "building",
+      "text": "The BoJ is at 1.5%, its highest since 1995, with a further hike to 1.75% expected around March at its current pace.",
+      "title": "BoJ tightening path",
+      "url": "https://www.channelnewsasia.com/business/bank-japans-rate-hike-push-faces-political-test-in-2027-6730751"
+    }
+  ],
+  "for_malaysia": "A Treasury yield above 5% and a firm dollar are the main external pressures on the ringgit and MGS, on top of Malaysia's own political risk (ringgit 4.194, KLCI at a one-year low). The chip bill is the main trade-channel risk for Malaysian semiconductor and data-centre names.",
+  "gaps": [
+    "Nikkei, Hang Seng and Stoxx 600 closes not confirmed",
+    "Shanghai, FTSE and DAX closes not confirmed"
+  ],
+  "headline": "US stocks rose for a fourth straight day and Singapore's index jumped 1.5%, but the 10-year Treasury yield closed above 5% and Congress passed a sweeping AI chip export bill.",
+  "numbers": [
+    {
+      "as_of": "Mon 21 Dec close",
+      "chg": 47.83,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7349.16,
+      "pct": 0.66,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb"
+    },
+    {
+      "as_of": "20:53 MYT Mon 21 Dec, intraday, before the US open",
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 106.14,
+      "pct": -0.3,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/dollar-falls-market-awaits-inflation-data-minutes-later-week-6728596"
+    },
+    {
+      "as_of": "Mon 21 Dec par yield curve, vs 4.98% on Fri 18 Dec",
+      "chg_bp": 4,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 5.02,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "12:30 Singapore time Mon 21 Dec, intraday; Reuters rounds the gain to 0.6%",
+      "chg": 0.51,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": 90.53,
+      "pct": 0.57,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty"
+    },
+    {
+      "as_of": "12:06 Singapore time Mon 21 Dec, intraday, little changed",
+      "chg": 0,
+      "key": "gold",
+      "label": "Gold (US$/oz)",
+      "level": 3655.64,
+      "pct": 0,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/gold-muted-as-markets-await-inflation-data-for-fed-rate-clues"
+    }
+  ],
+  "numbers_note": "The US 10-year at 5.02% and the 1.5% STI jump were the only moves past the desk's filters; the rest of the world's day was quiet or unconfirmed.",
+  "points": [
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "The Straits Times",
+      "text": "The House passed the AI export-control bill 331-0 after unanimous Senate passage; it goes to Trump and tightens chip sales to China.",
+      "url": "https://www.straitstimes.com/world/united-states/us-house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings"
+    },
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "US Treasury",
+      "text": "The 10-year Treasury yield closed at 5.02%, up 4bp, while the S&P 500 rose 0.66% to 7,349.16 for a fourth straight gain.",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "area": "sg",
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The STI rose 1.5% to 4,774.39 as DBS, OCBC and UOB rebounded from a US$44 billion rout.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-rise-banks-gain-sti-1-5"
+    },
+    {
+      "area": "jp",
+      "kind": "reported",
+      "source": "The Japan Times",
+      "text": "The dollar was at 161.55 yen after the BoJ's hike to 1.5%, and Tokyo chip-equipment makers fell on the US chip bill.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/21/japan-chip-gear-stocks-us-curbs/"
+    },
+    {
+      "area": "my",
+      "kind": "reported",
+      "source": "The Straits Times",
+      "text": "Malaysian stocks and the ringgit fell to over one-year lows after Barisan Nasional withdrew support for Anwar; the ringgit weakened to 4.194 per dollar.",
+      "url": "https://www.straitstimes.com/business/malaysian-stocks-ringgit-hit-over-1-year-lows-as-key-bloc-withdraws-support"
+    }
+  ],
+  "published_at": "2026-12-22T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "05:51",
+      "title": "US House passes AI export-control bill",
+      "url": "https://www.straitstimes.com/world/united-states/us-house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "05:38",
+      "title": "Wall Street closes higher for a fourth day",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "06:02",
+      "title": "BoJ rate-hike push faces political test",
+      "url": "https://www.channelnewsasia.com/business/bank-japans-rate-hike-push-faces-political-test-in-2027-6730751"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "20:53 (Mon 21 Dec)",
+      "title": "Dollar slips ahead of inflation data",
+      "url": "https://www.channelnewsasia.com/business/dollar-falls-market-awaits-inflation-data-minutes-later-week-6728596"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "18:28 (Mon 21 Dec)",
+      "title": "STI up 1.5%",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-rise-banks-gain-sti-1-5"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "16:35 (Mon 21 Dec)",
+      "title": "Malaysian stocks, ringgit hit one-year lows",
+      "url": "https://www.straitstimes.com/business/malaysian-stocks-ringgit-hit-over-1-year-lows-as-key-bloc-withdraws-support"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "13:40 (Mon 21 Dec)",
+      "title": "Oil rises on Middle East supply fears",
+      "url": "https://www.straitstimes.com/business/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "13:46 (Mon 21 Dec)",
+      "title": "Gold muted ahead of US inflation data",
+      "url": "https://www.straitstimes.com/business/gold-muted-as-markets-await-inflation-data-for-fed-rate-clues"
+    }
+  ],
+  "v": 1
+}

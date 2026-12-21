@@ -1,0 +1,252 @@
+{
+  "checked_at": "2026-12-22T07:37:59+08:00",
+  "date": "2026-12-22",
+  "docs": [
+    {
+      "doc": "editions/2026-12-22",
+      "errors": 0,
+      "items": 36,
+      "part": "main",
+      "published_at": "2026-12-22T07:20:09+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 32,
+      "warnings": 0
+    },
+    {
+      "doc": "closes/2026-12-21",
+      "errors": 0,
+      "items": 13,
+      "part": "main",
+      "published_at": null,
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 13,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/us-2026-12-22",
+      "errors": 1,
+      "items": 16,
+      "part": "main",
+      "published_at": "2026-12-22T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 14,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/cn-2026-12-22",
+      "errors": 0,
+      "items": 5,
+      "part": "main",
+      "published_at": "2026-12-22T06:58:00+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 4,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/jp-2026-12-22",
+      "errors": 3,
+      "items": 10,
+      "part": "main",
+      "published_at": "2026-12-22T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 6,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/sg-2026-12-22",
+      "errors": 2,
+      "items": 8,
+      "part": "main",
+      "published_at": "2026-12-22T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 5,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/eu-2026-12-22",
+      "errors": 1,
+      "items": 12,
+      "part": "main",
+      "published_at": "2026-12-22T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 10,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/gl-2026-12-22",
+      "errors": 5,
+      "items": 13,
+      "part": "main",
+      "published_at": "2026-12-22T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 8,
+      "warnings": 1
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": null,
+      "detail": "chg 0 here, None in editions/2026-12-22; pct 0 here, None in editions/2026-12-22; as_of 12:06 Singapore time Mon 21 Dec, intraday, little changed here, 12:06 Singapore time Mon 21 Dec, intraday spot, little changed in editions/2026-12-22",
+      "doc": "reads/gl-2026-12-22",
+      "item": "Gold (US$/oz) 3655.64",
+      "key": "gold",
+      "part": "main",
+      "problem": "owner_mismatch",
+      "severity": "warning",
+      "where": "numbers[4]"
+    },
+    {
+      "checked_url": null,
+      "detail": "More than half of this read's reported lines come from one outlet.",
+      "doc": "reads/jp-2026-12-22",
+      "item": "Reuters: 4 of 7 reported lines",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    },
+    {
+      "checked_url": null,
+      "detail": "More than half of this read's reported lines come from one outlet.",
+      "doc": "reads/sg-2026-12-22",
+      "item": "The Business Times: 6 of 6 reported lines",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    },
+    {
+      "checked_url": "https://www.channelnewsasia.com/business/dollar-falls-market-awaits-inflation-data-minutes-later-week-6728596",
+      "detail": "The page confirms 106.14, the 0.3% fall and the eight weekly gains, but it does not say Fed minutes are due. The minutes it lists this week are from the Reserve Bank of Australia (Tuesday) and the Bank of Japan (Wednesday).",
+      "doc": "reads/us-2026-12-22",
+      "item": "The dollar index was down 0.3% at 106.14 before the US open, after eight straight weekly gains, its longest winning streak since July 2023;…",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "points[3]"
+    },
+    {
+      "checked_url": "https://www.japantimes.co.jp/business/2026/12/21/tokyo-condo-price-cuts-record-margin/",
+      "detail": "The 2.1% fall, ¥171.46 million and seventh monthly decline are for central Tokyo, on a 70 sq m basis. For Tokyo's 23 wards the page gives a 2.2% fall to ¥121.52 million, the sixth straight decline.",
+      "doc": "reads/jp-2026-12-22",
+      "item": "Average asking prices for existing Tokyo condos fell 2.1% in November to ¥171.46 million, the seventh straight monthly decline, with invent…",
+      "part": "main",
+      "problem": "number_differs",
+      "severity": "error",
+      "where": "points[3]"
+    },
+    {
+      "checked_url": "https://www.channelnewsasia.com/business/dollar-falls-market-awaits-inflation-data-minutes-later-week-6728596",
+      "detail": "The page gives 161.55 yen, but it says nothing about intervention or about officials watching the speed of moves rather than a level.",
+      "doc": "reads/jp-2026-12-22",
+      "item": "USD/JPY is at 161.55; officials have said the speed of moves, not a level, drives any intervention.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[1]"
+    },
+    {
+      "checked_url": "https://www.channelnewsasia.com/business/bank-japans-rate-hike-push-faces-political-test-in-2027-6730751",
+      "detail": "The page confirms 1.5%, the highest since 1995, but does not give the size of last week's rise. The 25bp is in the Reuters story of 18 Dec on CNA (BOJ raises interest rates to 31-year high), which the read cites in its corrections.",
+      "doc": "reads/jp-2026-12-22",
+      "item": "BoJ policy rate 1.5%, +25bp (raised Fri 18 Dec; highest since 1995)",
+      "key": "boj",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "numbers[1]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/singapore-banks-suffer-us44-billion-rout-ai-lending-fears",
+      "detail": "The page, published Fri 18 Dec, confirms the US$44 billion loss, the loan worries and the early-2027 comment, but it predates Monday's rebound. The rebound is in The Business Times STI report of 21 Dec.",
+      "doc": "reads/sg-2026-12-22",
+      "item": "The rebound follows a US$44 billion loss in market value at DBS, UOB and OCBC since the US tightened chip export rules in mid-November, on …",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "points[1]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/singapore-banks-suffer-us44-billion-rout-ai-lending-fears",
+      "detail": "The page, published Fri 18 Dec, confirms the US$44 billion loss since mid-November, but it cannot confirm Monday's rebound. That is in The Business Times STI report of 21 Dec.",
+      "doc": "reads/sg-2026-12-22",
+      "item": "The three local banks lost US$44 billion in value since mid-November on data-centre loan exposure, before Monday's rebound.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[1]"
+    },
+    {
+      "checked_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "detail": "The ECB rates table confirms 2.75% from 23 Dec, up from 2.50%, but the page does not say the ECB is not pre-committing to a path.",
+      "doc": "reads/eu-2026-12-22",
+      "item": "The ECB hiked 25bp to a 2.75% deposit rate effective 23 Dec, without pre-committing to a path.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[0]"
+    },
+    {
+      "checked_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+      "detail": "The Treasury table confirms 5.02%, up from 4.98%, but it has no stock figures. The S&P 500's 0.66% rise to 7,349.16 and fourth straight gain are in the Reuters story on The Straits Times.",
+      "doc": "reads/gl-2026-12-22",
+      "item": "The 10-year Treasury yield closed at 5.02%, up 4bp, while the S&P 500 rose 0.66% to 7,349.16 for a fourth straight gain.",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "points[1]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-rise-banks-gain-sti-1-5",
+      "detail": "The page confirms the STI at 4,774.39 and the three banks' gains, but US$44 billion appears there only as the headline of a related story. The figure is in The Business Times story of 18 Dec.",
+      "doc": "reads/gl-2026-12-22",
+      "item": "The STI rose 1.5% to 4,774.39 as DBS, OCBC and UOB rebounded from a US$44 billion rout.",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "points[2]"
+    },
+    {
+      "checked_url": "https://www.japantimes.co.jp/business/2026/12/21/japan-chip-gear-stocks-us-curbs/",
+      "detail": "The page covers the fall in chip-equipment shares, but gives no yen level and no Bank of Japan rate. The 161.55 yen is in the Reuters dollar story on CNA, and the 1.5% rate is in the Reuters Bank of Japan story on CNA.",
+      "doc": "reads/gl-2026-12-22",
+      "item": "The dollar was at 161.55 yen after the BoJ's hike to 1.5%, and Tokyo chip-equipment makers fell on the US chip bill.",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "points[3]"
+    },
+    {
+      "checked_url": "https://www.straitstimes.com/world/united-states/us-house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings",
+      "detail": "The page confirms both chambers passed the bill, but does not mention Tokyo shares or Singapore banks. The share falls are in The Japan Times, and the banks' loan worries are in The Business Times.",
+      "doc": "reads/gl-2026-12-22",
+      "item": "Both chambers passed the bill, hitting chip-equipment shares in Tokyo and keeping Singapore's data-centre banks in focus.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[0]"
+    },
+    {
+      "checked_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+      "detail": "The Treasury table confirms the 10-year yield above 5%, but has nothing on the dollar. The index near 106 and its eight weekly gains are in the Reuters dollar story on CNA.",
+      "doc": "reads/gl-2026-12-22",
+      "item": "The 10-year Treasury yield is above 5% and the dollar index near 106 after eight weekly gains.",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "developments[1]"
+    }
+  ],
+  "run": "am",
+  "summary": "92 of 104 sourced items match their sources; the Malaysia edition, the closes and the China read are clean, and 12 lines in the US, Japan, Singapore, Europe and Global reads say something their linked page does not, mostly because part of the line comes from a different story.",
+  "unverifiable": [],
+  "v": 1
+}

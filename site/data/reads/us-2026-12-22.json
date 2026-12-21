@@ -1,0 +1,208 @@
+{
+  "area": "us",
+  "calendar": [],
+  "corrections": [
+    {
+      "now": "The 83%, 27 January and June figures are on the CNA (Reuters) page, but it does not mention a 9 Dec hike; that date is on the Federal Reserve statement.",
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/shares-climb-in-asia-traders-wary-nvidia-inflation-6728621",
+      "was": "After the 9 Dec hike, markets imply an 83% chance of another hike on 27 Jan and are fully priced for a further 25bp by June (Fed hiking cycle).",
+      "where": "US read, 21 Dec"
+    }
+  ],
+  "covers": "NYSE Mon 21 Dec close",
+  "date": "2026-12-22",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "status": "building",
+      "text": "Last week's Nvidia dispute became law-in-waiting: both chambers passed the bill, the House 331-0, and it now awaits Trump's signature.",
+      "title": "US chip export curbs on China",
+      "url": "https://www.straitstimes.com/world/united-states/us-house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings"
+    },
+    {
+      "kind": "reported",
+      "source": "US Treasury",
+      "status": "building",
+      "text": "The 10-year Treasury yield rose 4bp to 5.02% after closing at 4.98% on Friday.",
+      "title": "Yields near 5%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Straits Times)",
+      "status": "new",
+      "text": "US stocks have posted four straight gains on megacap strength, though the S&P 500 is still heading for a fourth monthly decline, which would be its first such year-end streak since 1941.",
+      "title": "AI stocks rebound after volatile two months",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb"
+    }
+  ],
+  "for_malaysia": "A 10-year Treasury yield above 5% and a dollar index near 106 keep the ringgit under pressure through the rates and currency channels, on top of Malaysia's own political risk, which pushed the ringgit to 4.194 per dollar on 21 Dec. The chip law is a trade-channel risk for Malaysia's chip assembly and data-centre sectors if licensing tightens further.",
+  "gaps": [
+    "Final DXY close not confirmed",
+    "Fed funds odds for January not confirmed",
+    "WTI settlement not confirmed"
+  ],
+  "headline": "US stocks rose for a fourth straight day on 21 Dec while the 10-year Treasury yield closed above 5%, and Congress sent a sweeping AI-chip export bill to Trump.",
+  "numbers": [
+    {
+      "as_of": "Mon 21 Dec close",
+      "chg": 47.83,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7349.16,
+      "pct": 0.66,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb"
+    },
+    {
+      "as_of": "Mon 21 Dec close",
+      "chg": 129.1,
+      "key": "nasdaq",
+      "label": "Nasdaq",
+      "level": 25017.28,
+      "pct": 0.52,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb"
+    },
+    {
+      "as_of": "Mon 21 Dec close",
+      "chg": 225.2,
+      "key": "dow",
+      "label": "Dow",
+      "level": 49799.83,
+      "pct": 0.45,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb"
+    },
+    {
+      "as_of": "Mon 21 Dec par yield curve, vs 4.81% on Fri 18 Dec",
+      "chg_bp": 5,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.86,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Mon 21 Dec par yield curve, vs 4.98% on Fri 18 Dec",
+      "chg_bp": 4,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 5.02,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "20:53 MYT Mon 21 Dec, intraday, before the US open",
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 106.14,
+      "pct": -0.3,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/dollar-falls-market-awaits-inflation-data-minutes-later-week-6728596"
+    },
+    {
+      "as_of": "Target range 4 to 4-1/4% since the 25bp hike on 9 Dec",
+      "chg_bp": 25,
+      "key": "fedfunds",
+      "label": "Fed funds target, upper bound",
+      "level": 4.25,
+      "source": "Federal Reserve",
+      "unit": "%",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "as_of": "12:30 Singapore time Mon 21 Dec, intraday, January futures expiring 21 Dec",
+      "chg": 0.49,
+      "key": "wti",
+      "label": "WTI (US$/bbl)",
+      "level": 81.74,
+      "pct": 0.6,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty"
+    }
+  ],
+  "numbers_note": "Only the 10-year yield (5.02%, a round-number level) and the chip-export law passed the desk's filter; the index and WTI moves were under it.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Straits Times)",
+      "text": "The S&P 500 gained 0.66% to 7,349.16, the Nasdaq 0.52% and the Dow 0.45%, a fourth straight gain for the S&P and Nasdaq; Alphabet rose 2.7% and Meta 1.4% while semiconductors lagged, and Anthropic closed 4.2% lower in its first session in the Nasdaq 100. The S&P is still on course for a fourth monthly decline.",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb"
+    },
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "text": "The House passed the AI export-control bill 331-0 on 21 Dec after the Senate passed it unanimously; it requires the administration to notify Congress of chip sales to China, bans sales of Nvidia's more advanced Blackwell chips, and goes to Trump to sign.",
+      "url": "https://www.straitstimes.com/world/united-states/us-house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings"
+    },
+    {
+      "kind": "reported",
+      "source": "US Treasury",
+      "text": "The 10-year Treasury yield closed at 5.02% on Mon 21 Dec, up 4bp from 4.98%; the 2-year closed at 4.86%, up 5bp.",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "The dollar index was down 0.3% at 106.14 before the US open, after eight straight weekly gains, its longest winning streak since July 2023; investors are awaiting inflation data and Fed minutes later this week.",
+      "url": "https://www.channelnewsasia.com/business/dollar-falls-market-awaits-inflation-data-minutes-later-week-6728596"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "A 0.66% index move is inside the desk's 1% filter, so the rally is noise on its own; the yield above 5% and the chip bill are the substantive items.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-22T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "05:51",
+      "title": "US House passes AI export-control bill 331-0",
+      "url": "https://www.straitstimes.com/world/united-states/us-house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "05:38",
+      "title": "Wall Street closes higher for a fourth day; index levels",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "04:40 (Sun 20 Dec)",
+      "title": "US Senate passes AI chip export controls",
+      "url": "https://www.businesstimes.com.sg/international/global/ai-chip-export-controls-pass-us-senate-measure-aimed-china"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "20:53 (Mon 21 Dec)",
+      "title": "Dollar slips ahead of inflation data",
+      "url": "https://www.channelnewsasia.com/business/dollar-falls-market-awaits-inflation-data-minutes-later-week-6728596"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "13:40 (Mon 21 Dec)",
+      "title": "Oil rises on Middle East supply fears",
+      "url": "https://www.straitstimes.com/business/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Mon 21 Dec",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "9 Dec",
+      "title": "FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    }
+  ],
+  "v": 1
+}

@@ -1,0 +1,128 @@
+{
+  "area": "jp",
+  "calendar": [],
+  "corrections": [
+    {
+      "now": "The Japan Times story has Ueda's pledge but not the 25bp or 1.5% figures; those are on the CNA (Reuters) story of 18 Dec.",
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/boj-raises-interest-rates-31-year-high-6724681",
+      "was": "After the 25bp hike to 1.5%, Governor Ueda pledged to consider policy changes at every board meeting, per The Japan Times (BoJ tightening cycle).",
+      "where": "Japan read, 21 Dec"
+    }
+  ],
+  "covers": "Tokyo Mon 21 Dec session (Nikkei and TOPIX closes not confirmed)",
+  "date": "2026-12-22",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "status": "new",
+      "text": "After the hike to 1.5%, the next 25bp step is expected around March, with Takaichi's growing influence over the board the main risk to the path.",
+      "title": "BoJ rate path",
+      "url": "https://www.channelnewsasia.com/business/bank-japans-rate-hike-push-faces-political-test-in-2027-6730751"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "status": "building",
+      "text": "USD/JPY is at 161.55; officials have said the speed of moves, not a level, drives any intervention.",
+      "title": "Weak yen, intervention watch",
+      "url": "https://www.channelnewsasia.com/business/dollar-falls-market-awaits-inflation-data-minutes-later-week-6728596"
+    },
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "status": "new",
+      "text": "Tokyo Electron, Kokusai and Screen sold off on the Match Act, which aims to align allies' export controls with the US.",
+      "title": "US chip curbs reach Japan's equipment makers",
+      "url": "https://www.japantimes.co.jp/business/2026/12/21/japan-chip-gear-stocks-us-curbs/"
+    }
+  ],
+  "for_malaysia": "A yen near 161 per dollar and a BoJ rate heading toward 2% matter to Malaysia through the carry-trade channel: higher Japanese rates can pull funds out of Asian bonds and weigh on the ringgit and MGS. Japanese chip-equipment weakness also reads across to Malaysia's semiconductor suppliers.",
+  "gaps": [
+    "Nikkei and TOPIX closes not confirmed",
+    "JGB 10Y for Mon 21 Dec not confirmed"
+  ],
+  "headline": "The yen stayed near 161.55 per dollar, chip-equipment makers fell on the US chip bill, and the Bank of Japan's next hike faces a political test.",
+  "numbers": [
+    {
+      "as_of": "20:53 MYT Mon 21 Dec, intraday",
+      "key": "usdjpy",
+      "label": "USD/JPY",
+      "level": 161.55,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/dollar-falls-market-awaits-inflation-data-minutes-later-week-6728596"
+    },
+    {
+      "as_of": "Raised Fri 18 Dec; highest since 1995",
+      "chg_bp": 25,
+      "key": "boj",
+      "label": "BoJ policy rate",
+      "level": 1.5,
+      "source": "Reuters (via CNA)",
+      "unit": "%",
+      "url": "https://www.channelnewsasia.com/business/bank-japans-rate-hike-push-faces-political-test-in-2027-6730751"
+    }
+  ],
+  "numbers_note": "The yen sits at an extreme but no move size could be confirmed; chip-equipment shares passed the filter on individual stocks, not an index.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "text": "Tokyo Electron fell as much as 2.1%, Kokusai Electric 6.6% and Screen Holdings almost 5% on worries that the US Match Act would tighten curbs on chip equipment sales to China; Bloomberg Intelligence estimated it could cut Tokyo Electron-type suppliers' operating profit by 20-25%.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/21/japan-chip-gear-stocks-us-curbs/"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "The dollar was at 161.55 yen after slipping slightly; former BoJ member Makoto Sakurai said the bank would reach 2% with two more hikes by around July 2027, but the remarks did little for the yen.",
+      "url": "https://www.channelnewsasia.com/business/dollar-falls-market-awaits-inflation-data-minutes-later-week-6728596"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "The BoJ's 1.5% rate is its highest since 1995 after seven Ueda-era hikes; at a once-a-quarter pace the next move to 1.75% would come around March, but two hawkish board members retire in July and Prime Minister Takaichi, seen as dovish, could gain influence.",
+      "url": "https://www.channelnewsasia.com/business/bank-japans-rate-hike-push-faces-political-test-in-2027-6730751"
+    },
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "text": "Average asking prices for existing Tokyo condos fell 2.1% in November to ¥171.46 million, the seventh straight monthly decline, with inventory at a record 6,449 units.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/21/tokyo-condo-price-cuts-record-margin/"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "A weak yen above 160 feeds import-cost inflation, which is the reason the BoJ cites for more hikes, so yen weakness and the hike path are linked.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-22T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "CNA",
+      "time_myt": "06:02",
+      "title": "BoJ rate-hike push faces political test in 2027",
+      "url": "https://www.channelnewsasia.com/business/bank-japans-rate-hike-push-faces-political-test-in-2027-6730751"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "20:53 (Mon 21 Dec)",
+      "title": "Dollar slips ahead of inflation data",
+      "url": "https://www.channelnewsasia.com/business/dollar-falls-market-awaits-inflation-data-minutes-later-week-6728596"
+    },
+    {
+      "outlet": "The Japan Times",
+      "time_myt": "20:51 (Mon 21 Dec)",
+      "title": "Japan chip-gear stocks fall on US export curbs",
+      "url": "https://www.japantimes.co.jp/business/2026/12/21/japan-chip-gear-stocks-us-curbs/"
+    },
+    {
+      "outlet": "The Japan Times",
+      "time_myt": "12:03 (Mon 21 Dec)",
+      "title": "Tokyo condo price cuts hit record",
+      "url": "https://www.japantimes.co.jp/business/2026/12/21/tokyo-condo-price-cuts-record-margin/"
+    }
+  ],
+  "v": 1
+}

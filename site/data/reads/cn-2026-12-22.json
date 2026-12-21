@@ -1,0 +1,70 @@
+{
+  "area": "cn",
+  "calendar": [],
+  "corrections": [],
+  "covers": "Shanghai and Hong Kong Mon 21 Dec session (closes not confirmed)",
+  "date": "2026-12-22",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "status": "building",
+      "text": "Congress passed the AI export-control bill 331-0 in the House; no Beijing response has been reported.",
+      "title": "US chip export curbs on China",
+      "url": "https://www.straitstimes.com/world/united-states/us-house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Straits Times)",
+      "status": "new",
+      "text": "He Lifeng said trade ties need a 'sound political foundation', tying business to Japan's stance on Taiwan.",
+      "title": "China-Japan tension",
+      "url": "https://www.straitstimes.com/asia/chinas-vice-premier-says-business-ties-with-japan-need-sound-political-foundation"
+    }
+  ],
+  "for_malaysia": "Tighter US chip rules on China raise the odds that supply chains shift toward Malaysia's back-end assembly and testing, but the same rules can restrict Malaysian data-centre access to advanced chips (trade channel). China-Japan friction is a regional-sentiment risk, not a direct Malaysian one.",
+  "gaps": [
+    "Shanghai and Hang Seng closes not confirmed",
+    "USD/CNY onshore rate not confirmed",
+    "1-year LPR (21 Dec fixing) not confirmed"
+  ],
+  "headline": "China and Hong Kong closes for Monday were not confirmed; the China-linked news was the US chip-export bill aimed at China and Beijing's warning to Japan.",
+  "numbers": [],
+  "numbers_note": "No Chinese index, yuan or lending-rate figure could be confirmed, so no filter test is possible; the day's news was policy, not price.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "text": "The House passed the AI chip export-control bill 331-0, sending it to Trump; its provisions target China's access to advanced AI chips and chipmaking equipment.",
+      "url": "https://www.straitstimes.com/world/united-states/us-house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Straits Times)",
+      "text": "Vice Premier He Lifeng told a visiting Japanese business delegation in Beijing on Mon 21 Dec that China-Japan economic ties require a 'sound political foundation', as relations remain at their worst in years after Prime Minister Takaichi's Taiwan remarks.",
+      "url": "https://www.straitstimes.com/asia/chinas-vice-premier-says-business-ties-with-japan-need-sound-political-foundation"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "The bill's reach into allies' chip-equipment makers is a new pressure on China's chip supply chain, but no Chinese response was reported.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-22T06:58:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "20:56 (Mon 21 Dec)",
+      "title": "He Lifeng on China-Japan business ties",
+      "url": "https://www.straitstimes.com/asia/chinas-vice-premier-says-business-ties-with-japan-need-sound-political-foundation"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "05:51",
+      "title": "US House passes AI export-control bill",
+      "url": "https://www.straitstimes.com/world/united-states/us-house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings"
+    }
+  ],
+  "v": 1
+}
