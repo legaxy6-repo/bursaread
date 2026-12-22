@@ -3,10 +3,10 @@
   "calendar": [],
   "corrections": [
     {
-      "now": "The Japan Times story has Ueda's pledge but not the 25bp or 1.5% figures; those are on the CNA (Reuters) story of 18 Dec.",
-      "source": "Reuters (via CNA)",
-      "url": "https://www.channelnewsasia.com/business/boj-raises-interest-rates-31-year-high-6724681",
-      "was": "After the 25bp hike to 1.5%, Governor Ueda pledged to consider policy changes at every board meeting, per The Japan Times (BoJ tightening cycle).",
+      "now": "The Japan Times story has Ueda's pledge and says the BoJ raised rates as expected, but gives neither 25bp nor 1.5%; those figures are in the CNA (Reuters) story of 18 Dec.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/",
+      "was": "After the 25bp hike to 1.5%, Governor Ueda pledged to consider policy changes at every board meeting, per The Japan Times.",
       "where": "Japan read, 21 Dec"
     }
   ],
@@ -40,11 +40,20 @@
   ],
   "for_malaysia": "A yen near 161 per dollar and a BoJ rate heading toward 2% matter to Malaysia through the carry-trade channel: higher Japanese rates can pull funds out of Asian bonds and weigh on the ringgit and MGS. Japanese chip-equipment weakness also reads across to Malaysia's semiconductor suppliers.",
   "gaps": [
-    "Nikkei and TOPIX closes not confirmed",
-    "JGB 10Y for Mon 21 Dec not confirmed"
+    "Nikkei and TOPIX closes not confirmed"
   ],
   "headline": "The yen stayed near 161.55 per dollar, chip-equipment makers fell on the US chip bill, and the Bank of Japan's next hike faces a political test.",
   "numbers": [
+    {
+      "as_of": "Mon 21 Dec close, MOF benchmark yield, vs 2.733% on Fri 18 Dec",
+      "chg_bp": 1.1,
+      "key": "jgb10",
+      "label": "JGB 10Y",
+      "level": 2.744,
+      "source": "Ministry of Finance Japan",
+      "unit": "%",
+      "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv"
+    },
     {
       "as_of": "20:53 MYT Mon 21 Dec, intraday",
       "key": "usdjpy",
@@ -64,13 +73,19 @@
       "url": "https://www.channelnewsasia.com/business/bank-japans-rate-hike-push-faces-political-test-in-2027-6730751"
     }
   ],
-  "numbers_note": "The yen sits at an extreme but no move size could be confirmed; chip-equipment shares passed the filter on individual stocks, not an index.",
+  "numbers_note": "The Nikkei's early 1.5% gain and the equipment-maker falls pass the desk's 1% filter, but no close was confirmed; the JGB 10Y move (1.1bp) and the yen were under the filter.",
   "points": [
     {
       "kind": "reported",
       "source": "The Japan Times",
       "text": "Tokyo Electron fell as much as 2.1%, Kokusai Electric 6.6% and Screen Holdings almost 5% on worries that the US Match Act would tighten curbs on chip equipment sales to China; Bloomberg Intelligence estimated it could cut Tokyo Electron-type suppliers' operating profit by 20-25%.",
       "url": "https://www.japantimes.co.jp/business/2026/12/21/japan-chip-gear-stocks-us-curbs/"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via Free Malaysia Today)",
+      "text": "Japan's Nikkei rose 1.5% in early Monday trading, on top of a 5% gain last week, as investors were relieved that Wall Street had stabilised.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/21/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk"
     },
     {
       "kind": "reported",
@@ -85,20 +100,20 @@
       "url": "https://www.channelnewsasia.com/business/bank-japans-rate-hike-push-faces-political-test-in-2027-6730751"
     },
     {
-      "kind": "reported",
-      "source": "The Japan Times",
-      "text": "Average asking prices for existing Tokyo condos fell 2.1% in November to ¥171.46 million, the seventh straight monthly decline, with inventory at a record 6,449 units.",
-      "url": "https://www.japantimes.co.jp/business/2026/12/21/tokyo-condo-price-cuts-record-margin/"
-    },
-    {
       "kind": "inference",
       "source": "Desk inference",
       "text": "A weak yen above 160 feeds import-cost inflation, which is the reason the BoJ cites for more hikes, so yen weakness and the hike path are linked.",
       "url": null
     }
   ],
-  "published_at": "2026-12-22T06:58:00+08:00",
+  "published_at": "2026-12-22T15:58:00+08:00",
   "sources": [
+    {
+      "outlet": "Free Malaysia Today",
+      "time_myt": "09:01 (Mon 21 Dec)",
+      "title": "Asian shares rise; Nikkei up 1.5% early",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/21/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk"
+    },
     {
       "outlet": "CNA",
       "time_myt": "06:02",

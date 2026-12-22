@@ -7,7 +7,7 @@
       "source": "BEA",
       "time_myt": "Wed 23 Dec, 21:30",
       "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
-      "why": "A hotter core print would push January Fed hike odds (now reported at 83-85%) higher and add to US yield and dollar pressure on the ringgit and MGS; a flat or softer print would ease it."
+      "why": "A hotter core print would push January Fed hike odds (reported at 83-85%) higher and add to US yield and dollar pressure on the ringgit and MGS; a flat or softer print would ease it."
     }
   ],
   "corrections": [
@@ -19,16 +19,16 @@
       "where": "Edition 21 Dec, calendar: US PCE release"
     }
   ],
-  "covers": "Bursa Mon 21 Dec close · Europe Mon 21 Dec (closes not confirmed) · US Mon 21 Dec close · Today Tue 22 Dec MYT",
+  "covers": "Bursa Mon 21 Dec close · Europe Mon 21 Dec (close not confirmed) · US Mon 21 Dec close · Today Tue 22 Dec MYT",
   "date": "2026-12-22",
   "desk": {
     "check": [
       "The bank's own board rate and spread right now, against BNM's 21 Dec 5pm middle rate of 4.1855",
       "Whether the 'low' quoted (4.194 or 4.1965) was an intraday print, not a close",
-      "Event risk tonight and Wednesday: US PCE inflation at 21:30 MYT on Wed 23 Dec and further coalition news",
-      "Fixed-deposit and foreign-currency deposit board rates against the OPR, unchanged at 2.75% since the 5 Nov MPC"
+      "Event risk: US PCE inflation at 21:30 MYT on Wed 23 Dec and further coalition or cabinet news",
+      "Fixed-deposit and foreign-currency deposit board rates against the OPR, held at 2.75% at the 5 Nov MPC"
     ],
-    "explain": "The ringgit dropped to about RM4.1965 per dollar in the morning after Barisan Nasional said it was leaving the unity government, but by BNM's 5pm middle rate it was 4.1855, only 0.13% weaker than Friday. Two things sit behind it: the dollar is firm (the index is near 106 after eight weekly gains) and the US 10-year yield is above 5%, and on top of that traders have added a political risk premium. The low was a brief print; a bank's board rate is set from its own spread over the interbank rate at the time you deal, so it will not match either the low or the 5pm rate. Against other currencies the move was small: SGD/MYR 3.2138 (+0.07%) and AUD/MYR 2.7130 (+0.32%) on the BNM 5pm basis.",
+    "explain": "USD/MYR touched about 4.1965 on Monday morning (Bernama; Reuters quoted 4.194) after Barisan Nasional said it had lost confidence in the prime minister, but BNM's 5pm middle rate was 4.1855, only 0.13% weaker than Friday's 4.1800. Two pressures overlap: a firm dollar with the US 10-year yield at 5.02% against Malaysia's 2.75% OPR, which persists, and a political risk premium, which can fade or grow with headlines. Today the prime minister deferred cabinet decisions until BN ministers' resignation status is clear, so the political story is still open. A bank's board rate is its own spread over the interbank rate at the time you deal, so it will not match the intraday low or BNM's 5pm rate. Against other currencies the move was small: SGD/MYR 3.2138 (+0.07%) and AUD/MYR 2.7130 (+0.32%) on the BNM 5pm basis.",
     "question": "The ringgit hit a one-year low after the BN news. Why, and why is my bank's USD rate different from the headline low?"
   },
   "fx": [
@@ -120,10 +120,10 @@
     "Europe, Nikkei and Hang Seng closes not confirmed",
     "Dollar index close not confirmed"
   ],
-  "headline": "BN's pullout from the unity government pushed the ringgit to a one-year low intraday, but it closed only 0.13% weaker (BNM 5pm) with the US 10-year yield above 5%.",
+  "headline": "BN's pullout pushed the ringgit to a one-year low intraday, but it closed only 0.13% weaker (BNM 5pm) with the US 10-year yield above 5%, and the cabinet lineup is still undecided today.",
   "learn": {
-    "answer": "The low was a headline reaction at the start of the session; by 5pm, offsetting flows had pulled the rate back, so the close shows only a 0.13% rise in USD/MYR. A risk premium only sticks if real selling of ringgit assets follows.",
-    "body": "A currency can fall for two different reasons. A rate differential is the gap in what you earn: the US 10-year yield closed at 5.02% on Monday while Malaysia's OPR is 2.75%, so money is pulled toward dollar assets, and that pull persists as long as the gap does. A risk premium is the extra return investors demand when the outlook turns uncertain, and it can appear and vanish with a headline. On Monday BN's pullout lifted USD/MYR to about 4.1965 in the morning, yet the BNM 5pm rate was 4.1855, only 0.13% above Friday's 4.1800. That gap between the spike and the close is the signature of a headline premium that was not yet backed by heavy selling. The test is whether foreign selling of MGS and Bursa shares follows, because that is what turns a one-day print into a trend.",
+    "answer": "The low was a headline reaction early in the session; by 5pm, offsetting flows had pulled the rate back, so the close shows only a 0.13% rise in USD/MYR. A risk premium only sticks if real selling of ringgit assets follows.",
+    "body": "A currency can fall for two different reasons. A rate differential is the gap in what you earn: the US 10-year yield closed at 5.02% on Monday while Malaysia's OPR is 2.75%, so money is pulled toward dollar assets, and that pull persists as long as the gap does. A risk premium is the extra return investors demand when the outlook turns uncertain, and it can appear and vanish with a headline. On Monday the BN news took USD/MYR to about 4.1965 in the morning, yet the BNM 5pm rate was 4.1855, only 0.13% above Friday's 4.1800. That gap between the spike and the close is the signature of a headline premium that was not yet backed by heavy selling. The test is whether foreign selling of MGS and Bursa shares follows, because that is what turns a one-day print into a trend.",
     "concept": "Risk premium versus rate differential",
     "question": "Why did the ringgit's morning low (4.1965) look so much worse than its 5pm rate (4.1855)?"
   },
@@ -183,49 +183,49 @@
   "one_thing": {
     "steps": [
       {
-        "fact": "The FBM KLCI fell 6.81 points (0.45%) to 1,509.67 as losers outnumbered gainers 695 to 261; Bernama cites selling in heavyweight bank stocks and domestic political developments, on the day 20 companies joined the index (30 to 50 constituents).",
+        "fact": "The FBM KLCI fell 6.81 points (0.45%) to 1,509.67 as losers outnumbered gainers 695 to 261; Bernama cites a lack of buying interest, selling in selected heavyweight bank stocks and domestic political developments, on the day 20 companies were added to the index (30 to 50 constituents).",
         "kind": "reported",
         "node": "Bursa Mon",
         "source": "Bernama",
         "url": "https://www.bernama.com/en/market/news.php?id=2650545"
       },
       {
-        "fact": "The ringgit dropped to RM4.1965 per dollar in the morning as political news grabbed attention, then recovered to 4.1845/1885 at 6pm from 4.1820/1870 on Friday.",
+        "fact": "The ringgit dropped to RM4.1965 per dollar in the morning as domestic political news grabbed attention, then closed only marginally weaker at 4.1845/1885 at 6pm from 4.1820/1870 on Friday.",
         "kind": "reported",
         "node": "Ringgit Mon",
         "source": "Bernama",
         "url": "https://www.bernama.com/en/market/news.php?id=2650570"
       },
       {
-        "fact": "The dollar index was down 0.3% at 106.14 at 20:53 MYT, after an eighth straight weekly gain, as equity gains cut its safe-haven appeal; traders were waiting for US inflation data later in the week.",
+        "fact": "The dollar index was down 0.3% at 106.14 at 20:53 MYT, after its eighth straight weekly gain, the longest winning streak since July 2023.",
         "kind": "reported",
-        "node": "Europe Mon",
+        "node": "FX Mon (Europe hours)",
         "source": "Reuters (via CNA)",
         "url": "https://www.channelnewsasia.com/business/dollar-falls-market-awaits-inflation-data-minutes-later-week-6728596"
       },
       {
         "fact": "The 10-year Treasury yield closed at 5.02%, up 4bp from 4.98%, and the 2-year at 4.86%, up 5bp.",
         "kind": "reported",
-        "node": "US Mon",
+        "node": "US Mon, yields",
         "source": "US Treasury",
         "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
       },
       {
-        "fact": "The S&P 500 gained 0.66% to 7,349.16, a fourth straight rise, led by Alphabet (+2.7%) and Meta (+1.4%).",
+        "fact": "The S&P 500 gained 0.66% to 7,349.16, a fourth straight rise, led by Alphabet (+2.7%) and Meta (+1.4%) while semiconductors were weaker.",
         "kind": "reported",
-        "node": "US Mon",
+        "node": "US Mon, stocks",
         "source": "Reuters (via The Straits Times)",
         "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb"
       },
       {
-        "fact": "Traders see an 85% chance of a January US rate hike and are watching the PCE price index due on 23 Dec.",
+        "fact": "Prime Minister Anwar Ibrahim deferred decisions on the cabinet lineup on 22 Dec, pending clarification on the resignation status of Barisan Nasional ministers and deputy ministers.",
         "kind": "reported",
         "node": "Today MYT",
-        "source": "Reuters (via The Straits Times)",
-        "url": "https://www.straitstimes.com/business/gold-muted-as-markets-await-inflation-data-for-fed-rate-clues"
+        "source": "Bernama",
+        "url": "https://www.bernama.com/en/news.php?id=2650857"
       },
       {
-        "fact": "The ringgit is under two pressures at once: a persistent one (US yields above 5%, a firm dollar and hike odds) and a headline-driven one (a political risk premium after BN's move). The political spike showed up far more in the morning low than in the close, so treat it as sentiment until foreign bond or equity selling is confirmed; Wednesday's PCE can add to or relieve the persistent pressure.",
+        "fact": "The ringgit faces two pressures: a persistent one (US 10-year yield at 5.02%, a firm dollar, Fed hike odds reported at 83-85%) and a headline-driven one (BN's withdrawal, with the cabinet lineup still undecided). Monday's political spike showed far more in the morning low than in the close, so treat it as sentiment until foreign selling of bonds or shares is confirmed; Wednesday night's PCE can add to or relieve the first pressure.",
         "kind": "inference",
         "node": "So what",
         "source": "Desk inference",
@@ -234,7 +234,7 @@
     ],
     "title": "Politics hit the ringgit intraday; US yields are the pressure that stays"
   },
-  "published_at": "2026-12-22T07:20:09+08:00",
+  "published_at": "2026-12-22T15:58:36+08:00",
   "rates": [
     {
       "as_of": "MPC 5 Nov 2026 (held)",
@@ -319,89 +319,83 @@
   ],
   "sections": [
     {
-      "headline": "The ringgit's one-year low mixes a firm dollar and Fed hike pricing with a new political risk premium.",
+      "headline": "The ringgit's one-year low mixes a firm dollar and Fed hike pricing with a political risk premium that is still open.",
       "key": "rates_ringgit",
       "points": [
         {
           "kind": "reported",
           "source": "Reuters (via The Straits Times)",
-          "text": "The ringgit weakened to 4.194 per dollar, its lowest since early November 2025 and down 3.2% this year against a 1.3% fall for the Singapore dollar; ACCM's Glenn Yin said BN's withdrawal is prompting investors to price in a higher political risk premium on top of existing vulnerability to dollar strength.",
+          "text": "The ringgit weakened to 4.194 per dollar, its lowest since early November 2025 and down 3.2% this year against a 1.3% fall for the Singapore dollar; ACCM's Glenn Yin said BN's withdrawal is prompting investors to price in a higher political risk premium on top of the ringgit's existing vulnerability to dollar strength.",
           "url": "https://www.straitstimes.com/business/malaysian-stocks-ringgit-hit-over-1-year-lows-as-key-bloc-withdraws-support"
         },
         {
           "kind": "reported",
-          "source": "Reuters (via The Straits Times)",
-          "text": "Traders see an 85% chance of a January US rate hike, and the PCE price index on 23 Dec is the key data point this week.",
-          "url": "https://www.straitstimes.com/business/gold-muted-as-markets-await-inflation-data-for-fed-rate-clues"
+          "source": "Bernama",
+          "text": "Bernama's rubber-market report cites an 83% market-implied probability of a Fed rate hike at the 27 January meeting, with a further 25bp increase expected by June.",
+          "url": "https://www.bernama.com/en/market/news.php?id=2650527"
         },
         {
           "kind": "reported",
-          "source": "Bernama",
-          "text": "Bernama's rubber-market report cites an 83% probability of a Fed hike on 27 Jan and a further 25bp increase expected by June.",
-          "url": "https://www.bernama.com/en/market/news.php?id=2650527"
+          "source": "US Treasury",
+          "text": "The 10-year Treasury par yield was 5.02% on Monday, up 4bp from 4.98%, and the 2-year 4.86%, up 5bp.",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
         },
         {
           "kind": "inference",
           "source": "Desk inference",
-          "text": "The dollar and yield pressure is the one that persists; the political premium can fade or deepen with the coalition arithmetic, and the next hard test is whether foreign selling of Malaysian bonds and shares shows up in the data.",
+          "text": "The dollar and yield pressure is the one that persists; the political premium can fade or deepen with the coalition arithmetic. Today's deferral of the cabinet lineup keeps it open, and the next hard test is whether foreign selling of Malaysian bonds and shares shows up in the data.",
           "url": null
         }
       ],
       "title": "Fed & BNM",
-      "trigger": "Fed January hike odds reported at 83-85% with PCE due; UST 10Y at 5.02% (+4bp, under the 5bp filter)"
+      "trigger": "Fed hike odds reported at 83-85% with PCE due; USD/MYR +0.13% and UST 10Y +4bp were under the filters"
     },
     {
-      "headline": "US chip curbs became law-in-waiting and Kuala Lumpur told data centres to steer clear of blacklisted firms.",
+      "headline": "US chip curbs moved a step closer to law and Kuala Lumpur told data centres to steer clear of blacklisted firms.",
       "key": "chips_dc",
       "points": [
         {
           "kind": "reported",
           "source": "The Straits Times",
-          "text": "The House passed the AI export-control bill 331-0 after unanimous Senate passage; it requires the administration to notify Congress of chip sales to China, bans sales of Nvidia's more advanced Blackwell chips to China, and now goes to Trump to sign.",
+          "text": "The House passed the AI export-control bill 331-0 on 21 Dec; it requires the administration to notify Congress of chip sales to China and bans sales of Nvidia's more advanced Blackwell chips to China.",
           "url": "https://www.straitstimes.com/world/united-states/us-house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings"
         },
         {
           "kind": "reported",
           "source": "Free Malaysia Today",
-          "text": "Malaysia's investment, trade and industry ministry advised data centre operators not to enter new contracts with entities on the US trade blacklist; the US blacklisted 47 entities across 12 countries on 18 Dec, nine with local links.",
+          "text": "Malaysia's investment, trade and industry ministry advised data centre operators not to enter new deals with entities on the US trade blacklist; the US blacklisted 47 entities across 12 countries and territories on 18 Dec, nine with local links.",
           "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/21/ministry-tells-data-centres-to-avoid-new-deals-with-us-blacklisted-firms"
         },
         {
           "kind": "reported",
-          "source": "The Japan Times",
-          "text": "Tokyo Electron fell as much as 2.1%, Kokusai Electric 6.6% and Screen Holdings almost 5% on worries about the Match Act's curbs on chip-equipment sales to China.",
-          "url": "https://www.japantimes.co.jp/business/2026/12/21/japan-chip-gear-stocks-us-curbs/"
+          "source": "Bernama (Kyodo)",
+          "text": "Tokyo stocks rose in Tuesday morning trade, with the Nikkei up 0.08% (50.56 points) to 61,489.32, while wariness over tighter US export controls on semiconductor-related products weighed on the index, Kyodo reported.",
+          "url": "https://www.bernama.com/en/news.php?id=2650858"
         },
         {
           "kind": "inference",
           "source": "Desk inference",
-          "text": "The channel into Malaysia is trade and licensing, not the Bursa tape: no move in local chip or data-centre shares was reported, so the effect today is on deal pipelines and compliance rather than prices.",
+          "text": "The channel into Malaysia is trade and licensing, not the Bursa tape: no move in local chip or data-centre shares was reported in the pages read, so the effect is on deal pipelines and compliance rather than prices.",
           "url": null
         }
       ],
       "title": "Chips & data centres",
-      "trigger": "US export-control bill passed both chambers; Malaysian ministry advisory on US-blacklisted entities"
+      "trigger": "US export-control bill passed the House; Malaysian ministry advisory on US-blacklisted entities"
     },
     {
-      "headline": "Palm oil futures jumped on Monday, following soybean oil and palm olein, with oil firm on Middle East supply fears.",
+      "headline": "Palm oil futures rose 2.68% on Monday tracking soybean oil and palm olein, with Brent firm on Middle East supply fears.",
       "key": "oil_palm",
       "points": [
         {
           "kind": "reported",
           "source": "Bernama",
-          "text": "CPO futures ended higher tracking soybean oil and palm olein on Dalian; the March 2027 contract rose RM122 to RM4,675 per tonne and January rose RM123 to RM4,508.",
-          "url": "https://www.bernama.com/en/market/news.php?id=2650652"
-        },
-        {
-          "kind": "reported",
-          "source": "Bernama",
-          "text": "Fastmarkets' Sathia Varqa said palm opened the week sharply higher, with January to August 2027 contracts gaining more than RM100 per tonne on stronger exports; a dealer sees support above RM4,500 and resistance at RM4,700.",
+          "text": "CPO futures ended higher tracking gains in soybean oil and palm olein futures; the March 2027 contract rose RM122 to RM4,675 per tonne and January rose RM123 to RM4,508. Fastmarkets' Sathia Varqa said January to August 2027 contracts gained more than RM100 per tonne, buoyed by stronger exports.",
           "url": "https://www.bernama.com/en/market/news.php?id=2650652"
         },
         {
           "kind": "reported",
           "source": "Reuters (via The Straits Times)",
-          "text": "Brent was up 0.6% at US$90.53 intraday after a 6% weekly gain, on Houthi attacks on Saudi facilities and more tanker attacks in the Middle East.",
+          "text": "Brent was up 51 US cents, or 0.6%, at US$90.53 intraday (12.30pm Singapore time) after a 6% weekly gain, as Houthi attacks on Saudi oil and gas facilities and a recent uptick in Middle East tanker attacks raised shipping-disruption concerns.",
           "url": "https://www.straitstimes.com/business/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty"
         },
         {
@@ -416,6 +410,18 @@
     }
   ],
   "sources": [
+    {
+      "outlet": "Bernama (Kyodo)",
+      "time_myt": "22 Dec, 15:45",
+      "title": "Tokyo stocks edge up in morning trade as chip shares weigh",
+      "url": "https://www.bernama.com/en/news.php?id=2650858"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "22 Dec, 15:41",
+      "title": "PM defers cabinet lineup decisions pending BN ministers' clarification",
+      "url": "https://www.bernama.com/en/news.php?id=2650857"
+    },
     {
       "outlet": "The Straits Times",
       "time_myt": "22 Dec, 05:51",
@@ -441,12 +447,6 @@
       "url": "https://www.channelnewsasia.com/business/dollar-falls-market-awaits-inflation-data-minutes-later-week-6728596"
     },
     {
-      "outlet": "The Japan Times",
-      "time_myt": "21 Dec, 19:51",
-      "title": "Tokyo chip-gear stocks fall on US export-curb worries",
-      "url": "https://www.japantimes.co.jp/business/2026/12/21/japan-chip-gear-stocks-us-curbs/"
-    },
-    {
       "outlet": "Bernama",
       "time_myt": "21 Dec, 18:49",
       "title": "Ringgit ends higher against majors, marginally lower vs the dollar",
@@ -455,7 +455,7 @@
     {
       "outlet": "Bernama",
       "time_myt": "21 Dec, 18:13",
-      "title": "Bursa ends lower on bank selling and political news",
+      "title": "Bursa ends lower amid cautious sentiment",
       "url": "https://www.bernama.com/en/market/news.php?id=2650545"
     },
     {
@@ -491,7 +491,7 @@
     {
       "outlet": "US Treasury",
       "time_myt": "21 Dec",
-      "title": "Daily par yield curve",
+      "title": "Daily par yield curve, December 2026",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
     },
     {

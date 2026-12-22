@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-12-22T16:02:00+08:00",
+  "date": "2026-12-22",
+  "docs": [
+    {
+      "doc": "reads/us-2026-12-22",
+      "errors": 0,
+      "items": 0,
+      "part": "us_open",
+      "published_at": "2026-12-22T15:58:00+08:00",
+      "status": "missing",
+      "unverifiable": 0,
+      "verified": 0,
+      "warnings": 0
+    }
+  ],
+  "flags": [],
+  "run": "us_open",
+  "summary": "The US open section for 22 Dec had not been published when this check ran at 16:02 MYT, before the US market opened, so there was nothing to check yet.",
+  "unverifiable": [],
+  "v": 1
+}

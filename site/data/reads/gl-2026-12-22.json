@@ -1,7 +1,29 @@
 {
   "area": "gl",
   "calendar": [],
-  "corrections": [],
+  "corrections": [
+    {
+      "now": "The 83%, 27 January and June figures are on the CNA (Reuters) page, but it does not mention a 9 Dec hike; that date is on the Federal Reserve statement.",
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/shares-climb-in-asia-traders-wary-nvidia-inflation-6728621",
+      "was": "After the 9 Dec hike, markets imply an 83% chance of another hike on 27 Jan and are fully priced for a further 25bp by June, per Reuters.",
+      "where": "US read, 21 Dec"
+    },
+    {
+      "now": "The Japan Times story has Ueda's pledge and says the BoJ raised rates as expected, but gives neither 25bp nor 1.5%; those figures are in the CNA (Reuters) story of 18 Dec.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/",
+      "was": "After the 25bp hike to 1.5%, Governor Ueda pledged to consider policy changes at every board meeting, per The Japan Times.",
+      "where": "Japan read, 21 Dec"
+    },
+    {
+      "now": "Reuters rounds the gain to 0.6%, but the 51-cent change works out to 0.56-0.57%; this read uses 0.57%.",
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty",
+      "was": "Brent US$90.53, up 0.6%.",
+      "where": "Global read, 21 Dec"
+    }
+  ],
   "covers": "All areas: US Mon 21 Dec close; Tokyo, Singapore, China and Hong Kong Mon 21 Dec; Europe Mon 21 Dec (closes not confirmed)",
   "date": "2026-12-22",
   "developments": [
@@ -111,21 +133,21 @@
       "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-rise-banks-gain-sti-1-5"
     },
     {
+      "area": "cn",
+      "kind": "reported",
+      "source": "Reuters (via Free Malaysia Today)",
+      "text": "China held its benchmark lending rates for the 19th straight month; at Monday's midday break the Shanghai Composite was up 0.4% at 3,632.42 and the Hang Seng up 0.9%.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/21/stocks-in-china-hong-kong-edge-higher-tracking-regional-gains"
+    },
+    {
       "area": "jp",
       "kind": "reported",
       "source": "The Japan Times",
       "text": "The dollar was at 161.55 yen after the BoJ's hike to 1.5%, and Tokyo chip-equipment makers fell on the US chip bill.",
       "url": "https://www.japantimes.co.jp/business/2026/12/21/japan-chip-gear-stocks-us-curbs/"
-    },
-    {
-      "area": "my",
-      "kind": "reported",
-      "source": "The Straits Times",
-      "text": "Malaysian stocks and the ringgit fell to over one-year lows after Barisan Nasional withdrew support for Anwar; the ringgit weakened to 4.194 per dollar.",
-      "url": "https://www.straitstimes.com/business/malaysian-stocks-ringgit-hit-over-1-year-lows-as-key-bloc-withdraws-support"
     }
   ],
-  "published_at": "2026-12-22T06:58:00+08:00",
+  "published_at": "2026-12-22T15:58:00+08:00",
   "sources": [
     {
       "outlet": "The Straits Times",
