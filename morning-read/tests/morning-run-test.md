@@ -1,0 +1,30 @@
+TEST RUN of the two-run design, started on Mon 21 Dec 2026. Do exactly the test below. It tries a design in which one run writes, checks and (in real use) publishes. Nothing in this test may touch the live documents or the live site.
+
+TEST RULES (they override everything else, including the helpers' files):
+- Live collections editions, reads, closes and checks are READ-ONLY in this test. Every database write (set, update, batch, db_write) goes to test_editions, test_reads, test_closes or test_checks instead, with the same doc ids.
+- Documents dated 2026-12-21 are read from the test_ collections. Earlier documents (continuity, previous checks, earlier closes) are read from the live collections.
+- Never push to any branch, never publish, never commit outside a throwaway clone.
+- Database: slug "e8f827c9-c86a-4eb0-ad9d-08186fa7af98" (the page https://claude.ai/artifact/VmYifBE4G2JVo5mjsxxfio).
+
+## 0. Note the time and the tools
+Run: TZ=Asia/Kuala_Lumpur date '+%Y-%m-%d %a %H:%M:%S'. TODAY is that date (expect 2026-12-21). Note the time before and after every step. Try ToolSearch "select:ArtifactData" and note whether it loads.
+
+## 1. Set up (one Bash call)
+git clone --depth 1 --branch claude/loving-galileo-6ugx7p https://github.com/legaxy6-repo/bursaread /tmp/dd
+
+## 2. Helpers
+Start each helper with the Agent tool: subagent_type "general-purpose", the model named below (never another), run_in_background false. One at a time; wait for its result before the next. Give each one exactly this text, with FILE and NOTE filled in:
+"Your task is in the file FILE. Read the whole file with the Read tool, then do exactly what it says. The repository is already cloned at /tmp/dd: skip any line that clones it, but run every other command in that line (such as dd_numbers.py) as written. Today is TODAY (MYT). DATABASE: the file names a tool called ArtifactData. If ToolSearch "select:ArtifactData" loads it, use it as the file says. Otherwise use the db_ tools (ToolSearch "select:mcp__claude-artifacts__db_get,mcp__claude-artifacts__db_list,mcp__claude-artifacts__db_query,mcp__claude-artifacts__db_write") with slug "e8f827c9-c86a-4eb0-ad9d-08186fa7af98" in place of the url: get = db_get with path "<collection>/<id>"; query = db_query with where, orderBy (e.g. "-date") and limit; set, update and batch = ONE db_write call with all the ops, ifVersion on every op whose document already exists; list with out_dir DIR = db_list with that collection, limit 1000 and as_file true, then python3 /tmp/dd/tools/dd_split.py --out DIR --collection <collection> <the file it saved>. NOTE TEST RUN: every database write must go to test_reads instead of reads, test_editions instead of editions, test_closes instead of closes, test_checks instead of checks, with the same doc ids. Never write to reads, editions, closes or checks. Documents dated TODAY are read from the test_ collections; earlier documents are read from the live collections. Finish with the one line the file asks for, then a second line naming the model you are running on and which database tool you used."
+- Step 1, writer, model "sonnet": FILE /tmp/dd/morning-read/world-reads-prompt.md, NOTE empty.
+- Step 2, writer, model "sonnet": FILE /tmp/dd/morning-read/task-prompt.md, NOTE "The area reads for today were written a few minutes ago (in test_reads)."
+- Step 3, checker, model "opus". First run: rm -rf /tmp/dd-pages /tmp/dd-data (so the checker fetches every page itself and shares nothing with the writers). Then FILE /tmp/dd/morning-read/checker-prompt.md, NOTE "Use MORNING mode for TODAY. You did not write these reads; nothing you were given came from their writers. Open no file outside /tmp/dd that you did not create yourself. For step 0b, export the live collections editions, reads, closes and checks to /tmp/dd-data as the file says, then export test_editions, test_reads and test_closes the same way but split each into the live folder name (e.g. dd_split.py --out /tmp/dd-data --collection editions <the test_editions file>), so today's test documents sit beside the live history, before running dd_rules.py."
+A helper must never be told what the writers found, and you never pass one helper's notes to another.
+If a helper reports that it could not use the database tool, note it and go on to the next step.
+
+## 3. Publish dry run (after the check)
+a. Call mcp__claude-code-remote__add_repo with owner "legaxy6-repo", repo "bursaread", access "push". Note exactly what it returned. Run the clone command it returns (call its directory R; if it gave none, clone with git clone https://github.com/legaxy6-repo/bursaread R in your scratch folder). Then: cd R && git fetch origin claude/quirky-heisenberg-c6hc4l && git checkout -B claude/quirky-heisenberg-c6hc4l origin/claude/quirky-heisenberg-c6hc4l && git push --dry-run origin HEAD:claude/quirky-heisenberg-c6hc4l; echo "push dry-run exit $?"
+b. Copy the split tool into the clone: cp /tmp/dd/tools/dd_split.py R/tools/. For each live collection editions, reads, closes and checks: db_list (slug as above, limit 1000, as_file true), then python3 R/tools/dd_split.py --out R/site/data --collection <name> <file>. Then the same for test_editions, test_reads, test_closes and test_checks, split into the live folder names (--collection editions for test_editions, and so on). Don't open the files.
+c. Run: cd R && python3 site/build.py | tail -2 && python3 tools/dd_expect.py --data site/data --date TODAY --mode am; git status --short site/data docs | wc -l. Then: git checkout -- . && git clean -fdq site/data docs tools. Do NOT commit or push.
+
+## 4. Finish
+Reply with a short report, one line each: the time each step started and ended; each helper's finish line, the model and the database tool it named; whether ArtifactData loaded in this session; what add_repo returned; the push dry-run result; the build result, the changed-file count and any MISSING line. Then confirm in one line that nothing was written to editions, reads, closes or checks (db_get reads/us-TODAY and editions/TODAY should not exist).

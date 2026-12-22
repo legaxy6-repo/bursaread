@@ -56,6 +56,14 @@ see which session it describes. BNM publishes the 5pm rates for a date only the 
 so before that the newest BNM rate is the day before. SORA, the BoJ rate, USD/CNY and the Fed funds rate have
 no machine-readable source and stay with the writers.
 
+## dd_split.py
+The artifact database tool (`db_list` or `db_query` with `as_file` true) saves a whole collection as one
+text file, one JSON object per line. The site build, dd_rules.py and dd_expect.py need one file per document,
+so this writes each line's `data` to DIR/<collection>/<id>.json in exactly the format the old exports used
+(unchanged documents give no git change). Unsafe ids are skipped. It never deletes files.
+
+    usage: python3 tools/dd_split.py --out DIR --collection NAME FILE [FILE ...]
+
 ## Tests
 No network is used.
 
