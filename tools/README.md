@@ -45,11 +45,12 @@ and the morning check (`am`), or the US Open block and its check (`us`). `auto` 
 Fetches the fixed-URL numbers the writers used to look up by hand, so they are exact and never left blank.
 Groups: `bnm` (USD, SGD, CNY, AUD, EUR, GBP per ringgit, JPY per 100, and the OPR), `ust` (UST 2Y and 10Y,
 US Treasury par yield curve), `ecb` (EUR/USD reference rate, deposit facility rate), `jgb` (JGB 10Y, Ministry
-of Finance Japan). It prints one JSON object: `numbers` (key, label, level, chg or chg_bp, pct, as_of, source,
+of Finance Japan), `mgs` (MGS 3Y, 5Y and 10Y closing yields, BNM open data, posted about 18:30 the same day), `myor`
+(MYOR, BNM open data, posted the next business day). It prints one JSON object: `numbers` (key, label, level, chg or chg_bp, pct, as_of, source,
 url, obs_date, prior_date) and `missing` (key, reason). Each group is fetched on its own, so one failing never
 stops the others. Exit 0 whenever it ran; exit 2 means a bad argument.
 
-    usage: python3 tools/dd_numbers.py [--asof YYYY-MM-DD] [--groups bnm,ust,ecb,jgb] [--timeout SECONDS]
+    usage: python3 tools/dd_numbers.py [--asof YYYY-MM-DD] [--groups bnm,ust,ecb,jgb,mgs,myor] [--timeout SECONDS]
 
 `--asof` is the newest date to use (default: today in Malaysia). Each row carries `obs_date`, so a writer can
 see which session it describes. BNM publishes the 5pm rates for a date only the next morning (about 09:45),
@@ -63,6 +64,15 @@ so this writes each line's `data` to DIR/<collection>/<id>.json in exactly the f
 (unchanged documents give no git change). Unsafe ids are skipped. It never deletes files.
 
     usage: python3 tools/dd_split.py --out DIR --collection NAME FILE [FILE ...]
+
+## dd_calendar.py
+Coming data releases and central-bank events with their official clock times, already in Malaysia time. It reads
+four schedules: OpenDOSM (Malaysia), BEA, the US Census Bureau and the Federal Reserve. It prints one JSON object:
+`events` (time_myt, region, event, source, url), `usual_times` (the standard time of regular events those schedules
+don't hold, such as US CPI or an ECB decision, for when a source gives only the date) and `missing`. One schedule
+failing never stops the others. Exit 0 whenever it ran; exit 2 means a bad argument.
+
+    usage: python3 tools/dd_calendar.py [--from YYYY-MM-DD] [--days N] [--timeout SECONDS]
 
 ## Tests
 No network is used.

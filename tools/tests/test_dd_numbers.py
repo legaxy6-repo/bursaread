@@ -265,6 +265,57 @@ class BnmTests(Patched):
         self.assertIn("could not be confirmed", r["url_note"])
 
 
+MGS_CSV = """date,instrument,tenure,maturity,coupon,low,high,close,volume,daily_change
+2026-12-18,mgs,10y,2036-10,3.92,3.83,3.84,3.83,10740000,0
+2026-12-18,mgs,3y,2029-03,3.237,3.33,3.33,3.33,15000000,-0.03
+2026-12-17,mgs,5y,2031-06,4.232,3.52,3.52,3.52,20000000,0.01
+2026-12-21,gii,10y,2036-07,,3.87,3.91,3.91,921000000,0.05
+2026-12-21,mgs,10y,2036-10,3.92,3.87,3.87,3.87,40000000,0.04
+2026-12-21,mgs,20y,2046-04,3.987,4.24,4.25,4.25,62700000,0.05
+2026-12-21,mgs,3y,2029-03,3.237,3.35,3.35,3.35,10000000,0.02
+2026-12-22,mgs,10y,2036-10,3.92,3.9,3.9,3.90,1000000,0.03
+"""
+MYOR_CSV = """date,rate,reference_rate,aggregate_volume,index,average_1m,average_3m,average_6m,publication_date
+2021-09-23,myor,,,1,,,,2021-09-24
+2026-12-17,myor,2.76,1,1,,,,2026-12-18
+2026-12-18,myor,2.75,1,1,,,,2026-12-21
+2026-12-18,myor_i,2.70,1,1,,,,2026-12-21
+"""
+
+
+class BnmDataTests(Patched):
+    ASOF = dt.date(2026, 12, 21)
+
+    def test_mgs_closes_and_changes(self):
+        self.use([("benchmark_yields_daily", (200, MGS_CSV))])
+        nums, missing = n.group_mgs(self.ASOF)
+        self.assertEqual(missing, [])
+        by = {r["key"]: r for r in nums}
+        self.assertEqual((by["mgs3"]["level"], by["mgs3"]["chg_bp"]), (3.35, 2))
+        self.assertEqual((by["mgs10"]["level"], by["mgs10"]["chg_bp"]), (3.87, 4))
+        self.assertEqual(by["mgs10"]["as_of"], "21 Dec close, vs 3.83% on 18 Dec")
+        # no 5Y trade on 21 Dec: the older date shows in obs_date, so the writer leaves the row blank
+        self.assertEqual(by["mgs5"]["obs_date"], "2026-12-17")
+
+    def test_mgs_new_benchmark_bond_has_no_change(self):
+        self.use([("benchmark_yields_daily", (200, MGS_CSV.replace("2026-12-21,mgs,10y,2036-10", "2026-12-21,mgs,10y,2037-04")))])
+        row = [r for r in n.group_mgs(self.ASOF)[0] if r["key"] == "mgs10"][0]
+        self.assertIsNone(row["chg_bp"])
+        self.assertIn("new benchmark bond", row["as_of"])
+
+    def test_myor_is_the_latest_published_and_says_so(self):
+        self.use([("myor_daily", (200, MYOR_CSV))])
+        (row,), missing = n.group_myor(self.ASOF)
+        self.assertEqual((row["level"], row["chg_bp"], row["obs_date"]), (2.75, -1, "2026-12-18"))
+        self.assertEqual(row["as_of"], "18 Dec (latest published; BNM posts MYOR the next business day)")
+        self.assertEqual(n.group_myor(dt.date(2026, 12, 18))[0][0]["as_of"], "18 Dec")
+
+    def test_blocked_files_are_missing_rows(self):
+        self.use([("data.bnm.gov.my", (403, ""))])
+        out = n.run(["mgs", "myor"], self.ASOF)
+        self.assertEqual([m["key"] for m in out["missing"]], ["mgs3", "mgs5", "mgs10", "myor"])
+
+
 class RunTests(Patched):
     def test_a_crashing_group_never_stops_the_others(self):
         self.use([("treasury.gov", (200, UST_CSV))])

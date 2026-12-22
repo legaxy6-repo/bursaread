@@ -6,6 +6,8 @@ Groups (each is fetched independently; one failing never stops the others):
   ust  UST 2Y and 10Y from the US Treasury's daily par yield curve
   ecb  EUR/USD reference rate and the ECB deposit facility rate, from the ECB data portal
   jgb  JGB 10Y from Japan's Ministry of Finance
+  mgs  MGS 3Y, 5Y and 10Y benchmark closing yields, from BNM's open data (posted about 18:30 the same day)
+  myor MYOR, from BNM's open data (a day's rate is posted the next business day)
 
 Prints one JSON object: "numbers" (rows shaped like the board rows: key, label, level, chg/pct or chg_bp,
 as_of, source, url, plus obs_date and prior_date so the writer can check the session) and "missing"
@@ -25,7 +27,7 @@ from concurrent.futures import ThreadPoolExecutor
 UA = "curl/8.5.0"  # the same client string dd_rules.py uses; BNM's firewall refuses unknown ones
 DAYS = ("Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun")
 MONTHS = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
-GROUPS = ("bnm", "ust", "ecb", "jgb")
+GROUPS = ("bnm", "ust", "ecb", "jgb", "mgs", "myor")
 _CFG = {"timeout": 20}
 
 BNM_API = "https://api.bnm.gov.my/public"
@@ -41,6 +43,11 @@ ECB_FX_PAGE = "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_re
 ECB_RATES_PAGE = "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
 JGB_URL = "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv"
 JGB_ALL_URL = "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/historical/jgbcme_all.csv"
+
+
+BNM_DATA = "https://data.bnm.gov.my/dataset/"
+MGS_URL = BNM_DATA + "benchmark_yields_daily.csv"
+MYOR_URL = BNM_DATA + "myor_daily.csv"
 
 
 class SourceError(Exception):
@@ -348,10 +355,75 @@ def group_jgb(asof):
              "source": "Ministry of Finance Japan", "url": JGB_URL}], []
 
 
+# ---------- BNM open data ----------
+def parse_mgs(text, asof, tenure):
+    """-> [(date, close, maturity)] newest first for one MGS benchmark; a day without a trade has no row."""
+    out = []
+    for row in csv.DictReader(io.StringIO(text)):
+        if row.get("instrument") != "mgs" or row.get("tenure") != tenure:
+            continue
+        try:
+            d, v = dt.date.fromisoformat(row["date"]), float(row["close"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if d <= asof:
+            out.append((d, v, row.get("maturity")))
+    out.sort(key=lambda r: r[0], reverse=True)
+    return out
+
+
+def group_mgs(asof):
+    text = get_ok(MGS_URL)
+    numbers, missing = [], []
+    for key, tenure, label in (("mgs3", "3y", "MGS 3Y"), ("mgs5", "5y", "MGS 5Y"), ("mgs10", "10y", "MGS 10Y")):
+        s = parse_mgs(text, asof, tenure)
+        if not s:
+            missing.append({"key": key, "reason": "no {} row on or before {}".format(label, asof.isoformat())})
+            continue
+        d0, l0, bond0 = s[0]
+        d1, l1, bond1 = s[1] if len(s) > 1 else (None, None, None)
+        as_of = "{} close".format(short_day(d0))
+        if d1 and bond1 != bond0:  # a new benchmark bond: the two yields are not the same paper
+            as_of += ", new benchmark bond (the old one closed at {:.2f}% on {})".format(l1, short_day(d1))
+            l1 = None
+        elif d1:
+            as_of += ", vs {:.2f}% on {}".format(l1, short_day(d1))
+        numbers.append({"key": key, "label": label, "level": l0, "unit": "%", "chg_bp": bp(l0, l1),
+                        "obs_date": d0.isoformat(), "prior_date": d1.isoformat() if d1 else None,
+                        "as_of": as_of, "source": "BNM", "url": MGS_URL})
+    return numbers, missing
+
+
+def group_myor(asof):
+    s = []
+    for row in csv.DictReader(io.StringIO(get_ok(MYOR_URL))):
+        if row.get("rate") != "myor":  # "myor_i" is the Islamic rate
+            continue
+        try:
+            d, v = dt.date.fromisoformat(row["date"]), float(row["reference_rate"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if d <= asof:
+            s.append((d, v))
+    s.sort(key=lambda r: r[0], reverse=True)
+    if not s:
+        return [], [{"key": "myor", "reason": "no MYOR row on or before {}".format(asof.isoformat())}]
+    d0, l0 = s[0]
+    d1, l1 = s[1] if len(s) > 1 else (None, None)
+    as_of = short_day(d0)
+    if d0 < asof:
+        as_of += " (latest published; BNM posts MYOR the next business day)"
+    return [{"key": "myor", "label": "MYOR (overnight)", "level": l0, "unit": "%", "chg_bp": bp(l0, l1),
+             "obs_date": d0.isoformat(), "prior_date": d1.isoformat() if d1 else None, "as_of": as_of,
+             "source": "BNM", "url": MYOR_URL}], []
+
+
 # ---------- run ----------
-RUNNERS = {"bnm": group_bnm, "ust": group_ust, "ecb": group_ecb, "jgb": group_jgb}
+RUNNERS = {"bnm": group_bnm, "ust": group_ust, "ecb": group_ecb, "jgb": group_jgb,
+           "mgs": group_mgs, "myor": group_myor}
 GROUP_KEYS = {"bnm": [c[1] for c in BNM_CURRENCIES] + ["opr"], "ust": ["ust2", "ust10"],
-              "ecb": ["eurusd", "ecb"], "jgb": ["jgb10"]}
+              "ecb": ["eurusd", "ecb"], "jgb": ["jgb10"],
+              "mgs": ["mgs3", "mgs5", "mgs10"], "myor": ["myor"]}
 
 
 def run_group(name, asof):
