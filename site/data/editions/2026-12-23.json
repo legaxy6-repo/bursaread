@@ -1,0 +1,531 @@
+{
+  "bursa_date": "2026-12-22",
+  "calendar": [
+    {
+      "event": "US GDP",
+      "region": "US",
+      "source": "BEA",
+      "time_myt": "Wed 23 Dec, 21:30",
+      "url": "https://www.bea.gov/news/schedule",
+      "why": "A strong number would support the case for more Fed hikes and keep pressure on the ringgit and MGS; a weak one would ease it."
+    },
+    {
+      "event": "US personal income and outlays, including PCE prices",
+      "region": "US",
+      "source": "BEA",
+      "time_myt": "Wed 23 Dec, 21:30",
+      "url": "https://www.bea.gov/news/schedule",
+      "why": "Reuters' poll has headline PCE easing to 3.7% and core edging up to 3.4% on the year; a hotter print would lift US yields and the dollar."
+    },
+    {
+      "event": "Malaysia external trade, November",
+      "region": "MY",
+      "source": "DOSM",
+      "time_myt": "Mon 28 Dec, 12:00",
+      "url": "https://open.dosm.gov.my/publications/upcoming",
+      "why": "Shows whether exports, including electronics, are holding up, which underpins demand for ringgit."
+    },
+    {
+      "event": "Malaysia Producer Price Index, November",
+      "region": "MY",
+      "source": "DOSM",
+      "time_myt": "Mon 28 Dec, 12:00",
+      "url": "https://open.dosm.gov.my/publications/upcoming",
+      "why": "A jump in producer costs would be an early warning for consumer inflation and the OPR debate."
+    }
+  ],
+  "corrections": [],
+  "covers": "Bursa Tue 22 Dec close · Europe Tue 22 Dec · US Tue 22 Dec close · Today Wed 23 Dec MYT",
+  "date": "2026-12-23",
+  "desk": {
+    "check": [
+      "The bank's own board rate and spread, against BNM's 22 Dec 5pm USD/MYR of 4.1750",
+      "A live gold quote, since the US$3,605.58 figure is from Tuesday afternoon",
+      "US PCE inflation at 21:30 MYT tonight, which can move the dollar and US yields",
+      "Overnight news on the Cabinet and Barisan Nasional"
+    ],
+    "explain": "USD/MYR was 4.1750 on BNM's 5pm middle rate on Tuesday, 0.25% lower than Monday, and Bernama's ringgit report cited year-end window dressing, profit-taking in the dollar and milder expectations of US tightening. The political story has not ended: the Prime Minister says he has 126 MPs, but the Cabinet changes are still on hold. Gold was US$3,605.58 intraday on Tuesday, 0.4% lower, with Bloomberg reporting that higher energy prices were stoking inflation concerns, lifting US yields and rate-hike expectations. Gold pays no interest, so higher yields tend to count against it even when oil is rising.",
+    "question": "A governing partner just walked out, so why did the ringgit strengthen, and why is gold down when oil is up?"
+  },
+  "fx": [
+    {
+      "as_of": "22 Dec, BNM 5pm middle",
+      "chg": -0.0105,
+      "key": "usdmyr",
+      "label": "USD/MYR",
+      "level": 4.175,
+      "pct": -0.25,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "22 Dec, BNM 5pm middle",
+      "chg": -0.0036,
+      "key": "sgdmyr",
+      "label": "SGD/MYR",
+      "level": 3.2102,
+      "pct": -0.11,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "22 Dec, BNM 5pm middle",
+      "chg": -0.0015,
+      "key": "cnymyr",
+      "label": "CNY/MYR",
+      "level": 0.6226,
+      "pct": -0.24,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "22 Dec, BNM 5pm middle",
+      "chg": 0.0008,
+      "key": "audmyr",
+      "label": "AUD/MYR",
+      "level": 2.7138,
+      "pct": 0.03,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "22 Dec, BNM 5pm middle",
+      "chg": -0.0016,
+      "key": "eurmyr",
+      "label": "EUR/MYR",
+      "level": 4.4714,
+      "pct": -0.04,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "22 Dec, BNM 5pm middle",
+      "chg": -0.0123,
+      "key": "gbpmyr",
+      "label": "GBP/MYR",
+      "level": 5.3334,
+      "pct": -0.23,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "22 Dec, BNM 5pm middle",
+      "chg": -0.0047,
+      "key": "jpymyr100",
+      "label": "JPY/MYR (per 100)",
+      "level": 2.5863,
+      "pct": -0.18,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "Late New York trade Tue 22 Dec (03:49 MYT Wed), intraday",
+      "chg": null,
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 106.11,
+      "pct": -0.02,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/dollar-slips-ahead-pce-inflation-data-6730941"
+    }
+  ],
+  "gaps": [
+    "Dollar index official close not confirmed",
+    "Gold closing price for 22 Dec not confirmed",
+    "Foreign fund flows for 22 Dec not reported"
+  ],
+  "headline": "Bursa and the ringgit bounced as Anwar claimed 126 MPs, but overnight chip curbs hit US tech and oil jumped 3.6% ahead of tonight's US inflation data.",
+  "learn": {
+    "answer": "It would be -125bp, 10bp wider against Malaysia. That raises the pull towards dollar assets, though it does not by itself say what the ringgit will do.",
+    "body": "The spread is the Malaysian 10-year government yield minus the US one. On Tuesday MGS 10Y was 3.87% and the US 10-year 5.02%, a spread of -115bp, so an investor gets 1.15 percentage points less for holding ringgit government bonds before any currency move. When US yields rise and MGS does not, the gap widens and can pull money towards dollars, which weighs on the ringgit or eventually pushes MGS yields up. On Tuesday neither 10-year moved, so the spread was unchanged and the ringgit's 0.25% gain came from other things. A negative spread does not mean the ringgit must fall: trade income, local investors and expected currency moves also matter.",
+    "concept": "The MGS–UST spread and how US yields reach Malaysia",
+    "question": "If the US 10-year rose to 5.12% and MGS 10Y stayed at 3.87%, what would the spread be and what would it signal?"
+  },
+  "markets": [
+    {
+      "as_of": "Tue 22 Dec close (5pm)",
+      "chg": 16.65,
+      "key": "klci",
+      "label": "FBM KLCI",
+      "level": 1526.32,
+      "pct": 1.1,
+      "source": "Bernama",
+      "url": "https://www.bernama.com/en/market/news.php?id=2650925"
+    },
+    {
+      "as_of": "Tue 22 Dec close",
+      "chg": -31.07,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7318.09,
+      "pct": -0.42,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sp-500-nasdaq-end-lower-chip-export-curbs-nvidia-downgrade"
+    },
+    {
+      "as_of": "Tue 22 Dec settlement",
+      "chg": 3.29,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": 93.9,
+      "pct": 3.6,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-9-oil-prices-more-3-escalating-middle-east-attacks"
+    },
+    {
+      "as_of": "Tue 22 Dec close, March 2027 contract",
+      "chg": 52,
+      "key": "cpo_3m",
+      "label": "CPO 3rd month (RM/t)",
+      "level": 4727,
+      "pct": 1.11,
+      "source": "Bernama",
+      "url": "https://www.bernama.com/en/market/news.php?id=2650993"
+    },
+    {
+      "as_of": "13:18 Singapore time Tue 22 Dec, intraday spot",
+      "chg": null,
+      "key": "gold",
+      "label": "Gold (US$/oz)",
+      "level": 3605.58,
+      "pct": -0.4,
+      "source": "Bloomberg (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-extends-loss-rally-crude-oil-revives-inflation-risks"
+    }
+  ],
+  "numbers_note": "The KLCI (+1.10%) and Brent (+3.6%) passed the desk's move filter; USD/MYR (-0.25%), MGS (0 to -2bp), US yields and CPO (+1.11%) did not, so the ringgit and rates were quiet.",
+  "one_thing": {
+    "steps": [
+      {
+        "fact": "The FBM KLCI rose 16.65 points (1.10%) to 1,526.32 on bargain hunting in financial heavyweights, after ranging from 1,504.22 to 1,528.08, yet losers still outnumbered gainers 499 to 400.",
+        "kind": "reported",
+        "node": "Bursa Tue",
+        "source": "Bernama",
+        "url": "https://www.bernama.com/en/market/news.php?id=2650925"
+      },
+      {
+        "fact": "The ringgit rose to 4.1730/1775 per US dollar at 6pm from 4.1845/1885, which Bernama put down to year-end window dressing, profit-taking in the dollar and moderating expectations of further US tightening.",
+        "kind": "reported",
+        "node": "Ringgit Tue",
+        "source": "Bernama",
+        "url": "https://www.bernama.com/en/market/news.php?id=2650969"
+      },
+      {
+        "fact": "Anwar said there will be no early dissolution of Parliament and that he has the support of 126 MPs, above the 110 needed for a simple majority.",
+        "kind": "reported",
+        "node": "Politics Tue",
+        "source": "The Straits Times",
+        "url": "https://www.straitstimes.com/asia/se-asia/malaysian-pm-anwar-vows-full-term-despite-bns-exit-cabinet-reshuffle-on-hold"
+      },
+      {
+        "fact": "The Stoxx 600 rose 0.5% to 650.54 as autos gained 1.8%, while chip-equipment makers ASML and BE Semiconductor slid more than 3% each.",
+        "kind": "reported",
+        "node": "Europe Tue",
+        "source": "Reuters (via The Business Times)",
+        "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-extend-winning-streak-four-sessions-autos-offset-tech-drag"
+      },
+      {
+        "fact": "The S&P 500 fell 0.42% to 7,318.09 and the Nasdaq 1.08% to 24,745.98 after the House passed chip export controls and S&P Global Ratings downgraded Nvidia.",
+        "kind": "reported",
+        "node": "US Tue",
+        "source": "Reuters (via The Business Times)",
+        "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sp-500-nasdaq-end-lower-chip-export-curbs-nvidia-downgrade"
+      },
+      {
+        "fact": "Brent settled 3.6% higher at US$93.90 after Yemen's Houthis said they had attacked Saudi energy facilities.",
+        "kind": "reported",
+        "node": "Oil Tue",
+        "source": "Reuters (via The Business Times)",
+        "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-9-oil-prices-more-3-escalating-middle-east-attacks"
+      },
+      {
+        "fact": "A ringgit up 0.25% and a KLCI up 1.1% with more losers than gainers read as relief, not a turn: the politics is unresolved and the US 10-year is still 5.02% against MGS at 3.87%. Dearer oil and tonight's PCE are what can move the US rate leg of that gap.",
+        "kind": "inference",
+        "node": "So what",
+        "source": "Desk inference",
+        "url": null
+      }
+    ],
+    "title": "A relief bounce at home, a tougher backdrop overnight"
+  },
+  "published_at": "2026-12-23T06:57:09+08:00",
+  "rates": [
+    {
+      "as_of": "MPC 5 Nov 2026 (held)",
+      "chg_bp": 0,
+      "key": "opr",
+      "label": "OPR",
+      "level": 2.75,
+      "source": "BNM",
+      "unit": "%",
+      "url": null
+    },
+    {
+      "as_of": "21 Dec (latest published; BNM posts MYOR the next business day)",
+      "chg_bp": 0,
+      "key": "myor",
+      "label": "MYOR (overnight)",
+      "level": 2.75,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/myor_daily.csv"
+    },
+    {
+      "as_of": "22 Dec close, vs 3.35% on 21 Dec",
+      "chg_bp": 0,
+      "key": "mgs3",
+      "label": "MGS 3Y",
+      "level": 3.35,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "22 Dec close, vs 3.56% on 21 Dec",
+      "chg_bp": -2,
+      "key": "mgs5",
+      "label": "MGS 5Y",
+      "level": 3.54,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "22 Dec close, vs 3.87% on 21 Dec",
+      "chg_bp": 0,
+      "key": "mgs10",
+      "label": "MGS 10Y",
+      "level": 3.87,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "Tue 22 Dec par yield curve, vs 4.86% on Mon 21 Dec",
+      "chg_bp": -1,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.85,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Tue 22 Dec par yield curve, vs 5.02% on Mon 21 Dec",
+      "chg_bp": 0,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 5.02,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "22 Dec MGS close less 22 Dec UST par yield",
+      "chg_bp": 0,
+      "key": "spread_bp",
+      "label": "MGS–UST 10Y spread",
+      "level": -115,
+      "source": "Desk calc",
+      "unit": "bp",
+      "url": null
+    }
+  ],
+  "sections": [
+    {
+      "headline": "The government says it has the numbers and the new finance minister says reforms continue, but the Cabinet is not settled.",
+      "key": "policy",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "The Straits Times",
+          "text": "Anwar said he will suspend any Cabinet reshuffle until Barisan Nasional's resignations are formally accepted by the King; the next general election is due by February 2028.",
+          "url": "https://www.straitstimes.com/asia/se-asia/malaysian-pm-anwar-vows-full-term-despite-bns-exit-cabinet-reshuffle-on-hold"
+        },
+        {
+          "kind": "reported",
+          "source": "Malay Mail",
+          "text": "New Finance Minister Johan Mahmood Merican pledged to continue the government's reform agenda under the Madani Economy framework heading into 2027.",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/22/johan-merican-clocks-in-as-finance-minister-pledges-to-turn-economic-growth-into-better-jobs-and-incomes/248085"
+        },
+        {
+          "kind": "reported",
+          "source": "Reuters (via Free Malaysia Today)",
+          "text": "A UOB analysis of official data found year-to-date net portfolio flows into Malaysian stocks and bonds still positive at RM15.3 billion, while Macquarie analysts said a possible change of government will likely keep foreign cash on the sidelines.",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/22/malaysia-s-safe-bet-status-under-threat-from-political-strains-us-chip-curbs"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "Brent at US$93.90 makes fuel subsidies costlier, which is an early test for the new finance minister's reform pledge.",
+          "url": null
+        }
+      ],
+      "title": "Policy & budget",
+      "trigger": "BN exit and a new finance minister"
+    },
+    {
+      "headline": "Oil jumped on Middle East attacks and palm oil added a smaller gain.",
+      "key": "oil_palm",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "Reuters (via The Business Times)",
+          "text": "Besides the Houthi claims, Iran's Revolutionary Guards said four tankers were on fire after being struck by explosives in the Strait of Hormuz.",
+          "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-9-oil-prices-more-3-escalating-middle-east-attacks"
+        },
+        {
+          "kind": "reported",
+          "source": "Bernama",
+          "text": "CPO futures closed higher on expectations of lower production and stronger demand, with the March 2027 contract up RM52 to RM4,727 a tonne.",
+          "url": "https://www.bernama.com/en/market/news.php?id=2650993"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "Dearer oil helps Malaysian oil and gas and plantation earnings but adds to subsidy costs and to the global inflation worry that keeps US yields high.",
+          "url": null
+        }
+      ],
+      "title": "Oil & palm",
+      "trigger": "Brent +3.6%"
+    },
+    {
+      "headline": "The US chip bill hit chip shares and drew a threat of countermeasures from China.",
+      "key": "chips_dc",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "Reuters (via The Business Times)",
+          "text": "Nvidia fell 4.6%, AMD 5.8% and the broader chips index 4.6% on Tuesday.",
+          "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sp-500-nasdaq-end-lower-chip-export-curbs-nvidia-downgrade"
+        },
+        {
+          "kind": "reported",
+          "source": "Bloomberg (via The Business Times)",
+          "text": "China's Commerce Ministry said the US bills use \"long-arm jurisdiction\" and coercion to compel other nations to align with US export controls, and vowed countermeasures if the US persists.",
+          "url": "https://www.businesstimes.com.sg/international/china-slams-us-frenzy-chip-curbs-vows-countermeasures"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "For Bursa this is a risk to technology and data-centre names through trade, licensing and sentiment; Tuesday's KLCI rise was led by financials and does not test it.",
+          "url": null
+        }
+      ],
+      "title": "Chips & data centres",
+      "trigger": "US chip index -4.6%"
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "23 Dec, 06:27",
+      "title": "Oil jumps more than 3% on Middle East attacks",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-9-oil-prices-more-3-escalating-middle-east-attacks"
+    },
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "23 Dec, 06:23",
+      "title": "European shares rise a fourth day",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-extend-winning-streak-four-sessions-autos-offset-tech-drag"
+    },
+    {
+      "outlet": "Reuters (via The Business Times)",
+      "time_myt": "23 Dec, 06:04",
+      "title": "Wall Street falls on chip curbs and Nvidia downgrade",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sp-500-nasdaq-end-lower-chip-export-curbs-nvidia-downgrade"
+    },
+    {
+      "outlet": "Reuters (via CNA)",
+      "time_myt": "23 Dec, 03:49",
+      "title": "Dollar slips before PCE data",
+      "url": "https://www.channelnewsasia.com/business/dollar-slips-ahead-pce-inflation-data-6730941"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "22 Dec, 21:22",
+      "title": "CPO futures close higher",
+      "url": "https://www.bernama.com/en/market/news.php?id=2650993"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "22 Dec, 21:15",
+      "title": "Anwar vows full term, reshuffle on hold",
+      "url": "https://www.straitstimes.com/asia/se-asia/malaysian-pm-anwar-vows-full-term-despite-bns-exit-cabinet-reshuffle-on-hold"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "22 Dec, 19:58",
+      "title": "Ringgit closes higher",
+      "url": "https://www.bernama.com/en/market/news.php?id=2650969"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "22 Dec, 17:49",
+      "title": "Bursa rebounds on financial stocks",
+      "url": "https://www.bernama.com/en/market/news.php?id=2650925"
+    },
+    {
+      "outlet": "Reuters (via Free Malaysia Today)",
+      "time_myt": "22 Dec, 16:32",
+      "title": "Political strains and chip curbs test Malaysia's appeal",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/22/malaysia-s-safe-bet-status-under-threat-from-political-strains-us-chip-curbs"
+    },
+    {
+      "outlet": "Bloomberg (via The Business Times)",
+      "time_myt": "22 Dec, 16:21",
+      "title": "China vows countermeasures on chip curbs",
+      "url": "https://www.businesstimes.com.sg/international/china-slams-us-frenzy-chip-curbs-vows-countermeasures"
+    },
+    {
+      "outlet": "Malay Mail",
+      "time_myt": "22 Dec, 12:37",
+      "title": "New finance minister pledges to continue reforms",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/22/johan-merican-clocks-in-as-finance-minister-pledges-to-turn-economic-growth-into-better-jobs-and-incomes/248085"
+    },
+    {
+      "outlet": "Bloomberg (via The Business Times)",
+      "time_myt": "22 Dec, 08:30",
+      "title": "Gold holds loss as oil revives inflation risk",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-extends-loss-rally-crude-oil-revives-inflation-risks"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "22 Dec",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "22 Dec",
+      "title": "Ringgit exchange rates, 5pm middle",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "22 Dec",
+      "title": "Benchmark MGS yields",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "21 Dec",
+      "title": "Overnight rate (MYOR) data",
+      "url": "https://data.bnm.gov.my/dataset/myor_daily.csv"
+    },
+    {
+      "outlet": "BEA",
+      "time_myt": "Scheduled",
+      "title": "US release schedule",
+      "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "outlet": "DOSM",
+      "time_myt": "Scheduled",
+      "title": "Upcoming Malaysian releases",
+      "url": "https://open.dosm.gov.my/publications/upcoming"
+    }
+  ],
+  "v": 1
+}

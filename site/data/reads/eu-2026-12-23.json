@@ -1,0 +1,169 @@
+{
+  "area": "eu",
+  "calendar": [],
+  "corrections": [
+    {
+      "now": "The rates table confirms 2.75% from 23 Dec, up from 2.50%, but says nothing about pre-committing.",
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "was": "The ECB hiked to 2.75% without pre-committing to a path.",
+      "where": "Europe read, 22 Dec"
+    }
+  ],
+  "covers": "Europe Tue 22 Dec session (DAX and FTSE closes not confirmed)",
+  "date": "2026-12-23",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "AP (via The Business Times)",
+      "status": "new",
+      "text": "ASML says it is reviewing the potential impact of the legislation, which the Dutch government opposes.",
+      "title": "US chip curbs hit Europe",
+      "url": "https://www.businesstimes.com.sg/international/eu-and-netherlands-push-back-new-us-chip-restrictions-latest-trade-dispute"
+    },
+    {
+      "kind": "reported",
+      "source": "ECB",
+      "status": "building",
+      "text": "The 2.75% deposit rate applies from 23 Dec.",
+      "title": "ECB hike takes effect",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "kind": "reported",
+      "source": "Bank of England",
+      "status": "fading",
+      "text": "The last vote was 5-4 to hold at 4%, with four members wanting 4.25%.",
+      "title": "BoE split over a hike",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+    }
+  ],
+  "for_malaysia": "Europe matters here mainly through trade: curbs on ASML's sales and service in China could disrupt the chip-equipment chain that Malaysian suppliers sit in. Europe's rate moves have little direct effect on the ringgit.",
+  "gaps": [
+    "DAX and FTSE 100 closes not confirmed",
+    "German and UK 10-year yields not confirmed"
+  ],
+  "headline": "European shares rose a fourth day as carmakers offset a chip-stock slide, the Dutch government objected to the US chip bill and UK growth was revised down.",
+  "numbers": [
+    {
+      "as_of": "Tue 22 Dec close",
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 650.54,
+      "pct": 0.5,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-extend-winning-streak-four-sessions-autos-offset-tech-drag"
+    },
+    {
+      "as_of": "ECB reference rate, Tue 22 Dec",
+      "chg": -0.0017,
+      "key": "eurusd",
+      "label": "EUR/USD",
+      "level": 1.069,
+      "pct": -0.16,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+    },
+    {
+      "as_of": "Tue 22 Dec, reported 21:23 MYT, intraday",
+      "key": "gbpusd",
+      "label": "GBP/USD",
+      "level": 1.2773,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/euro-finds-small-relief-ahead-weeks-us-inflation-print"
+    },
+    {
+      "as_of": "ECB deposit facility rate, in force since 23 Dec 2026 (+25bp)",
+      "chg_bp": 25,
+      "key": "ecb",
+      "label": "ECB deposit rate",
+      "level": 2.75,
+      "source": "ECB",
+      "unit": "%",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Decision Thu 17 Dec, held 5-4",
+      "chg_bp": 0,
+      "key": "boe",
+      "label": "BoE Bank Rate",
+      "level": 4,
+      "source": "Bank of England",
+      "unit": "%",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+    }
+  ],
+  "numbers_note": "Neither the Stoxx 600's 0.5% gain nor the euro's small dip passed the desk's filter.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The Stoxx 600 rose 0.5% to 650.54, its fourth straight gain; autos added 1.8% while tech slipped 1.6% after the US House passed chip export curbs, with ASML down more than 3%.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-extend-winning-streak-four-sessions-autos-offset-tech-drag"
+    },
+    {
+      "kind": "reported",
+      "source": "AP (via The Business Times)",
+      "text": "Dutch Prime Minister Rob Jetten called the Match Act \"unnecessary and unwise\" and said his government will keep opposing rules that undermine Dutch security sovereignty or hurt Dutch or EU interests.",
+      "url": "https://www.businesstimes.com.sg/international/eu-and-netherlands-push-back-new-us-chip-restrictions-latest-trade-dispute"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The UK economy grew 0.6% in the third quarter, below the first estimate of 0.7%, ahead of an expected weaker fourth quarter.",
+      "url": "https://www.businesstimes.com.sg/international/uk-economic-growth-revised-down-q3-slowdown-signs-mount"
+    },
+    {
+      "kind": "reported",
+      "source": "ECB",
+      "text": "The ECB's deposit rate rises to 2.75% from 2.50% with effect from today, 23 Dec.",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    }
+  ],
+  "published_at": "2026-12-23T06:52:45+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "06:23",
+      "title": "European shares rise a fourth session",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-extend-winning-streak-four-sessions-autos-offset-tech-drag"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "21:23 (Tue 22 Dec)",
+      "title": "Euro gets small relief",
+      "url": "https://www.businesstimes.com.sg/companies-markets/euro-finds-small-relief-ahead-weeks-us-inflation-print"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "18:15 (Tue 22 Dec)",
+      "title": "EU and Dutch push back on chip curbs",
+      "url": "https://www.businesstimes.com.sg/international/eu-and-netherlands-push-back-new-us-chip-restrictions-latest-trade-dispute"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "16:39 (Tue 22 Dec)",
+      "title": "UK Q3 growth revised down",
+      "url": "https://www.businesstimes.com.sg/international/uk-economic-growth-revised-down-q3-slowdown-signs-mount"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Tue 22 Dec",
+      "title": "EUR/USD reference rate",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Wed 23 Dec",
+      "title": "Key interest rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "outlet": "Bank of England",
+      "time_myt": "Thu 17 Dec",
+      "title": "December policy summary",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+    }
+  ],
+  "v": 1
+}

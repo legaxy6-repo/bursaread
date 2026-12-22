@@ -1,0 +1,113 @@
+{
+  "area": "sg",
+  "calendar": [],
+  "corrections": [
+    {
+      "now": "That page, published 18 Dec, confirms the loss but predates the rebound.",
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/singapore-banks-suffer-us44-billion-rout-ai-lending-fears",
+      "was": "Banks' US$44 billion loss was described as followed by Monday's rebound, citing the 18 Dec story.",
+      "where": "Singapore read, 22 Dec"
+    },
+    {
+      "now": "The page confirms the US$44 billion loss since mid-November but not the later rebound, which is in the 21 Dec STI report.",
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/singapore-banks-suffer-us44-billion-rout-ai-lending-fears",
+      "was": "The three local banks lost US$44 billion on data-centre loan exposure, before Monday's rebound.",
+      "where": "Singapore read, 22 Dec"
+    }
+  ],
+  "covers": "SGX Tue 22 Dec close",
+  "date": "2026-12-23",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "status": "building",
+      "text": "An inspector under the Companies Act will examine Megaspeed and related firms.",
+      "title": "US chip licensing reaches Singapore",
+      "url": "https://www.channelnewsasia.com/singapore/megaspeed-agc-shanmugam-inspector-chips-6725761"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "status": "new",
+      "text": "All three local banks ended lower on Tuesday.",
+      "title": "Local bank shares slip",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-rise-despite-drag-local-banks-sti-0-2"
+    }
+  ],
+  "for_malaysia": "Singapore banks are a sentiment gauge for regional financials, which matter for the KLCI. Tighter chip checks in Singapore are a trade-channel issue for Johor's data-centre projects, which could gain or face the same scrutiny.",
+  "gaps": [
+    "USD/SGD close for 22 Dec not confirmed",
+    "SORA not confirmed"
+  ],
+  "headline": "The Straits Times Index edged up 0.2% to 4,784.02 on 22 Dec despite a dip in all three local banks, with November inflation data due today.",
+  "numbers": [
+    {
+      "as_of": "Tue 22 Dec close",
+      "chg": 9.63,
+      "key": "sti",
+      "label": "Straits Times Index",
+      "level": 4784.02,
+      "pct": 0.2,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-rise-despite-drag-local-banks-sti-0-2"
+    }
+  ],
+  "numbers_note": "The STI's 0.2% gain is noise under the desk's 1% filter.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The STI rose 9.63 points, or 0.2%, to 4,784.02, while DBS lost 0.2%, OCBC 0.04% and UOB 0.6%.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-rise-despite-drag-local-banks-sti-0-2"
+    },
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "text": "Singapore's inflation figures are due on 23 Dec; economists surveyed by MAS expect headline and core inflation to both average 1.9% in 2027.",
+      "url": "https://www.straitstimes.com/business/companies-markets/singapore-inflation-outlook-in-focus-banks-under-pressure"
+    },
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "text": "The government is appointing an inspector to examine Megaspeed and related chip-business companies, and Senior Minister K Shanmugam said prosecutors have found a legal basis for further action.",
+      "url": "https://www.channelnewsasia.com/singapore/megaspeed-agc-shanmugam-inspector-chips-6725761"
+    },
+    {
+      "kind": "reported",
+      "source": "AFP (via Malay Mail)",
+      "text": "Singapore stocks rose on Tuesday while Tokyo, Seoul and Shanghai fell.",
+      "url": "https://www.malaymail.com/news/money/2026/12/22/asian-stocks-stall-as-global-market-rally-loses-momentum/248124"
+    }
+  ],
+  "published_at": "2026-12-23T06:52:45+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "18:41 (Tue 22 Dec)",
+      "title": "Singapore stocks rise; STI up 0.2%",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-rise-despite-drag-local-banks-sti-0-2"
+    },
+    {
+      "outlet": "Malay Mail",
+      "time_myt": "16:57 (Tue 22 Dec)",
+      "title": "Asian stocks stall as rally fades",
+      "url": "https://www.malaymail.com/news/money/2026/12/22/asian-stocks-stall-as-global-market-rally-loses-momentum/248124"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "09:00 (Mon 21 Dec)",
+      "title": "Further action and inspector for Megaspeed",
+      "url": "https://www.channelnewsasia.com/singapore/megaspeed-agc-shanmugam-inspector-chips-6725761"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "06:00 (Mon 21 Dec)",
+      "title": "Singapore inflation outlook; banks under pressure",
+      "url": "https://www.straitstimes.com/business/companies-markets/singapore-inflation-outlook-in-focus-banks-under-pressure"
+    }
+  ],
+  "v": 1
+}

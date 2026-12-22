@@ -1,0 +1,280 @@
+{
+  "area": "gl",
+  "calendar": [
+    {
+      "event": "Bank of Japan releases meeting minutes",
+      "region": "JP",
+      "source": "Bank of Japan",
+      "time_myt": "Wed 23 Dec, 07:50",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+      "why": "Signs that more members want faster hikes would support the yen and lift Japanese yields."
+    },
+    {
+      "event": "US GDP",
+      "region": "US",
+      "source": "BEA",
+      "time_myt": "Wed 23 Dec, 21:30",
+      "url": "https://www.bea.gov/news/schedule",
+      "why": "A big surprise either way would move rate-hike bets, yields and the dollar."
+    },
+    {
+      "event": "US personal income and outlays, including PCE prices",
+      "region": "US",
+      "source": "BEA",
+      "time_myt": "Wed 23 Dec, 21:30",
+      "url": "https://www.bea.gov/news/schedule",
+      "why": "Hot inflation would back more Fed hikes; a soft print would ease pressure on yields and stocks."
+    }
+  ],
+  "corrections": [
+    {
+      "now": "The Treasury table has the yield but no stock figures; the S&P numbers are in the Reuters story on The Straits Times.",
+      "source": "US Treasury",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+      "was": "The 10-year yield line also gave the S&P 500's 0.66% rise, citing only the Treasury table.",
+      "where": "Global read, 22 Dec"
+    },
+    {
+      "now": "US$44 billion appears on that page only as a related headline; the figure is in The Business Times story of 18 Dec.",
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-rise-banks-gain-sti-1-5",
+      "was": "The STI rose 1.5% as banks rebounded from a US$44 billion rout.",
+      "where": "Global read, 22 Dec"
+    },
+    {
+      "now": "The page covers the share falls but gives no yen level or BoJ rate; those are in two Reuters stories on CNA.",
+      "source": "The Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/12/21/japan-chip-gear-stocks-us-curbs/",
+      "was": "Yen at 161.55, BoJ rate 1.5% and Tokyo chip shares falling, cited to one page.",
+      "where": "Global read, 22 Dec"
+    },
+    {
+      "now": "The page confirms passage but not the Tokyo or Singapore effects, which are in other stories.",
+      "source": "The Straits Times",
+      "url": "https://www.straitstimes.com/world/united-states/us-house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings",
+      "was": "The chip bill's passage hit Tokyo chip shares and kept Singapore banks in focus, cited to one page.",
+      "where": "Global read, 22 Dec"
+    },
+    {
+      "now": "The table confirms the yield but has nothing on the dollar, which is in the Reuters dollar story on CNA.",
+      "source": "US Treasury",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+      "was": "The 10-year yield above 5% and dollar index near 106, cited to the Treasury table.",
+      "where": "Global read, 22 Dec"
+    }
+  ],
+  "covers": "All areas: US Tue 22 Dec close, Europe and Asia Tue 22 Dec",
+  "date": "2026-12-23",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "status": "building",
+      "text": "China has threatened countermeasures over the US chip bills.",
+      "title": "US chip curbs and the pushback",
+      "url": "https://www.businesstimes.com.sg/international/china-slams-us-frenzy-chip-curbs-vows-countermeasures"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "building",
+      "text": "Brent closed at its highest in nearly three weeks as Middle East attacks escalated.",
+      "title": "Oil and inflation risk",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-9-oil-prices-more-3-escalating-middle-east-attacks"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "building",
+      "text": "Chip-curb news unsettled AI stocks, adding to concerns over debt-backed AI financing and Fed rate hikes.",
+      "title": "AI-trade worries",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sp-500-nasdaq-end-lower-chip-export-curbs-nvidia-downgrade"
+    },
+    {
+      "kind": "reported",
+      "source": "ECB",
+      "status": "building",
+      "text": "The ECB's deposit rate rises to 2.75% from 23 Dec.",
+      "title": "Higher central-bank rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    }
+  ],
+  "for_malaysia": "The chip fight is a trade and sentiment risk for Bursa technology and data-centre names, while dearer oil helps energy earnings but complicates the inflation and rates picture. With the US 10-year yield above 5%, the ringgit and MGS get little relief from the rates channel.",
+  "gaps": [
+    "Nikkei and Hang Seng closing levels not confirmed"
+  ],
+  "headline": "The US chip bill drew threats and objections abroad and dragged down US chip shares, while oil jumped more than 3%.",
+  "numbers": [
+    {
+      "as_of": "Tue 22 Dec close",
+      "chg": -31.07,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7318.09,
+      "pct": -0.42,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sp-500-nasdaq-end-lower-chip-export-curbs-nvidia-downgrade"
+    },
+    {
+      "as_of": "Tue 22 Dec close",
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 650.54,
+      "pct": 0.5,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-extend-winning-streak-four-sessions-autos-offset-tech-drag"
+    },
+    {
+      "as_of": "Tue 22 Dec par yield curve, vs 5.02% on Mon 21 Dec",
+      "chg_bp": 0,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 5.02,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Late New York trade Tue 22 Dec (03:49 MYT Wed), intraday",
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 106.11,
+      "pct": -0.02,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/dollar-slips-ahead-pce-inflation-data-6730941"
+    },
+    {
+      "as_of": "Tue 22 Dec settlement",
+      "chg": 3.29,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": 93.9,
+      "pct": 3.6,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-9-oil-prices-more-3-escalating-middle-east-attacks"
+    },
+    {
+      "as_of": "13:18 Singapore time Tue 22 Dec, intraday spot",
+      "key": "gold",
+      "label": "Gold (US$/oz)",
+      "level": 3605.58,
+      "pct": -0.4,
+      "source": "Bloomberg (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-extends-loss-rally-crude-oil-revives-inflation-risks"
+    }
+  ],
+  "numbers_note": "Oil's 3.6% jump is the one strip move that clearly passed the desk's filter; the S&P, Stoxx, 10-year yield and dollar were quiet.",
+  "points": [
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The S&P 500 fell 0.42% and the Nasdaq 1.08%, ending a four-day rally, after the House passed chip export controls and Nvidia was downgraded.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sp-500-nasdaq-end-lower-chip-export-curbs-nvidia-downgrade"
+    },
+    {
+      "area": "cn",
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "text": "China's Commerce Ministry warned of \"resolute countermeasures\" if the US persists with its chip curbs.",
+      "url": "https://www.businesstimes.com.sg/international/china-slams-us-frenzy-chip-curbs-vows-countermeasures"
+    },
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "Brent settled 3.6% higher at US$93.90 after Yemen's Houthis said they had attacked Saudi energy facilities.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-9-oil-prices-more-3-escalating-middle-east-attacks"
+    },
+    {
+      "area": "eu",
+      "kind": "reported",
+      "source": "AP (via The Business Times)",
+      "text": "The Dutch prime minister called the US Match Act \"unnecessary and unwise\".",
+      "url": "https://www.businesstimes.com.sg/international/eu-and-netherlands-push-back-new-us-chip-restrictions-latest-trade-dispute"
+    },
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "The Conference Board",
+      "text": "US consumer confidence fell 10.2 points to 92.2 in December.",
+      "url": "https://www.conference-board.org/topics/consumer-confidence/"
+    }
+  ],
+  "published_at": "2026-12-23T06:52:45+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "06:27",
+      "title": "Oil jumps on Middle East attacks",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-9-oil-prices-more-3-escalating-middle-east-attacks"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "06:23",
+      "title": "European shares rise",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-extend-winning-streak-four-sessions-autos-offset-tech-drag"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "06:04",
+      "title": "US stocks end lower",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sp-500-nasdaq-end-lower-chip-export-curbs-nvidia-downgrade"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "03:49 (Wed 23 Dec)",
+      "title": "Dollar slips before PCE data",
+      "url": "https://www.channelnewsasia.com/business/dollar-slips-ahead-pce-inflation-data-6730941"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "18:15 (Tue 22 Dec)",
+      "title": "Dutch push back on chip curbs",
+      "url": "https://www.businesstimes.com.sg/international/eu-and-netherlands-push-back-new-us-chip-restrictions-latest-trade-dispute"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "16:21 (Tue 22 Dec)",
+      "title": "China vows countermeasures",
+      "url": "https://www.businesstimes.com.sg/international/china-slams-us-frenzy-chip-curbs-vows-countermeasures"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "08:30 (Tue 22 Dec)",
+      "title": "Gold extends loss",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-extends-loss-rally-crude-oil-revives-inflation-risks"
+    },
+    {
+      "outlet": "The Conference Board",
+      "time_myt": "Tue 22 Dec",
+      "title": "Consumer confidence",
+      "url": "https://www.conference-board.org/topics/consumer-confidence/"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Tue 22 Dec",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Wed 23 Dec",
+      "title": "Key interest rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "outlet": "Bank of Japan",
+      "time_myt": "Wed 23 Dec",
+      "title": "Release schedule for minutes",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+    },
+    {
+      "outlet": "BEA",
+      "time_myt": "Wed 23 Dec",
+      "title": "Release schedule",
+      "url": "https://www.bea.gov/news/schedule"
+    }
+  ],
+  "v": 1
+}

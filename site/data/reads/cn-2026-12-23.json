@@ -1,0 +1,102 @@
+{
+  "area": "cn",
+  "calendar": [],
+  "corrections": [],
+  "covers": "Shanghai and Hong Kong Tue 22 Dec session (index closing levels not confirmed)",
+  "date": "2026-12-23",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "status": "building",
+      "text": "Beijing has now answered the bills with a threat of countermeasures.",
+      "title": "US chip curbs and China's response",
+      "url": "https://www.businesstimes.com.sg/international/china-slams-us-frenzy-chip-curbs-vows-countermeasures"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "new",
+      "text": "Intel is seizing an opening in China created by Nvidia's deepening troubles.",
+      "title": "China's AI chip supply shifts",
+      "url": "https://www.businesstimes.com.sg/international/intel-wins-major-china-ai-chip-commitments-nvidia-falters"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "status": "fading",
+      "text": "No fresh step was picked up in this session.",
+      "title": "China-Japan tension",
+      "url": null
+    }
+  ],
+  "for_malaysia": "A US-China chip fight is a trade-channel risk for Malaysia's semiconductor exporters, who sell into both supply chains; any Chinese countermeasure is the thing to watch. It could also bring some assembly and testing work to Malaysia.",
+  "gaps": [
+    "Shanghai, CSI 300 and Hang Seng closing levels not confirmed",
+    "USD/CNY onshore close not confirmed",
+    "1-year loan prime rate level not confirmed"
+  ],
+  "headline": "Shanghai fell and Hong Kong rose on 22 Dec as Beijing threatened countermeasures against the new US chip bills.",
+  "numbers": [],
+  "numbers_note": "No closing levels were confirmed; the midday tech-board falls of nearly 2% would pass the desk's 1% filter.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "text": "China's Commerce Ministry said the US bills use \"long-arm jurisdiction\" and coercion, and warned of \"resolute countermeasures\" if the US persists.",
+      "url": "https://www.businesstimes.com.sg/international/china-slams-us-frenzy-chip-curbs-vows-countermeasures"
+    },
+    {
+      "kind": "reported",
+      "source": "AFP (via Malay Mail)",
+      "text": "Hong Kong stocks rose on Tuesday while Shanghai fell, as traders assessed the new US chip export curbs.",
+      "url": "https://www.malaymail.com/news/money/2026/12/22/asian-stocks-stall-as-global-market-rally-loses-momentum/248124"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via Free Malaysia Today)",
+      "text": "At the midday break the Shanghai Composite and CSI300 were both down 0.5%, the ChiNext 1.9% and the STAR50 1.8%, weighed down by the US legislation; the Hang Seng was up 0.2%.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/22/china-s-stocks-slip-as-fresh-us-tech-restrictions-weigh-on-sentiment"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "Intel has won purchase commitments from ByteDance, Alibaba and Tencent, among others, for more than two million AI chips potentially worth over US$20 billion, sources said, though no firm orders have been placed.",
+      "url": "https://www.businesstimes.com.sg/international/intel-wins-major-china-ai-chip-commitments-nvidia-falters"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "The tech boards fell much more than the main index, which suggests investors see the chip fight as a sector problem so far.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-23T06:52:45+08:00",
+  "sources": [
+    {
+      "outlet": "Malay Mail",
+      "time_myt": "16:57 (Tue 22 Dec)",
+      "title": "Asian stocks stall as rally fades",
+      "url": "https://www.malaymail.com/news/money/2026/12/22/asian-stocks-stall-as-global-market-rally-loses-momentum/248124"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "16:21 (Tue 22 Dec)",
+      "title": "China vows countermeasures on chip curbs",
+      "url": "https://www.businesstimes.com.sg/international/china-slams-us-frenzy-chip-curbs-vows-countermeasures"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "15:41 (Tue 22 Dec)",
+      "title": "Intel wins China AI chip commitments",
+      "url": "https://www.businesstimes.com.sg/international/intel-wins-major-china-ai-chip-commitments-nvidia-falters"
+    },
+    {
+      "outlet": "Free Malaysia Today",
+      "time_myt": "13:24 (Tue 22 Dec)",
+      "title": "China stocks slip at midday",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/22/china-s-stocks-slip-as-fresh-us-tech-restrictions-weigh-on-sentiment"
+    }
+  ],
+  "v": 1
+}

@@ -1,0 +1,151 @@
+{
+  "area": "jp",
+  "calendar": [
+    {
+      "event": "Bank of Japan releases meeting minutes",
+      "region": "JP",
+      "source": "Bank of Japan",
+      "time_myt": "Wed 23 Dec, 07:50",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+      "why": "Signs that more members want faster hikes would support the yen and lift Japanese yields."
+    }
+  ],
+  "corrections": [
+    {
+      "now": "The page gives 161.55 yen but says nothing about intervention or officials watching the speed of moves.",
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/dollar-falls-market-awaits-inflation-data-minutes-later-week-6728596",
+      "was": "Officials have said the speed of moves, not a level, drives any intervention.",
+      "where": "Japan read, 22 Dec"
+    },
+    {
+      "now": "The page confirms 1.5%, the highest since 1995, but not the size of the rise; the 25bp is in the Reuters story of 18 Dec on CNA.",
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/bank-japans-rate-hike-push-faces-political-test-in-2027-6730751",
+      "was": "BoJ policy rate 1.5%, up 25bp.",
+      "where": "Japan read, 22 Dec"
+    }
+  ],
+  "covers": "Tokyo Tue 22 Dec session (Nikkei and TOPIX closes not confirmed)",
+  "date": "2026-12-23",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "status": "building",
+      "text": "Tokyo has gone on record with concerns about the US Match Act, though Akazawa indicated Japan does not mean to criticise the US outright.",
+      "title": "US chip curbs reach Japan",
+      "url": "https://www.japantimes.co.jp/business/2026/12/22/japan-trade-minister-remark-us-chip-curbs/"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "status": "building",
+      "text": "Today's minutes are the next clue on how soon the Bank of Japan moves again.",
+      "title": "BoJ rate path",
+      "url": null
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "status": "new",
+      "text": "The dollar was slightly firmer against the yen at 161.7 in thin pre-holiday trading.",
+      "title": "Yen near 161.7",
+      "url": "https://www.channelnewsasia.com/business/dollar-slips-ahead-pce-inflation-data-6730941"
+    }
+  ],
+  "for_malaysia": "Japanese chip-equipment pressure is a read-across to Malaysia's semiconductor suppliers through trade and sentiment. A further Bank of Japan hike could pull money back to Japan and weigh on regional currencies and bonds, the ringgit and MGS included.",
+  "gaps": [
+    "Nikkei and TOPIX closing levels not confirmed",
+    "Japan 10-year yield for 22 Dec not yet published"
+  ],
+  "headline": "Tokyo stocks fell as US chip curbs hit equipment makers and Japan's trade minister voiced concern, with the yen stuck near 161.7 per dollar.",
+  "numbers": [
+    {
+      "as_of": "Late New York trade Tue 22 Dec (03:49 MYT Wed), intraday",
+      "key": "usdjpy",
+      "label": "USD/JPY",
+      "level": 161.7,
+      "pct": 0.03,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/dollar-slips-ahead-pce-inflation-data-6730941"
+    },
+    {
+      "as_of": "Around 1.5%, decided Fri 18 Dec, effective Mon 21 Dec; no change on Tue 22 Dec",
+      "chg_bp": 0,
+      "key": "boj",
+      "label": "BoJ policy rate",
+      "level": 1.5,
+      "source": "Bank of Japan",
+      "unit": "%",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+    }
+  ],
+  "numbers_note": "The yen barely moved, and the Nikkei's intraday 0.4% fall was under the desk's 1% filter.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Japan Times",
+      "text": "Trade Minister Ryosei Akazawa said the US Match Act could undermine the premise that countries cooperate on export controls under their own sovereignty; Tokyo Electron and Kokusai Electric shares are under pressure.",
+      "url": "https://www.japantimes.co.jp/business/2026/12/22/japan-trade-minister-remark-us-chip-curbs/"
+    },
+    {
+      "kind": "reported",
+      "source": "AFP (via Malay Mail)",
+      "text": "Tokyo stocks fell on Tuesday as traders weighed the new US chip export curbs.",
+      "url": "https://www.malaymail.com/news/money/2026/12/22/asian-stocks-stall-as-global-market-rally-loses-momentum/248124"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Star)",
+      "text": "The Nikkei was down 0.4% during the session, while South Korea's Kospi weakened 2.2%.",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/22/asian-shares-weaken-as-us-chip-curb-sours-ai-mood"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "The dollar was at 161.7 yen; BlackRock's Ben Powell said higher energy prices and yen weakness could add to inflation and influence the pace of Bank of Japan tightening.",
+      "url": "https://www.channelnewsasia.com/business/dollar-slips-ahead-pce-inflation-data-6730941"
+    }
+  ],
+  "published_at": "2026-12-23T06:52:45+08:00",
+  "sources": [
+    {
+      "outlet": "Malay Mail",
+      "time_myt": "16:57 (Tue 22 Dec)",
+      "title": "Asian stocks stall as rally fades",
+      "url": "https://www.malaymail.com/news/money/2026/12/22/asian-stocks-stall-as-global-market-rally-loses-momentum/248124"
+    },
+    {
+      "outlet": "The Japan Times",
+      "time_myt": "15:15 (Tue 22 Dec)",
+      "title": "Japan minister on US chip curbs",
+      "url": "https://www.japantimes.co.jp/business/2026/12/22/japan-trade-minister-remark-us-chip-curbs/"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "15:12 (Tue 22 Dec)",
+      "title": "Asian shares weaken on chip curbs",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/22/asian-shares-weaken-as-us-chip-curb-sours-ai-mood"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "03:49 (Wed 23 Dec)",
+      "title": "Dollar slips before PCE data",
+      "url": "https://www.channelnewsasia.com/business/dollar-slips-ahead-pce-inflation-data-6730941"
+    },
+    {
+      "outlet": "Bank of Japan",
+      "time_myt": "Fri 18 Dec",
+      "title": "Policy rate decision",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+    },
+    {
+      "outlet": "Bank of Japan",
+      "time_myt": "Wed 23 Dec",
+      "title": "Release schedule for minutes",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+    }
+  ],
+  "v": 1
+}

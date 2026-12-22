@@ -1,0 +1,235 @@
+{
+  "area": "us",
+  "calendar": [
+    {
+      "event": "US GDP",
+      "region": "US",
+      "source": "BEA",
+      "time_myt": "Wed 23 Dec, 21:30",
+      "url": "https://www.bea.gov/news/schedule",
+      "why": "A big surprise either way would move rate-hike bets, yields and the dollar."
+    },
+    {
+      "event": "US personal income and outlays, including PCE prices",
+      "region": "US",
+      "source": "BEA",
+      "time_myt": "Wed 23 Dec, 21:30",
+      "url": "https://www.bea.gov/news/schedule",
+      "why": "Hot inflation would back more Fed hikes; a soft print would ease pressure on yields and stocks."
+    }
+  ],
+  "corrections": [
+    {
+      "now": "The page does not say Fed minutes are due; the minutes it lists are from the Reserve Bank of Australia and the Bank of Japan.",
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/dollar-falls-market-awaits-inflation-data-minutes-later-week-6728596",
+      "was": "The dollar index story said investors were awaiting inflation data and Fed minutes later that week.",
+      "where": "US read, 22 Dec"
+    }
+  ],
+  "covers": "NYSE Tue 22 Dec close",
+  "date": "2026-12-23",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "status": "building",
+      "text": "China's Commerce Ministry threatened countermeasures if the US persists with the chip bills.",
+      "title": "US chip export curbs on China",
+      "url": "https://www.businesstimes.com.sg/international/china-slams-us-frenzy-chip-curbs-vows-countermeasures"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "building",
+      "text": "Chip-curb news unsettled AI stocks, adding to concerns over debt-backed AI financing and Fed rate hikes.",
+      "title": "AI-trade worries",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sp-500-nasdaq-end-lower-chip-export-curbs-nvidia-downgrade"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "building",
+      "text": "Brent and WTI closed at their highest in nearly three weeks after Houthi claims of attacks on Saudi facilities.",
+      "title": "Middle East oil supply risk",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-9-oil-prices-more-3-escalating-middle-east-attacks"
+    },
+    {
+      "kind": "reported",
+      "source": "US Treasury",
+      "status": "fading",
+      "text": "The 10-year Treasury yield did not move, staying at 5.02%.",
+      "title": "Yields near 5%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    }
+  ],
+  "for_malaysia": "Weaker US chip shares and a threatened Chinese response are a trade and sentiment risk for Bursa's technology and data-centre names. Dearer oil helps Malaysian oil and gas earnings but can keep inflation and US yields high, and a 10-year yield above 5% keeps pressure on the ringgit and MGS through rates.",
+  "gaps": [],
+  "headline": "US stocks broke a four-day rally on 22 Dec as chip shares slid on the export-control bill and an Nvidia downgrade, while oil jumped and consumer confidence fell.",
+  "numbers": [
+    {
+      "as_of": "Tue 22 Dec close",
+      "chg": -31.07,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7318.09,
+      "pct": -0.42,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sp-500-nasdaq-end-lower-chip-export-curbs-nvidia-downgrade"
+    },
+    {
+      "as_of": "Tue 22 Dec close",
+      "chg": -271.3,
+      "key": "nasdaq",
+      "label": "Nasdaq",
+      "level": 24745.98,
+      "pct": -1.08,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sp-500-nasdaq-end-lower-chip-export-curbs-nvidia-downgrade"
+    },
+    {
+      "as_of": "Tue 22 Dec close",
+      "chg": -18.25,
+      "key": "dow",
+      "label": "Dow",
+      "level": 49781.58,
+      "pct": -0.04,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sp-500-nasdaq-end-lower-chip-export-curbs-nvidia-downgrade"
+    },
+    {
+      "as_of": "Tue 22 Dec par yield curve, vs 4.86% on Mon 21 Dec",
+      "chg_bp": -1,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.85,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Tue 22 Dec par yield curve, vs 5.02% on Mon 21 Dec",
+      "chg_bp": 0,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 5.02,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Late New York trade Tue 22 Dec (03:49 MYT Wed), intraday",
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 106.11,
+      "pct": -0.02,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/dollar-slips-ahead-pce-inflation-data-6730941"
+    },
+    {
+      "as_of": "Target range 4 to 4-1/4% since the 25bp hike on 9 Dec",
+      "chg_bp": 25,
+      "key": "fedfunds",
+      "label": "Fed funds target, upper bound",
+      "level": 4.25,
+      "source": "Federal Reserve",
+      "unit": "%",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "as_of": "Tue 22 Dec settlement",
+      "chg": 2.67,
+      "key": "wti",
+      "label": "WTI (US$/bbl)",
+      "level": 84.34,
+      "pct": 3.3,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-9-oil-prices-more-3-escalating-middle-east-attacks"
+    }
+  ],
+  "numbers_note": "The Nasdaq's 1.1% fall and oil's 3%-plus jump passed the desk's filter; the S&P, Dow, yields and dollar barely moved.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The S&P 500 fell 0.42% to 7,318.09, the Nasdaq 1.08% to 24,745.98 and the Dow 0.04% to 49,781.58, ending a four-session rally; the House's passage of chip export controls and an S&P Global Ratings downgrade of Nvidia hit the shares, with Nvidia down 4.6%, AMD 5.8% and Broadcom 2.7%.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sp-500-nasdaq-end-lower-chip-export-curbs-nvidia-downgrade"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "Brent settled 3.6% higher at US$93.90 and WTI 3.3% higher at US$84.34, their highest closes in nearly three weeks; Yemen's Houthis said they had attacked Saudi port, gas and oil facilities.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-9-oil-prices-more-3-escalating-middle-east-attacks"
+    },
+    {
+      "kind": "reported",
+      "source": "The Conference Board",
+      "text": "The Conference Board's consumer confidence index fell 10.2 points to 92.2 in December from 102.4; its economist said this probably reflected equity losses, higher rates signalled by the Fed, persistent inflation and weaker views of employment.",
+      "url": "https://www.conference-board.org/topics/consumer-confidence/"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "text": "China's Commerce Ministry attacked the US chip bills and said it will take \"resolute countermeasures\" if the US persists.",
+      "url": "https://www.businesstimes.com.sg/international/china-slams-us-frenzy-chip-curbs-vows-countermeasures"
+    },
+    {
+      "kind": "reported",
+      "source": "US Treasury",
+      "text": "The 10-year Treasury yield was unchanged at 5.02% on 22 Dec and the 2-year slipped 1bp to 4.85%.",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    }
+  ],
+  "published_at": "2026-12-23T06:52:45+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "06:27",
+      "title": "Oil jumps more than 3% on Middle East attacks",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-9-oil-prices-more-3-escalating-middle-east-attacks"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "06:04",
+      "title": "S&P 500 and Nasdaq end lower",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sp-500-nasdaq-end-lower-chip-export-curbs-nvidia-downgrade"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "03:49 (Wed 23 Dec)",
+      "title": "Dollar slips before PCE data",
+      "url": "https://www.channelnewsasia.com/business/dollar-slips-ahead-pce-inflation-data-6730941"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "16:21 (Tue 22 Dec)",
+      "title": "China vows countermeasures on chip curbs",
+      "url": "https://www.businesstimes.com.sg/international/china-slams-us-frenzy-chip-curbs-vows-countermeasures"
+    },
+    {
+      "outlet": "The Conference Board",
+      "time_myt": "Tue 22 Dec",
+      "title": "December consumer confidence",
+      "url": "https://www.conference-board.org/topics/consumer-confidence/"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Tue 22 Dec",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "BEA",
+      "time_myt": "Wed 23 Dec",
+      "title": "Release schedule",
+      "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "9 Dec",
+      "title": "FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    }
+  ],
+  "v": 1
+}
