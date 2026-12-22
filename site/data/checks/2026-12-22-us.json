@@ -1,22 +1,118 @@
 {
-  "checked_at": "2026-12-22T16:02:00+08:00",
+  "checked_at": "2026-12-22T22:58:12+08:00",
   "date": "2026-12-22",
   "docs": [
     {
       "doc": "reads/us-2026-12-22",
       "errors": 0,
-      "items": 0,
+      "items": 15,
       "part": "us_open",
-      "published_at": "2026-12-22T15:58:00+08:00",
-      "status": "missing",
-      "unverifiable": 0,
-      "verified": 0,
-      "warnings": 0
+      "published_at": "2026-12-22T22:56:46+08:00",
+      "status": "flagged",
+      "unverifiable": 1,
+      "verified": 13,
+      "warnings": 8
     }
   ],
-  "flags": [],
+  "flags": [
+    {
+      "checked_url": "https://www.durangoherald.com/articles/associated-press/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/",
+      "detail": "This is an opening-minutes move, not a closing value, and its time label does not say intraday. The figure itself matches the source.",
+      "doc": "reads/us-2026-12-22",
+      "item": "S&P 500 -0.6% (early trade, 9:35 ET)",
+      "key": "sp500",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[0]"
+    },
+    {
+      "checked_url": "https://www.durangoherald.com/articles/associated-press/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/",
+      "detail": "This is an opening-minutes move, not a closing value, and its time label does not say intraday. The figure itself matches the source.",
+      "doc": "reads/us-2026-12-22",
+      "item": "Nasdaq -1.2% (9:35 ET)",
+      "key": "nasdaq",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[1]"
+    },
+    {
+      "checked_url": "https://www.durangoherald.com/articles/associated-press/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/",
+      "detail": "This is an opening-minutes move, not a closing value, and its time label does not say intraday. The figure itself matches the source.",
+      "doc": "reads/us-2026-12-22",
+      "item": "Dow -26 points (-0.1%) (9:35 ET)",
+      "key": "dow",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[2]"
+    },
+    {
+      "checked_url": "https://www.durangoherald.com/articles/associated-press/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/",
+      "detail": "This is an early-trade yield, not a closing value, and its time label does not say intraday. The figure itself matches the source.",
+      "doc": "reads/us-2026-12-22",
+      "item": "UST 10Y 5.01%, -1bp (early trade, vs 5.02% late Mon)",
+      "key": "ust10",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[3]"
+    },
+    {
+      "checked_url": "https://www.channelnewsasia.com/business/asian-shares-drift-us-chip-curb-sours-ai-mood-6730996",
+      "detail": "This is a level from Asian trading hours, not a closing value, and its time label does not say intraday. The figure itself matches the source.",
+      "doc": "reads/us-2026-12-22",
+      "item": "Dollar index 106.15 (Asia session Tue, before the US open)",
+      "key": "dxy",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[4]"
+    },
+    {
+      "checked_url": "https://www.durangoherald.com/articles/associated-press/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/",
+      "detail": "This is an early-trade price, not a closing value, and its time label does not say intraday. The figure itself matches the source.",
+      "doc": "reads/us-2026-12-22",
+      "item": "Brent US$93.12, +2.8% (early US trade)",
+      "key": "brent",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[5]"
+    },
+    {
+      "checked_url": null,
+      "detail": "This is a mid-session spot price, not a closing value, and its time label does not say intraday.",
+      "doc": "reads/us-2026-12-22",
+      "item": "Gold US$3,612.94/oz (09:47 ET spot; change vs prior close not confirmed)",
+      "key": "gold",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[6]"
+    },
+    {
+      "checked_url": null,
+      "detail": "The ringgit's 4.1730/1775 on Tuesday is stated as fact inside a desk inference, but no sourced line in this read gives that figure.",
+      "doc": "reads/us-2026-12-22",
+      "item": "Desk inference: ...would limit the ringgit's room to extend its rise to 4.1730/1775 on Tuesday",
+      "part": "us_open",
+      "problem": "inference_mislabelled",
+      "severity": "warning",
+      "where": "us_open.for_tomorrow"
+    }
+  ],
   "run": "us_open",
-  "summary": "The US open section for 22 Dec had not been published when this check ran at 16:02 MYT, before the US market opened, so there was nothing to check yet.",
-  "unverifiable": [],
+  "summary": "In the US open section for 22 Dec, 13 of 15 items match their sources, including the index moves, chip-stock falls, oil and the 10-year yield; the board's early prices should be labelled intraday, the ringgit figure in the outlook has no source, and the gold price has no page to check.",
+  "unverifiable": [
+    {
+      "doc": "reads/us-2026-12-22",
+      "item": "Gold (US$/oz) 3612.94",
+      "part": "us_open",
+      "reason": "live data feed, no page to check",
+      "where": "us_open.board[6]"
+    }
+  ],
   "v": 1
 }

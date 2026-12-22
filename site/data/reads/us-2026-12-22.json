@@ -204,5 +204,125 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
     }
   ],
+  "us_open": {
+    "as_of": "09:35–09:55 ET / 22:35–22:55 MYT; S&P 500, Nasdaq and Dow levels not confirmed",
+    "board": [
+      {
+        "as_of": "early trade, 9:35 ET",
+        "key": "sp500",
+        "label": "S&P 500",
+        "level": null,
+        "pct": -0.6,
+        "source": "AP (via The Durango Herald)",
+        "url": "https://www.durangoherald.com/articles/associated-press/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/"
+      },
+      {
+        "as_of": "9:35 ET",
+        "key": "nasdaq",
+        "label": "Nasdaq",
+        "level": null,
+        "pct": -1.2,
+        "source": "AP (via The Durango Herald)",
+        "url": "https://www.durangoherald.com/articles/associated-press/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/"
+      },
+      {
+        "as_of": "9:35 ET",
+        "chg": -26,
+        "key": "dow",
+        "label": "Dow",
+        "level": null,
+        "pct": -0.1,
+        "source": "AP (via The Durango Herald)",
+        "url": "https://www.durangoherald.com/articles/associated-press/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/"
+      },
+      {
+        "as_of": "early trade, vs 5.02% late Mon",
+        "chg_bp": -1,
+        "key": "ust10",
+        "label": "UST 10Y",
+        "level": 5.01,
+        "source": "AP (via The Durango Herald)",
+        "unit": "%",
+        "url": "https://www.durangoherald.com/articles/associated-press/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/"
+      },
+      {
+        "as_of": "Asia session Tue, before the US open",
+        "key": "dxy",
+        "label": "Dollar index (DXY)",
+        "level": 106.15,
+        "source": "Reuters (via CNA)",
+        "url": "https://www.channelnewsasia.com/business/asian-shares-drift-us-chip-curb-sours-ai-mood-6730996"
+      },
+      {
+        "as_of": "early US trade",
+        "key": "brent",
+        "label": "Brent (US$/bbl)",
+        "level": 93.12,
+        "pct": 2.8,
+        "source": "AP (via The Durango Herald)",
+        "url": "https://www.durangoherald.com/articles/associated-press/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/"
+      },
+      {
+        "as_of": "09:47 ET spot; change vs prior close not confirmed",
+        "key": "gold",
+        "label": "Gold (US$/oz)",
+        "level": 3612.94,
+        "source": "Alpha Vantage",
+        "url": null
+      }
+    ],
+    "drivers": [
+      {
+        "kind": "reported",
+        "source": "AP (via The Durango Herald)",
+        "text": "The chip-export bill is the main drag: the House passed it after Monday's close, following the Senate, and it goes to Trump to sign; it would likely limit US chipmakers' revenue growth and could push China to retaliate. Nvidia fell 4.5%, Broadcom 3.8% and AMD 7.3% early.",
+        "url": "https://www.durangoherald.com/articles/associated-press/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/"
+      },
+      {
+        "kind": "reported",
+        "source": "AP (via The Durango Herald)",
+        "text": "Opening shape: a lower open. At 9:35 a.m. ET the S&P 500 was down 0.6%, on track for its first loss in five days, the Dow down 26 points (0.1%) and the Nasdaq 1.2%; Seoul had already fallen 2.2% and Tokyo 0.7% on AI-stock pressure.",
+        "url": "https://www.durangoherald.com/articles/associated-press/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/"
+      },
+      {
+        "kind": "reported",
+        "source": "Reuters (via CNA)",
+        "text": "Oil is the second pressure: Yemen's Houthis said they had attacked Saudi energy facilities and Iran's Revolutionary Guards said four tankers were on fire in the Strait of Hormuz; Brent was up 2.9% at US$93.22 by 1429 GMT.",
+        "url": "https://www.channelnewsasia.com/business/oil-prices-jump-3-escalating-middle-east-attacks-6730986"
+      },
+      {
+        "kind": "reported",
+        "source": "Bloomberg (via The Business Times)",
+        "text": "China's Commerce Ministry attacked the chip bills before the US open and said it will take \"resolute countermeasures\" if the US persists.",
+        "url": "https://www.businesstimes.com.sg/international/china-slams-us-frenzy-chip-curbs-vows-countermeasures"
+      }
+    ],
+    "for_tomorrow": "Desk inference: if this holds into the close, expect another soft start for Asian chip and AI names, with Bursa's technology stocks exposed to both the US curbs and any Chinese retaliation. Dearer oil and a 10-year yield near 5% would limit the ringgit's room to extend its rise to 4.1730/1775 on Tuesday, though the S&P's 0.6% early fall is not yet a broad rout.",
+    "published_at": "2026-12-22T22:56:46+08:00",
+    "setup": "Wall Street opened lower, led by Nvidia and other big chip stocks, after the House passed a bill to keep the most advanced US chips out of China, with a jump in oil adding pressure.",
+    "watch": [
+      {
+        "event": "Conference Board consumer confidence (December)",
+        "region": "US",
+        "time_myt": "Tue 22 Dec, 23:00",
+        "url": "https://www.conference-board.org/topics/consumer-confidence/",
+        "why": "November was 103.3. A clear miss would add a growth worry to the chip selling; a firm print matters less to the tech-led drop but could keep yields up."
+      },
+      {
+        "event": "US$13bn 20-year Treasury bond auction",
+        "region": "US",
+        "time_myt": "Wed 23 Dec, 02:00",
+        "url": "https://www.treasurydirect.gov/TA_WS/securities/upcoming?format=json",
+        "why": "Weak demand that lifts long yields would deepen the equity fall; solid demand would take some pressure off."
+      },
+      {
+        "event": "US GDP, and personal income and outlays with PCE prices",
+        "region": "US",
+        "time_myt": "Wed 23 Dec, 21:30",
+        "url": "https://www.bea.gov/news/schedule",
+        "why": "Hot PCE with oil rising would back rate-hike bets and keep stocks under pressure; a soft print would help a rebound."
+      }
+    ]
+  },
   "v": 1
 }
