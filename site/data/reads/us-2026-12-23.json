@@ -231,5 +231,93 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
     }
   ],
+  "us_open": {
+    "as_of": "US open, 09:30 ET / 22:30 MYT, Wed 23 Dec; gold 09:47 ET, Brent 07:47 ET (pre-market)",
+    "board": [
+      {
+        "as_of": "09:30 ET open",
+        "chg": -1.1,
+        "key": "sp500",
+        "label": "S&P 500",
+        "level": 7316.93,
+        "pct": -0.02,
+        "source": "Reuters (via The Edge)",
+        "url": "https://theedgemalaysia.com/node/830894"
+      },
+      {
+        "as_of": "09:30 ET open",
+        "chg": -24.2,
+        "key": "nasdaq",
+        "label": "Nasdaq",
+        "level": 24721.83,
+        "pct": -0.1,
+        "source": "Reuters (via The Edge)",
+        "url": "https://theedgemalaysia.com/node/830894"
+      },
+      {
+        "as_of": "07:47 ET, pre-market",
+        "chg": -2.55,
+        "key": "brent",
+        "label": "Brent (US$/bbl)",
+        "level": 91.35,
+        "pct": -2.7,
+        "source": "Reuters (via The Business Times)",
+        "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-prices-fall-after-trump-says-no-immediate-plan-iran"
+      },
+      {
+        "as_of": "09:47 ET, vs 22 Dec daily price",
+        "chg": -16.57,
+        "key": "gold",
+        "label": "Gold (US$/oz)",
+        "level": 3589.7,
+        "pct": -0.46,
+        "source": "Alpha Vantage",
+        "url": null
+      }
+    ],
+    "drivers": [
+      {
+        "kind": "reported",
+        "source": "Reuters (via The Edge)",
+        "text": "Flat open, no real gap: the Dow rose 0.12% to 49,840.13, the S&P 500 slipped 0.02% to 7,316.93 and the Nasdaq fell 0.1% to 24,721.83, as the latest inflation data reinforced bets on further tightening next year.",
+        "url": "https://theedgemalaysia.com/node/830894"
+      },
+      {
+        "kind": "reported",
+        "source": "BEA",
+        "text": "PCE prices rose 0.1% in November and 3.8% from a year earlier; core PCE, which strips out food and energy, rose 0.2% on the month and 3.4% on the year.",
+        "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+      },
+      {
+        "kind": "reported",
+        "source": "Bloomberg (via The Business Times)",
+        "text": "Inflation-adjusted consumer spending rose 0.3% in November from a month earlier, in line with the median estimate in a Bloomberg survey.",
+        "url": "https://www.businesstimes.com.sg/international/us-consumer-spending-picks-core-pce-inflation-rises-0-2"
+      },
+      {
+        "kind": "reported",
+        "source": "US Census Bureau",
+        "text": "Durable goods orders fell 1.6% in November after five straight monthly rises, led by transportation equipment.",
+        "url": "https://www.census.gov/manufacturing/m3/adv/current/index.html"
+      }
+    ],
+    "for_tomorrow": "Desk inference: if this flat open holds, it is mostly noise for Asia, the ringgit and Bursa, though firm US inflation keeps rate pressure on the ringgit and cheaper oil would take some shine off Bursa's oil and gas names. The direction after the opening bell is not yet confirmed.",
+    "published_at": "2026-12-23T22:54:40+08:00",
+    "setup": "Wall Street opened flat, with the S&P 500 down 0.02%, as the latest inflation data reinforced bets on more Fed tightening next year and AI worries lingered.",
+    "watch": [
+      {
+        "event": "Wall Street close",
+        "region": "US",
+        "time_myt": "Thu 24 Dec, 05:00",
+        "why": "A close near flat would confirm the market has absorbed the inflation print; a slide led by the Nasdaq would mean AI and rate worries have taken over again."
+      },
+      {
+        "event": "NYSE early close for Christmas Eve (13:00 ET Thursday)",
+        "region": "US",
+        "time_myt": "Fri 25 Dec, 02:00",
+        "why": "A half-day with thin trading; only a large move would change today's picture."
+      }
+    ]
+  },
   "v": 1
 }
