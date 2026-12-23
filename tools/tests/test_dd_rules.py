@@ -96,7 +96,7 @@ class TestLoading(Base):
         self.assertTrue(by["editions/" + DATE]["found"])
         self.assertFalse(by["closes/" + BURSA]["found"])
         self.assertFalse(by["reads/us-" + DATE]["found"])
-        self.assertEqual(len(out["docs"]), 8)
+        self.assertEqual(len(out["docs"]), 6)
         self.assertEqual(out["flags"], [])
 
     def test_output_shape(self):
@@ -128,6 +128,14 @@ class TestMath(Base):
         self.assertEqual(len(f), 1)
         self.assertEqual((f[0]["where"], f[0]["key"], f[0]["severity"]), ("fx[0]", "usdmyr", "error"))
         self.assertIn("pct is 0.4 but chg/(level-chg) gives 0.29", f[0]["detail"])
+
+    def test_one_decimal_pct_is_allowed_its_rounding(self):
+        ed = base_edition()
+        r = ed["fx"][0]
+        for level, chg, pct, wrong in ((93.9, 3.29, 3.6, 0), (84.34, 2.67, 3.3, 0), (93.9, 3.29, 3.5, 1), (93.9, 3.29, 3.66, 1)):
+            r.update(level=level, chg=chg, pct=pct)
+            self.d.put("editions", DATE, ed)
+            self.assertEqual(len(flags(self.d.run(), "math")), wrong, (level, pct))
 
     def test_spread_wrong(self):
         ed = base_edition()

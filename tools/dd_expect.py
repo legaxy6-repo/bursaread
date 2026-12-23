@@ -18,7 +18,7 @@ import os
 import sys
 from datetime import datetime, timedelta, timezone
 
-AREAS = ("us", "cn", "jp", "sg", "eu", "gl")
+AREAS = ("us", "sg", "eu", "gl")
 
 
 def read_doc(data_dir, collection, doc_id):

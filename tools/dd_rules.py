@@ -17,7 +17,8 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-# Which read owns each number. Copied exactly from site/build.py (lines 122-135).
+# Which read owns each number. Copied exactly from OWNER in site/build.py (the China and Japan reads have ended,
+# but their keys stay so old reads can still be checked).
 OWNER = {}
 for _k in ("usdmyr", "sgdmyr", "cnymyr", "audmyr", "eurmyr", "gbpmyr", "jpymyr100", "opr", "myor", "klibor3m",
            "mgs3", "mgs5", "mgs10", "spread_bp", "klci", "cpo_3m", "brent", "gold"):
@@ -34,7 +35,7 @@ for _k in ("stoxx600", "dax", "ftse", "eurusd", "gbpusd", "bund10", "gilt10", "e
     OWNER[_k] = "eu"
 
 COLLECTIONS = ("editions", "reads", "closes", "checks")
-READ_AREAS = ("us", "cn", "jp", "sg", "eu", "gl")
+READ_AREAS = ("us", "sg", "eu", "gl")
 FX_BASIS = "BNM 5pm middle rate (api.bnm.gov.my)"
 # Seconds a BNM request may take; run() sets it from --bnm-timeout.
 _CFG = {"timeout": 15.0}
@@ -222,6 +223,11 @@ def row_index(data, key, group):
 # ---------- rules ----------
 # Each rule is rule_<name>(sel_list, docs, date, mode, out) and appends to out's lists.
 
+def pct_tolerance(pct):
+    """Reporters often round to one decimal (3.6% for 3.63%), so allow for the precision shown."""
+    return 0.02 if round(pct, 1) != pct else 0.051
+
+
 def rule_math(sels, docs, date, mode, out):
     for sel in sels:
         if sel["data"] is None:
@@ -231,7 +237,7 @@ def rule_math(sels, docs, date, mode, out):
             lv, chg, pct = r.get("level"), r.get("chg"), r.get("pct")
             if isnum(lv) and isnum(chg) and isnum(pct) and abs(lv - chg) > 1e-12:
                 exp = chg / (lv - chg) * 100
-                if abs(exp - pct) > 0.02:
+                if abs(exp - pct) > pct_tolerance(pct):
                     add_flag(out, sel, where, "math", "error",
                              "pct is {} but chg/(level-chg) gives {:.2f}".format(pct, exp),
                              item=row_item(r), key=r["key"])
@@ -392,7 +398,7 @@ ALLOWED = ("bernama.com thestar.com.my theedgemalaysia.com nst.com.my freemalays
            "malaymail.com bnm.gov.my dosm.gov.my bursamalaysia.com sc.com.my apnews.com reuters.com cnbc.com ft.com "
            "wsj.com marketwatch.com bloomberg.com scmp.com caixinglobal.com nikkei.com japantimes.co.jp "
            "businesstimes.com.sg straitstimes.com channelnewsasia.com federalreserve.gov treasury.gov bls.gov bea.gov "
-           "census.gov dol.gov sec.gov ecb.europa.eu europa.eu bankofengland.co.uk ons.gov.uk boj.or.jp mof.go.jp "
+           "census.gov dol.gov sec.gov ecb.europa.eu europa.eu bundesbank.de bankofengland.co.uk ons.gov.uk boj.or.jp mof.go.jp "
            "stat.go.jp mas.gov.sg singstat.gov.sg mti.gov.sg pbc.gov.cn stats.gov.cn mof.gov.my").split()
 BANNED = ("substack.com yahoo.com investing.com news.google.com reddit.com i3investor.com klsescreener.com x.com "
           "twitter.com tiktok.com youtube.com facebook.com medium.com tradingview.com polymarket.com kalshi.com "

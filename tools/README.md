@@ -36,7 +36,7 @@ absent (see dd_expect.py). It fetches and pushes nothing extra. On a Malaysian o
 write nothing on purpose, so a MISSING line that day is expected.
 
 ## dd_expect.py
-Lists the documents that should exist for a date but don't: the edition, its closes row, the six area reads
+Lists the documents that should exist for a date but don't: the edition, its closes row, the area reads (US, Singapore, Europe, Global)
 and the morning check (`am`), or the US Open block and its check (`us`). `auto` picks by Malaysia time.
 
     usage: python3 tools/dd_expect.py --data DIR --date YYYY-MM-DD --mode {am,us,auto}
@@ -44,18 +44,19 @@ and the morning check (`am`), or the US Open block and its check (`us`). `auto` 
 ## dd_numbers.py
 Fetches the fixed-URL numbers the writers used to look up by hand, so they are exact and never left blank.
 Groups: `bnm` (USD, SGD, CNY, AUD, EUR, GBP per ringgit, JPY per 100, and the OPR), `ust` (UST 2Y and 10Y,
-US Treasury par yield curve), `ecb` (EUR/USD reference rate, deposit facility rate), `jgb` (JGB 10Y, Ministry
-of Finance Japan), `mgs` (MGS 3Y, 5Y and 10Y closing yields, BNM open data, posted about 18:30 the same day), `myor`
+US Treasury par yield curve), `ecb` (EUR/USD reference rate, USD/SGD worked out from two ECB rates,
+deposit facility rate), `bund` (Bund 10Y, the Bundesbank's daily yield), `jgb` (JGB 10Y, Ministry of Finance Japan; not used since
+the Japan read ended), `mgs` (MGS 3Y, 5Y and 10Y closing yields, BNM open data, posted about 18:30 the same day), `myor`
 (MYOR, BNM open data, posted the next business day). It prints one JSON object: `numbers` (key, label, level, chg or chg_bp, pct, as_of, source,
 url, obs_date, prior_date) and `missing` (key, reason). Each group is fetched on its own, so one failing never
 stops the others. Exit 0 whenever it ran; exit 2 means a bad argument.
 
-    usage: python3 tools/dd_numbers.py [--asof YYYY-MM-DD] [--groups bnm,ust,ecb,jgb,mgs,myor] [--timeout SECONDS]
+    usage: python3 tools/dd_numbers.py [--asof YYYY-MM-DD] [--groups bnm,ust,ecb,bund,jgb,mgs,myor] [--timeout SECONDS]
 
 `--asof` is the newest date to use (default: today in Malaysia). Each row carries `obs_date`, so a writer can
 see which session it describes. BNM publishes the 5pm rates for a date only the next morning (about 09:45),
-so before that the newest BNM rate is the day before. SORA, the BoJ rate, USD/CNY and the Fed funds rate have
-no machine-readable source and stay with the writers.
+so before that the newest BNM rate is the day before. SORA, the DAX, the FTSE 100 and the Fed funds rate
+have no machine-readable source here and stay with the writers.
 
 ## dd_split.py
 The artifact database tool (`db_list` or `db_query` with `as_file` true) saves a whole collection as one

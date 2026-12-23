@@ -19,6 +19,26 @@ ECB_FX = """KEY,FREQ,CURRENCY,TIME_PERIOD,OBS_VALUE
 EXR.D.USD.EUR.SP00.A,D,USD,2026-12-16,1.0704
 EXR.D.USD.EUR.SP00.A,D,USD,2026-12-17,1.0711
 """
+ECB_FX_SGD = """KEY,FREQ,CURRENCY,TIME_PERIOD,OBS_VALUE
+EXR.D.SGD.EUR.SP00.A,D,SGD,2026-12-16,1.3920
+EXR.D.SGD.EUR.SP00.A,D,SGD,2026-12-17,1.3950
+"""
+ECB_FILE = """<?xml version="1.0" encoding="UTF-8"?><g:Envelope xmlns:g="http://www.gesmes.org/xml/2002-08-01"
+ xmlns="http://www.ecb.int/vocabulary/2002-08-01/eurofxref"><Cube>
+<Cube time="2026-12-18"><Cube currency="USD" rate="1.0800"/><Cube currency="SGD" rate="1.4000"/></Cube>
+<Cube time="2026-12-17"><Cube currency="USD" rate="1.0711"/><Cube currency="JPY" rate="172.8"/><Cube currency="SGD" rate="1.3950"/></Cube>
+<Cube time="2026-12-16"><Cube currency="USD" rate="1.0704"/><Cube currency="SGD" rate="1.3920"/></Cube>
+</Cube></g:Envelope>"""
+BUND_CSV = """\ufeff"",BBSSY.D.REN.EUR.A630.000000WT1010.A,BBSSY.D.REN.EUR.A630.000000WT1010.A_FLAGS
+"",Daily yield of the current 10 year federal bond,
+Decimals,2,
+last update,2026-12-22 13:57:56,
+2026-12-18,3.18,
+2026-12-19,.,No value available
+2026-12-20,.,No value available
+2026-12-21,3.20,
+2026-12-22,3.23,
+"""
 ECB_DFR = """KEY,TIME_PERIOD,OBS_VALUE
 FM.B.U2.EUR.4F.KR.DFR.LEV,2026-06-10,2.25
 FM.B.U2.EUR.4F.KR.DFR.LEV,2026-09-16,2.50
@@ -116,7 +136,7 @@ class UstTests(Patched):
 
 class EcbTests(Patched):
     def test_eurusd_and_deposit_rate(self):
-        self.use([("EXR/D.USD.EUR", (200, ECB_FX)), ("FM/B.U2", (200, ECB_DFR))])
+        self.use([("EXR/D.USD.EUR", (200, ECB_FX)), ("EXR/D.SGD.EUR", (200, ECB_FX_SGD)), ("FM/B.U2", (200, ECB_DFR))])
         nums, miss = n.group_ecb(dt.date(2026, 12, 17))
         self.assertEqual(miss, [])
         by = {r["key"]: r for r in nums}
@@ -129,17 +149,58 @@ class EcbTests(Patched):
 
     def test_unchanged_for_the_whole_window(self):
         flat = "KEY,TIME_PERIOD,OBS_VALUE\nX,2024-01-01,2.5\nX,2026-12-17,2.5\n"
-        self.use([("EXR/D.USD.EUR", (200, ECB_FX)), ("FM/B.U2", (200, flat))])
+        self.use([("EXR/D.USD.EUR", (200, ECB_FX)), ("EXR/D.SGD.EUR", (200, ECB_FX_SGD)), ("FM/B.U2", (200, flat))])
         nums, _ = n.group_ecb(dt.date(2026, 12, 17))
         e = {r["key"]: r for r in nums}["ecb"]
         self.assertIsNone(e["chg_bp"])
         self.assertIn("unchanged since at least 1 Jan 2024", e["as_of"])
 
     def test_one_series_failing_keeps_the_other(self):
-        self.use([("EXR/D.USD.EUR", (200, ECB_FX)), ("FM/B.U2", (500, ""))])
+        self.use([("EXR/D.USD.EUR", (200, ECB_FX)), ("EXR/D.SGD.EUR", (200, ECB_FX_SGD)), ("FM/B.U2", (500, ""))])
         nums, miss = n.group_ecb(dt.date(2026, 12, 17))
-        self.assertEqual([r["key"] for r in nums], ["eurusd"])
+        self.assertEqual([r["key"] for r in nums], ["eurusd", "usdsgd"])
         self.assertEqual([m["key"] for m in miss], ["ecb"])
+
+
+    def test_usdsgd_is_the_cross_of_two_ecb_rates(self):
+        self.use([("eurofxref-hist-90d", (200, ECB_FILE)), ("FM/B.U2", (200, ECB_DFR))])
+        nums, miss = n.group_ecb(dt.date(2026, 12, 17))
+        self.assertEqual(miss, [])
+        by = {r["key"]: r for r in nums}
+        r = by["usdsgd"]
+        self.assertEqual((r["level"], r["chg"]), (round(1.3950 / 1.0711, 4), round(round(1.3950 / 1.0711, 4) - round(1.3920 / 1.0704, 4), 4)))
+        self.assertEqual((r["obs_date"], r["prior_date"]), ("2026-12-17", "2026-12-16"))
+        self.assertIn("EUR/SGD 1.3950 \u00f7 EUR/USD 1.0711", r["as_of"])
+        self.assertEqual((by["eurusd"]["level"], by["eurusd"]["chg"]), (1.0711, 0.0007))
+        self.assertFalse(any("EXR/" in u for u in self.fake.calls))  # the file was enough
+
+    def test_ecb_file_down_or_broken_falls_back_to_the_api(self):
+        for resp in (n.SourceError("network error: down"), (200, "<html><p>")):
+            self.use([("eurofxref-hist-90d", resp), ("EXR/D.USD.EUR", (200, ECB_FX)), ("EXR/D.SGD.EUR", (200, ECB_FX_SGD)),
+                      ("FM/B.U2", (200, ECB_DFR))])
+            nums, miss = n.group_ecb(dt.date(2026, 12, 17))
+            self.assertEqual(([r["key"] for r in nums], miss), (["eurusd", "usdsgd", "ecb"], []))
+
+    def test_no_sgd_rate_leaves_only_usdsgd_missing(self):
+        self.use([("EXR/D.USD.EUR", (200, ECB_FX)), ("FM/B.U2", (200, ECB_DFR))])
+        nums, miss = n.group_ecb(dt.date(2026, 12, 17))
+        self.assertEqual([r["key"] for r in nums], ["eurusd", "ecb"])
+        self.assertEqual([m["key"] for m in miss], ["usdsgd"])
+
+
+class BundTests(Patched):
+    def test_latest_yield_skips_days_without_a_value(self):
+        self.use([("bundesbank.de", (200, BUND_CSV))])
+        r = n.group_bund(dt.date(2026, 12, 21))[0][0]
+        self.assertEqual((r["key"], r["level"], r["chg_bp"]), ("bund10", 3.2, 2))
+        self.assertEqual((r["obs_date"], r["prior_date"]), ("2026-12-21", "2026-12-18"))
+        self.assertIn("Mon 21 Dec (set about midday, not a close), vs 3.18% on Fri 18 Dec", r["as_of"])
+
+    def test_no_value_or_blocked_is_missing(self):
+        self.use([("bundesbank.de", (200, "nothing here"))])
+        self.assertEqual(n.group_bund(dt.date(2026, 12, 21))[1][0]["key"], "bund10")
+        self.use([("bundesbank.de", (403, ""))])
+        self.assertEqual([m["key"] for m in n.run(["bund"], dt.date(2026, 12, 21))["missing"]], ["bund10"])
 
 
 class JgbTests(Patched):
@@ -330,7 +391,7 @@ class RunTests(Patched):
     def test_network_error_is_reported_not_raised(self):
         self.use([("", n.SourceError("network error: down"))])
         out = n.run(["ecb"], dt.date(2026, 12, 17))
-        self.assertEqual([m["key"] for m in out["missing"]], ["eurusd", "ecb"])
+        self.assertEqual([m["key"] for m in out["missing"]], ["eurusd", "usdsgd", "ecb"])
 
     def test_output_is_json_and_exit_zero(self):
         self.use([("treasury.gov", (200, UST_CSV))])

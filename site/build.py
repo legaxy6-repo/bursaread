@@ -2,7 +2,7 @@
 """Build the Daily Desk website: plain HTML pages that search engines can read.
 
 Input:  site/data/editions/<date>.json   (Malaysia reads)
-        site/data/reads/<area>-<date>.json (Global, US, China, Japan, Singapore, Europe)
+        site/data/reads/<area>-<date>.json (Global, US, Singapore, Europe; China and Japan until 23 Dec 2026)
         site/data/closes/<date>.json     (closing numbers)
         site/data/checks/<date>-am.json  (the independent check's findings)
         site/config.json                 (domain, newsletter form action)
@@ -40,6 +40,9 @@ AREAS = [
     ("eu", "europe", "Europe", "Europe & UK"),
 ]
 AREA = {a[0]: a for a in AREAS}
+# Reads that are no longer written: no tab and no line on the front page. Their old pages stay, linked from the Archive.
+ENDED = ("cn", "jp")
+CURRENT = [a for a in AREAS if a[0] not in ENDED]
 
 DP = {"usdmyr": 4, "sgdmyr": 4, "cnymyr": 4, "audmyr": 4, "eurmyr": 4, "gbpmyr": 4, "jpymyr100": 4, "dxy": 2,
       "opr": 2, "myor": 2, "klibor3m": 2, "mgs3": 2, "mgs5": 2, "mgs10": 2, "ust2": 2, "ust10": 2, "spread_bp": 0,
@@ -669,7 +672,7 @@ def shell(path, title, desc, body, active, kicker, h1, covers="", live=False, re
     prefix = "../" * depth
     canonical = (f"https://{DOMAIN}/" + path.replace("index.html", "")) if DOMAIN else ""
     tabs = "".join(
-        f'<a href="{E(href(prefix, area_dir(a[0])))}"{" aria-current=\"page\"" if a[0] == active else ""}>{E(a[2])}</a>' for a in AREAS)
+        f'<a href="{E(href(prefix, area_dir(a[0])))}"{" aria-current=\"page\"" if a[0] == active else ""}>{E(a[2])}</a>' for a in CURRENT)
     nav_about = ' aria-current="page"' if active == "about" else ""
     nav_arch = ' aria-current="page"' if active == "archive" else ""
     head = (f"<title>{E(title)}</title>\n"
@@ -775,10 +778,13 @@ def build():
             prefix = "../" * path.count("/")
             if dates:
                 rd = latest[aid]
+                ended = aid in ENDED
                 body = (malaysia_body(rd, prefix) if aid == "my" else area_body(aid, rd, prefix)) + earlier(aid, dates, dates[0], prefix)
+                if ended:
+                    body = f'<p class="dd-state">The daily {E(name)} read has ended. This is the last one, from {E(day(dates[0], True))}.</p>' + body
                 write(path, shell(path, f"{name} market read · {SITE}", s(rd.get("headline")) or TAGLINE, body, aid,
-                                  f"{name} read · latest", day(dates[0], True), covers_line(aid, rd), live=True,
-                                  read_date=dates[0], kind="latest"))
+                                  f"{name} read · " + ("last one" if ended else "latest"), day(dates[0], True), covers_line(aid, rd),
+                                  live=not ended, read_date="" if ended else dates[0], kind="latest"))
             else:
                 write(path, shell(path, f"{name} market read · {SITE}", TAGLINE, '<p class="dd-state">No read yet.</p>', aid, f"{name} read", name))
             urls.append(area_dir(aid))
@@ -786,7 +792,7 @@ def build():
     # home: the Global read plus every area's headline
     gl = latest.get("gl")
     today = ""
-    for aid, slug, tab, name in AREAS[1:]:
+    for aid, slug, tab, name in CURRENT[1:]:
         rd = latest.get(aid)
         if not rd:
             continue
@@ -805,10 +811,10 @@ def build():
 
     # archive
     blocks = ""
-    for aid, slug, tab, name in AREAS:
+    for aid, slug, tab, name in CURRENT + [a for a in AREAS if a[0] in ENDED]:
         dates = sorted(READS[aid], reverse=True)
         if dates:
-            blocks += (f"<section class=\"dd-sec\"><p class=\"dd-eyebrow\">{E(name)}</p><ul>"
+            blocks += (f"<section class=\"dd-sec\"><p class=\"dd-eyebrow\">{E(name)}{' (ended)' if aid in ENDED else ''}</p><ul>"
                        + "".join(f'<li><a href="{E(href("../", read_dir(aid, d)))}">{E(day(d))}</a></li>' for d in dates) + "</ul></section>")
     write("archive/index.html", shell("archive/index.html", f"Archive · {SITE}", "Every daily read, by area and date.",
                                       f'<div class="dd-archive">{blocks or "<p class=dd-state>No reads yet.</p>"}</div>', "archive", "Archive", "Every read, by date"))
@@ -816,7 +822,7 @@ def build():
 
     # about / methodology
     about = """<div class="dd-prose">
-<p>Daily Desk summarises the world's markets each business day for readers new to finance, and explains what the moves mean for Malaysia: the ringgit, Malaysian rates and Bursa.</p>
+<p>Daily Desk summarises the world's markets each business day for readers new to finance, and explains what the moves mean for Malaysia: the ringgit, Malaysian rates and Bursa. It covers Malaysia, the United States, Singapore and Europe &amp; UK. News from other markets appears when it moves one of these.</p>
 <h3>Sources</h3>
 <ul><li>Malaysia: Bernama, The Star, The Edge, NST, FMT, Business Today, Malay Mail, Bank Negara Malaysia, DOSM, Bursa Malaysia, the Securities Commission.</li>
 <li>Abroad: AP, Reuters, CNBC, FT, WSJ, Bloomberg, Nikkei Asia, SCMP, The Business Times, and central banks and statistics offices.</li>

@@ -51,9 +51,14 @@ class ExpectTests(unittest.TestCase):
     def test_unreadable_file_counts_as_missing(self):
         with tempfile.TemporaryDirectory() as r:
             full_am(r)
-            with open(os.path.join(r, "reads", "cn-{}.json".format(D)), "w") as fh:
+            with open(os.path.join(r, "reads", "sg-{}.json".format(D)), "w") as fh:
                 fh.write("{not json")
-            self.assertEqual(dd_expect.missing(r, D, "am"), ["reads/cn-" + D])
+            self.assertEqual(dd_expect.missing(r, D, "am"), ["reads/sg-" + D])
+
+    def test_ended_china_and_japan_reads_are_not_expected(self):
+        with tempfile.TemporaryDirectory() as r:
+            m = dd_expect.missing(r, D, "am")
+            self.assertEqual([x for x in m if x.startswith("reads/")], ["reads/{}-{}".format(a, D) for a in ("us", "sg", "eu", "gl")])
 
     def test_us_mode_needs_the_us_open_block(self):
         with tempfile.TemporaryDirectory() as r:

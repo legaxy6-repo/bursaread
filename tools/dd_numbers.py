@@ -4,7 +4,9 @@
 Groups (each is fetched independently; one failing never stops the others):
   bnm  ringgit rates (USD, SGD, CNY, AUD, EUR, GBP, JPY per 100) and the OPR, from BNM's Open API
   ust  UST 2Y and 10Y from the US Treasury's daily par yield curve
-  ecb  EUR/USD reference rate and the ECB deposit facility rate, from the ECB data portal
+  ecb  EUR/USD reference rate, USD/SGD worked out from two ECB reference rates, and the ECB deposit facility
+       rate, from the ECB data portal
+  bund Bund 10Y: the Bundesbank's daily yield on the current 10-year federal bond
   jgb  JGB 10Y from Japan's Ministry of Finance
   mgs  MGS 3Y, 5Y and 10Y benchmark closing yields, from BNM's open data (posted about 18:30 the same day)
   myor MYOR, from BNM's open data (a day's rate is posted the next business day)
@@ -22,12 +24,13 @@ import json
 import sys
 import urllib.error
 import urllib.request
+import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 
 UA = "curl/8.5.0"  # the same client string dd_rules.py uses; BNM's firewall refuses unknown ones
 DAYS = ("Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun")
 MONTHS = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
-GROUPS = ("bnm", "ust", "ecb", "jgb", "mgs", "myor")
+GROUPS = ("bnm", "ust", "ecb", "bund", "jgb", "mgs", "myor")
 _CFG = {"timeout": 20}
 
 BNM_API = "https://api.bnm.gov.my/public"
@@ -38,9 +41,13 @@ BNM_CURRENCIES = (("USD", "usdmyr", "USD/MYR", 1), ("SGD", "sgdmyr", "SGD/MYR", 
 BNM_LOOKBACK = 7  # days to walk back to the latest published rate, and again to the one before it
 
 UST_BASE = "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/"
+ECB_FX_FILE = "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml"  # tried first: the API often times out
 ECB_API = "https://data-api.ecb.europa.eu/service/data/"
 ECB_FX_PAGE = "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+ECB_ALL_FX_PAGE = "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
 ECB_RATES_PAGE = "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+BUND_API = "https://api.statistiken.bundesbank.de/rest/data/BBSSY/D.REN.EUR.A630.000000WT1010.A?format=csv&lang=en"
+BUND_LINK = BUND_API + "&lastNObservations=10"  # opens for anyone and states the figure
 JGB_URL = "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv"
 JGB_ALL_URL = "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/historical/jgbcme_all.csv"
 
@@ -268,13 +275,76 @@ def parse_ecb(text):
     return out
 
 
+def parse_ecb_file(text):
+    """-> {"USD": [(date, rate per euro)], "SGD": [...]} oldest first, from the ECB's 90-day reference rate file."""
+    out = {"USD": [], "SGD": []}
+    try:
+        root = ET.fromstring(text.encode("utf-8"))
+    except ET.ParseError as e:
+        raise SourceError("the ECB rate file could not be read: {}".format(e))
+    for day in root.iter():
+        if not day.get("time"):
+            continue
+        for c in day:
+            if c.get("currency") in out:
+                try:
+                    out[c.get("currency")].append((dt.date.fromisoformat(day.get("time")), float(c.get("rate"))))
+                except (TypeError, ValueError):
+                    continue
+    for s in out.values():
+        s.sort(key=lambda r: r[0])
+    return out
+
+
+def ecb_fx(asof):
+    """USD and SGD per euro up to asof: from the ECB's rate file, or from its API when the file can't be used."""
+    try:
+        out = {k: [r for r in s if r[0] <= asof] for k, s in parse_ecb_file(get_ok(ECB_FX_FILE)).items()}
+        if all(len(s) > 1 for s in out.values()):
+            return out
+    except SourceError:
+        pass
+    out = {}
+    for code in ("USD", "SGD"):
+        url = ECB_API + "EXR/D.{}.EUR.SP00.A?lastNObservations=5&endPeriod={}&format=csvdata".format(code, asof.isoformat())
+        try:
+            out[code] = parse_ecb(get_ok(url))
+        except SourceError as e:
+            out[code] = e
+    return out
+
+
+def series(fx, code):
+    s = fx[code]
+    if isinstance(s, SourceError):
+        raise s
+    if not s:
+        raise SourceError("the ECB returned no EUR/{} observations".format(code))
+    return s
+
+
+def usdsgd_row(fx):
+    """USD/SGD as a cross rate: SGD per euro divided by USD per euro, both ECB reference rates of the same day."""
+    usd = dict(series(fx, "USD"))
+    both = [(d, sgd, usd[d]) for d, sgd in series(fx, "SGD") if usd.get(d)]
+    if not both:
+        raise SourceError("the ECB returned no day with both a SGD and a USD rate")
+    d0, sgd0, usd0 = both[-1]
+    l0 = round(sgd0 / usd0, 4)
+    d1, l1 = (both[-2][0], round(both[-2][1] / both[-2][2], 4)) if len(both) > 1 else (None, None)
+    chg, pct = move(l0, l1)
+    return {"key": "usdsgd", "label": "USD/SGD", "level": l0, "chg": chg, "pct": pct,
+            "obs_date": d0.isoformat(), "prior_date": d1.isoformat() if d1 else None,
+            "as_of": "Worked out from ECB reference rates, {} (EUR/SGD {:.4f} \u00f7 EUR/USD {:.4f})".format(
+                day_label(d0), sgd0, usd0),
+            "source": "ECB", "url": ECB_ALL_FX_PAGE}
+
+
 def group_ecb(asof):
     numbers, missing = [], []
+    fx = ecb_fx(asof)
     try:
-        url = ECB_API + "EXR/D.USD.EUR.SP00.A?lastNObservations=5&endPeriod={}&format=csvdata".format(asof.isoformat())
-        s = parse_ecb(get_ok(url))
-        if not s:
-            raise SourceError("the ECB returned no EUR/USD observations")
+        s = series(fx, "USD")
         d0, l0 = s[-1]
         d1, l1 = s[-2] if len(s) > 1 else (None, None)
         chg, pct = move(l0, l1)
@@ -283,6 +353,10 @@ def group_ecb(asof):
                         "as_of": "ECB reference rate, {}".format(day_label(d0)), "source": "ECB", "url": ECB_FX_PAGE})
     except SourceError as e:
         missing.append({"key": "eurusd", "reason": str(e)})
+    try:
+        numbers.append(usdsgd_row(fx))
+    except SourceError as e:
+        missing.append({"key": "usdsgd", "reason": str(e)})
     try:
         start = asof - dt.timedelta(days=3 * 365)
         url = ECB_API + "FM/B.U2.EUR.4F.KR.DFR.LEV?startPeriod={}&endPeriod={}&format=csvdata".format(
@@ -310,6 +384,34 @@ def group_ecb(asof):
     except SourceError as e:
         missing.append({"key": "ecb", "reason": str(e)})
     return numbers, missing
+
+
+# ---------- Bundesbank ----------
+def parse_bund(text):
+    """-> [(date, yield)] oldest first; the notes above the figures and days without a value are skipped."""
+    out = []
+    for r in csv.reader(io.StringIO(text)):
+        try:
+            out.append((dt.date.fromisoformat(r[0].strip()), float(r[1])))
+        except (IndexError, ValueError):
+            continue
+    out.sort(key=lambda r: r[0])
+    return out
+
+
+def group_bund(asof):
+    url = BUND_API + "&startPeriod={}&endPeriod={}".format((asof - dt.timedelta(days=21)).isoformat(), asof.isoformat())
+    s = [r for r in parse_bund(get_ok(url)) if r[0] <= asof]
+    if not s:
+        return [], [{"key": "bund10", "reason": "no Bund 10Y value on or before {}".format(asof.isoformat())}]
+    d0, l0 = s[-1]
+    d1, l1 = s[-2] if len(s) > 1 else (None, None)
+    as_of = "Bundesbank daily yield, {} (set about midday, not a close)".format(day_label(d0))
+    if d1:
+        as_of += ", vs {:.2f}% on {}".format(l1, day_label(d1))
+    return [{"key": "bund10", "label": "Bund 10Y", "level": l0, "unit": "%", "chg_bp": bp(l0, l1),
+             "obs_date": d0.isoformat(), "prior_date": d1.isoformat() if d1 else None, "as_of": as_of,
+             "source": "Bundesbank", "url": BUND_LINK}], []
 
 
 # ---------- Japan MOF ----------
@@ -419,10 +521,10 @@ def group_myor(asof):
 
 
 # ---------- run ----------
-RUNNERS = {"bnm": group_bnm, "ust": group_ust, "ecb": group_ecb, "jgb": group_jgb,
+RUNNERS = {"bnm": group_bnm, "ust": group_ust, "ecb": group_ecb, "bund": group_bund, "jgb": group_jgb,
            "mgs": group_mgs, "myor": group_myor}
 GROUP_KEYS = {"bnm": [c[1] for c in BNM_CURRENCIES] + ["opr"], "ust": ["ust2", "ust10"],
-              "ecb": ["eurusd", "ecb"], "jgb": ["jgb10"],
+              "ecb": ["eurusd", "usdsgd", "ecb"], "bund": ["bund10"], "jgb": ["jgb10"],
               "mgs": ["mgs3", "mgs5", "mgs10"], "myor": ["myor"]}
 
 
