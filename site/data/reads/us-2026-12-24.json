@@ -1,0 +1,239 @@
+{
+  "area": "us",
+  "calendar": [
+    {
+      "event": "NYSE early close for Christmas Eve (13:00 ET Thursday)",
+      "region": "US",
+      "source": "NYSE",
+      "time_myt": "Fri 25 Dec, 02:00",
+      "url": "https://www.nyse.com/trade/hours-calendars",
+      "why": "A half-day with thin trading; only a large move would change the picture."
+    },
+    {
+      "event": "FOMC minutes",
+      "region": "US",
+      "source": "Federal Reserve",
+      "time_myt": "Thu 31 Dec, 03:00",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
+      "why": "Signs that officials want to move again soon would back January hike bets and lift yields and the dollar."
+    }
+  ],
+  "corrections": [
+    {
+      "now": "The check found the unrounded maths gives 3.27%; 3.3% was the rounded figure.",
+      "source": "",
+      "url": "",
+      "was": "WTI rose 3.3% on Tue 22 Dec.",
+      "where": "US read, 23 Dec"
+    }
+  ],
+  "covers": "NYSE Wed 23 Dec close",
+  "date": "2026-12-24",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "status": "building",
+      "text": "Trump is weighing whether to veto the chip-curb bill that Congress passed, and has voiced concern about its effect on chip companies, the economy and US-China ties.",
+      "title": "US chip export curbs on China",
+      "url": "https://www.businesstimes.com.sg/international/us-china-extend-trade-truce-6-months-bessent-says"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "status": "fading",
+      "text": "Oil settled more than 3% lower after Trump ruled out immediate military action against Iran; a firmer dollar and higher US crude stocks added pressure.",
+      "title": "Middle East oil supply risk",
+      "url": "https://www.channelnewsasia.com/business/oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran-6733076"
+    },
+    {
+      "kind": "reported",
+      "source": "US Treasury",
+      "status": "building",
+      "text": "The 10-year Treasury yield edged up 1bp to 5.03% and the 2-year 1bp to 4.86%.",
+      "title": "Yields near 5%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    }
+  ],
+  "for_malaysia": "The chip rebound and a longer US-China truce help sentiment for Bursa's technology names, but stronger odds of a January Fed hike and a 10-year yield above 5% keep rate pressure on the ringgit and MGS. Cheaper oil takes some support from Bursa's oil and gas names.",
+  "gaps": [],
+  "headline": "Wall Street rebounded as Nvidia led chipmakers, even though firm inflation data added to bets on more Fed rate hikes.",
+  "numbers": [
+    {
+      "as_of": "Wed 23 Dec close",
+      "chg": 60.37,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7378.44,
+      "pct": 0.82,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-wall-street-ends-higher-nvidia-trade-choppy-inflation-data-spurs-caution"
+    },
+    {
+      "as_of": "Wed 23 Dec close",
+      "chg": 282.98,
+      "key": "nasdaq",
+      "label": "Nasdaq",
+      "level": 25028.96,
+      "pct": 1.14,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-wall-street-ends-higher-nvidia-trade-choppy-inflation-data-spurs-caution"
+    },
+    {
+      "as_of": "Wed 23 Dec close",
+      "chg": 325.23,
+      "key": "dow",
+      "label": "Dow",
+      "level": 50106.46,
+      "pct": 0.65,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-wall-street-ends-higher-nvidia-trade-choppy-inflation-data-spurs-caution"
+    },
+    {
+      "as_of": "Wed 23 Dec par yield curve, vs 4.85% on Tue 22 Dec",
+      "chg_bp": 1,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.86,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Wed 23 Dec par yield curve, vs 5.02% on Tue 22 Dec",
+      "chg_bp": 1,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 5.03,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Wed 23 Dec, reported 23:17 MYT, intraday",
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 106.35,
+      "pct": 0.24,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/dollar-gains-inflation-growth-data-back-fed-hike-bets-6733936"
+    },
+    {
+      "as_of": "Target range 4 to 4-1/4% since the 25bp hike on 9 Dec",
+      "chg_bp": 25,
+      "key": "fedfunds",
+      "label": "Fed funds target, upper bound",
+      "level": 4.25,
+      "source": "Federal Reserve",
+      "unit": "%",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "as_of": "Wed 23 Dec settlement",
+      "chg": -3.05,
+      "key": "wti",
+      "label": "WTI (US$/bbl)",
+      "level": 81.29,
+      "pct": -3.62,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran-6733076"
+    }
+  ],
+  "numbers_note": "The Nasdaq's 1.1% rise and oil's 3%-plus drop passed the desk's filter; Treasury yields barely moved despite the firm data.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The S&P 500 rose 0.8% to 7,378.44, the Nasdaq 1.1% to 25,028.96 and the Dow 0.7% to 50,106.46, led by chipmakers with Nvidia up 4.4%; trading was choppy as the inflation reading reinforced bets on more Fed tightening next year.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-wall-street-ends-higher-nvidia-trade-choppy-inflation-data-spurs-caution"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "Headline PCE inflation was 3.8% in the year to November against 3.7% expected, and new jobless claims were 181,000 against 190,000 expected.",
+      "url": "https://www.businesstimes.com.sg/international/us-stock-futures-pare-gains-after-economic-data"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "Fed funds futures now price an 85% chance of a January rate hike, up from about 83% before the data.",
+      "url": "https://www.channelnewsasia.com/business/dollar-gains-inflation-growth-data-back-fed-hike-bets-6733936"
+    },
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "text": "The US and China will extend their trade truce by six months to 10 Jul 2027, Treasury Secretary Scott Bessent said.",
+      "url": "https://www.businesstimes.com.sg/international/us-china-extend-trade-truce-6-months-bessent-says"
+    },
+    {
+      "kind": "reported",
+      "source": "BEA",
+      "text": "The US economy grew at a 4.3% annual rate in the third quarter, up from 2.2% in the second, in the third estimate.",
+      "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+    }
+  ],
+  "published_at": "2026-12-24T06:48:20+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 24 Dec, 06:44",
+      "title": "US and China to extend trade truce",
+      "url": "https://www.businesstimes.com.sg/international/us-china-extend-trade-truce-6-months-bessent-says"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "05:59",
+      "title": "Wall Street ends higher on Nvidia",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-wall-street-ends-higher-nvidia-trade-choppy-inflation-data-spurs-caution"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Wed 23 Dec, 23:17",
+      "title": "Dollar gains on data and Fed hike bets",
+      "url": "https://www.channelnewsasia.com/business/dollar-gains-inflation-growth-data-back-fed-hike-bets-6733936"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Wed 23 Dec, 22:16",
+      "title": "US futures pare gains after data",
+      "url": "https://www.businesstimes.com.sg/international/us-stock-futures-pare-gains-after-economic-data"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Wed 23 Dec",
+      "title": "Oil settles more than 3% lower",
+      "url": "https://www.channelnewsasia.com/business/oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran-6733076"
+    },
+    {
+      "outlet": "BEA",
+      "time_myt": "Wed 23 Dec",
+      "title": "Third-quarter GDP, third estimate",
+      "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Wed 23 Dec",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "Wed 9 Dec",
+      "title": "FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "outlet": "NYSE",
+      "time_myt": "",
+      "title": "Holiday trading hours",
+      "url": "https://www.nyse.com/trade/hours-calendars"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "",
+      "title": "Calendar",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    }
+  ],
+  "v": 1
+}

@@ -1,0 +1,108 @@
+{
+  "area": "sg",
+  "calendar": [],
+  "corrections": [
+    {
+      "now": "The check found the story was published on Mon 21 Dec, before that session, and the line did not say so.",
+      "source": "The Straits Times",
+      "url": "https://www.straitstimes.com/business/companies-markets/singapore-inflation-outlook-in-focus-banks-under-pressure",
+      "was": "MAS-surveyed economists expect 1.9% inflation in 2027, cited as part of 22 Dec's news.",
+      "where": "Singapore read, 23 Dec"
+    },
+    {
+      "now": "The check found the story was from Mon 21 Dec, unlabelled, and an inspector had already been named on Sun 20 Dec.",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/singapore/megaspeed-agc-shanmugam-inspector-chips-6725761",
+      "was": "The government is appointing an inspector to examine Megaspeed and related firms.",
+      "where": "Singapore read, 23 Dec"
+    }
+  ],
+  "covers": "SGX Wed 23 Dec close",
+  "date": "2026-12-24",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "status": "new",
+      "text": "OCBC's Selena Ling said the price rises were somewhat more widespread than in October, but does not expect MAS to adjust policy in January.",
+      "title": "Inflation and MAS policy",
+      "url": "https://www.straitstimes.com/business/economy/singapores-core-inflation-rose-to-1-9-in-november"
+    }
+  ],
+  "for_malaysia": "A Singapore inflation surprise matters mainly through the currency: if MAS holds as economists expect, it should not by itself move the Singdollar much against the ringgit. Firmer bank shares are a mild positive for regional financial sentiment.",
+  "gaps": [
+    "SORA not confirmed"
+  ],
+  "headline": "The Straits Times Index rose 0.5% to 4,806.12 as all three local banks gained, while core inflation came in above forecasts.",
+  "numbers": [
+    {
+      "as_of": "Wed 23 Dec close",
+      "chg": 22.1,
+      "key": "sti",
+      "label": "Straits Times Index",
+      "level": 4806.12,
+      "pct": 0.46,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-rise-banks-gain-sti-0-5"
+    },
+    {
+      "as_of": "Worked out from ECB reference rates, Wed 23 Dec (EUR/SGD 1.3894 ÷ EUR/USD 1.0678)",
+      "chg": 0.0001,
+      "key": "usdsgd",
+      "label": "USD/SGD",
+      "level": 1.3012,
+      "pct": 0.01,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    }
+  ],
+  "numbers_note": "The STI's 0.5% gain and a flat Singapore dollar are noise; the inflation surprise is the thing worth reading.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The STI rose 22.1 points, or 0.5%, to 4,806.12; DBS gained 0.6%, OCBC 0.5% and UOB 0.6%, and Seatrium led the index with a 7.4% jump.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-rise-banks-gain-sti-0-5"
+    },
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "text": "Core inflation rose to 1.9% in November from 1.5% in October, mainly on services and food, and headline inflation climbed to 2.3% from 1.9%.",
+      "url": "https://www.straitstimes.com/business/economy/singapores-core-inflation-rose-to-1-9-in-november"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The 1.9% core reading beat the 1.7% median forecast in a Bloomberg poll, but economists largely still expect MAS to leave policy unchanged in the near term.",
+      "url": "https://www.businesstimes.com.sg/singapore/economists-reiterate-mas-hold-call-after-november-core-inflation-beats-expectations"
+    }
+  ],
+  "published_at": "2026-12-24T06:48:20+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Wed 23 Dec, 18:40",
+      "title": "Economists keep MAS hold call",
+      "url": "https://www.businesstimes.com.sg/singapore/economists-reiterate-mas-hold-call-after-november-core-inflation-beats-expectations"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Wed 23 Dec, 18:22",
+      "title": "STI up as banks gain",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-rise-banks-gain-sti-0-5"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Wed 23 Dec, 13:25",
+      "title": "Core inflation rises to 1.9%",
+      "url": "https://www.straitstimes.com/business/economy/singapores-core-inflation-rose-to-1-9-in-november"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Wed 23 Dec",
+      "title": "Euro reference rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    }
+  ],
+  "v": 1
+}

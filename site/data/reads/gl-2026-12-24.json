@@ -1,0 +1,272 @@
+{
+  "area": "gl",
+  "calendar": [
+    {
+      "event": "London market early close",
+      "region": "UK",
+      "source": "London Stock Exchange",
+      "time_myt": "Thu 24 Dec, 20:30",
+      "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+      "why": "Thin holiday trading; small moves mean little."
+    },
+    {
+      "event": "NYSE early close for Christmas Eve",
+      "region": "US",
+      "source": "NYSE",
+      "time_myt": "Fri 25 Dec, 02:00",
+      "url": "https://www.nyse.com/trade/hours-calendars",
+      "why": "A half-day; only a large move would change the picture."
+    },
+    {
+      "event": "Malaysia External Trade: Nov 2026",
+      "region": "MY",
+      "source": "DOSM",
+      "time_myt": "Mon 28 Dec, 12:00",
+      "url": "https://open.dosm.gov.my/publications/upcoming",
+      "why": "Shows whether export demand, including electronics, is holding up."
+    },
+    {
+      "event": "FOMC minutes",
+      "region": "US",
+      "source": "Federal Reserve",
+      "time_myt": "Thu 31 Dec, 03:00",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
+      "why": "A push for another early move would lift yields and the dollar."
+    }
+  ],
+  "corrections": [
+    {
+      "now": "The check found the unrounded maths gives 3.63%; 3.6% was the rounded figure.",
+      "source": "",
+      "url": "",
+      "was": "Brent rose 3.6% on Tue 22 Dec.",
+      "where": "Global read, 23 Dec"
+    }
+  ],
+  "covers": "All areas: US, Europe and Singapore Wed 23 Dec",
+  "date": "2026-12-24",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "status": "building",
+      "text": "The truce is being extended while Trump weighs whether to veto the chip export bill.",
+      "title": "US-China chips and trade",
+      "url": "https://www.businesstimes.com.sg/international/us-china-extend-trade-truce-6-months-bessent-says"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "status": "building",
+      "text": "Futures price an 85% chance of a January hike after the latest data.",
+      "title": "Fed rate hikes",
+      "url": "https://www.channelnewsasia.com/business/dollar-gains-inflation-growth-data-back-fed-hike-bets-6733936"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "status": "fading",
+      "text": "Oil settled more than 3% lower after Trump ruled out immediate military action against Iran.",
+      "title": "Oil and Middle East risk",
+      "url": "https://www.channelnewsasia.com/business/oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran-6733076"
+    }
+  ],
+  "for_malaysia": "Firmer global shares and a longer US-China truce are a mild support for Bursa, especially technology. Higher odds of a January Fed hike keep pressure on the ringgit and MGS, and cheaper oil is a drag on energy earnings.",
+  "gaps": [],
+  "headline": "Stocks rose in the US, Europe and Singapore as chip shares rebounded and oil fell, even as US data added to rate-hike bets.",
+  "numbers": [
+    {
+      "as_of": "Wed 23 Dec close",
+      "chg": 60.37,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7378.44,
+      "pct": 0.82,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-wall-street-ends-higher-nvidia-trade-choppy-inflation-data-spurs-caution"
+    },
+    {
+      "as_of": "Wed 23 Dec close",
+      "chg": 6.53,
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 657.07,
+      "pct": 1,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-shares-extend-winning-run-defence-sector-leads-broad-based-gains"
+    },
+    {
+      "as_of": "Wed 23 Dec close",
+      "chg": 22.1,
+      "key": "sti",
+      "label": "Straits Times Index",
+      "level": 4806.12,
+      "pct": 0.46,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-rise-banks-gain-sti-0-5"
+    },
+    {
+      "as_of": "Wed 23 Dec par yield curve, vs 5.02% on Tue 22 Dec",
+      "chg_bp": 1,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 5.03,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Wed 23 Dec, reported 23:17 MYT, intraday",
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 106.35,
+      "pct": 0.24,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/dollar-gains-inflation-growth-data-back-fed-hike-bets-6733936"
+    },
+    {
+      "as_of": "Wed 23 Dec settlement",
+      "chg": -3.25,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": 90.65,
+      "pct": -3.46,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran-6733076"
+    },
+    {
+      "as_of": "Spot, about 06:46 MYT Thu 24 Dec, intraday",
+      "key": "gold",
+      "label": "Gold (US$/oz)",
+      "level": 3625.82,
+      "source": "Alpha Vantage",
+      "url": null
+    }
+  ],
+  "numbers_note": "The Stoxx 600's 1% gain and Brent's 3%-plus fall passed the desk's filter; the S&P 500, STI, yields and dollar moved less.",
+  "points": [
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "Wall Street rebounded, with the S&P 500 up 0.8% and the Nasdaq up 1.1% as Nvidia led chipmakers higher.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-wall-street-ends-higher-nvidia-trade-choppy-inflation-data-spurs-caution"
+    },
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "BEA",
+      "text": "US PCE prices, the Fed's preferred inflation gauge, rose 3.8% in the year to November.",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    },
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "Bloomberg (via The Business Times)",
+      "text": "The US and China will extend their trade truce by six months to 10 Jul 2027, Bessent said.",
+      "url": "https://www.businesstimes.com.sg/international/us-china-extend-trade-truce-6-months-bessent-says"
+    },
+    {
+      "area": "eu",
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "Europe's Stoxx 600 rose 1% to its highest since 9 Dec as falling oil prices boosted sentiment.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-shares-extend-winning-run-defence-sector-leads-broad-based-gains"
+    },
+    {
+      "area": "sg",
+      "kind": "reported",
+      "source": "The Straits Times",
+      "text": "Singapore's core inflation rose to 1.9% in November from 1.5% in October.",
+      "url": "https://www.straitstimes.com/business/economy/singapores-core-inflation-rose-to-1-9-in-november"
+    }
+  ],
+  "published_at": "2026-12-24T06:48:20+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 24 Dec, 06:44",
+      "title": "US and China to extend trade truce",
+      "url": "https://www.businesstimes.com.sg/international/us-china-extend-trade-truce-6-months-bessent-says"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "05:59",
+      "title": "Wall Street ends higher on Nvidia",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-wall-street-ends-higher-nvidia-trade-choppy-inflation-data-spurs-caution"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Wed 23 Dec, 23:17",
+      "title": "Dollar gains on data and Fed hike bets",
+      "url": "https://www.channelnewsasia.com/business/dollar-gains-inflation-growth-data-back-fed-hike-bets-6733936"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Wed 23 Dec, 22:16",
+      "title": "US futures pare gains after data",
+      "url": "https://www.businesstimes.com.sg/international/us-stock-futures-pare-gains-after-economic-data"
+    },
+    {
+      "outlet": "BEA",
+      "time_myt": "Wed 23 Dec",
+      "title": "Personal income and outlays, November",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "06:07",
+      "title": "European shares extend winning run",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-shares-extend-winning-run-defence-sector-leads-broad-based-gains"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Wed 23 Dec, 13:25",
+      "title": "Core inflation rises to 1.9%",
+      "url": "https://www.straitstimes.com/business/economy/singapores-core-inflation-rose-to-1-9-in-november"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Wed 23 Dec, 18:22",
+      "title": "STI up as banks gain",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-rise-banks-gain-sti-0-5"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Wed 23 Dec",
+      "title": "Oil settles more than 3% lower",
+      "url": "https://www.channelnewsasia.com/business/oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran-6733076"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Wed 23 Dec",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "London Stock Exchange",
+      "time_myt": "",
+      "title": "Business days calendar",
+      "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days"
+    },
+    {
+      "outlet": "NYSE",
+      "time_myt": "",
+      "title": "Holiday trading hours",
+      "url": "https://www.nyse.com/trade/hours-calendars"
+    },
+    {
+      "outlet": "DOSM",
+      "time_myt": "",
+      "title": "Release calendar",
+      "url": "https://open.dosm.gov.my/publications/upcoming"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "",
+      "title": "Calendar",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    }
+  ],
+  "v": 1
+}

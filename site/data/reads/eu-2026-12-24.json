@@ -1,0 +1,166 @@
+{
+  "area": "eu",
+  "calendar": [
+    {
+      "event": "London market early close (from 12:30 London time)",
+      "region": "UK",
+      "source": "London Stock Exchange",
+      "time_myt": "Thu 24 Dec, 20:30",
+      "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days",
+      "why": "Volumes will be thin, so small moves mean little."
+    }
+  ],
+  "corrections": [],
+  "covers": "Europe Wed 23 Dec session (DAX and FTSE 100 closes not confirmed)",
+  "date": "2026-12-24",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "ECB",
+      "status": "fading",
+      "text": "The ECB's deposit rate rose to 2.75% from 2.50% with effect from 23 Dec.",
+      "title": "ECB hike takes effect",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    }
+  ],
+  "for_malaysia": "Europe's day has little direct effect on Malaysia. The one link is sentiment and trade: a steadier ASML suggests less immediate worry about the chip-equipment chain that Malaysian suppliers sit in, though the US bill is still unresolved.",
+  "gaps": [
+    "DAX and FTSE 100 closes not confirmed",
+    "UK 10-year yield not confirmed"
+  ],
+  "headline": "European shares rose a fifth day to their highest since 9 Dec as cheaper oil lifted sentiment in thin holiday trading.",
+  "numbers": [
+    {
+      "as_of": "Wed 23 Dec close",
+      "chg": 6.53,
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 657.07,
+      "pct": 1,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-shares-extend-winning-run-defence-sector-leads-broad-based-gains"
+    },
+    {
+      "as_of": "ECB reference rate, Wed 23 Dec",
+      "chg": -0.0012,
+      "key": "eurusd",
+      "label": "EUR/USD",
+      "level": 1.0678,
+      "pct": -0.11,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+    },
+    {
+      "as_of": "Wed 23 Dec, reported 23:17 MYT, intraday",
+      "key": "gbpusd",
+      "label": "GBP/USD",
+      "level": 1.2749,
+      "pct": -0.32,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/dollar-gains-inflation-growth-data-back-fed-hike-bets-6733936"
+    },
+    {
+      "as_of": "Bundesbank daily yield, Wed 23 Dec (set about midday, not a close), vs 3.23% on Tue 22 Dec",
+      "chg_bp": 1,
+      "key": "bund10",
+      "label": "Bund 10Y",
+      "level": 3.24,
+      "source": "Bundesbank",
+      "unit": "%",
+      "url": "https://api.statistiken.bundesbank.de/rest/data/BBSSY/D.REN.EUR.A630.000000WT1010.A?format=csv&lang=en&lastNObservations=10"
+    },
+    {
+      "as_of": "ECB deposit facility rate, in force since 23 Dec 2026 (+25bp)",
+      "chg_bp": 25,
+      "key": "ecb",
+      "label": "ECB deposit rate",
+      "level": 2.75,
+      "source": "ECB",
+      "unit": "%",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Decision Thu 17 Dec, held 5-4",
+      "chg_bp": 0,
+      "key": "boe",
+      "label": "BoE Bank Rate",
+      "level": 4,
+      "source": "Bank of England",
+      "unit": "%",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+    }
+  ],
+  "numbers_note": "The Stoxx 600's 1% rise just meets the desk's filter; currencies and the Bund yield barely moved.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The Stoxx 600 rose 1% to 657.07, its highest since 9 Dec and a fifth straight gain, as falling oil prices boosted sentiment; Germany's DAX reached a five-week high and ASML rose 0.7%.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-shares-extend-winning-run-defence-sector-leads-broad-based-gains"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "Altria and Japan Tobacco raised their joint cash bid for Imperial Brands to £30.06 billion, calling it final; Imperial shares were up 7.4% intraday at 22:53 MYT.",
+      "url": "https://www.channelnewsasia.com/business/altria-japan-tobacco-lift-imperial-bid-38-billion-final-offer-6734361"
+    },
+    {
+      "kind": "reported",
+      "source": "Bundesbank",
+      "text": "Germany's 10-year Bund yield was 3.24% on Wednesday against 3.23% on Tuesday, a move too small to matter.",
+      "url": "https://api.statistiken.bundesbank.de/rest/data/BBSSY/D.REN.EUR.A630.000000WT1010.A?format=csv&lang=en&lastNObservations=10"
+    }
+  ],
+  "published_at": "2026-12-24T06:48:20+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "06:07",
+      "title": "European shares extend winning run",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-shares-extend-winning-run-defence-sector-leads-broad-based-gains"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Wed 23 Dec, 23:17",
+      "title": "Dollar gains, sterling weaker",
+      "url": "https://www.channelnewsasia.com/business/dollar-gains-inflation-growth-data-back-fed-hike-bets-6733936"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Wed 23 Dec, 21:31",
+      "title": "Raised bid for Imperial Brands",
+      "url": "https://www.channelnewsasia.com/business/altria-japan-tobacco-lift-imperial-bid-38-billion-final-offer-6734361"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Wed 23 Dec",
+      "title": "Key interest rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Wed 23 Dec",
+      "title": "EUR/USD reference rate",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+    },
+    {
+      "outlet": "Bundesbank",
+      "time_myt": "Wed 23 Dec",
+      "title": "10-year Bund yield",
+      "url": "https://api.statistiken.bundesbank.de/rest/data/BBSSY/D.REN.EUR.A630.000000WT1010.A?format=csv&lang=en&lastNObservations=10"
+    },
+    {
+      "outlet": "Bank of England",
+      "time_myt": "Thu 17 Dec",
+      "title": "December policy summary",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+    },
+    {
+      "outlet": "London Stock Exchange",
+      "time_myt": "",
+      "title": "Business days calendar",
+      "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days"
+    }
+  ],
+  "v": 1
+}

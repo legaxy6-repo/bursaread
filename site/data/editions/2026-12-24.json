@@ -1,0 +1,545 @@
+{
+  "bursa_date": "2026-12-23",
+  "calendar": [
+    {
+      "event": "NYSE early close for Christmas Eve",
+      "region": "US",
+      "source": "NYSE",
+      "time_myt": "Fri 25 Dec, 02:00",
+      "url": "https://www.nyse.com/trade/hours-calendars",
+      "why": "Thin trade means small moves in US stocks and the dollar say little."
+    },
+    {
+      "event": "Malaysia external trade, November",
+      "region": "MY",
+      "source": "DOSM",
+      "time_myt": "Mon 28 Dec, 12:00",
+      "url": "https://open.dosm.gov.my/publications/upcoming",
+      "why": "Strong electronics exports would support demand for ringgit; a sharp slowdown would remove a key cushion."
+    },
+    {
+      "event": "Malaysia Producer Price Index, November",
+      "region": "MY",
+      "source": "DOSM",
+      "time_myt": "Mon 28 Dec, 12:00",
+      "url": "https://open.dosm.gov.my/publications/upcoming",
+      "why": "A jump in producer costs would be an early warning for consumer prices and the OPR debate."
+    },
+    {
+      "event": "FOMC minutes",
+      "region": "US",
+      "source": "Federal Reserve",
+      "time_myt": "Thu 31 Dec, 03:00",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
+      "why": "Signs officials want to move again soon would back January hike bets and lift US yields and the dollar."
+    }
+  ],
+  "corrections": [
+    {
+      "now": "3.63% from the reported price change; 3.6% was the rounded figure.",
+      "source": "",
+      "url": "",
+      "was": "3.6%",
+      "where": "Edition 23 Dec, Brent % change"
+    }
+  ],
+  "covers": "Bursa Wed 23 Dec close · Europe Wed 23 Dec · US Wed 23 Dec close · Today Thu 24 Dec MYT",
+  "date": "2026-12-24",
+  "desk": {
+    "check": [
+      "The bank's own board rate and spread today, against BNM's 23 Dec 5pm USD/MYR of 4.1715",
+      "Friday 25 Dec is Christmas, so check value dates and dealing cut-offs",
+      "Whether the customer's payment date and amount are fixed, and what hedging products the bank offers",
+      "Overnight political news on the Cabinet and GPS"
+    ],
+    "explain": "On BNM's 5pm middle rate USD/MYR was 4.1715 on Wednesday, only 0.08% lower than Tuesday. Bernama's report put the gain down to continued buying, pre-holiday profit-taking and caution ahead of US inflation data, and holiday trade is thin. The data came after our market closed: US futures now price an 85% chance of a January Fed hike, up from about 83%, and the dollar index was up 0.24% in US trading. The US 10-year yield is 5.03% against Malaysia's 3.87%, so the pull towards dollar assets has not gone away, but none of this tells us where the rate will be in January.",
+    "question": "I need US dollars in January. The ringgit has firmed for two days while the Fed is expected to hike, so what is going on?"
+  },
+  "fx": [
+    {
+      "as_of": "23 Dec, BNM 5pm middle",
+      "chg": -0.0035,
+      "key": "usdmyr",
+      "label": "USD/MYR",
+      "level": 4.1715,
+      "pct": -0.08,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "23 Dec, BNM 5pm middle",
+      "chg": -0.0047,
+      "key": "sgdmyr",
+      "label": "SGD/MYR",
+      "level": 3.2055,
+      "pct": -0.15,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "23 Dec, BNM 5pm middle",
+      "chg": -0.0004,
+      "key": "cnymyr",
+      "label": "CNY/MYR",
+      "level": 0.6222,
+      "pct": -0.06,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "23 Dec, BNM 5pm middle",
+      "chg": -0.004,
+      "key": "audmyr",
+      "label": "AUD/MYR",
+      "level": 2.7098,
+      "pct": -0.15,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "23 Dec, BNM 5pm middle",
+      "chg": -0.0133,
+      "key": "eurmyr",
+      "label": "EUR/MYR",
+      "level": 4.4581,
+      "pct": -0.3,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "23 Dec, BNM 5pm middle",
+      "chg": -0.0043,
+      "key": "gbpmyr",
+      "label": "GBP/MYR",
+      "level": 5.3291,
+      "pct": -0.08,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "23 Dec, BNM 5pm middle",
+      "chg": -0.0075,
+      "key": "jpymyr100",
+      "label": "JPY/MYR (per 100)",
+      "level": 2.5788,
+      "pct": -0.29,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "Wed 23 Dec, reported 23:17 MYT, intraday",
+      "chg": null,
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 106.35,
+      "pct": 0.24,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/dollar-gains-inflation-growth-data-back-fed-hike-bets-6733936"
+    }
+  ],
+  "gaps": [
+    "Foreign fund flows for 23 Dec not reported",
+    "Dollar index official close not confirmed",
+    "Gold closing price for 23 Dec not confirmed"
+  ],
+  "headline": "Bursa and the ringgit edged up again and Brent dropped 3.5%, but US inflation data left January Fed hike bets intact and the US 10-year at 5.03%.",
+  "learn": {
+    "answer": "Most likely down, because the market would have to unwind a move it had already priced. The size would also depend on what the Fed signals about later meetings.",
+    "body": "Fed funds futures priced about an 83% chance of a January hike before Wednesday's US inflation data and 85% after it. Because most of the hike was already expected, the data changed little: the 2-year Treasury yield rose just 1bp to 4.86%. Currencies move mainly on the gap between what happens and what was expected. The dollar index was still up 0.24% at 106.35 during US trading, a modest move. For a customer, the point is that waiting for the hike itself may tell you nothing new; a surprise in the Fed's guidance would matter more.",
+    "concept": "Why a rate hike that is already priced barely moves the currency",
+    "question": "If the Fed holds in January when the market prices an 85% chance of a hike, which way would you expect the dollar to react at first?"
+  },
+  "markets": [
+    {
+      "as_of": "Wed 23 Dec close (5pm)",
+      "chg": 10.45,
+      "key": "klci",
+      "label": "FBM KLCI",
+      "level": 1536.77,
+      "pct": 0.69,
+      "source": "Bernama",
+      "url": "https://www.bernama.com/en/market/news.php?id=2651299"
+    },
+    {
+      "as_of": "Wed 23 Dec close",
+      "chg": 60.37,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7378.44,
+      "pct": 0.82,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-wall-street-ends-higher-nvidia-trade-choppy-inflation-data-spurs-caution"
+    },
+    {
+      "as_of": "Wed 23 Dec settlement",
+      "chg": -3.25,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": 90.65,
+      "pct": -3.46,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran-6733076"
+    },
+    {
+      "as_of": "Wed 23 Dec close, March 2027 contract",
+      "chg": -48,
+      "key": "cpo_3m",
+      "label": "CPO 3rd month (RM/t)",
+      "level": 4679,
+      "pct": -1.02,
+      "source": "Bernama",
+      "url": "https://www.bernama.com/en/market/news.php?id=2651374"
+    },
+    {
+      "as_of": "06:50 MYT Thu 24 Dec, intraday spot",
+      "chg": null,
+      "key": "gold",
+      "label": "Gold (US$/oz)",
+      "level": 3625.82,
+      "pct": null,
+      "source": "Alpha Vantage",
+      "url": null
+    }
+  ],
+  "numbers_note": "Only Brent (−3.46%) passed the desk's move filter among Malaysia's numbers; USD/MYR (−0.08%), MGS 10Y (flat), US yields (+1bp) and the KLCI (+0.69%) say it was a quiet session.",
+  "one_thing": {
+    "steps": [
+      {
+        "fact": "The FBM KLCI rose 10.45 points (0.69%) to 1,536.77 on year-end window dressing by local institutions, but losers still outnumbered gainers 446 to 380.",
+        "kind": "reported",
+        "node": "Bursa Wed",
+        "source": "Bernama",
+        "url": "https://www.bernama.com/en/market/news.php?id=2651299"
+      },
+      {
+        "fact": "At 6pm the ringgit was 4.1660/1705 per US dollar against 4.1730/1775 on Tuesday, with Bernama citing continued buying, pre-holiday profit-taking and caution ahead of US inflation data.",
+        "kind": "reported",
+        "node": "Ringgit Wed",
+        "source": "Bernama",
+        "url": "https://www.bernama.com/en/market/news.php?id=2651323"
+      },
+      {
+        "fact": "Regional markets were mixed: Hong Kong's Hang Seng gained 1.6% and South Korea's Kospi 1%, while Japan's Nikkei 225 fell 1.3%.",
+        "kind": "reported",
+        "node": "Asia Wed",
+        "source": "The Business Times",
+        "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-rise-banks-gain-sti-0-5"
+      },
+      {
+        "fact": "The Stoxx 600 rose 1% to 657.07, a fifth straight gain, as lower oil prices lifted sentiment and tech stocks recovered.",
+        "kind": "reported",
+        "node": "Europe Wed",
+        "source": "Reuters (via The Business Times)",
+        "url": "https://www.businesstimes.com.sg/companies-markets/europe-shares-extend-winning-run-defence-sector-leads-broad-based-gains"
+      },
+      {
+        "fact": "The S&P 500 gained 0.8% to 7,378.44 as Nvidia rose 4.4%, in choppy trade because the inflation reading reinforced bets on more Fed tightening next year.",
+        "kind": "reported",
+        "node": "US Wed",
+        "source": "Reuters (via The Business Times)",
+        "url": "https://www.businesstimes.com.sg/companies-markets/us-wall-street-ends-higher-nvidia-trade-choppy-inflation-data-spurs-caution"
+      },
+      {
+        "fact": "Brent settled US$3.25 lower at US$90.65 after Trump ruled out immediate military action against Iran, with a firmer dollar and higher US crude stocks adding pressure.",
+        "kind": "reported",
+        "node": "Oil Wed",
+        "source": "Reuters (via CNA)",
+        "url": "https://www.channelnewsasia.com/business/oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran-6733076"
+      },
+      {
+        "fact": "Cheaper oil eases one inflation worry but the US rate side has not moved your way: the 10-year is 5.03% against MGS at 3.87%. A 0.08% ringgit gain in holiday trade is noise, not proof the political or Fed pressure has passed.",
+        "kind": "inference",
+        "node": "So what",
+        "source": "Desk inference",
+        "url": null
+      }
+    ],
+    "title": "A calmer day, with the US rate gap still there"
+  },
+  "published_at": "2026-12-24T06:52:13+08:00",
+  "rates": [
+    {
+      "as_of": "MPC 5 Nov 2026 (held)",
+      "chg_bp": 0,
+      "key": "opr",
+      "label": "OPR",
+      "level": 2.75,
+      "source": "BNM",
+      "unit": "%",
+      "url": null
+    },
+    {
+      "as_of": "22 Dec (latest published; BNM posts MYOR the next business day)",
+      "chg_bp": 0,
+      "key": "myor",
+      "label": "MYOR (overnight)",
+      "level": 2.75,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/myor_daily.csv"
+    },
+    {
+      "as_of": "23 Dec close, vs 3.35% on 22 Dec",
+      "chg_bp": 0,
+      "key": "mgs3",
+      "label": "MGS 3Y",
+      "level": 3.35,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "23 Dec close, vs 3.54% on 22 Dec",
+      "chg_bp": 3,
+      "key": "mgs5",
+      "label": "MGS 5Y",
+      "level": 3.57,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "23 Dec close, vs 3.87% on 22 Dec",
+      "chg_bp": 0,
+      "key": "mgs10",
+      "label": "MGS 10Y",
+      "level": 3.87,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "Wed 23 Dec par yield curve, vs 4.85% on Tue 22 Dec",
+      "chg_bp": 1,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.86,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Wed 23 Dec par yield curve, vs 5.02% on Tue 22 Dec",
+      "chg_bp": 1,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 5.03,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "23 Dec MGS close less 23 Dec UST par yield",
+      "chg_bp": -1,
+      "key": "spread_bp",
+      "label": "MGS–UST 10Y spread",
+      "level": -116,
+      "source": "Desk calc",
+      "unit": "bp",
+      "url": null
+    }
+  ],
+  "sections": [
+    {
+      "headline": "Brent fell back sharply and took palm oil down with it.",
+      "key": "oil_palm",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "Bernama",
+          "text": "Bursa crude palm oil futures ended lower on weaker crude and profit-taking; the March 2027 contract slid RM48 to RM4,679 a tonne.",
+          "url": "https://www.bernama.com/en/market/news.php?id=2651374"
+        },
+        {
+          "kind": "reported",
+          "source": "Reuters (via CNA)",
+          "text": "The supply risk has not gone: the Houthis said they had attacked Saudi sites, and at least four tankers were hit this week off the UAE and Iraq.",
+          "url": "https://www.channelnewsasia.com/business/oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran-6733076"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "Lower Brent trims the fuel-subsidy bill and the global inflation worry, but takes some shine off oil, gas and plantation earnings. One day does not make a trend.",
+          "url": null
+        }
+      ],
+      "title": "Oil & palm",
+      "trigger": "Brent −3.46%"
+    },
+    {
+      "headline": "Chip shares bounced, but the policy risk for Malaysia is still open.",
+      "key": "chips_dc",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "Bloomberg (via The Business Times)",
+          "text": "Trump is weighing whether to veto the bill, passed unanimously by Congress, that would restrict sales of advanced AI chips and equipment to China.",
+          "url": "https://www.businesstimes.com.sg/international/us-china-extend-trade-truce-6-months-bessent-says"
+        },
+        {
+          "kind": "reported",
+          "source": "The Straits Times",
+          "text": "The US widened its chip blacklist to 47 more firms, including operators in Malaysia, and Malaysia has told data centre operators not to sign new deals with listed entities.",
+          "url": "https://www.straitstimes.com/asia/us-chip-blacklist-widens-to-second-tier-firms-testing-asias-data-centre-hubs"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "Wednesday's chip rally helps sentiment for Bursa technology names; it does not remove the licensing and compliance risk hanging over Johor data-centre projects.",
+          "url": null
+        }
+      ],
+      "title": "Chips & data centres",
+      "trigger": "US export-control bill awaiting Trump; blacklist fallout"
+    },
+    {
+      "headline": "BN is leaving the Cabinet, while the US and China bought more time on tariffs.",
+      "key": "policy",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "Free Malaysia Today",
+          "text": "Umno's secretary-general said all BN Cabinet members have submitted resignation letters; defence minister Khaled Nordin's takes effect on 24 Dec.",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/23/all-bn-cabinet-members-have-tendered-resignations-says-asyraf"
+        },
+        {
+          "kind": "reported",
+          "source": "The Straits Times",
+          "text": "Anwar has assurances of support from 126 MPs, 16 more than a simple majority needs, and that count includes Sarawak's GPS with 23.",
+          "url": "https://www.straitstimes.com/asia/se-asia/kingmaker-sarawaks-gps-walks-a-delicate-line-after-bns-exit-from-anwars-government"
+        },
+        {
+          "kind": "reported",
+          "source": "Bloomberg (via The Business Times)",
+          "text": "The US and China agreed to extend their trade truce by six months to 10 Jul 2027, Treasury Secretary Scott Bessent said.",
+          "url": "https://www.businesstimes.com.sg/international/us-china-extend-trade-truce-6-months-bessent-says"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "The truce removes one near-term risk for Malaysian exporters. At home, watch whether GPS stays put: without it the majority does not hold.",
+          "url": null
+        }
+      ],
+      "title": "Policy & budget",
+      "trigger": "BN resignations; US-China tariff truce extended"
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "24 Dec, 06:44",
+      "title": "US and China extend trade truce",
+      "url": "https://www.businesstimes.com.sg/international/us-china-extend-trade-truce-6-months-bessent-says"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "24 Dec, 06:07",
+      "title": "European shares rise a fifth day",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-shares-extend-winning-run-defence-sector-leads-broad-based-gains"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "24 Dec, 05:59",
+      "title": "Wall Street ends higher on Nvidia",
+      "url": "https://www.businesstimes.com.sg/companies-markets/us-wall-street-ends-higher-nvidia-trade-choppy-inflation-data-spurs-caution"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "23 Dec, 23:17",
+      "title": "Dollar gains as data back Fed hike bets",
+      "url": "https://www.channelnewsasia.com/business/dollar-gains-inflation-growth-data-back-fed-hike-bets-6733936"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "23 Dec, 21:30",
+      "title": "Wider US chip blacklist tests Asian data-centre hubs",
+      "url": "https://www.straitstimes.com/asia/us-chip-blacklist-widens-to-second-tier-firms-testing-asias-data-centre-hubs"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "23 Dec, 21:12",
+      "title": "Palm oil futures fall with crude",
+      "url": "https://www.bernama.com/en/market/news.php?id=2651374"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "23 Dec, 19:25",
+      "title": "Sarawak's GPS holds the balance",
+      "url": "https://www.straitstimes.com/asia/se-asia/kingmaker-sarawaks-gps-walks-a-delicate-line-after-bns-exit-from-anwars-government"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "23 Dec, 18:57",
+      "title": "Ringgit closes higher",
+      "url": "https://www.bernama.com/en/market/news.php?id=2651323"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "23 Dec, 18:46",
+      "title": "Bursa extends gains on window dressing",
+      "url": "https://www.bernama.com/en/market/news.php?id=2651299"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "23 Dec, 18:22",
+      "title": "Singapore shares rise; regional markets mixed",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-rise-banks-gain-sti-0-5"
+    },
+    {
+      "outlet": "Free Malaysia Today",
+      "time_myt": "23 Dec",
+      "title": "All BN Cabinet members tender resignations",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/23/all-bn-cabinet-members-have-tendered-resignations-says-asyraf"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "23 Dec",
+      "title": "Oil settles more than 3% lower",
+      "url": "https://www.channelnewsasia.com/business/oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran-6733076"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "23 Dec",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "23 Dec",
+      "title": "Ringgit exchange rates, 5pm middle",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "23 Dec",
+      "title": "Benchmark MGS yields",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "22 Dec",
+      "title": "Overnight rate (MYOR) data",
+      "url": "https://data.bnm.gov.my/dataset/myor_daily.csv"
+    },
+    {
+      "outlet": "NYSE",
+      "time_myt": "Scheduled",
+      "title": "Holiday trading hours",
+      "url": "https://www.nyse.com/trade/hours-calendars"
+    },
+    {
+      "outlet": "DOSM",
+      "time_myt": "Scheduled",
+      "title": "Upcoming Malaysian releases",
+      "url": "https://open.dosm.gov.my/publications/upcoming"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "Scheduled",
+      "title": "Calendar",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    }
+  ],
+  "v": 1
+}
