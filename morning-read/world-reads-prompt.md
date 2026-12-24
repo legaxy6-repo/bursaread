@@ -14,7 +14,8 @@ CHINA, HONG KONG AND JAPAN HAVE NO READ OF THEIR OWN. Report a story from there 
 - us, "United States". Numbers: sp500 (S&P 500), nasdaq (Nasdaq), dow (Dow), ust2 (UST 2Y), ust10 (UST 10Y), dxy (Dollar index (DXY)), fedfunds (Fed funds target, upper bound), wti (WTI (US$/bbl)). Sources: primary: US Treasury (ust2, ust10), Federal Reserve, BLS, BEA, SEC filings; AP and Reuters stories via open copies; CNBC, WSJ, FT and Bloomberg only to fill gaps.
 - sg, "Singapore". Numbers: sti (Straits Times Index), usdsgd (USD/SGD), sora (SORA, the overnight rate MAS publishes; Singapore's equivalent of Malaysia's MYOR). Sources: The Business Times, The Straits Times, CNA; primary: MAS (sora), SingStat, MTI.
 - eu, "Europe & UK". Numbers: stoxx600 (Stoxx 600), dax (DAX), ftse (FTSE 100), eurusd (EUR/USD), gbpusd (GBP/USD), bund10 (Bund 10Y), ecb (ECB deposit rate), boe (BoE Bank Rate). Sources: Reuters and AP via open copies (CNA, The Straits Times, The Business Times); primary: ECB (ecb, eurusd reference rate), Bundesbank (bund10), Eurostat, Bank of England (boe), ONS.
-Include only the numbers you can confirm for the right session; leave the rest out and list them in "gaps".
+Include only the numbers you can confirm for the right session; leave the rest out and list them in "gaps". Only the numbers named above belong in "gaps": never list one this desk doesn't follow (e.g. the UK 10-year yield), even if an earlier read did.
+If a page gives a close but not its change, you may work the change out from the close of the session just before it, if your previous read shows that close and the check did not flag it; otherwise leave chg out.
 
 ## READING RULES (cost control: these override any other instruction about how to open pages)
 - Set up once: git clone --depth 1 --branch claude/quirky-heisenberg-c6hc4l https://github.com/legaxy6-repo/bursaread /tmp/dd

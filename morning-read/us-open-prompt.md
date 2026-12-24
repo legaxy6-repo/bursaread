@@ -36,12 +36,12 @@ If US stock markets are closed today (weekend or NYSE holiday), write nothing an
  "as_of": "<e.g. 09:45 ET / 22:45 MYT; add 'half-day' if so>",
  "setup": "<one sentence: how the US day is starting and the main reason>",
  "drivers": [{"text": "", "source": "", "url": "", "kind": "reported" | "inference"}],
- "board": [{"key": "sp500|nasdaq|dow|ust10|dxy|brent|gold", "label": "S&P 500 | Nasdaq | Dow | UST 10Y | Dollar index (DXY) | Brent (US$/bbl) | Gold (US$/oz)", "level": n, "chg": n, "pct": n, "as_of": "09:45 ET", "source": "", "url": ""}],
+ "board": [{"key": "sp500|nasdaq|dow|ust10|dxy|brent|gold", "label": "S&P 500 | Nasdaq | Dow | UST 10Y | Dollar index (DXY) | Brent (US$/bbl) | Gold (US$/oz)", "level": n, "chg": n, "pct": n, "as_of": "09:45 ET, intraday", "source": "", "url": ""}],
  "watch": [{"time_myt": "<e.g. Fri 27 Nov, 23:00>", "region": "US", "event": "", "why": "<what outcome would confirm or reverse the opening direction>"}],
  "for_tomorrow": "<1–2 sentences, desk inference: what this open, if it holds, means for Asia's open, the ringgit and Bursa tomorrow; say plainly if it's noise>"
 }
 - drivers: 2–4 items, biggest first (overnight news, pre-market earnings, 8:30am data vs consensus, Fed speakers, geopolitics). Include the opening shape as one item: gap up, down or flat vs the prior close, and whether the first 15 minutes extended or faded it.
-- board: only what you can confirm, changes vs the prior close. For UST 10Y use "unit": "%" and "chg_bp" instead of chg/pct.
+- board: only what you can confirm, changes vs the prior close. Every row that is not an official close has the word "intraday" in its as_of, whatever the hour: opening levels, pre-market and Asian-hours prices, early-trade yields and spot gold (e.g. "09:30 ET open, intraday", "07:47 ET pre-market, intraday"). For UST 10Y use "unit": "%" and "chg_bp" instead of chg/pct.
 - watch: at most 5, in time order, each with a clock time in MYT: start from the dd_calendar.py "events"; for any other event take the date from a named source, and its time from that source or, if it gives none, from "usual_times" (ET +13h in US winter, +12h in summer). Leave out any event that has no time in either.
 - No teaching section: the Malaysia read has one.
 
