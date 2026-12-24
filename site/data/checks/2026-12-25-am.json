@@ -1,0 +1,77 @@
+{
+  "checked_at": "2026-12-25T06:51:00+08:00",
+  "date": "2026-12-25",
+  "docs": [
+    {
+      "doc": "editions/2026-12-25",
+      "errors": 0,
+      "items": 0,
+      "part": "main",
+      "published_at": null,
+      "status": "missing",
+      "unverifiable": 0,
+      "verified": 0,
+      "warnings": 0
+    },
+    {
+      "doc": "closes/2026-12-24",
+      "errors": 0,
+      "items": 0,
+      "part": "main",
+      "published_at": null,
+      "status": "missing",
+      "unverifiable": 0,
+      "verified": 0,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/us-2026-12-25",
+      "errors": 0,
+      "items": 16,
+      "part": "main",
+      "published_at": "2026-12-25T06:48:44+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 16,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/sg-2026-12-25",
+      "errors": 0,
+      "items": 6,
+      "part": "main",
+      "published_at": "2026-12-25T06:48:44+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 6,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/eu-2026-12-25",
+      "errors": 0,
+      "items": 11,
+      "part": "main",
+      "published_at": "2026-12-25T06:48:44+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 11,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/gl-2026-12-25",
+      "errors": 0,
+      "items": 15,
+      "part": "main",
+      "published_at": "2026-12-25T06:48:44+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 15,
+      "warnings": 0
+    }
+  ],
+  "flags": [],
+  "run": "am",
+  "summary": "All 48 items in the US, Singapore, Europe and Global reads match their sources; the Malaysia read and Thursday's closes were not there to check, and the Straits Times story on Trump signing the chip bill, which the reads credit to AFP, now carries a Reuters credit after an update.",
+  "unverifiable": [],
+  "v": 1
+}

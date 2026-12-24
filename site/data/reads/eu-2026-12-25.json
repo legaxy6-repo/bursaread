@@ -1,0 +1,167 @@
+{
+  "area": "eu",
+  "calendar": [],
+  "corrections": [
+    {
+      "now": "The check found the linked story gives 657.07 and a 1% rise, but no points change.",
+      "source": "",
+      "url": "",
+      "was": "Stoxx 600 rose 6.53 points to 657.07.",
+      "where": "Europe read, 24 Dec"
+    }
+  ],
+  "covers": "Europe Thu 24 Dec shortened session (Germany shut)",
+  "date": "2026-12-25",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Straits Times)",
+      "status": "new",
+      "text": "The bill Trump says he will sign could strain ties with the Netherlands and hurt sales at chip-equipment maker ASML, among others.",
+      "title": "US chip curbs and Europe",
+      "url": "https://www.straitstimes.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures"
+    }
+  ],
+  "for_malaysia": "Europe's day has little direct effect on Malaysia. The link to watch is trade: if US rules restrict what allies such as the Netherlands can ship to China, the chip supply chain that Malaysian firms sit in could feel it.",
+  "gaps": [
+    "DAX: German market shut on 24 December",
+    "FTSE 100 closing level not confirmed",
+    "German 10-year yield for 24 December not available"
+  ],
+  "headline": "European shares closed at a five-week high in a short, thin Christmas Eve session.",
+  "numbers": [
+    {
+      "as_of": "Thu 24 Dec close (holiday-shortened)",
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 658.29,
+      "pct": 0.19,
+      "source": "Reuters (via MSN)",
+      "url": "https://assets.msn.com/content/view/v2/Detail/en-us/AA2kgNqA"
+    },
+    {
+      "as_of": "ECB reference rate, Thu 24 Dec",
+      "chg": 0.0017,
+      "key": "eurusd",
+      "label": "EUR/USD",
+      "level": 1.0695,
+      "pct": 0.16,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+    },
+    {
+      "as_of": "Thu 24 Dec, reported 02:55 MYT Fri, intraday",
+      "key": "gbpusd",
+      "label": "GBP/USD",
+      "level": 1.2798,
+      "pct": 0.38,
+      "source": "Reuters (via MSN)",
+      "url": "https://assets.msn.com/content/view/v2/Detail/en-us/AA2khgQB"
+    },
+    {
+      "as_of": "ECB deposit facility rate, in force since 23 Dec 2026 (+25bp)",
+      "chg_bp": 25,
+      "key": "ecb",
+      "label": "ECB deposit rate",
+      "level": 2.75,
+      "source": "ECB",
+      "unit": "%",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Decision Thu 17 Dec, held",
+      "chg_bp": 0,
+      "key": "boe",
+      "label": "BoE Bank Rate",
+      "level": 4,
+      "source": "Bank of England",
+      "unit": "%",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+    }
+  ],
+  "numbers_note": "Index and currency moves were all too small to pass the desk's filter in holiday-thin trade.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via MSN)",
+      "text": "The Stoxx 600 ended 0.19% higher at 658.29, its highest since 16 Nov, as the US-China trade truce extension and falling oil prices supported broad gains.",
+      "url": "https://assets.msn.com/content/view/v2/Detail/en-us/AA2kgNqA"
+    },
+    {
+      "kind": "reported",
+      "source": "AFP (via FMT)",
+      "text": "London and Paris closed higher after half-day trading, while Frankfurt was closed.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/25/stocks-rise-on-us-china-trade-truce-in-thin-pre-christmas-trade"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "Imperial Brands shares rose 4.9% to their highest since April 2017 after its board said it was \"minded to recommend\" a £30.2 billion cash offer from Altria and Japan Tobacco.",
+      "url": "https://www.channelnewsasia.com/business/imperial-provisionally-backs-final-385-billion-altria-japan-tobacco-takeover-offer-6735721"
+    },
+    {
+      "kind": "reported",
+      "source": "AFP (via FMT)",
+      "text": "The EU, like Beijing, has criticised the US bill that would tighten chip export controls.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/25/stocks-rise-on-us-china-trade-truce-in-thin-pre-christmas-trade"
+    },
+    {
+      "kind": "reported",
+      "source": "ECB",
+      "text": "The euro was 1.0695 dollars at the ECB's Thursday reference rate, up 0.16%.",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+    }
+  ],
+  "published_at": "2026-12-25T06:48:44+08:00",
+  "sources": [
+    {
+      "outlet": "FMT",
+      "time_myt": "Fri 25 Dec, 06:07",
+      "title": "Global stocks rise on trade truce in thin trade",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/25/stocks-rise-on-us-china-trade-truce-in-thin-pre-christmas-trade"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Fri 25 Dec, 04:31",
+      "title": "Trump to sign chip curbs; Beijing warns",
+      "url": "https://www.straitstimes.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures"
+    },
+    {
+      "outlet": "MSN",
+      "time_myt": "Fri 25 Dec, 02:55",
+      "title": "Dollar slips but set for best year since 2022",
+      "url": "https://assets.msn.com/content/view/v2/Detail/en-us/AA2khgQB"
+    },
+    {
+      "outlet": "MSN",
+      "time_myt": "Thu 24 Dec",
+      "title": "European shares reach a five-week high",
+      "url": "https://assets.msn.com/content/view/v2/Detail/en-us/AA2kgNqA"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Thu 24 Dec, 15:06",
+      "title": "Imperial Brands leans towards final bid",
+      "url": "https://www.channelnewsasia.com/business/imperial-provisionally-backs-final-385-billion-altria-japan-tobacco-takeover-offer-6735721"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Thu 24 Dec",
+      "title": "EUR/USD reference rate",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Wed 23 Dec",
+      "title": "Key interest rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "outlet": "Bank of England",
+      "time_myt": "Thu 17 Dec",
+      "title": "Bank Rate held at 4%",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+    }
+  ],
+  "v": 1
+}

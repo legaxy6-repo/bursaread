@@ -1,0 +1,101 @@
+{
+  "area": "sg",
+  "calendar": [],
+  "corrections": [],
+  "covers": "SGX Thu 24 Dec half-day close",
+  "date": "2026-12-25",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "status": "building",
+      "text": "The cloud computing firm, alleged to be at the heart of a network that diverted restricted Nvidia chips to China, is expected to get two charges on 28 Dec.",
+      "title": "Megaspeed chip case",
+      "url": "https://www.straitstimes.com/singapore/courts-crime/megaspeed-expected-to-be-charged-with-offences-involving-crime-benefits"
+    },
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "status": "fading",
+      "text": "On Wednesday, data showed core inflation rose to 1.9% in November from 1.5% in October.",
+      "title": "Inflation and MAS policy",
+      "url": "https://www.straitstimes.com/business/economy/singapores-core-inflation-rose-to-1-9-in-november"
+    }
+  ],
+  "for_malaysia": "Little in Singapore's day moves the ringgit. The channel to watch is sentiment: the Megaspeed case and new US curbs keep attention on chip flows through South-east Asia, which matters for how investors see Bursa's technology and data-centre names.",
+  "gaps": [
+    "SORA not confirmed"
+  ],
+  "headline": "Singapore shares rose 0.4% in a quiet half-day, while Megaspeed, the firm in the Nvidia chip case, faces charges on Monday.",
+  "numbers": [
+    {
+      "as_of": "Thu 24 Dec close (half day)",
+      "chg": 19.58,
+      "key": "sti",
+      "label": "Straits Times Index",
+      "level": 4825.7,
+      "pct": 0.4,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-extend-gains-christmas-break-sti-0-4"
+    },
+    {
+      "as_of": "Worked out from ECB reference rates, Thu 24 Dec (EUR/SGD 1.3894 ÷ EUR/USD 1.0695)",
+      "chg": -0.0021,
+      "key": "usdsgd",
+      "label": "USD/SGD",
+      "level": 1.2991,
+      "pct": -0.16,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    }
+  ],
+  "numbers_note": "A 0.4% index gain and a 0.16% stronger Singapore dollar are both holiday-week noise.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The Straits Times Index rose 19.58 points, or 0.4%, to 4,825.7, with all three local banks higher; no catalyst was reported for the move.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-extend-gains-christmas-break-sti-0-4"
+    },
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "text": "Megaspeed International is set to be charged on Monday 28 Dec with offences linked to the handling of criminal proceeds, according to court records.",
+      "url": "https://www.channelnewsasia.com/singapore/megaspeed-be-charged-criminal-proceeds-6735476"
+    }
+  ],
+  "published_at": "2026-12-25T06:48:44+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 24 Dec, 13:36",
+      "title": "STI up before Christmas break",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-extend-gains-christmas-break-sti-0-4"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Thu 24 Dec, 14:10",
+      "title": "Megaspeed expected to face two charges",
+      "url": "https://www.straitstimes.com/singapore/courts-crime/megaspeed-expected-to-be-charged-with-offences-involving-crime-benefits"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Thu 24 Dec, 12:20",
+      "title": "Megaspeed to be charged on Monday",
+      "url": "https://www.channelnewsasia.com/singapore/megaspeed-be-charged-criminal-proceeds-6735476"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Thu 24 Dec",
+      "title": "Euro reference rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Wed 23 Dec, 13:25",
+      "title": "Core inflation rises to 1.9%",
+      "url": "https://www.straitstimes.com/business/economy/singapores-core-inflation-rose-to-1-9-in-november"
+    }
+  ],
+  "v": 1
+}

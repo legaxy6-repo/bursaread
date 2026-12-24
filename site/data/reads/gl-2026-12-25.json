@@ -1,0 +1,222 @@
+{
+  "area": "gl",
+  "calendar": [
+    {
+      "event": "Malaysia External Trade: Nov 2026",
+      "region": "MY",
+      "source": "DOSM",
+      "time_myt": "Mon 28 Dec, 12:00",
+      "url": "https://open.dosm.gov.my/publications/upcoming",
+      "why": "Shows whether export demand, including electronics, was holding up before any new chip curbs."
+    },
+    {
+      "event": "Malaysia Producer Price Index: Nov 2026",
+      "region": "MY",
+      "source": "DOSM",
+      "time_myt": "Mon 28 Dec, 12:00",
+      "url": "https://open.dosm.gov.my/publications/upcoming",
+      "why": "A sharp rise would point to cost pressure that could later reach shop prices."
+    },
+    {
+      "event": "FOMC minutes",
+      "region": "US",
+      "source": "Federal Reserve",
+      "time_myt": "Thu 31 Dec, 03:00",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
+      "why": "Signs that officials want to move again soon would back January hike bets and lift yields and the dollar."
+    }
+  ],
+  "corrections": [],
+  "covers": "All areas: US, Europe and Singapore Thu 24 Dec (holiday-shortened sessions; Germany shut)",
+  "date": "2026-12-25",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Straits Times)",
+      "status": "building",
+      "text": "China warned of \"resolute countermeasures\" after Trump said he would sign the chip bill.",
+      "title": "US-China chips and trade",
+      "url": "https://www.straitstimes.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "status": "building",
+      "text": "Markets are largely pricing in a quarter-point hike in January.",
+      "title": "Fed rate hikes",
+      "url": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541"
+    }
+  ],
+  "for_malaysia": "Higher shares abroad are a mild support for sentiment, but thin holiday trade says little. The bigger risk for Bursa is trade: chip curbs and any Chinese retaliation could affect technology names, while expected Fed hikes keep pressure on the ringgit and MGS.",
+  "gaps": [
+    "Gold price for Thursday's close not confirmed"
+  ],
+  "headline": "Stocks rose in the US, Europe and Singapore in thin Christmas Eve trade, as Trump said he will sign new AI chip curbs on China.",
+  "numbers": [
+    {
+      "as_of": "Thu 24 Dec close (early close)",
+      "chg": 52.66,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7431.1,
+      "pct": 0.71,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541"
+    },
+    {
+      "as_of": "Thu 24 Dec close (holiday-shortened)",
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 658.29,
+      "pct": 0.19,
+      "source": "Reuters (via MSN)",
+      "url": "https://assets.msn.com/content/view/v2/Detail/en-us/AA2kgNqA"
+    },
+    {
+      "as_of": "Thu 24 Dec close (half day)",
+      "chg": 19.58,
+      "key": "sti",
+      "label": "Straits Times Index",
+      "level": 4825.7,
+      "pct": 0.4,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-extend-gains-christmas-break-sti-0-4"
+    },
+    {
+      "as_of": "Thu 24 Dec par yield curve, vs 5.03% on Wed 23 Dec",
+      "chg_bp": 1,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 5.04,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Thu 24 Dec, reported 02:55 MYT Fri, intraday",
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 106.05,
+      "pct": -0.28,
+      "source": "Reuters (via MSN)",
+      "url": "https://assets.msn.com/content/view/v2/Detail/en-us/AA2khgQB"
+    },
+    {
+      "as_of": "Thu 24 Dec settlement",
+      "chg": 0.15,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": 90.8,
+      "pct": 0.17,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/oil-steady-iran-fears-ease-crude-set-40-annual-gain-6735236"
+    }
+  ],
+  "numbers_note": "No major number passed the desk's filter; this was a quiet holiday session where the policy news mattered more than the prices.",
+  "points": [
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "AFP (via The Straits Times)",
+      "text": "Trump said he will sign the bill tightening AI chip export controls, although he warned it could \"cause lots of problems\".",
+      "url": "https://www.straitstimes.com/world/united-states/trump-says-will-not-veto-us-chip-export-control-bill-reports-nbc-news"
+    },
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "AFP (via FMT)",
+      "text": "Wall Street ended higher in a shortened session, with the S&P 500 up 0.7% and the Nasdaq up 0.6%.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/25/stocks-rise-on-us-china-trade-truce-in-thin-pre-christmas-trade"
+    },
+    {
+      "area": "eu",
+      "kind": "reported",
+      "source": "Reuters (via MSN)",
+      "text": "Europe's Stoxx 600 closed at its highest since 16 Nov, helped by the trade truce extension and falling oil prices.",
+      "url": "https://assets.msn.com/content/view/v2/Detail/en-us/AA2kgNqA"
+    },
+    {
+      "area": "sg",
+      "kind": "reported",
+      "source": "CNA",
+      "text": "Singapore's Megaspeed, at the centre of allegations that Nvidia chips were diverted to China, is set to be charged on Monday over criminal proceeds.",
+      "url": "https://www.channelnewsasia.com/singapore/megaspeed-be-charged-criminal-proceeds-6735476"
+    }
+  ],
+  "published_at": "2026-12-25T06:48:44+08:00",
+  "sources": [
+    {
+      "outlet": "FMT",
+      "time_myt": "Fri 25 Dec, 06:07",
+      "title": "Global stocks rise on trade truce in thin trade",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/25/stocks-rise-on-us-china-trade-truce-in-thin-pre-christmas-trade"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Fri 25 Dec, 05:43",
+      "title": "Wall Street closes higher on Christmas Eve",
+      "url": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Fri 25 Dec, 04:31",
+      "title": "Trump to sign chip curbs; Beijing warns",
+      "url": "https://www.straitstimes.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Fri 25 Dec, 04:13",
+      "title": "Trump says no veto on chip export bill",
+      "url": "https://www.straitstimes.com/world/united-states/trump-says-will-not-veto-us-chip-export-control-bill-reports-nbc-news"
+    },
+    {
+      "outlet": "MSN",
+      "time_myt": "Fri 25 Dec, 02:55",
+      "title": "Dollar slips but set for best year since 2022",
+      "url": "https://assets.msn.com/content/view/v2/Detail/en-us/AA2khgQB"
+    },
+    {
+      "outlet": "MSN",
+      "time_myt": "Thu 24 Dec",
+      "title": "European shares reach a five-week high",
+      "url": "https://assets.msn.com/content/view/v2/Detail/en-us/AA2kgNqA"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 24 Dec, 13:36",
+      "title": "STI up before Christmas break",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-extend-gains-christmas-break-sti-0-4"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Thu 24 Dec, 12:20",
+      "title": "Megaspeed to be charged on Monday",
+      "url": "https://www.channelnewsasia.com/singapore/megaspeed-be-charged-criminal-proceeds-6735476"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Thu 24 Dec",
+      "title": "Oil settles flat as Iran fears ease",
+      "url": "https://www.channelnewsasia.com/business/oil-steady-iran-fears-ease-crude-set-40-annual-gain-6735236"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Thu 24 Dec",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "",
+      "title": "Calendar",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    },
+    {
+      "outlet": "DOSM",
+      "time_myt": "",
+      "title": "Release calendar",
+      "url": "https://open.dosm.gov.my/publications/upcoming"
+    }
+  ],
+  "v": 1
+}

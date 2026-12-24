@@ -1,0 +1,209 @@
+{
+  "area": "us",
+  "calendar": [
+    {
+      "event": "FOMC minutes",
+      "region": "US",
+      "source": "Federal Reserve",
+      "time_myt": "Thu 31 Dec, 03:00",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
+      "why": "Signs that officials want to move again soon would back January hike bets and lift yields and the dollar."
+    }
+  ],
+  "corrections": [],
+  "covers": "NYSE Thu 24 Dec early close",
+  "date": "2026-12-25",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Straits Times)",
+      "status": "building",
+      "text": "Trump's pledge to sign drew a warning from China of \"resolute countermeasures\", raising the prospect of renewed trade tension.",
+      "title": "US chip export curbs on China",
+      "url": "https://www.straitstimes.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures"
+    },
+    {
+      "kind": "reported",
+      "source": "US Treasury",
+      "status": "fading",
+      "text": "The 10-year yield edged up only 1bp to 5.04%.",
+      "title": "Yields near 5%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    }
+  ],
+  "for_malaysia": "The chip curbs are the channel to watch for Bursa's technology names, through trade and sentiment, especially if China retaliates. A 10-year yield above 5% and expected Fed hikes keep rate pressure on the ringgit and MGS, even though the dollar eased a little.",
+  "gaps": [],
+  "headline": "Wall Street rose in a short Christmas Eve session as Trump said he will sign new curbs on AI chip exports to China.",
+  "numbers": [
+    {
+      "as_of": "Thu 24 Dec close (early close)",
+      "chg": 52.66,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7431.1,
+      "pct": 0.71,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541"
+    },
+    {
+      "as_of": "Thu 24 Dec close (early close)",
+      "chg": 158.19,
+      "key": "nasdaq",
+      "label": "Nasdaq",
+      "level": 25187.15,
+      "pct": 0.63,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541"
+    },
+    {
+      "as_of": "Thu 24 Dec close (early close)",
+      "chg": 432.16,
+      "key": "dow",
+      "label": "Dow",
+      "level": 50538.62,
+      "pct": 0.86,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541"
+    },
+    {
+      "as_of": "Thu 24 Dec par yield curve, vs 4.86% on Wed 23 Dec",
+      "chg_bp": -1,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.85,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Thu 24 Dec par yield curve, vs 5.03% on Wed 23 Dec",
+      "chg_bp": 1,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 5.04,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Thu 24 Dec, reported 02:55 MYT Fri, intraday",
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 106.05,
+      "pct": -0.28,
+      "source": "Reuters (via MSN)",
+      "url": "https://assets.msn.com/content/view/v2/Detail/en-us/AA2khgQB"
+    },
+    {
+      "as_of": "Target range 4 to 4-1/4% since the 25bp hike on 9 Dec",
+      "chg_bp": 25,
+      "key": "fedfunds",
+      "label": "Fed funds target, upper bound",
+      "level": 4.25,
+      "source": "Federal Reserve",
+      "unit": "%",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "as_of": "Thu 24 Dec settlement",
+      "chg": -0.36,
+      "key": "wti",
+      "label": "WTI (US$/bbl)",
+      "level": 80.93,
+      "pct": -0.44,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/oil-steady-iran-fears-ease-crude-set-40-annual-gain-6735236"
+    }
+  ],
+  "numbers_note": "Nothing passed the desk's filter: stocks rose less than 1% and yields and oil barely moved, so the news is the chip bill, not the prices.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "AFP (via The Straits Times)",
+      "text": "Trump said on Thursday he will sign the bill tightening export controls on AI chips, although he warned it could \"cause lots of problems\"; Congress passed it with broad bipartisan support.",
+      "url": "https://www.straitstimes.com/world/united-states/trump-says-will-not-veto-us-chip-export-control-bill-reports-nbc-news"
+    },
+    {
+      "kind": "reported",
+      "source": "AFP (via FMT)",
+      "text": "Wall Street ended higher in a holiday-shortened session, with the Dow up 0.9%, the S&P 500 up 0.7% and the Nasdaq up 0.6%.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/25/stocks-rise-on-us-china-trade-truce-in-thin-pre-christmas-trade"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "Markets are largely pricing in a quarter-point Fed rate hike in January, according to CME's FedWatch tool.",
+      "url": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via MSN)",
+      "text": "The dollar index slipped 0.28% to 106.05 in thin trade but is still headed for a 7.9% gain this year, its strongest since 2022.",
+      "url": "https://assets.msn.com/content/view/v2/Detail/en-us/AA2khgQB"
+    },
+    {
+      "kind": "reported",
+      "source": "US Treasury",
+      "text": "Treasury yields hardly moved: the 10-year rose 1bp to 5.04% and the 2-year fell 1bp to 4.85%.",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    }
+  ],
+  "published_at": "2026-12-25T06:48:44+08:00",
+  "sources": [
+    {
+      "outlet": "FMT",
+      "time_myt": "Fri 25 Dec, 06:07",
+      "title": "Global stocks rise on trade truce in thin trade",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/25/stocks-rise-on-us-china-trade-truce-in-thin-pre-christmas-trade"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Fri 25 Dec, 05:43",
+      "title": "Wall Street closes higher on Christmas Eve",
+      "url": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Fri 25 Dec, 04:31",
+      "title": "Trump to sign chip curbs; Beijing warns",
+      "url": "https://www.straitstimes.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Fri 25 Dec, 04:13",
+      "title": "Trump says no veto on chip export bill",
+      "url": "https://www.straitstimes.com/world/united-states/trump-says-will-not-veto-us-chip-export-control-bill-reports-nbc-news"
+    },
+    {
+      "outlet": "MSN",
+      "time_myt": "Fri 25 Dec, 02:55",
+      "title": "Dollar slips but set for best year since 2022",
+      "url": "https://assets.msn.com/content/view/v2/Detail/en-us/AA2khgQB"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Thu 24 Dec",
+      "title": "Oil settles flat as Iran fears ease",
+      "url": "https://www.channelnewsasia.com/business/oil-steady-iran-fears-ease-crude-set-40-annual-gain-6735236"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Thu 24 Dec",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "Wed 9 Dec",
+      "title": "FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "",
+      "title": "Calendar",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    }
+  ],
+  "v": 1
+}
