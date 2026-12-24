@@ -235,5 +235,87 @@
       "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
     }
   ],
+  "us_open": {
+    "as_of": "10:00 ET / 23:00 MYT; index levels are 09:30 ET opening prints; half-day (early close 13:00 ET)",
+    "board": [
+      {
+        "as_of": "09:30 ET open, intraday",
+        "chg": 17.9,
+        "key": "sp500",
+        "label": "S&P 500",
+        "level": 7396.35,
+        "pct": 0.24,
+        "source": "Reuters (via The Standard)",
+        "url": "https://www.thestandard.com.hk/finance/article/352280/Wall-St-opens-higher-as-US-China-trade-truce-brings-Christmas-cheer"
+      },
+      {
+        "as_of": "09:30 ET open, intraday",
+        "chg": 82.1,
+        "key": "nasdaq",
+        "label": "Nasdaq",
+        "level": 25111.05,
+        "pct": 0.33,
+        "source": "Reuters (via The Standard)",
+        "url": "https://www.thestandard.com.hk/finance/article/352280/Wall-St-opens-higher-as-US-China-trade-truce-brings-Christmas-cheer"
+      },
+      {
+        "as_of": "09:30 ET open, intraday",
+        "chg": 128.5,
+        "key": "dow",
+        "label": "Dow",
+        "level": 50234.93,
+        "pct": 0.26,
+        "source": "Reuters (via The Standard)",
+        "url": "https://www.thestandard.com.hk/finance/article/352280/Wall-St-opens-higher-as-US-China-trade-truce-brings-Christmas-cheer"
+      },
+      {
+        "as_of": "09:39 ET, intraday",
+        "chg": -0.63,
+        "key": "brent",
+        "label": "Brent (US$/bbl)",
+        "level": 90.02,
+        "pct": -0.7,
+        "source": "Reuters (via CNA)",
+        "url": "https://www.channelnewsasia.com/business/oil-slips-trump-eases-iran-fears-set-big-annual-gain-6735236"
+      }
+    ],
+    "drivers": [
+      {
+        "kind": "reported",
+        "source": "Reuters (via The Standard)",
+        "text": "Wall Street's main indexes opened higher as an extension of the US-China trade truce lifted sentiment in a shortened Christmas Eve session.",
+        "url": "https://www.thestandard.com.hk/finance/article/352280/Wall-St-opens-higher-as-US-China-trade-truce-brings-Christmas-cheer"
+      },
+      {
+        "kind": "reported",
+        "source": "CNA",
+        "text": "The chip fight is the catch: after the truce was extended to 10 July, China urged the US not to implement new curbs on AI chip exports and warned of countermeasures.",
+        "url": "https://www.channelnewsasia.com/east-asia/china-us-chip-legislation-severely-damages-ties-6735851"
+      },
+      {
+        "kind": "inference",
+        "source": "Desk inference",
+        "text": "Opening shape: a small gap up of about 0.2–0.3% from Wednesday's close. Whether the first 15 minutes extended or faded it is not confirmed.",
+        "url": null
+      }
+    ],
+    "for_tomorrow": "Desk inference: a gain this small in a half-day is mostly noise, and Bursa is shut on Friday for Christmas, so the next read for local shares and the ringgit is Monday 28 Dec. The thing to carry over is the chip-bill dispute, which could matter more for Bursa's technology names than today's open.",
+    "published_at": "2026-12-24T23:01:30+08:00",
+    "setup": "Wall Street opened modestly higher in a half-day Christmas Eve session, with the US-China trade truce extension lifting sentiment.",
+    "watch": [
+      {
+        "event": "NYSE early close (13:00 ET)",
+        "region": "US",
+        "time_myt": "Fri 25 Dec, 02:00",
+        "why": "Holding above Wednesday's close would confirm the higher open; a slip below it would reverse it. Thin trade limits what either says."
+      },
+      {
+        "event": "FOMC minutes",
+        "region": "US",
+        "time_myt": "Thu 31 Dec, 03:00",
+        "why": "A push for another hike soon would work against the holiday gain; a more patient tone would support it."
+      }
+    ]
+  },
   "v": 1
 }
