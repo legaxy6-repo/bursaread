@@ -1,0 +1,97 @@
+{
+  "checked_at": "2026-12-28T06:53:00+08:00",
+  "date": "2026-12-28",
+  "docs": [
+    {
+      "doc": "editions/2026-12-28",
+      "errors": 0,
+      "items": 39,
+      "part": "main",
+      "published_at": "2026-12-28T06:53:00+08:00",
+      "status": "clean",
+      "unverifiable": 1,
+      "verified": 35,
+      "warnings": 0
+    },
+    {
+      "doc": "closes/2026-12-24",
+      "errors": 0,
+      "items": 17,
+      "part": "main",
+      "published_at": null,
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 17,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/us-2026-12-28",
+      "errors": 0,
+      "items": 18,
+      "part": "main",
+      "published_at": "2026-12-28T06:47:40+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 18,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/sg-2026-12-28",
+      "errors": 0,
+      "items": 9,
+      "part": "main",
+      "published_at": "2026-12-28T06:47:40+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 8,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/eu-2026-12-28",
+      "errors": 0,
+      "items": 11,
+      "part": "main",
+      "published_at": "2026-12-28T06:47:40+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 11,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/gl-2026-12-28",
+      "errors": 0,
+      "items": 20,
+      "part": "main",
+      "published_at": "2026-12-28T06:47:40+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 20,
+      "warnings": 1
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": null,
+      "detail": "level 3622.24 here, 3636.93 in editions/2026-12-28; as_of Spot, 10:07 MYT Thu 24 Dec, intraday here, 06:49 MYT Mon 28 Dec, intraday spot in editions/2026-12-28",
+      "doc": "reads/gl-2026-12-28",
+      "item": "Gold (US$/oz) 3622.24",
+      "key": "gold",
+      "part": "main",
+      "problem": "owner_mismatch",
+      "severity": "warning",
+      "where": "numbers[6]"
+    }
+  ],
+  "run": "am",
+  "summary": "109 of 110 sourced items match their sources; the one that can't be checked is the Malaysia read's gold price, which comes from a live feed with no page, and the Global read shows an older gold price from Thursday morning.",
+  "unverifiable": [
+    {
+      "doc": "editions/2026-12-28",
+      "item": "Gold (US$/oz) 3636.93",
+      "part": "main",
+      "reason": "live data feed, no page to check",
+      "where": "markets[4]"
+    }
+  ],
+  "v": 1
+}

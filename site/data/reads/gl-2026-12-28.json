@@ -1,0 +1,265 @@
+{
+  "area": "gl",
+  "calendar": [
+    {
+      "event": "Malaysia External Trade: Nov 2026",
+      "region": "MY",
+      "source": "DOSM",
+      "time_myt": "Mon 28 Dec, 12:00",
+      "url": "https://open.dosm.gov.my/publications/upcoming",
+      "why": "Shows whether export demand, including electronics, was holding up before the new chip law."
+    },
+    {
+      "event": "Malaysia Producer Price Index: Nov 2026",
+      "region": "MY",
+      "source": "DOSM",
+      "time_myt": "Mon 28 Dec, 12:00",
+      "url": "https://open.dosm.gov.my/publications/upcoming",
+      "why": "A sharp rise would point to cost pressure that could later reach shop prices."
+    },
+    {
+      "event": "FOMC minutes",
+      "region": "US",
+      "source": "Federal Reserve",
+      "time_myt": "Thu 31 Dec, 03:00",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
+      "why": "Signs that officials want to move again soon would back January hike bets and lift yields and the dollar."
+    },
+    {
+      "event": "US weekly jobless claims",
+      "region": "US",
+      "source": "AP (via The Business Times)",
+      "time_myt": "Thu 31 Dec, 21:30",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027",
+      "why": "A jump in layoffs would cut against the case for another quick hike."
+    }
+  ],
+  "corrections": [],
+  "covers": "All areas: US, Europe and Singapore Thu 24 Dec (holiday-shortened sessions; Germany shut), plus weekend news",
+  "date": "2026-12-28",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "AP (via The Straits Times)",
+      "status": "building",
+      "text": "The chip curbs become law on 1 January despite Trump's objection; China had warned of retaliation.",
+      "title": "US-China chips and trade",
+      "url": "https://www.straitstimes.com/world/united-states/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him"
+    },
+    {
+      "kind": "reported",
+      "source": "AP (via The Business Times)",
+      "status": "building",
+      "text": "Wall Street expects another hike in January, with the December minutes due this week.",
+      "title": "Fed rate hikes",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "status": "new",
+      "text": "The Maybank Singapore incident is the latest in a wave of cyberattacks and data breaches in Singapore and Malaysia.",
+      "title": "Cyberattack wave",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/maybank-singapore-hit-cyberattack-unauthorised-fund-transfers-total-s227000"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Straits Times)",
+      "status": "new",
+      "text": "Diplomacy is stalled and the threat of renewed fighting hangs over the Strait of Hormuz.",
+      "title": "US-Iran stalemate",
+      "url": "https://www.straitstimes.com/world/middle-east/us-asked-iran-for-direct-talks-says-senior-iranian-official"
+    }
+  ],
+  "for_malaysia": "The main risks for Bursa today are technology names, through the chip law and any Chinese retaliation, and banks, through cyberattack worries. Expected Fed hikes keep pressure on the ringgit and MGS.",
+  "gaps": [],
+  "headline": "Trump will not sign the AI chip curbs on China but is letting them become law on 1 January, as markets return from a long Christmas weekend.",
+  "numbers": [
+    {
+      "as_of": "Thu 24 Dec close (early close)",
+      "chg": 52.66,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7431.1,
+      "pct": 0.71,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541"
+    },
+    {
+      "as_of": "Thu 24 Dec close (holiday-shortened)",
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 658.29,
+      "pct": 0.19,
+      "source": "Reuters (via MSN)",
+      "url": "https://assets.msn.com/content/view/v2/Detail/en-us/AA2kgNqA"
+    },
+    {
+      "as_of": "Thu 24 Dec close (half day)",
+      "chg": 19.58,
+      "key": "sti",
+      "label": "Straits Times Index",
+      "level": 4825.7,
+      "pct": 0.4,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-extend-gains-christmas-break-sti-0-4"
+    },
+    {
+      "as_of": "Thu 24 Dec par yield curve, vs 5.03% on Wed 23 Dec",
+      "chg_bp": 1,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 5.04,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Thu 24 Dec, thin holiday trade, intraday",
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 106.05,
+      "pct": -0.28,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/international/greenback-heads-best-year-2022-fed-rate-outlook-renminbi-gains"
+    },
+    {
+      "as_of": "Thu 24 Dec settlement",
+      "chg": 0.15,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": 90.8,
+      "pct": 0.17,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/oil-steady-iran-fears-ease-crude-set-40-annual-gain-6735236"
+    },
+    {
+      "as_of": "Spot, 10:07 MYT Thu 24 Dec, intraday",
+      "key": "gold",
+      "label": "Gold (US$/oz)",
+      "level": 3622.24,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-lacklustre-sticky-inflation-reinforces-fed-rate-hike-bets"
+    }
+  ],
+  "numbers_note": "These are Thursday's figures, none of which passed the desk's filter, and they do not yet reflect the weekend's news.",
+  "points": [
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "AP (via The Straits Times)",
+      "text": "Trump said he will not sign the chip export control bill but will let it become law on 1 January.",
+      "url": "https://www.straitstimes.com/world/united-states/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him"
+    },
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "AP (via The Business Times)",
+      "text": "The Fed's December meeting minutes are due on Wednesday, and Wall Street expects another rate hike in January.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027"
+    },
+    {
+      "area": "sg",
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "Maybank said a cyber incident on its Singapore web banking led to S$227,000 in unauthorised transfers.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/maybank-singapore-hit-cyberattack-unauthorised-fund-transfers-total-s227000"
+    },
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "Reuters (via The Straits Times)",
+      "text": "The US proposed direct talks with Iran earlier in December, but Tehran has yet to respond, a senior Iranian official said.",
+      "url": "https://www.straitstimes.com/world/middle-east/us-asked-iran-for-direct-talks-says-senior-iranian-official"
+    },
+    {
+      "area": "eu",
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "ECB policymaker Yannis Stournaras said the bank is very likely to pause rate rises at its next meeting.",
+      "url": "https://www.businesstimes.com.sg/international/greenback-heads-best-year-2022-fed-rate-outlook-renminbi-gains"
+    }
+  ],
+  "published_at": "2026-12-28T06:47:40+08:00",
+  "sources": [
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Mon 28 Dec, 06:15",
+      "title": "Trump will let chip export bill become law unsigned",
+      "url": "https://www.straitstimes.com/world/united-states/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Mon 28 Dec, 04:30",
+      "title": "Vance proposed direct talks with Iran",
+      "url": "https://www.straitstimes.com/world/middle-east/us-asked-iran-for-direct-talks-says-senior-iranian-official"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Sun 27 Dec, 22:49",
+      "title": "Maybank Singapore hit by cyberattack",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/maybank-singapore-hit-cyberattack-unauthorised-fund-transfers-total-s227000"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Sun 27 Dec, 17:24",
+      "title": "Dollar heads for best year since 2022",
+      "url": "https://www.businesstimes.com.sg/international/greenback-heads-best-year-2022-fed-rate-outlook-renminbi-gains"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Sun 27 Dec, 16:58",
+      "title": "Fed minutes are the week's focus",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Fri 25 Dec, 05:43",
+      "title": "Wall Street closes higher on Christmas Eve",
+      "url": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541"
+    },
+    {
+      "outlet": "MSN",
+      "time_myt": "Thu 24 Dec",
+      "title": "European shares reach a five-week high",
+      "url": "https://assets.msn.com/content/view/v2/Detail/en-us/AA2kgNqA"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 24 Dec, 13:36",
+      "title": "STI up before Christmas break",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-extend-gains-christmas-break-sti-0-4"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 24 Dec, 12:13",
+      "title": "Gold subdued on Fed rate-hike bets",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-lacklustre-sticky-inflation-reinforces-fed-rate-hike-bets"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Thu 24 Dec",
+      "title": "Oil settles flat as Iran fears ease",
+      "url": "https://www.channelnewsasia.com/business/oil-steady-iran-fears-ease-crude-set-40-annual-gain-6735236"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Thu 24 Dec",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "",
+      "title": "Calendar",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    },
+    {
+      "outlet": "DOSM",
+      "time_myt": "",
+      "title": "Release calendar",
+      "url": "https://open.dosm.gov.my/publications/upcoming"
+    }
+  ],
+  "v": 1
+}

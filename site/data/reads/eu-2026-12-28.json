@@ -1,0 +1,155 @@
+{
+  "area": "eu",
+  "calendar": [],
+  "corrections": [],
+  "covers": "Europe Thu 24 Dec shortened session (Germany shut), plus weekend news; London is shut Mon 28 Dec",
+  "date": "2026-12-28",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "AP (via The Straits Times)",
+      "status": "building",
+      "text": "The export bill, which asks US agencies to work more closely with allies on chip equipment, now becomes law on 1 January.",
+      "title": "US chip curbs and Europe",
+      "url": "https://www.straitstimes.com/world/united-states/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "new",
+      "text": "Stournaras sees no need for a more forceful response to rising inflation.",
+      "title": "ECB pause talk",
+      "url": "https://www.businesstimes.com.sg/international/greenback-heads-best-year-2022-fed-rate-outlook-renminbi-gains"
+    }
+  ],
+  "for_malaysia": "Europe has little direct effect on Malaysia today. The link to watch is trade: tighter limits on chip equipment from US allies could be felt along the supply chain Malaysian firms sit in.",
+  "gaps": [
+    "DAX: German market shut on 24 December",
+    "FTSE 100 closing level not confirmed",
+    "No German 10-year yield for 24 December"
+  ],
+  "headline": "London is shut today, and Europe's last session on Thursday left the Stoxx 600 at a five-week high in thin trade.",
+  "numbers": [
+    {
+      "as_of": "Thu 24 Dec close (holiday-shortened)",
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 658.29,
+      "pct": 0.19,
+      "source": "Reuters (via MSN)",
+      "url": "https://assets.msn.com/content/view/v2/Detail/en-us/AA2kgNqA"
+    },
+    {
+      "as_of": "ECB reference rate, Thu 24 Dec",
+      "chg": 0.0017,
+      "key": "eurusd",
+      "label": "EUR/USD",
+      "level": 1.0695,
+      "pct": 0.16,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+    },
+    {
+      "as_of": "Thu 24 Dec, thin holiday trade, intraday",
+      "key": "gbpusd",
+      "label": "GBP/USD",
+      "level": 1.2798,
+      "pct": 0.38,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/international/greenback-heads-best-year-2022-fed-rate-outlook-renminbi-gains"
+    },
+    {
+      "as_of": "ECB deposit facility rate, in force since 23 Dec 2026 (+25bp)",
+      "chg_bp": 25,
+      "key": "ecb",
+      "label": "ECB deposit rate",
+      "level": 2.75,
+      "source": "ECB",
+      "unit": "%",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Decision Thu 17 Dec, held",
+      "chg_bp": 0,
+      "key": "boe",
+      "label": "BoE Bank Rate",
+      "level": 4,
+      "source": "Bank of England",
+      "unit": "%",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+    }
+  ],
+  "numbers_note": "Thursday's index and currency moves were all too small to pass the desk's filter.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "London Stock Exchange",
+      "text": "The London Stock Exchange is closed on Monday 28 December for the Boxing Day substitute holiday.",
+      "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days"
+    },
+    {
+      "kind": "reported",
+      "source": "AP (via The Straits Times)",
+      "text": "The US chip export law taking effect on 1 January requires US agencies to work more closely with allies so that chipmaking equipment is not exported to certain countries.",
+      "url": "https://www.straitstimes.com/world/united-states/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "ECB policymaker Yannis Stournaras said on Thursday the bank is very likely to pause rate rises at its next meeting.",
+      "url": "https://www.businesstimes.com.sg/international/greenback-heads-best-year-2022-fed-rate-outlook-renminbi-gains"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via MSN)",
+      "text": "The Stoxx 600 ended Thursday 0.19% higher at 658.29, its highest since 16 November, as the US-China truce extension and falling oil prices supported gains.",
+      "url": "https://assets.msn.com/content/view/v2/Detail/en-us/AA2kgNqA"
+    }
+  ],
+  "published_at": "2026-12-28T06:47:40+08:00",
+  "sources": [
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Mon 28 Dec, 06:15",
+      "title": "Trump will let chip export bill become law unsigned",
+      "url": "https://www.straitstimes.com/world/united-states/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Sun 27 Dec, 17:24",
+      "title": "Dollar heads for best year since 2022",
+      "url": "https://www.businesstimes.com.sg/international/greenback-heads-best-year-2022-fed-rate-outlook-renminbi-gains"
+    },
+    {
+      "outlet": "MSN",
+      "time_myt": "Thu 24 Dec",
+      "title": "European shares reach a five-week high",
+      "url": "https://assets.msn.com/content/view/v2/Detail/en-us/AA2kgNqA"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Thu 24 Dec",
+      "title": "EUR/USD reference rate",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Wed 23 Dec",
+      "title": "Key interest rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "outlet": "Bank of England",
+      "time_myt": "Thu 17 Dec",
+      "title": "Bank Rate held at 4%",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+    },
+    {
+      "outlet": "London Stock Exchange",
+      "time_myt": "",
+      "title": "Business days calendar",
+      "url": "https://www.londonstockexchange.com/en/resources/markets-products/business-days"
+    }
+  ],
+  "v": 1
+}

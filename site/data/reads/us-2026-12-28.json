@@ -1,0 +1,231 @@
+{
+  "area": "us",
+  "calendar": [
+    {
+      "event": "FOMC minutes",
+      "region": "US",
+      "source": "Federal Reserve",
+      "time_myt": "Thu 31 Dec, 03:00",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
+      "why": "Signs that officials want to move again soon would back January hike bets and lift yields and the dollar."
+    },
+    {
+      "event": "US weekly jobless claims",
+      "region": "US",
+      "source": "AP (via The Business Times)",
+      "time_myt": "Thu 31 Dec, 21:30",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027",
+      "why": "A jump in layoffs would cut against the case for another quick hike."
+    }
+  ],
+  "corrections": [],
+  "covers": "NYSE Thu 24 Dec early close (shut Fri 25 Dec), plus weekend news",
+  "date": "2026-12-28",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "AP (via The Straits Times)",
+      "status": "building",
+      "text": "The bill passed Congress unanimously and becomes law on 1 January without Trump's signature; China had warned of retaliation.",
+      "title": "US chip export curbs on China",
+      "url": "https://www.straitstimes.com/world/united-states/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him"
+    },
+    {
+      "kind": "reported",
+      "source": "AP (via The Business Times)",
+      "status": "new",
+      "text": "Another hike is expected in January, and Wednesday's minutes are the next clue.",
+      "title": "Fed rate path",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Straits Times)",
+      "status": "new",
+      "text": "Talks remain stalled, with the threat of renewed fighting hanging over the Strait of Hormuz, a vital oil route.",
+      "title": "US-Iran diplomacy",
+      "url": "https://www.straitstimes.com/world/middle-east/us-asked-iran-for-direct-talks-says-senior-iranian-official"
+    }
+  ],
+  "for_malaysia": "The chip law is the channel to watch for Bursa's technology names, through trade and sentiment, especially if China retaliates. A 10-year yield above 5% and expected Fed hikes keep rate pressure on the ringgit and MGS.",
+  "gaps": [],
+  "headline": "Trump reversed course and will not sign the AI chip export curbs, but they still become law on 1 January.",
+  "numbers": [
+    {
+      "as_of": "Thu 24 Dec close (early close)",
+      "chg": 52.66,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7431.1,
+      "pct": 0.71,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541"
+    },
+    {
+      "as_of": "Thu 24 Dec close (early close)",
+      "chg": 158.19,
+      "key": "nasdaq",
+      "label": "Nasdaq",
+      "level": 25187.15,
+      "pct": 0.63,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541"
+    },
+    {
+      "as_of": "Thu 24 Dec close (early close)",
+      "chg": 432.16,
+      "key": "dow",
+      "label": "Dow",
+      "level": 50538.62,
+      "pct": 0.86,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541"
+    },
+    {
+      "as_of": "Thu 24 Dec par yield curve, vs 4.86% on Wed 23 Dec",
+      "chg_bp": -1,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.85,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Thu 24 Dec par yield curve, vs 5.03% on Wed 23 Dec",
+      "chg_bp": 1,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 5.04,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Thu 24 Dec, thin holiday trade, intraday",
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 106.05,
+      "pct": -0.28,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/international/greenback-heads-best-year-2022-fed-rate-outlook-renminbi-gains"
+    },
+    {
+      "as_of": "Target range 4 to 4-1/4% since the 25bp hike on 9 Dec",
+      "chg_bp": 25,
+      "key": "fedfunds",
+      "label": "Fed funds target, upper bound",
+      "level": 4.25,
+      "source": "Federal Reserve",
+      "unit": "%",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "as_of": "Thu 24 Dec settlement",
+      "chg": -0.36,
+      "key": "wti",
+      "label": "WTI (US$/bbl)",
+      "level": 80.93,
+      "pct": -0.44,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/oil-steady-iran-fears-ease-crude-set-40-annual-gain-6735236"
+    }
+  ],
+  "numbers_note": "These are still Thursday's figures and none passed the desk's filter; the weekend's news has not yet been traded by US stocks.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "AP (via The Straits Times)",
+      "text": "Trump said on Sunday he will not sign the chip export control bill but will let it become law, so it takes effect on 1 January; he blamed it for what he said was China ending a pledge to buy US farm goods such as wheat and soybeans.",
+      "url": "https://www.straitstimes.com/world/united-states/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him"
+    },
+    {
+      "kind": "reported",
+      "source": "AP (via The Business Times)",
+      "text": "The Fed releases the minutes of its December meeting, where it raised rates, on Wednesday, and Wall Street expects another hike in January.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Straits Times)",
+      "text": "US Vice-President J.D. Vance proposed direct talks with Iran earlier in December, but Tehran has yet to respond, a senior Iranian official said.",
+      "url": "https://www.straitstimes.com/world/middle-east/us-asked-iran-for-direct-talks-says-senior-iranian-official"
+    },
+    {
+      "kind": "reported",
+      "source": "AFP (via FMT)",
+      "text": "In the last session, Thursday's shortened one, the Dow rose 0.9%, the S&P 500 0.7% and the Nasdaq 0.6%.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/25/stocks-rise-on-us-china-trade-truce-in-thin-pre-christmas-trade"
+    },
+    {
+      "kind": "reported",
+      "source": "US Treasury",
+      "text": "Treasury yields hardly moved on Thursday: the 10-year rose 1bp to 5.04% and the 2-year fell 1bp to 4.85%.",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    }
+  ],
+  "published_at": "2026-12-28T06:47:40+08:00",
+  "sources": [
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Mon 28 Dec, 06:15",
+      "title": "Trump will let chip export bill become law unsigned",
+      "url": "https://www.straitstimes.com/world/united-states/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Mon 28 Dec, 04:30",
+      "title": "Vance proposed direct talks with Iran",
+      "url": "https://www.straitstimes.com/world/middle-east/us-asked-iran-for-direct-talks-says-senior-iranian-official"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Sun 27 Dec, 17:24",
+      "title": "Dollar heads for best year since 2022",
+      "url": "https://www.businesstimes.com.sg/international/greenback-heads-best-year-2022-fed-rate-outlook-renminbi-gains"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Sun 27 Dec, 16:58",
+      "title": "Fed minutes are the week's focus",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027"
+    },
+    {
+      "outlet": "FMT",
+      "time_myt": "Fri 25 Dec, 06:07",
+      "title": "Global stocks rise on trade truce in thin trade",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/25/stocks-rise-on-us-china-trade-truce-in-thin-pre-christmas-trade"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Fri 25 Dec, 05:43",
+      "title": "Wall Street closes higher on Christmas Eve",
+      "url": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Thu 24 Dec",
+      "title": "Oil settles flat as Iran fears ease",
+      "url": "https://www.channelnewsasia.com/business/oil-steady-iran-fears-ease-crude-set-40-annual-gain-6735236"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Thu 24 Dec",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "Wed 9 Dec",
+      "title": "FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "",
+      "title": "Calendar",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    }
+  ],
+  "v": 1
+}

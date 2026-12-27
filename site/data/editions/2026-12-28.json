@@ -1,0 +1,519 @@
+{
+  "bursa_date": "2026-12-24",
+  "calendar": [
+    {
+      "event": "Malaysia external trade, November",
+      "region": "MY",
+      "source": "DOSM",
+      "time_myt": "Mon 28 Dec, 12:00",
+      "url": "https://open.dosm.gov.my/publications/upcoming",
+      "why": "Strong electronics exports would support demand for ringgit; a sharp slowdown would remove a cushion just as the US chip law arrives."
+    },
+    {
+      "event": "Malaysia Producer Price Index, November",
+      "region": "MY",
+      "source": "DOSM",
+      "time_myt": "Mon 28 Dec, 12:00",
+      "url": "https://open.dosm.gov.my/publications/upcoming",
+      "why": "A jump in producer costs would be an early warning for consumer prices and the OPR debate."
+    },
+    {
+      "event": "FOMC minutes",
+      "region": "US",
+      "source": "Federal Reserve",
+      "time_myt": "Thu 31 Dec, 03:00",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
+      "why": "Signs officials want to move again soon would back January hike bets and lift US yields and the dollar."
+    },
+    {
+      "event": "US weekly jobless claims",
+      "region": "US",
+      "source": "AP (via The Business Times)",
+      "time_myt": "Thu 31 Dec, 21:30",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027",
+      "why": "A jump in layoffs would cut against the case for another quick Fed hike."
+    }
+  ],
+  "corrections": [],
+  "covers": "Bursa Thu 24 Dec close · Europe Thu 24 Dec (short session) · US Thu 24 Dec early close (Fri 25 Dec shut) · weekend news · Today Mon 28 Dec MYT",
+  "date": "2026-12-28",
+  "desk": {
+    "check": [
+      "The bank's own board rate and spread today, not Thursday's 4.1565",
+      "What comes out of Anwar's audience with the King",
+      "Payment date and amount, and which hedging products the bank offers",
+      "Value dates around the 1 January holiday"
+    ],
+    "explain": "The last official rate, BNM's 5pm middle on 24 December, was 4.1565 per US dollar, 0.36% stronger on the day, and it was set before the weekend's exchange between Zahid and Anwar. Political uncertainty can move the ringgit, but so can the US side: the US 10-year yield is 5.04% against 3.87% for Malaysia's. Nobody can tell you the direction from this news. What you can do is work out what a move would mean for your payment: each 0.01 change in the rate is RM1,000 on US$100,000.",
+    "question": "Umno says it is staying and there is talk of an election by June. I have US dollars to pay next quarter, so should I expect the ringgit to swing?"
+  },
+  "fx": [
+    {
+      "as_of": "24 Dec, BNM 5pm middle",
+      "chg": -0.015,
+      "key": "usdmyr",
+      "label": "USD/MYR",
+      "level": 4.1565,
+      "pct": -0.36,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "24 Dec, BNM 5pm middle",
+      "chg": -0.0081,
+      "key": "sgdmyr",
+      "label": "SGD/MYR",
+      "level": 3.1974,
+      "pct": -0.25,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "24 Dec, BNM 5pm middle",
+      "chg": 0.0001,
+      "key": "cnymyr",
+      "label": "CNY/MYR",
+      "level": 0.6223,
+      "pct": 0.02,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "24 Dec, BNM 5pm middle",
+      "chg": -0.0031,
+      "key": "audmyr",
+      "label": "AUD/MYR",
+      "level": 2.7067,
+      "pct": -0.11,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "24 Dec, BNM 5pm middle",
+      "chg": -0.0206,
+      "key": "eurmyr",
+      "label": "EUR/MYR",
+      "level": 4.4375,
+      "pct": -0.46,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "24 Dec, BNM 5pm middle",
+      "chg": -0.0258,
+      "key": "gbpmyr",
+      "label": "GBP/MYR",
+      "level": 5.3033,
+      "pct": -0.48,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "24 Dec, BNM 5pm middle",
+      "chg": -0.012,
+      "key": "jpymyr100",
+      "label": "JPY/MYR (per 100)",
+      "level": 2.5668,
+      "pct": -0.47,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "Thu 24 Dec, thin holiday trade, intraday",
+      "chg": null,
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 106.05,
+      "pct": -0.28,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/international/greenback-heads-best-year-2022-fed-rate-outlook-renminbi-gains"
+    }
+  ],
+  "gaps": [
+    "MGS 3Y had no close for 24 December",
+    "MYOR for 24 December not yet published",
+    "Foreign fund flows for 24 December not reported",
+    "Dollar index official close not confirmed",
+    "Gold close for 24 December not confirmed"
+  ],
+  "headline": "Prices were calm into Christmas, but the weekend brought a clash over Umno's place in Cabinet and election timing, plus a US chip law due on 1 January.",
+  "learn": {
+    "answer": "Not necessarily. The discount mainly reflects US interest rates being higher than Malaysian ones, which would be there even if nobody had a view on the currency.",
+    "body": "A forward lets you fix today the rate for a payment later. Its price comes mainly from the gap between the two currencies' interest rates, not from a view on where the ringgit will go. With the OPR at 2.75% and the top of the Fed's range at 4.25%, a three-month USD/MYR forward would in textbook terms sit below spot: from 4.1565, roughly 4.14. Actual bank quotes differ because they use market rates and add a spread. A forward removes the uncertainty, including the chance of a better rate.",
+    "concept": "An FX forward is not a forecast",
+    "question": "If a three-month forward is quoted below today's spot rate, does that mean the bank expects the ringgit to strengthen?"
+  },
+  "markets": [
+    {
+      "as_of": "Thu 24 Dec close (5pm)",
+      "chg": 10.75,
+      "key": "klci",
+      "label": "FBM KLCI",
+      "level": 1547.52,
+      "pct": 0.7,
+      "source": "Bernama",
+      "url": "https://www.bernama.com/en/market/news.php?id=2651636"
+    },
+    {
+      "as_of": "Thu 24 Dec close (early close)",
+      "chg": 52.66,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7431.1,
+      "pct": 0.71,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541"
+    },
+    {
+      "as_of": "Thu 24 Dec settlement",
+      "chg": 0.15,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": 90.8,
+      "pct": 0.17,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/oil-steady-iran-fears-ease-crude-set-40-annual-gain-6735236"
+    },
+    {
+      "as_of": "Thu 24 Dec close, March 2027 contract",
+      "chg": 52,
+      "key": "cpo_3m",
+      "label": "CPO 3rd month (RM/t)",
+      "level": 4731,
+      "pct": 1.11,
+      "source": "Bernama",
+      "url": "https://www.bernama.com/en/market/news.php?id=2651733"
+    },
+    {
+      "as_of": "06:49 MYT Mon 28 Dec, intraday spot",
+      "chg": null,
+      "key": "gold",
+      "label": "Gold (US$/oz)",
+      "level": 3636.93,
+      "pct": null,
+      "source": "Alpha Vantage",
+      "url": null
+    }
+  ],
+  "numbers_note": "Nothing passed the desk's move filter on Thursday (USD/MYR −0.36%, MGS 10Y flat, UST 10Y +1bp, KLCI +0.70%, CPO +1.11%), so it was a quiet session and the story is the weekend's news.",
+  "one_thing": {
+    "steps": [
+      {
+        "fact": "The FBM KLCI rose 10.75 points (0.70%) to 1,547.52 with 444 gainers against 388 losers, and an analyst quoted by Bernama said year-end window dressing, rather than broadly better sentiment, was a key factor.",
+        "kind": "reported",
+        "node": "Bursa Thu",
+        "source": "Bernama",
+        "url": "https://www.bernama.com/en/market/news.php?id=2651636"
+      },
+      {
+        "fact": "At 6pm the ringgit was 4.1570/1615 per US dollar against 4.1660/1705 on Wednesday, a fourth straight day of gains, which a Kenanga economist put down to year-end demand and a steadier domestic risk premium.",
+        "kind": "reported",
+        "node": "Ringgit Thu",
+        "source": "Bernama",
+        "url": "https://www.bernama.com/en/market/news.php?id=2651674"
+      },
+      {
+        "fact": "The Stoxx 600 ended 0.19% higher at 658.29, a five-week high, as the US-China trade truce extension and falling oil prices lifted shares in a holiday-shortened session.",
+        "kind": "reported",
+        "node": "Europe Thu",
+        "source": "Reuters (via MSN)",
+        "url": "https://assets.msn.com/content/view/v2/Detail/en-us/AA2kgNqA"
+      },
+      {
+        "fact": "The S&P 500 gained 52.66 points (0.71%) to 7,431.10 in a shortened Christmas Eve session, helped by megacap stocks and the trade truce extension.",
+        "kind": "reported",
+        "node": "US Thu",
+        "source": "Reuters (via CNA)",
+        "url": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541"
+      },
+      {
+        "fact": "Zahid said after an audience with the King that BN stays in government and that the election must be held by June 2027; Anwar replied that Cabinet appointments and dissolution rest on the Prime Minister's advice and the King, whom he is due to see on 28 Dec.",
+        "kind": "reported",
+        "node": "Politics Sun",
+        "source": "CNA",
+        "url": "https://www.channelnewsasia.com/asia/malaysia-umno-ahmad-zahid-hamidi-sultan-ibrahim-6738121"
+      },
+      {
+        "fact": "Trump said on 27 Dec he will not sign the chip export control bill but will let it move forward, so it becomes law on 1 January.",
+        "kind": "reported",
+        "node": "US weekend",
+        "source": "The Straits Times",
+        "url": "https://www.straitstimes.com/world/united-states/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him"
+      },
+      {
+        "fact": "Thursday's 0.36% ringgit gain was priced before the weekend, so today is the first test: if markets read the political exchange as more uncertainty, it can show in the ringgit, MGS and banks regardless of the Fed, and thin year-end trade can exaggerate the move.",
+        "kind": "inference",
+        "node": "So what",
+        "source": "Desk inference",
+        "url": null
+      }
+    ],
+    "title": "Calm prices, noisy weekend"
+  },
+  "published_at": "2026-12-28T06:53:00+08:00",
+  "rates": [
+    {
+      "as_of": "MPC 5 Nov 2026 (held)",
+      "chg_bp": 0,
+      "key": "opr",
+      "label": "OPR",
+      "level": 2.75,
+      "source": "BNM",
+      "unit": "%",
+      "url": null
+    },
+    {
+      "as_of": "23 Dec (latest published; BNM posts MYOR the next business day)",
+      "chg_bp": 0,
+      "key": "myor",
+      "label": "MYOR (overnight)",
+      "level": 2.75,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/myor_daily.csv"
+    },
+    {
+      "as_of": "No 24 Dec close; last 3.35% on 23 Dec",
+      "chg_bp": null,
+      "key": "mgs3",
+      "label": "MGS 3Y",
+      "level": null,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "24 Dec close, vs 3.57% on 23 Dec",
+      "chg_bp": -2,
+      "key": "mgs5",
+      "label": "MGS 5Y",
+      "level": 3.55,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "24 Dec close, vs 3.87% on 23 Dec",
+      "chg_bp": 0,
+      "key": "mgs10",
+      "label": "MGS 10Y",
+      "level": 3.87,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "Thu 24 Dec par yield curve, vs 4.86% on Wed 23 Dec",
+      "chg_bp": -1,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.85,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Thu 24 Dec par yield curve, vs 5.03% on Wed 23 Dec",
+      "chg_bp": 1,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 5.04,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "24 Dec MGS close less 24 Dec UST par yield",
+      "chg_bp": -1,
+      "key": "spread_bp",
+      "label": "MGS–UST 10Y spread",
+      "level": -117,
+      "source": "Desk calc",
+      "unit": "bp",
+      "url": null
+    }
+  ],
+  "sections": [
+    {
+      "headline": "The government says it has a majority without BN, BN says it is staying, and the two disagree on who decides what.",
+      "key": "policy",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "The Edge",
+          "text": "Anwar had said his government retained the support of 126 MPs despite BN's withdrawal, and GPS on Saturday reaffirmed its backing until Parliament is dissolved.",
+          "url": "https://theedgemalaysia.com/node/831074"
+        },
+        {
+          "kind": "reported",
+          "source": "The Edge",
+          "text": "GPS chairman Abang Johari said the coalition would accept more federal Cabinet posts if offered, but has received no formal offer.",
+          "url": "https://theedgemalaysia.com/node/831077"
+        },
+        {
+          "kind": "reported",
+          "source": "The Business Times",
+          "text": "A political risk consultant, Adib Zalkapli, said the turbulence will likely continue in the coming months.",
+          "url": "https://www.businesstimes.com.sg/international/asean/umno-return-anwars-unity-government-says-zahid-after-meeting-malaysian-king"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "For markets the thing to watch is whether today's audience settles who is in Cabinet and when the election is; an open dispute would keep a risk premium on Malaysian assets.",
+          "url": null
+        }
+      ],
+      "title": "Policy & budget",
+      "trigger": "Umno return claim; Anwar due to see the King"
+    },
+    {
+      "headline": "The US chip export bill becomes law on 1 January even without Trump's signature.",
+      "key": "chips_dc",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "The Straits Times",
+          "text": "The bill adds location checks, tougher penalties and a ban on Nvidia Blackwell chip sales to China.",
+          "url": "https://www.straitstimes.com/world/united-states/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him"
+        },
+        {
+          "kind": "reported",
+          "source": "The Straits Times",
+          "text": "China has warned of retaliation, while lawmakers say the law protects US leadership in AI.",
+          "url": "https://www.straitstimes.com/world/united-states/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "For Bursa the channel is technology and data-centre names, through compliance cost and sentiment, and more so if China retaliates.",
+          "url": null
+        }
+      ],
+      "title": "Chips & data centres",
+      "trigger": "US export-control law confirmed"
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "28 Dec, 06:15",
+      "title": "Trump will let chip export bill become law unsigned",
+      "url": "https://www.straitstimes.com/world/united-states/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "27 Dec, 17:24",
+      "title": "Dollar heads for best year since 2022",
+      "url": "https://www.businesstimes.com.sg/international/greenback-heads-best-year-2022-fed-rate-outlook-renminbi-gains"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "27 Dec, 16:58",
+      "title": "Fed minutes are the week's focus",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027"
+    },
+    {
+      "outlet": "The Edge",
+      "time_myt": "27 Dec, 16:43",
+      "title": "Anwar to meet King on Monday",
+      "url": "https://theedgemalaysia.com/node/831078"
+    },
+    {
+      "outlet": "The Edge",
+      "time_myt": "27 Dec, 16:14",
+      "title": "GPS open to Cabinet posts",
+      "url": "https://theedgemalaysia.com/node/831077"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "27 Dec, 14:39",
+      "title": "Zahid says Umno will return to Cabinet",
+      "url": "https://www.businesstimes.com.sg/international/asean/umno-return-anwars-unity-government-says-zahid-after-meeting-malaysian-king"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "27 Dec, 14:08",
+      "title": "Zahid and Anwar differ after royal audience",
+      "url": "https://www.channelnewsasia.com/asia/malaysia-umno-ahmad-zahid-hamidi-sultan-ibrahim-6738121"
+    },
+    {
+      "outlet": "The Edge",
+      "time_myt": "27 Dec, 13:47",
+      "title": "Zahid says election due by June 2027",
+      "url": "https://theedgemalaysia.com/node/831074"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "25 Dec, 05:43",
+      "title": "Wall Street ends higher on Christmas Eve",
+      "url": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "24 Dec, 22:19",
+      "title": "Palm oil futures rise on lower output",
+      "url": "https://www.bernama.com/en/market/news.php?id=2651733"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "24 Dec, 19:01",
+      "title": "Ringgit gains a fourth day",
+      "url": "https://www.bernama.com/en/market/news.php?id=2651674"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "24 Dec, 17:49",
+      "title": "Bursa closes higher before Christmas",
+      "url": "https://www.bernama.com/en/market/news.php?id=2651636"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "24 Dec, 09:52",
+      "title": "Oil steady as Iran fears ease",
+      "url": "https://www.channelnewsasia.com/business/oil-steady-iran-fears-ease-crude-set-40-annual-gain-6735236"
+    },
+    {
+      "outlet": "Reuters (via MSN)",
+      "time_myt": "24 Dec",
+      "title": "European shares hit five-week high",
+      "url": "https://assets.msn.com/content/view/v2/Detail/en-us/AA2kgNqA"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "24 Dec",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "24 Dec",
+      "title": "Ringgit exchange rates, 5pm middle",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "24 Dec",
+      "title": "Benchmark MGS yields",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "23 Dec",
+      "title": "Overnight rate (MYOR) data",
+      "url": "https://data.bnm.gov.my/dataset/myor_daily.csv"
+    },
+    {
+      "outlet": "DOSM",
+      "time_myt": "Scheduled",
+      "title": "Upcoming Malaysian releases",
+      "url": "https://open.dosm.gov.my/publications/upcoming"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "Scheduled",
+      "title": "Calendar",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    }
+  ],
+  "v": 1
+}

@@ -1,0 +1,119 @@
+{
+  "area": "sg",
+  "calendar": [],
+  "corrections": [],
+  "covers": "SGX Thu 24 Dec half-day close (shut Fri 25 Dec), plus weekend news",
+  "date": "2026-12-28",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "status": "building",
+      "text": "The firm in the Nvidia chip diversion case is due to face two charges today.",
+      "title": "Megaspeed chip case",
+      "url": "https://www.channelnewsasia.com/singapore/megaspeed-be-charged-criminal-proceeds-6735476"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "status": "new",
+      "text": "The Maybank incident is the latest in a wave of cyberattacks and data breaches in Singapore and Malaysia.",
+      "title": "Cyberattack wave",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/maybank-singapore-hit-cyberattack-unauthorised-fund-transfers-total-s227000"
+    }
+  ],
+  "for_malaysia": "The Maybank breach is in Singapore, but the group is Malaysian and Bursa-listed, so the channel is sentiment towards bank shares and their security costs. The Megaspeed case keeps attention on chip flows through South-east Asia.",
+  "gaps": [
+    "SORA not confirmed"
+  ],
+  "headline": "A cyberattack on Maybank's Singapore web banking led to S$227,000 in unauthorised transfers, and Megaspeed is due to be charged today.",
+  "numbers": [
+    {
+      "as_of": "Thu 24 Dec close (half day)",
+      "chg": 19.58,
+      "key": "sti",
+      "label": "Straits Times Index",
+      "level": 4825.7,
+      "pct": 0.4,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-extend-gains-christmas-break-sti-0-4"
+    },
+    {
+      "as_of": "Worked out from ECB reference rates, Thu 24 Dec (EUR/SGD 1.3894 ÷ EUR/USD 1.0695)",
+      "chg": -0.0021,
+      "key": "usdsgd",
+      "label": "USD/SGD",
+      "level": 1.2991,
+      "pct": -0.16,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    }
+  ],
+  "numbers_note": "Thursday's 0.4% index gain and 0.16% stronger Singapore dollar were holiday-week noise.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "Maybank said a cyber incident on its Singapore web banking led to S$227,000 in unauthorised transfers from 138 customers; MAS said it is following up closely with the bank.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/maybank-singapore-hit-cyberattack-unauthorised-fund-transfers-total-s227000"
+    },
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "text": "Megaspeed International, the cloud computing firm, is set to be charged on Monday with offences linked to the handling of criminal proceeds, according to court records.",
+      "url": "https://www.channelnewsasia.com/singapore/megaspeed-be-charged-criminal-proceeds-6735476"
+    },
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "text": "Some analysts expect three-month compounded SORA, used to price many home loans, to rise from about 1.4% in December to 1.56% in the first quarter of 2027.",
+      "url": "https://www.straitstimes.com/business/companies-markets/singapore-investors-home-owners-can-look-to-fed-minutes-for-clues-on-further-rate-hikes"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "In the last session, Thursday's half day, the Straits Times Index rose 19.58 points, or 0.4%, to 4,825.7, with all three local banks higher.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-extend-gains-christmas-break-sti-0-4"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "With no trading since Thursday, today is the first chance for bank shares to react to the Maybank incident and for chip-linked names to react to the US export law.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-28T06:47:40+08:00",
+  "sources": [
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Mon 28 Dec, 06:00",
+      "title": "What Fed minutes could mean for Singapore rates",
+      "url": "https://www.straitstimes.com/business/companies-markets/singapore-investors-home-owners-can-look-to-fed-minutes-for-clues-on-further-rate-hikes"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Sun 27 Dec, 22:49",
+      "title": "Maybank Singapore hit by cyberattack",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/maybank-singapore-hit-cyberattack-unauthorised-fund-transfers-total-s227000"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 24 Dec, 13:36",
+      "title": "STI up before Christmas break",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-extend-gains-christmas-break-sti-0-4"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Thu 24 Dec, 12:20",
+      "title": "Megaspeed to be charged on Monday",
+      "url": "https://www.channelnewsasia.com/singapore/megaspeed-be-charged-criminal-proceeds-6735476"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Thu 24 Dec",
+      "title": "Euro reference rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    }
+  ],
+  "v": 1
+}
