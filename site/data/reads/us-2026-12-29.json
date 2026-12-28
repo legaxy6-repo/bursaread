@@ -1,0 +1,233 @@
+{
+  "area": "us",
+  "calendar": [
+    {
+      "event": "FOMC minutes",
+      "region": "US",
+      "source": "Federal Reserve",
+      "time_myt": "Thu 31 Dec, 03:00",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
+      "why": "Signs that officials want to move again soon would back January hike bets and lift yields and the dollar."
+    },
+    {
+      "event": "US weekly jobless claims",
+      "region": "US",
+      "source": "AP (via The Business Times)",
+      "time_myt": "Thu 31 Dec, 21:30",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027",
+      "why": "A jump in layoffs would cut against the case for another quick hike."
+    }
+  ],
+  "corrections": [],
+  "covers": "NYSE Mon 28 Dec close",
+  "date": "2026-12-29",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Straits Times)",
+      "status": "building",
+      "text": "Chip stocks reversed early losses to close modestly higher, while rare-earth shares jumped as China considered rare-earth export curbs in retaliation.",
+      "title": "US chip export curbs on China",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-as-cuba-attack-dampens-risk-appetite"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "new",
+      "text": "Trump said he was not \"finished\" with Cuba; analysts suggested little oil market impact because Cuba is not a major supplier.",
+      "title": "US strikes on Cuba",
+      "url": "https://www.businesstimes.com.sg/companies-markets/oil-prices-settle-lower-shaking-us-strike-cuba"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "building",
+      "text": "Iran said it would not negotiate unless sanctions are lifted and the US naval blockade ends.",
+      "title": "US-Iran diplomacy",
+      "url": "https://www.businesstimes.com.sg/companies-markets/oil-prices-settle-lower-shaking-us-strike-cuba"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "status": "building",
+      "text": "The December minutes on Thursday (MYT) are the next clue on whether another hike comes in January.",
+      "title": "Fed rate path",
+      "url": null
+    }
+  ],
+  "for_malaysia": "Trade is the channel to watch: China's threatened retaliation over chips, including possible rare-earth curbs, matters for Bursa's technology and rare-earth-linked names. A 10-year yield still above 5% keeps rate pressure on the ringgit and MGS.",
+  "gaps": [],
+  "headline": "US stocks slipped as strikes on Cuba added uncertainty and chip curbs weighed on tech, but the moves were small and oil settled lower.",
+  "numbers": [
+    {
+      "as_of": "Mon 28 Dec close",
+      "chg": -11.96,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7418.97,
+      "pct": -0.16,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-as-cuba-attack-dampens-risk-appetite"
+    },
+    {
+      "as_of": "Mon 28 Dec close",
+      "chg": -96.52,
+      "key": "nasdaq",
+      "label": "Nasdaq",
+      "level": 25090.63,
+      "pct": -0.38,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-as-cuba-attack-dampens-risk-appetite"
+    },
+    {
+      "as_of": "Mon 28 Dec close",
+      "chg": -57.23,
+      "key": "dow",
+      "label": "Dow",
+      "level": 50481.92,
+      "pct": -0.11,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-as-cuba-attack-dampens-risk-appetite"
+    },
+    {
+      "as_of": "Mon 28 Dec par yield curve, vs 4.85% on Thu 24 Dec",
+      "chg_bp": 0,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.85,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Mon 28 Dec par yield curve, vs 5.04% on Thu 24 Dec",
+      "chg_bp": 0,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 5.04,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Mon 28 Dec, reported 20:30 MYT, intraday",
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 106.43,
+      "pct": 0.3,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/us-dollar-strengthens-amid-shaky-sentiment-yen-intervention-watch"
+    },
+    {
+      "as_of": "Target range 4 to 4-1/4% since the 25bp hike on 9 Dec",
+      "chg_bp": 25,
+      "key": "fedfunds",
+      "label": "Fed funds target, upper bound",
+      "level": 4.25,
+      "source": "Federal Reserve",
+      "unit": "%",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "as_of": "Mon 28 Dec settlement",
+      "chg": -1.04,
+      "key": "wti",
+      "label": "WTI (US$/bbl)",
+      "level": 79.89,
+      "pct": -1.3,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/oil-prices-settle-lower-shaking-us-strike-cuba"
+    }
+  ],
+  "numbers_note": "Nothing passed the desk's filter: index moves were under 0.5% and yields were flat, so the day's weight is in policy and geopolitics, not prices.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Straits Times)",
+      "text": "The S&P 500 fell 0.16%, the Nasdaq 0.38% and the Dow 0.11% as US strikes on Cuba heightened uncertainty and coming curbs on AI chip exports to China weighed on tech stocks.",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-as-cuba-attack-dampens-risk-appetite"
+    },
+    {
+      "kind": "reported",
+      "source": "AFP (via FMT)",
+      "text": "China said Washington was hurting its own allies and disrupting supply chains, and repeated its threat of \"resolute countermeasures\" over the chip law.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/28/china-says-us-trade-policies-undermine-interests-of-own-allies"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "Oil settled lower despite a brief spike on the Cuba strike: Brent fell 0.7% to US$90.15 and WTI 1.3% to US$79.89, as investors weighed the chances of a US-Iran breakthrough against more attacks on Middle East oil assets.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/oil-prices-settle-lower-shaking-us-strike-cuba"
+    },
+    {
+      "kind": "reported",
+      "source": "AP (via CNA)",
+      "text": "Trump called the Federal Reserve the country's \"most dangerous enemy\" on Sunday and again pushed for lower rates, after its December hike.",
+      "url": "https://www.channelnewsasia.com/world/trump-calls-fed-biggest-us-enemy-over-china-or-russia-6738676"
+    },
+    {
+      "kind": "reported",
+      "source": "US Treasury",
+      "text": "Treasury yields were unchanged from Thursday: 5.04% on the 10-year and 4.85% on the 2-year.",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    }
+  ],
+  "published_at": "2026-12-29T06:47:53+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Tue 29 Dec, 06:15",
+      "title": "Oil settles lower despite Cuba strike",
+      "url": "https://www.businesstimes.com.sg/companies-markets/oil-prices-settle-lower-shaking-us-strike-cuba"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Tue 29 Dec, 05:38",
+      "title": "Wall Street dips as Cuba strikes and chip curbs weigh",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-as-cuba-attack-dampens-risk-appetite"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Mon 28 Dec, 20:30",
+      "title": "Dollar firms as sentiment wobbles",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/us-dollar-strengthens-amid-shaky-sentiment-yen-intervention-watch"
+    },
+    {
+      "outlet": "FMT",
+      "time_myt": "Mon 28 Dec, 19:12",
+      "title": "China hits back at US chip bill",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/28/china-says-us-trade-policies-undermine-interests-of-own-allies"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Mon 28 Dec, 10:49",
+      "title": "Trump attacks the Fed again",
+      "url": "https://www.channelnewsasia.com/world/trump-calls-fed-biggest-us-enemy-over-china-or-russia-6738676"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Mon 28 Dec",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Sun 27 Dec, 16:58",
+      "title": "Fed minutes are the week's focus",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "Wed 9 Dec",
+      "title": "FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "",
+      "title": "Calendar",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    }
+  ],
+  "v": 1
+}

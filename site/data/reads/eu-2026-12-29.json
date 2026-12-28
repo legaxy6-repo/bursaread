@@ -1,0 +1,158 @@
+{
+  "area": "eu",
+  "calendar": [],
+  "corrections": [],
+  "covers": "Europe Mon 28 Dec close (London shut for a holiday)",
+  "date": "2026-12-29",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "building",
+      "text": "European tech shares ended higher even as US chip stocks came under pressure over the export law.",
+      "title": "US chip curbs and Europe",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-stocks-start-final-week-year-higher-energy-defensives-gain"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "status": "fading",
+      "text": "No fresh ECB signal; the talk of a pause dates from last week.",
+      "title": "ECB pause talk",
+      "url": null
+    }
+  ],
+  "for_malaysia": "Europe has little direct effect on Malaysia today. The link to watch is trade: chip curbs run through a supply chain that Malaysian technology firms sit in.",
+  "gaps": [
+    "DAX closing level not confirmed",
+    "No FTSE 100 close: London was shut Monday"
+  ],
+  "headline": "European shares rose to a six-week high as energy and defensive stocks offset the Cuba strikes and weakness in US chip shares.",
+  "numbers": [
+    {
+      "as_of": "Mon 28 Dec close",
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 661.52,
+      "pct": 0.4,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-stocks-start-final-week-year-higher-energy-defensives-gain"
+    },
+    {
+      "as_of": "ECB reference rate, Mon 28 Dec",
+      "chg": -0.0018,
+      "key": "eurusd",
+      "label": "EUR/USD",
+      "level": 1.0677,
+      "pct": -0.17,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+    },
+    {
+      "as_of": "Mon 28 Dec, reported 20:30 MYT, intraday",
+      "key": "gbpusd",
+      "label": "GBP/USD",
+      "level": 1.2766,
+      "pct": -0.3,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/us-dollar-strengthens-amid-shaky-sentiment-yen-intervention-watch"
+    },
+    {
+      "as_of": "Bundesbank daily yield, Mon 28 Dec (set about midday, not a close), vs 3.24% on Wed 23 Dec",
+      "chg_bp": 3,
+      "key": "bund10",
+      "label": "Bund 10Y",
+      "level": 3.27,
+      "source": "Bundesbank",
+      "unit": "%",
+      "url": "https://api.statistiken.bundesbank.de/rest/data/BBSSY/D.REN.EUR.A630.000000WT1010.A?format=csv&lang=en&lastNObservations=10"
+    },
+    {
+      "as_of": "ECB deposit facility rate, in force since 23 Dec 2026 (+25bp)",
+      "chg_bp": 25,
+      "key": "ecb",
+      "label": "ECB deposit rate",
+      "level": 2.75,
+      "source": "ECB",
+      "unit": "%",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Decision Thu 17 Dec, held",
+      "chg_bp": 0,
+      "key": "boe",
+      "label": "BoE Bank Rate",
+      "level": 4,
+      "source": "Bank of England",
+      "unit": "%",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+    }
+  ],
+  "numbers_note": "Nothing passed the desk's filter: a six-week high is worth noting, but the daily moves were small.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The Stoxx 600 rose 0.4% to 661.52, a six-week high, as energy and defensive stocks helped it shake off geopolitical uncertainty and weakness in US chip shares, in thin trade.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-stocks-start-final-week-year-higher-energy-defensives-gain"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "Europe's technology sector recovered from early losses to rise 0.8%, with Dutch chip equipment maker ASML up 2%.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-stocks-start-final-week-year-higher-energy-defensives-gain"
+    },
+    {
+      "kind": "reported",
+      "source": "ECB",
+      "text": "The euro's ECB reference rate slipped 0.17% to 1.0677 dollars.",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+    },
+    {
+      "kind": "reported",
+      "source": "Bundesbank",
+      "text": "The German 10-year yield was 3.27% on Monday, 3bp above Wednesday's figure.",
+      "url": "https://api.statistiken.bundesbank.de/rest/data/BBSSY/D.REN.EUR.A630.000000WT1010.A?format=csv&lang=en&lastNObservations=10"
+    }
+  ],
+  "published_at": "2026-12-29T06:47:53+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Tue 29 Dec, 06:08",
+      "title": "European shares start the week higher",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-stocks-start-final-week-year-higher-energy-defensives-gain"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Mon 28 Dec, 20:30",
+      "title": "Dollar firms as sentiment wobbles",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/us-dollar-strengthens-amid-shaky-sentiment-yen-intervention-watch"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Mon 28 Dec",
+      "title": "EUR/USD reference rate",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+    },
+    {
+      "outlet": "Bundesbank",
+      "time_myt": "Mon 28 Dec",
+      "title": "10-year German government yield",
+      "url": "https://api.statistiken.bundesbank.de/rest/data/BBSSY/D.REN.EUR.A630.000000WT1010.A?format=csv&lang=en&lastNObservations=10"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Wed 23 Dec",
+      "title": "Key interest rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "outlet": "Bank of England",
+      "time_myt": "Thu 17 Dec",
+      "title": "Bank Rate held at 4%",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+    }
+  ],
+  "v": 1
+}

@@ -1,0 +1,127 @@
+{
+  "area": "sg",
+  "calendar": [],
+  "corrections": [],
+  "covers": "SGX Mon 28 Dec close; SORA latest is for Thu 24 Dec",
+  "date": "2026-12-29",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "status": "building",
+      "text": "The firm now faces two charges and the case returns to court on 22 February.",
+      "title": "Megaspeed chip case",
+      "url": "https://www.businesstimes.com.sg/singapore/megaspeed-charged-conspiring-illegally-transfer-nvidia-chip-servers"
+    },
+    {
+      "kind": "reported",
+      "source": "The Straits Times (via The Business Times)",
+      "status": "building",
+      "text": "Maybank customers queued at branches on Monday to check on their accounts.",
+      "title": "Cyberattack wave",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/long-wait-some-maybank-branches-after-cyberattack-led-unauthorised-transfers"
+    }
+  ],
+  "for_malaysia": "Maybank is Bursa-listed, so the Singapore breach can affect sentiment towards bank shares and their security costs. The Megaspeed case keeps attention on chip flows through South-east Asia, a trade channel for Malaysia.",
+  "gaps": [],
+  "headline": "The STI barely moved, but the overnight rate SORA jumped about 50bp and Megaspeed was charged over Nvidia-chip servers.",
+  "numbers": [
+    {
+      "as_of": "Mon 28 Dec close",
+      "chg": 2.11,
+      "key": "sti",
+      "label": "Straits Times Index",
+      "level": 4827.81,
+      "pct": 0.04,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-notch-slight-gain-sti-0-04"
+    },
+    {
+      "as_of": "Worked out from ECB reference rates, Mon 28 Dec (EUR/SGD 1.3892 ÷ EUR/USD 1.0677)",
+      "chg": 0.002,
+      "key": "usdsgd",
+      "label": "USD/SGD",
+      "level": 1.3011,
+      "pct": 0.15,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Rate for Thu 24 Dec, published Mon 28 Dec, vs 1.7994% for Wed 23 Dec",
+      "chg_bp": 50,
+      "key": "sora",
+      "label": "SORA",
+      "level": 2.2954,
+      "source": "MAS",
+      "unit": "%",
+      "url": "https://eservices.mas.gov.sg/statistics/dir/DomesticInterestRates.aspx"
+    }
+  ],
+  "numbers_note": "Only SORA's roughly 50bp jump stands out; the index and the Singapore dollar moves were noise.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "MAS",
+      "text": "SORA, Singapore's overnight rate, was 2.2954% for Thursday 24 December, up from 1.7994% the day before.",
+      "url": "https://eservices.mas.gov.sg/statistics/dir/DomesticInterestRates.aspx"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "A jump of this size around year-end may reflect short-term demand for cash; no reporter has given a reason, so do not read it as a policy move.",
+      "url": null
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "Megaspeed International was charged on Monday with conspiring to illegally transfer 576 servers containing Nvidia chips, valued at about US$161.84 million; the case was adjourned to 22 February.",
+      "url": "https://www.businesstimes.com.sg/singapore/megaspeed-charged-conspiring-illegally-transfer-nvidia-chip-servers"
+    },
+    {
+      "kind": "reported",
+      "source": "The Straits Times (via The Business Times)",
+      "text": "About 1,160 users of Maybank's Singapore web banking were affected by the cyberattack, and 138 had unauthorised transfers totalling S$227,000.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/long-wait-some-maybank-branches-after-cyberattack-led-unauthorised-transfers"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The Straits Times Index added 0.04% to 4,827.81; the three local banks ended mixed.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-notch-slight-gain-sti-0-04"
+    }
+  ],
+  "published_at": "2026-12-29T06:47:53+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Mon 28 Dec, 17:57",
+      "title": "STI ends slightly higher",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-notch-slight-gain-sti-0-04"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Mon 28 Dec, 15:29",
+      "title": "Queues at Maybank branches after cyberattack",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/long-wait-some-maybank-branches-after-cyberattack-led-unauthorised-transfers"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Mon 28 Dec, 10:36",
+      "title": "Megaspeed charged over Nvidia-chip servers",
+      "url": "https://www.businesstimes.com.sg/singapore/megaspeed-charged-conspiring-illegally-transfer-nvidia-chip-servers"
+    },
+    {
+      "outlet": "MAS",
+      "time_myt": "Mon 28 Dec",
+      "title": "Domestic interest rates, SORA",
+      "url": "https://eservices.mas.gov.sg/statistics/dir/DomesticInterestRates.aspx"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Mon 28 Dec",
+      "title": "Euro reference rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    }
+  ],
+  "v": 1
+}

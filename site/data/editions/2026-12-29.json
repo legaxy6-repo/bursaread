@@ -1,0 +1,496 @@
+{
+  "bursa_date": "2026-12-28",
+  "calendar": [
+    {
+      "event": "FOMC minutes",
+      "region": "US",
+      "source": "Federal Reserve",
+      "time_myt": "Thu 31 Dec, 03:00",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
+      "why": "Signs that officials want to move again soon would back January hike bets and lift yields and the dollar."
+    },
+    {
+      "event": "US weekly jobless claims",
+      "region": "US",
+      "source": "AP (via The Business Times)",
+      "time_myt": "Thu 31 Dec, 21:30",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027",
+      "why": "A jump in layoffs would cut against the case for another quick hike."
+    }
+  ],
+  "corrections": [],
+  "covers": "Bursa Mon 28 Dec close · Europe Mon 28 Dec (London shut) · US Mon 28 Dec close · Today Tue 29 Dec MYT",
+  "date": "2026-12-29",
+  "desk": {
+    "check": [
+      "The bank's own gold buy and sell prices, and the gap between them",
+      "Live spot gold and USD/MYR at the time of the call",
+      "Fed minutes at 03:00 MYT on Thursday 31 December",
+      "Whether the product is physical gold or a gold account, with its fees"
+    ],
+    "explain": "Gold does not rise on every conflict. Around midday Monday Malaysia time spot gold was down 1.3% at US$3,592.51, with Reuters reporting pressure from expectations of another US rate hike in January, a firm dollar and profit-taking in thin holiday trade. Higher interest rates make a metal that pays no interest less attractive, and the US 10-year yield is 5.04%. In ringgit terms, this morning's spot of about US$3,594 at Monday's 5pm rate of 4.1695 works out to roughly RM482 a gram before any dealer's spread. A ringgit buyer feels both the gold price and the exchange rate.",
+    "question": "There was a US military strike on Cuba, so why is gold not jumping, and what does that mean in ringgit?"
+  },
+  "fx": [
+    {
+      "as_of": "28 Dec, BNM 5pm middle",
+      "chg": 0.013,
+      "key": "usdmyr",
+      "label": "USD/MYR",
+      "level": 4.1695,
+      "pct": 0.31,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "28 Dec, BNM 5pm middle",
+      "chg": 0.0054,
+      "key": "sgdmyr",
+      "label": "SGD/MYR",
+      "level": 3.2028,
+      "pct": 0.17,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "28 Dec, BNM 5pm middle",
+      "chg": 0.0016,
+      "key": "cnymyr",
+      "label": "CNY/MYR",
+      "level": 0.6239,
+      "pct": 0.26,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "28 Dec, BNM 5pm middle",
+      "chg": -0.0007,
+      "key": "audmyr",
+      "label": "AUD/MYR",
+      "level": 2.706,
+      "pct": -0.03,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "28 Dec, BNM 5pm middle",
+      "chg": 0.013,
+      "key": "eurmyr",
+      "label": "EUR/MYR",
+      "level": 4.4505,
+      "pct": 0.29,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "28 Dec, BNM 5pm middle",
+      "chg": 0.0164,
+      "key": "gbpmyr",
+      "label": "GBP/MYR",
+      "level": 5.3197,
+      "pct": 0.31,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "28 Dec, BNM 5pm middle",
+      "chg": -0.0066,
+      "key": "jpymyr100",
+      "label": "JPY/MYR (per 100)",
+      "level": 2.5602,
+      "pct": -0.26,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "Mon 28 Dec, reported 20:30 MYT, intraday",
+      "chg": null,
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 106.43,
+      "pct": 0.3,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/us-dollar-strengthens-amid-shaky-sentiment-yen-intervention-watch"
+    }
+  ],
+  "gaps": [
+    "MGS 10Y had no 28 December close, so no spread",
+    "MYOR for 28 December not yet published",
+    "Weekly foreign fund flows not found",
+    "Dollar index official close not confirmed"
+  ],
+  "headline": "The King kept the government's status quo and the KLCI rose a fourth day, but the ringgit slipped as a US strike on Cuba lifted demand for dollars.",
+  "learn": {
+    "answer": "SGD/MYR rises about 0.5%. The move comes from the Singapore dollar, not from any change in the ringgit against the US dollar.",
+    "body": "Most currency pairs are priced through the US dollar, so AUD/MYR is in effect AUD/USD multiplied by USD/MYR. On Monday USD/MYR rose 0.31% to 4.1695, yet AUD/MYR slipped 0.03% to 2.706. That means the Australian dollar fell about 0.34% against the US dollar, slightly more than the ringgit did. JPY/MYR fell 0.26%, so the yen was weaker still. A customer buying yen got a better rate than on Thursday even though the ringgit lost ground to the US dollar.",
+    "concept": "Cross rates: the ringgit can fall and rise on the same day",
+    "question": "If USD/MYR is unchanged but the Singapore dollar rises 0.5% against the US dollar, what happens to SGD/MYR?"
+  },
+  "markets": [
+    {
+      "as_of": "Mon 28 Dec close (5pm)",
+      "chg": 12.09,
+      "key": "klci",
+      "label": "FBM KLCI",
+      "level": 1559.61,
+      "pct": 0.78,
+      "source": "Bernama",
+      "url": "https://www.bernama.com/en/market/news.php?id=2652686"
+    },
+    {
+      "as_of": "Mon 28 Dec close",
+      "chg": -11.96,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7418.97,
+      "pct": -0.16,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-as-cuba-attack-dampens-risk-appetite"
+    },
+    {
+      "as_of": "Mon 28 Dec settlement",
+      "chg": -0.65,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": 90.15,
+      "pct": -0.7,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/oil-prices-settle-lower-shaking-us-strike-cuba"
+    },
+    {
+      "as_of": "Mon 28 Dec close, March 2027 contract",
+      "chg": 23,
+      "key": "cpo_3m",
+      "label": "CPO 3rd month (RM/t)",
+      "level": 4754,
+      "pct": 0.49,
+      "source": "Bernama",
+      "url": "https://www.bernama.com/en/market/news.php?id=2652755"
+    },
+    {
+      "as_of": "06:49 MYT Tue 29 Dec, intraday spot",
+      "chg": null,
+      "key": "gold",
+      "label": "Gold (US$/oz)",
+      "level": 3593.61,
+      "pct": null,
+      "source": "Alpha Vantage",
+      "url": null
+    }
+  ],
+  "numbers_note": "Nothing passed the desk's move filter (USD/MYR +0.31%, US yields flat, KLCI +0.78%, CPO +0.49%, Brent −0.7%), so prices were quiet and the news is in politics and chips.",
+  "one_thing": {
+    "steps": [
+      {
+        "fact": "Malaysia's producer prices rose 13.4% from a year earlier in November, slower than October's 14.0%, and fell 0.8% from the month before.",
+        "kind": "reported",
+        "node": "Data Mon",
+        "source": "Bernama",
+        "url": "https://www.bernama.com/en/news.php?id=2652561"
+      },
+      {
+        "fact": "The King said the federal government's status quo stays until the Prime Minister advises him on dissolving Parliament, and his statement gave no election deadline.",
+        "kind": "reported",
+        "node": "Politics Mon",
+        "source": "CNA",
+        "url": "https://www.channelnewsasia.com/asia/malaysia-anwar-ibrahim-sultan-ibrahim-ge16-barisan-nasional-6738871"
+      },
+      {
+        "fact": "The FBM KLCI rose 12.09 points (0.78%) to 1,559.61, a fourth straight gain on blue-chip buying, although losers beat gainers 492 to 450.",
+        "kind": "reported",
+        "node": "Bursa Mon",
+        "source": "Bernama",
+        "url": "https://www.bernama.com/en/market/news.php?id=2652686"
+      },
+      {
+        "fact": "At 6pm the ringgit was 4.1655/1700 per US dollar against 4.1570/1615 on Thursday, as the US strike on Cuba spurred safe-haven demand for the dollar.",
+        "kind": "reported",
+        "node": "Ringgit Mon",
+        "source": "Bernama",
+        "url": "https://www.bernama.com/en/market/news.php?id=2652709"
+      },
+      {
+        "fact": "The Stoxx 600 rose 0.4% to 661.52, a six-week high, as energy and defensive stocks helped it shake off geopolitical worries and weak US chip shares in thin trade.",
+        "kind": "reported",
+        "node": "Europe Mon",
+        "source": "Reuters (via The Business Times)",
+        "url": "https://www.businesstimes.com.sg/companies-markets/europe-stocks-start-final-week-year-higher-energy-defensives-gain"
+      },
+      {
+        "fact": "The S&P 500 slipped 0.16% to 7,418.97 and the Nasdaq 0.38%, with coming chip export curbs weighing on tech, though chip stocks reversed early losses to close modestly higher.",
+        "kind": "reported",
+        "node": "US Mon",
+        "source": "Reuters (via The Straits Times)",
+        "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-as-cuba-attack-dampens-risk-appetite"
+      },
+      {
+        "fact": "A calmer political signal at home does not by itself lift the ringgit when a risk-off day favours the dollar; a 0.31% move in thin year-end trade is small, so do not read it as a verdict on either story.",
+        "kind": "inference",
+        "node": "So what",
+        "source": "Desk inference",
+        "url": null
+      }
+    ],
+    "title": "Politics steadier, dollar firmer"
+  },
+  "published_at": "2026-12-29T06:54:00+08:00",
+  "rates": [
+    {
+      "as_of": "MPC 5 Nov 2026 (held)",
+      "chg_bp": 0,
+      "key": "opr",
+      "label": "OPR",
+      "level": 2.75,
+      "source": "BNM",
+      "unit": "%",
+      "url": null
+    },
+    {
+      "as_of": "24 Dec (latest published; BNM posts MYOR the next business day)",
+      "chg_bp": 0,
+      "key": "myor",
+      "label": "MYOR (overnight)",
+      "level": 2.75,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/myor_daily.csv"
+    },
+    {
+      "as_of": "28 Dec close, vs 3.35% on 23 Dec",
+      "chg_bp": 0,
+      "key": "mgs3",
+      "label": "MGS 3Y",
+      "level": 3.35,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "28 Dec close, vs 3.55% on 24 Dec",
+      "chg_bp": 1,
+      "key": "mgs5",
+      "label": "MGS 5Y",
+      "level": 3.56,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "No 28 Dec close; last 3.87% on 24 Dec",
+      "chg_bp": null,
+      "key": "mgs10",
+      "label": "MGS 10Y",
+      "level": null,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "Mon 28 Dec par yield curve, vs 4.85% on Thu 24 Dec",
+      "chg_bp": 0,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.85,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Mon 28 Dec par yield curve, vs 5.04% on Thu 24 Dec",
+      "chg_bp": 0,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 5.04,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "No 28 Dec MGS 10Y close",
+      "chg_bp": null,
+      "key": "spread_bp",
+      "label": "MGS–UST 10Y spread",
+      "level": null,
+      "source": "Desk calc",
+      "unit": "bp",
+      "url": null
+    }
+  ],
+  "sections": [
+    {
+      "headline": "The royal audience settled that Umno ministers stay, and the reshuffle details are due today.",
+      "key": "policy",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "Malay Mail",
+          "text": "Anwar said he will announce a minor Cabinet reshuffle, to which the King has consented, in Ipoh on Tuesday.",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/28/anwar-to-announce-minor-cabinet-reshuffle-in-ipoh-tomorrow-as-king-decrees-govt-status-quo/248764"
+        },
+        {
+          "kind": "reported",
+          "source": "CNA",
+          "text": "Umno's secretary-general thanked the King for decreeing that the status quo be maintained, with all Umno representatives keeping their government positions.",
+          "url": "https://www.channelnewsasia.com/asia/malaysia-anwar-ibrahim-sultan-ibrahim-ge16-barisan-nasional-6738871"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "The immediate risk of a split government looks lower; election timing is still open, and today's line-up is the next thing to read.",
+          "url": null
+        }
+      ],
+      "title": "Policy & budget",
+      "trigger": "King's status quo statement; Cabinet reshuffle"
+    },
+    {
+      "headline": "China has repeated its threat to respond to the US chip export law, a live risk for a trade-heavy Malaysia.",
+      "key": "chips_dc",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "AFP (via FMT)",
+          "text": "China repeated its threat of \"resolute countermeasures\" over the US chip legislation.",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/28/china-says-us-trade-policies-undermine-interests-of-own-allies"
+        },
+        {
+          "kind": "reported",
+          "source": "Bernama",
+          "text": "SPI Asset Management's Stephen Innes said much of the fallout from the chip restrictions has arguably been priced into the ringgit over the past week.",
+          "url": "https://www.bernama.com/en/market/news.php?id=2652709"
+        },
+        {
+          "kind": "reported",
+          "source": "The Star",
+          "text": "Malaysia's exports were RM236.9 billion in November, up 75.4% from a year earlier, with Penang contributing most of the increase.",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/28/penang-johor-selangor-account-for-811-of-malaysia039s-nov-trade---dosm"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "Strong exports are a cushion for the ringgit, but the more they lean on the chip supply chain, the more a US-China retaliation cycle matters.",
+          "url": null
+        }
+      ],
+      "title": "Chips & data centres",
+      "trigger": "US chip export law and China's warning"
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "29 Dec, 06:15",
+      "title": "Oil settles lower despite Cuba strike",
+      "url": "https://www.businesstimes.com.sg/companies-markets/oil-prices-settle-lower-shaking-us-strike-cuba"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "29 Dec, 06:08",
+      "title": "European shares start the week higher",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-stocks-start-final-week-year-higher-energy-defensives-gain"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "29 Dec, 05:38",
+      "title": "Wall Street dips as Cuba strikes and chip curbs weigh",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-as-cuba-attack-dampens-risk-appetite"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "28 Dec, 21:00",
+      "title": "November trade by state",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/28/penang-johor-selangor-account-for-811-of-malaysia039s-nov-trade---dosm"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "28 Dec, 20:59",
+      "title": "Palm oil futures extend rally",
+      "url": "https://www.bernama.com/en/market/news.php?id=2652755"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "28 Dec, 20:30",
+      "title": "Dollar firms as sentiment wobbles",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/us-dollar-strengthens-amid-shaky-sentiment-yen-intervention-watch"
+    },
+    {
+      "outlet": "FMT",
+      "time_myt": "28 Dec, 19:12",
+      "title": "China hits back at US chip bill",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/28/china-says-us-trade-policies-undermine-interests-of-own-allies"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "28 Dec, 18:53",
+      "title": "Ringgit ends lower after Cuba strike",
+      "url": "https://www.bernama.com/en/market/news.php?id=2652709"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "28 Dec, 18:06",
+      "title": "Bursa gains a fourth day",
+      "url": "https://www.bernama.com/en/market/news.php?id=2652686"
+    },
+    {
+      "outlet": "Malay Mail",
+      "time_myt": "28 Dec, 17:52",
+      "title": "Anwar to announce reshuffle in Ipoh",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/28/anwar-to-announce-minor-cabinet-reshuffle-in-ipoh-tomorrow-as-king-decrees-govt-status-quo/248764"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "28 Dec, 15:27",
+      "title": "King says government status quo stays",
+      "url": "https://www.channelnewsasia.com/asia/malaysia-anwar-ibrahim-sultan-ibrahim-ge16-barisan-nasional-6738871"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "28 Dec, 14:01",
+      "title": "Gold falls on rate-hike bets and firm dollar",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-drops-over-1-fed-rate-hike-bets-firm-dollar-weigh"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "28 Dec, 13:52",
+      "title": "November producer prices",
+      "url": "https://www.bernama.com/en/news.php?id=2652561"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "28 Dec",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "28 Dec",
+      "title": "Ringgit exchange rates, 5pm middle",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "28 Dec",
+      "title": "Benchmark MGS yields",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "27 Dec, 16:58",
+      "title": "Fed minutes are the week's focus",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "24 Dec",
+      "title": "Overnight rate (MYOR) data",
+      "url": "https://data.bnm.gov.my/dataset/myor_daily.csv"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "Scheduled",
+      "title": "Calendar",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    }
+  ],
+  "v": 1
+}

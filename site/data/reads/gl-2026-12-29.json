@@ -1,0 +1,250 @@
+{
+  "area": "gl",
+  "calendar": [
+    {
+      "event": "FOMC minutes",
+      "region": "US",
+      "source": "Federal Reserve",
+      "time_myt": "Thu 31 Dec, 03:00",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
+      "why": "Signs that officials want to move again soon would back January hike bets and lift yields and the dollar."
+    },
+    {
+      "event": "US weekly jobless claims",
+      "region": "US",
+      "source": "AP (via The Business Times)",
+      "time_myt": "Thu 31 Dec, 21:30",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027",
+      "why": "A jump in layoffs would cut against the case for another quick hike."
+    }
+  ],
+  "corrections": [],
+  "covers": "All areas: US, Europe and Singapore Mon 28 Dec (London shut)",
+  "date": "2026-12-29",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Straits Times)",
+      "status": "building",
+      "text": "The export law due on 1 January drew a fresh Chinese warning and talk of rare-earth curbs.",
+      "title": "US-China chip fight",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-as-cuba-attack-dampens-risk-appetite"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "new",
+      "text": "The Cuba strike added to geopolitical worries, while Iran set conditions for any talks with the US.",
+      "title": "US military action and oil",
+      "url": "https://www.businesstimes.com.sg/companies-markets/oil-prices-settle-lower-shaking-us-strike-cuba"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "status": "building",
+      "text": "Trump renewed his attack on the Fed, and the minutes on Thursday (MYT) are the next test.",
+      "title": "Higher-for-longer US rates",
+      "url": null
+    },
+    {
+      "kind": "reported",
+      "source": "The Straits Times (via The Business Times)",
+      "status": "building",
+      "text": "Maybank's Singapore breach affected about 1,160 web banking users.",
+      "title": "Cyberattacks on banks",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/long-wait-some-maybank-branches-after-cyberattack-led-unauthorised-transfers"
+    }
+  ],
+  "for_malaysia": "The main channels are trade and rates: chip retaliation risk matters for Bursa technology, while a firm dollar and a US 10-year yield above 5% leave little room for the ringgit and MGS. Softer oil is a commodity signal to watch, not yet a big move.",
+  "gaps": [],
+  "headline": "US strikes on Cuba and the chip fight with China topped the day, but markets moved little: Wall Street slipped, Europe rose and oil settled lower.",
+  "numbers": [
+    {
+      "as_of": "Mon 28 Dec close",
+      "chg": -11.96,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7418.97,
+      "pct": -0.16,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-as-cuba-attack-dampens-risk-appetite"
+    },
+    {
+      "as_of": "Mon 28 Dec close",
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 661.52,
+      "pct": 0.4,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-stocks-start-final-week-year-higher-energy-defensives-gain"
+    },
+    {
+      "as_of": "Mon 28 Dec close",
+      "chg": 2.11,
+      "key": "sti",
+      "label": "Straits Times Index",
+      "level": 4827.81,
+      "pct": 0.04,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-notch-slight-gain-sti-0-04"
+    },
+    {
+      "as_of": "Mon 28 Dec par yield curve, vs 5.04% on Thu 24 Dec",
+      "chg_bp": 0,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 5.04,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Mon 28 Dec, reported 20:30 MYT, intraday",
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 106.43,
+      "pct": 0.3,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/us-dollar-strengthens-amid-shaky-sentiment-yen-intervention-watch"
+    },
+    {
+      "as_of": "Mon 28 Dec settlement",
+      "chg": -0.65,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": 90.15,
+      "pct": -0.7,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/oil-prices-settle-lower-shaking-us-strike-cuba"
+    },
+    {
+      "as_of": "Spot, 12:13 MYT Mon 28 Dec, intraday",
+      "key": "gold",
+      "label": "Gold (US$/oz)",
+      "level": 3592.51,
+      "pct": -1.3,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-drops-over-1-fed-rate-hike-bets-firm-dollar-weigh"
+    }
+  ],
+  "numbers_note": "Stocks, yields and oil stayed inside the desk's filter; gold's 1.3% fall was an Asian-hours reading, with rate-hike bets and a firm dollar cited.",
+  "points": [
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "Reuters (via The Straits Times)",
+      "text": "US stocks slipped as strikes on Cuba heightened uncertainty and coming chip curbs weighed on tech, with the S&P 500 down 0.16% and the Nasdaq 0.38%.",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-as-cuba-attack-dampens-risk-appetite"
+    },
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "AFP (via FMT)",
+      "text": "China repeated its threat of \"resolute countermeasures\" over the US chip export law.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/28/china-says-us-trade-policies-undermine-interests-of-own-allies"
+    },
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "Brent settled 0.7% lower at US$90.15 despite a brief spike after the Cuba strike.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/oil-prices-settle-lower-shaking-us-strike-cuba"
+    },
+    {
+      "area": "eu",
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "Europe's Stoxx 600 rose 0.4% to a six-week high, helped by energy and defensive stocks.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-stocks-start-final-week-year-higher-energy-defensives-gain"
+    },
+    {
+      "area": "sg",
+      "kind": "reported",
+      "source": "MAS",
+      "text": "Singapore's overnight rate SORA was 2.2954% for 24 December, up from 1.7994% the day before.",
+      "url": "https://eservices.mas.gov.sg/statistics/dir/DomesticInterestRates.aspx"
+    }
+  ],
+  "published_at": "2026-12-29T06:47:53+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Tue 29 Dec, 06:15",
+      "title": "Oil settles lower despite Cuba strike",
+      "url": "https://www.businesstimes.com.sg/companies-markets/oil-prices-settle-lower-shaking-us-strike-cuba"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Tue 29 Dec, 06:08",
+      "title": "European shares start the week higher",
+      "url": "https://www.businesstimes.com.sg/companies-markets/europe-stocks-start-final-week-year-higher-energy-defensives-gain"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Tue 29 Dec, 05:38",
+      "title": "Wall Street dips as Cuba strikes and chip curbs weigh",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-as-cuba-attack-dampens-risk-appetite"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Mon 28 Dec, 20:30",
+      "title": "Dollar firms as sentiment wobbles",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/us-dollar-strengthens-amid-shaky-sentiment-yen-intervention-watch"
+    },
+    {
+      "outlet": "FMT",
+      "time_myt": "Mon 28 Dec, 19:12",
+      "title": "China hits back at US chip bill",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/28/china-says-us-trade-policies-undermine-interests-of-own-allies"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Mon 28 Dec, 15:29",
+      "title": "Queues at Maybank branches after cyberattack",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/long-wait-some-maybank-branches-after-cyberattack-led-unauthorised-transfers"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Mon 28 Dec, 14:01",
+      "title": "Gold falls on rate-hike bets and firm dollar",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-drops-over-1-fed-rate-hike-bets-firm-dollar-weigh"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Mon 28 Dec, 10:49",
+      "title": "Trump attacks the Fed again",
+      "url": "https://www.channelnewsasia.com/world/trump-calls-fed-biggest-us-enemy-over-china-or-russia-6738676"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Mon 28 Dec",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "MAS",
+      "time_myt": "Mon 28 Dec",
+      "title": "Domestic interest rates, SORA",
+      "url": "https://eservices.mas.gov.sg/statistics/dir/DomesticInterestRates.aspx"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Mon 28 Dec, 17:57",
+      "title": "STI ends slightly higher",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-notch-slight-gain-sti-0-04"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Sun 27 Dec, 16:58",
+      "title": "Fed minutes are the week's focus",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "",
+      "title": "Calendar",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    }
+  ],
+  "v": 1
+}
