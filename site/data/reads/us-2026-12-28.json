@@ -227,5 +227,123 @@
       "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
     }
   ],
+  "us_open": {
+    "as_of": "09:45 ET / 22:45 MYT",
+    "board": [
+      {
+        "as_of": "09:30 ET open, intraday",
+        "chg": -35.9,
+        "key": "sp500",
+        "label": "S&P 500",
+        "level": 7395,
+        "pct": -0.48,
+        "source": "Reuters (via The Business Times)",
+        "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/wall-street-opens-lower-china-chip-curbs-cuba-strikes-weigh"
+      },
+      {
+        "as_of": "09:30 ET open, intraday",
+        "chg": -155.3,
+        "key": "nasdaq",
+        "label": "Nasdaq",
+        "level": 25031.82,
+        "pct": -0.62,
+        "source": "Reuters (via The Business Times)",
+        "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/wall-street-opens-lower-china-chip-curbs-cuba-strikes-weigh"
+      },
+      {
+        "as_of": "09:30 ET open, intraday",
+        "chg": -83.2,
+        "key": "dow",
+        "label": "Dow",
+        "level": 50455.94,
+        "pct": -0.16,
+        "source": "Reuters (via The Business Times)",
+        "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/wall-street-opens-lower-china-chip-curbs-cuba-strikes-weigh"
+      },
+      {
+        "as_of": "Monday Asian hours, intraday",
+        "chg_bp": -3,
+        "key": "ust10",
+        "label": "UST 10Y",
+        "level": 5,
+        "source": "Bloomberg (via The Business Times)",
+        "unit": "%",
+        "url": "https://www.businesstimes.com.sg/companies-markets/asian-stocks-nasdaq-futures-slip-chip-concerns"
+      },
+      {
+        "as_of": "pre-market, reported 07:30 ET, intraday",
+        "chg": null,
+        "key": "dxy",
+        "label": "Dollar index (DXY)",
+        "level": 106.43,
+        "pct": 0.3,
+        "source": "Reuters (via The Business Times)",
+        "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/us-dollar-strengthens-amid-shaky-sentiment-yen-intervention-watch"
+      },
+      {
+        "as_of": "06:09 ET pre-market, intraday",
+        "chg": -0.17,
+        "key": "brent",
+        "label": "Brent (US$/bbl)",
+        "level": 90.63,
+        "pct": -0.19,
+        "source": "Reuters (via CNA)",
+        "url": "https://www.channelnewsasia.com/business/oil-futures-stabilise-after-spike-us-strike-cuba-6738951"
+      },
+      {
+        "as_of": "09:47 ET spot, intraday",
+        "chg": null,
+        "key": "gold",
+        "label": "Gold (US$/oz)",
+        "level": 3586.86,
+        "pct": null,
+        "source": "Alpha Vantage",
+        "url": null
+      }
+    ],
+    "drivers": [
+      {
+        "kind": "reported",
+        "source": "Reuters (via The Business Times)",
+        "text": "Chip curbs and Cuba: the main indices opened lower after the China chip bill revived AI-trade concerns and Washington's strikes on Cuba stoked tensions; one economist said the strike is unlikely to weigh heavily unless there is retaliation or escalation.",
+        "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/wall-street-opens-lower-china-chip-curbs-cuba-strikes-weigh"
+      },
+      {
+        "kind": "inference",
+        "source": "Desk inference",
+        "text": "Opening shape: a gap down from Thursday's close, with tech weakest and the Dow holding up best, which points to chips more than a broad war scare. Whether the first 15 minutes extended or faded the gap is not confirmed.",
+        "url": null
+      },
+      {
+        "kind": "reported",
+        "source": "AFP (via The Straits Times)",
+        "text": "Asia traded the chip news first: SK hynix, Samsung, Kioxia and TSMC all fell after Trump said he would let the chip export bill become law without signing it.",
+        "url": "https://www.straitstimes.com/business/asian-stocks-sink-as-trump-to-allow-us-chip-bill-to-become-law"
+      },
+      {
+        "kind": "reported",
+        "source": "Reuters (via The Business Times)",
+        "text": "Rates and dollar: before the open, traders priced an 83% chance of a quarter-point Fed hike in January (CME FedWatch), which continued to support the dollar.",
+        "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/us-dollar-strengthens-amid-shaky-sentiment-yen-intervention-watch"
+      }
+    ],
+    "for_tomorrow": "Desk view: if the Nasdaq-led fall holds, Asian chip names stay under pressure and Bursa technology is the exposed spot, while a firm dollar leaves little room for the ringgit to gain. The move is modest and holiday trade is expected to be thin, so treat it as a sector signal, not yet a broad risk-off, unless Cuba escalates.",
+    "published_at": "2026-12-28T22:49:00+08:00",
+    "setup": "Wall Street opened lower, led by the Nasdaq, as a bill tightening chip curbs on China revived AI-trade worries and US strikes on Cuba added geopolitical tension.",
+    "watch": [
+      {
+        "event": "FOMC minutes (December meeting)",
+        "region": "US",
+        "time_myt": "Thu 31 Dec, 03:00",
+        "why": "Support for another early hike would add to pressure on tech and lift the dollar; a more cautious tone would ease it."
+      },
+      {
+        "event": "US weekly jobless claims",
+        "region": "US",
+        "time_myt": "Thu 31 Dec, 21:30",
+        "why": "Low claims would keep January hike bets alive; a jump would cut against them."
+      }
+    ]
+  },
   "v": 1
 }
