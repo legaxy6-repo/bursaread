@@ -1,0 +1,536 @@
+{
+  "bursa_date": "2026-12-29",
+  "calendar": [
+    {
+      "event": "FOMC minutes",
+      "region": "US",
+      "source": "Federal Reserve",
+      "time_myt": "Thu 31 Dec, 03:00",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
+      "why": "Signs that officials want to move again soon would back January hike bets and lift yields and the dollar."
+    },
+    {
+      "event": "China PMI for December",
+      "region": "CN",
+      "source": "National Bureau of Statistics of China",
+      "time_myt": "Thu 31 Dec, 09:30",
+      "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html",
+      "why": "A weak reading would raise doubts about demand in a major market for Malaysian goods and could weigh on the yuan and the ringgit."
+    },
+    {
+      "event": "US weekly jobless claims",
+      "region": "US",
+      "source": "AP (via The Business Times)",
+      "time_myt": "Thu 31 Dec, 21:30",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027",
+      "why": "A jump in layoffs would cut against the case for another quick hike."
+    }
+  ],
+  "corrections": [],
+  "covers": "Bursa Tue 29 Dec close · Europe Tue 29 Dec · US Tue 29 Dec close · Today Wed 30 Dec MYT",
+  "date": "2026-12-30",
+  "desk": {
+    "check": [
+      "The bank's actual foreign-currency and ringgit deposit rates for the same tenor",
+      "The bank's own USD buy and sell rates today",
+      "Fed minutes at 03:00 MYT on Thursday 31 December",
+      "Deposit insurance cover and early withdrawal terms for foreign-currency deposits"
+    ],
+    "explain": "US yields are higher: the US 10-year ended at 5.07% against 3.87% for Malaysia's, and the top of the Fed's range is 4.25% against an OPR of 2.75%. Yet the ringgit strengthened 0.23% on Tuesday to 4.16 per US dollar at BNM's 5pm middle rate, a reminder that the rate gap is only one driver from day to day. A higher US dollar deposit rate is paid in US dollars, so the result in ringgit also depends on the exchange rate when you convert back and on the bank's buy and sell spread. A fall of about 1.5% in USD/MYR would cancel a whole year of a 1.5 percentage point rate advantage. This is how the pieces fit, not a view on which to choose.",
+    "question": "US rates are higher than ours, so should the ringgit not be falling, and is a US dollar deposit simply better?"
+  },
+  "fx": [
+    {
+      "as_of": "29 Dec, BNM 5pm middle",
+      "chg": -0.0095,
+      "key": "usdmyr",
+      "label": "USD/MYR",
+      "level": 4.16,
+      "pct": -0.23,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "29 Dec, BNM 5pm middle",
+      "chg": -0.001,
+      "key": "sgdmyr",
+      "label": "SGD/MYR",
+      "level": 3.2018,
+      "pct": -0.03,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "29 Dec, BNM 5pm middle",
+      "chg": -0.0004,
+      "key": "cnymyr",
+      "label": "CNY/MYR",
+      "level": 0.6235,
+      "pct": -0.06,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "29 Dec, BNM 5pm middle",
+      "chg": 0.0084,
+      "key": "audmyr",
+      "label": "AUD/MYR",
+      "level": 2.7144,
+      "pct": 0.31,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "29 Dec, BNM 5pm middle",
+      "chg": -0.0082,
+      "key": "eurmyr",
+      "label": "EUR/MYR",
+      "level": 4.4423,
+      "pct": -0.18,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "29 Dec, BNM 5pm middle",
+      "chg": 0.0041,
+      "key": "gbpmyr",
+      "label": "GBP/MYR",
+      "level": 5.3238,
+      "pct": 0.08,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "29 Dec, BNM 5pm middle",
+      "chg": -0.0021,
+      "key": "jpymyr100",
+      "label": "JPY/MYR (per 100)",
+      "level": 2.5581,
+      "pct": -0.08,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "Tue 29 Dec, reported 19:29 MYT, intraday",
+      "chg": null,
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 106.35,
+      "pct": null,
+      "source": "Reuters (via FMT)",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/stocks-rise-as-markets-shrug-off-us-attack-on-cuba"
+    }
+  ],
+  "gaps": [
+    "Weekly foreign fund flows not found",
+    "MYOR for 29 December not yet published",
+    "Dollar index official close not confirmed",
+    "No reported gold close; live spot price shown"
+  ],
+  "headline": "The KLCI rose a fifth straight day and the ringgit won back most of Monday's loss, while US yields crept higher and Wall Street slipped overnight.",
+  "learn": {
+    "answer": "It becomes 3bp more negative. The gap widens in the US bond's favour even though nothing changed in Malaysia.",
+    "body": "The spread is Malaysia's 10-year yield minus the US 10-year yield. On Tuesday that was 3.87% less 5.07%, or -120 basis points, compared with -117 on 24 December. A wider negative gap means a US government bond pays more than a Malaysian one, which tends to make ringgit assets less attractive to yield seekers. It is a slow pressure and not a daily switch: the ringgit still gained 0.23% on Tuesday. Bond investors also weigh the currency risk and hedging cost, not the yield alone.",
+    "concept": "Rate differentials: the MGS–UST spread",
+    "question": "If the US 10-year yield rises 3bp and the MGS 10-year does not move, what happens to the spread?"
+  },
+  "markets": [
+    {
+      "as_of": "Tue 29 Dec close (5pm)",
+      "chg": 16.88,
+      "key": "klci",
+      "label": "FBM KLCI",
+      "level": 1576.49,
+      "pct": 1.08,
+      "source": "Bernama",
+      "url": "https://www.bernama.com/en/market/news.php?id=2653025"
+    },
+    {
+      "as_of": "Tue 29 Dec close",
+      "chg": -25.57,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7393.4,
+      "pct": -0.34,
+      "source": "Reuters (via FMT)",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/30/us-stocks-end-lower-as-ai-worries-rising-yields-stir-caution"
+    },
+    {
+      "as_of": "Tue 29 Dec settlement",
+      "chg": -0.78,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": 89.37,
+      "pct": -0.87,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-prices-dip-despite-gulf-tanker-attacks"
+    },
+    {
+      "as_of": "Tue 29 Dec close, March 2027 contract",
+      "chg": 19,
+      "key": "cpo_3m",
+      "label": "CPO 3rd month (RM/t)",
+      "level": 4773,
+      "pct": 0.4,
+      "source": "Bernama",
+      "url": "https://www.bernama.com/en/market/news.php?id=2653081"
+    },
+    {
+      "as_of": "06:52 MYT Wed 30 Dec, intraday spot",
+      "chg": null,
+      "key": "gold",
+      "label": "Gold (US$/oz)",
+      "level": 3542.85,
+      "pct": null,
+      "source": "Alpha Vantage",
+      "url": null
+    }
+  ],
+  "numbers_note": "Only the KLCI's 1.08% gain stands out; the ringgit (USD/MYR -0.23%), US 10-year (+3bp), CPO (+0.40%) and Brent (-0.87%) moves were small, so do not over-read them.",
+  "one_thing": {
+    "steps": [
+      {
+        "fact": "Anwar kept Fadillah as the only deputy prime minister and offered Zahid a minister's post in the Prime Minister's Department, which Zahid must decide on by 31 December.",
+        "kind": "reported",
+        "node": "Politics Tue",
+        "source": "CNA",
+        "url": "https://www.channelnewsasia.com/asia/malaysia-anwar-zahid-dpm-umno-6740501"
+      },
+      {
+        "fact": "Asian tech shares bounced, with Seoul's Kospi up almost 2% and Taipei up 2.4%, as investors brushed off the US strikes on Cuba.",
+        "kind": "reported",
+        "node": "Asia Tue",
+        "source": "AFP (via Malay Mail)",
+        "url": "https://www.malaymail.com/news/money/2026/12/29/asian-tech-stocks-bounce-back-investors-brush-off-trumps-cuba-strikes/248863"
+      },
+      {
+        "fact": "The FBM KLCI rose 16.88 points (1.08%) to 1,576.49, its fifth straight gain, with 602 gainers against 317 losers.",
+        "kind": "reported",
+        "node": "Bursa Tue",
+        "source": "Bernama",
+        "url": "https://www.bernama.com/en/market/news.php?id=2653025"
+      },
+      {
+        "fact": "At 6pm the ringgit was 4.1575/1610 per US dollar against 4.1655/1700 on Monday, a rebound Bernama linked to renewed buying interest in the local unit.",
+        "kind": "reported",
+        "node": "Ringgit Tue",
+        "source": "Bernama",
+        "url": "https://www.bernama.com/en/market/news.php?id=2653053"
+      },
+      {
+        "fact": "The Stoxx 600 rose 0.1% to 662.01, an eighth straight gain, as energy and banking shares offset weakness in defensive sectors.",
+        "kind": "reported",
+        "node": "Europe Tue",
+        "source": "Reuters (via The Business Times)",
+        "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europe-stoxx-600-closes-flat-marks-longest-winning-streak-19-months"
+      },
+      {
+        "fact": "The S&P 500 fell 0.34% to 7,393.40 as AI worries weighed on tech megacaps, and the US 10-year yield reached 5.105% during the day, its highest since 4 December.",
+        "kind": "reported",
+        "node": "US Tue",
+        "source": "Reuters (via FMT)",
+        "url": "https://www.freemalaysiatoday.com/category/business/2026/12/30/us-stocks-end-lower-as-ai-worries-rising-yields-stir-caution"
+      },
+      {
+        "fact": "Tuesday's local relief was priced before the US session, so today tests whether it holds against higher US yields and a softer Wall Street; a fading scare can lift the ringgit for a day, but the US rate gap has not gone away.",
+        "kind": "inference",
+        "node": "So what",
+        "source": "Desk inference",
+        "url": null
+      }
+    ],
+    "title": "Relief at home, firmer US yields"
+  },
+  "published_at": "2026-12-30T06:55:00+08:00",
+  "rates": [
+    {
+      "as_of": "MPC 5 Nov 2026 (held)",
+      "chg_bp": 0,
+      "key": "opr",
+      "label": "OPR",
+      "level": 2.75,
+      "source": "BNM",
+      "unit": "%",
+      "url": null
+    },
+    {
+      "as_of": "28 Dec (latest published; BNM posts MYOR the next business day)",
+      "chg_bp": 0,
+      "key": "myor",
+      "label": "MYOR (overnight)",
+      "level": 2.75,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/myor_daily.csv"
+    },
+    {
+      "as_of": "29 Dec close, vs 3.35% on 28 Dec",
+      "chg_bp": 1,
+      "key": "mgs3",
+      "label": "MGS 3Y",
+      "level": 3.36,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "29 Dec close, vs 3.56% on 28 Dec",
+      "chg_bp": 0,
+      "key": "mgs5",
+      "label": "MGS 5Y",
+      "level": 3.56,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "29 Dec close, vs 3.87% on 24 Dec",
+      "chg_bp": 0,
+      "key": "mgs10",
+      "label": "MGS 10Y",
+      "level": 3.87,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "Tue 29 Dec par yield curve, vs 4.85% on Mon 28 Dec",
+      "chg_bp": 0,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.85,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Tue 29 Dec par yield curve, vs 5.04% on Mon 28 Dec",
+      "chg_bp": 3,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 5.07,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "29 Dec MGS close less 29 Dec UST par yield, vs -117bp on 24 Dec",
+      "chg_bp": -3,
+      "key": "spread_bp",
+      "label": "MGS–UST 10Y spread",
+      "level": -120,
+      "source": "Desk calc",
+      "unit": "bp",
+      "url": null
+    }
+  ],
+  "sections": [
+    {
+      "headline": "The reshuffle leaves Zahid with a choice due on Thursday, and Anwar is talking to investors about election timing.",
+      "key": "policy",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "Bernama",
+          "text": "Anwar said investors need clarity on when the election will be, and that he can now focus on governing until the end of the term.",
+          "url": "https://www.bernama.com/en/news.php?id=2652888"
+        },
+        {
+          "kind": "reported",
+          "source": "CNA",
+          "text": "Analysts told CNA that Anwar still faces a tough task shoring up support for his coalition before the general election, which is due by February 2028.",
+          "url": "https://www.channelnewsasia.com/asia/malaysia-pm-anwar-zahid-umno-cabinet-reshuffle-6741171"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "Zahid's answer by 31 December is the next political marker; a refusal would be the thing that could reopen the question for markets.",
+          "url": null
+        }
+      ],
+      "title": "Policy & budget",
+      "trigger": "Cabinet reshuffle; 31 December deadline for Zahid"
+    },
+    {
+      "headline": "Asian chip stocks bounced on Tuesday, but US chipmakers fell again overnight.",
+      "key": "chips_dc",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "Reuters (via FMT)",
+          "text": "Micron Technology fell 4.5% and Broadcom 1.5%, pulling the S&P 500 information technology index down 0.7%.",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/30/us-stocks-end-lower-as-ai-worries-rising-yields-stir-caution"
+        },
+        {
+          "kind": "reported",
+          "source": "FMT",
+          "text": "The US is removing Chinese memory chipmaker CXMT from a Pentagon list of companies accused of aiding China's military, even as Washington moves to tighten curbs on advanced technology.",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/us-removes-cxmt-from-pentagon-s-list-of-chinese-military-companies"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "Bursa technology names may not get a second day of the Asian bounce if the weakness in US chip stocks carries over.",
+          "url": null
+        }
+      ],
+      "title": "Chips & data centres",
+      "trigger": "Micron down 4.5% in the US session"
+    },
+    {
+      "headline": "China renewed its consumer subsidy scheme and set lower import tariffs for 2027.",
+      "key": "china",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "CNA",
+          "text": "China extended its consumer goods trade-in subsidy through 2027 but dropped electric home appliances, smartphones and petrol cars from the eligible list.",
+          "url": "https://www.channelnewsasia.com/east-asia/china-renew-consumer-goods-trade-in-scheme-6741486"
+        },
+        {
+          "kind": "reported",
+          "source": "Malay Mail",
+          "text": "From 1 January 2027 China will apply interim import tariffs below most-favoured-nation rates to 936 commodities.",
+          "url": "https://www.malaymail.com/news/money/2026/12/29/china-rings-in-2027-with-lower-import-tariffs-on-hundreds-of-goods/248805"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "For Malaysian exporters the gain depends on which goods are covered; CNY/MYR barely moved (-0.06%) on Tuesday.",
+          "url": null
+        }
+      ],
+      "title": "China",
+      "trigger": "Stimulus extension and tariff changes"
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "30 Dec, 06:41",
+      "title": "Oil eases despite Gulf tanker attacks",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-prices-dip-despite-gulf-tanker-attacks"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "30 Dec, 06:09",
+      "title": "Stoxx 600 extends its winning run",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europe-stoxx-600-closes-flat-marks-longest-winning-streak-19-months"
+    },
+    {
+      "outlet": "FMT",
+      "time_myt": "30 Dec, 05:50",
+      "title": "Wall Street slips as AI worries and yields weigh",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/30/us-stocks-end-lower-as-ai-worries-rising-yields-stir-caution"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "29 Dec, 21:24",
+      "title": "China renews trade-in subsidies",
+      "url": "https://www.channelnewsasia.com/east-asia/china-renew-consumer-goods-trade-in-scheme-6741486"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "29 Dec, 21:22",
+      "title": "Palm oil futures extend gains",
+      "url": "https://www.bernama.com/en/market/news.php?id=2653081"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "29 Dec, 20:07",
+      "title": "Analysts on Anwar's move against Zahid",
+      "url": "https://www.channelnewsasia.com/asia/malaysia-pm-anwar-zahid-umno-cabinet-reshuffle-6741171"
+    },
+    {
+      "outlet": "FMT",
+      "time_myt": "29 Dec, 19:29",
+      "title": "Stocks and the dollar as Cuba fears ease",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/stocks-rise-as-markets-shrug-off-us-attack-on-cuba"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "29 Dec, 18:50",
+      "title": "Ringgit rebounds",
+      "url": "https://www.bernama.com/en/market/news.php?id=2653053"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "29 Dec, 18:20",
+      "title": "Bursa rises a fifth day",
+      "url": "https://www.bernama.com/en/market/news.php?id=2653025"
+    },
+    {
+      "outlet": "Malay Mail",
+      "time_myt": "29 Dec, 15:22",
+      "title": "Asian tech shares bounce",
+      "url": "https://www.malaymail.com/news/money/2026/12/29/asian-tech-stocks-bounce-back-investors-brush-off-trumps-cuba-strikes/248863"
+    },
+    {
+      "outlet": "FMT",
+      "time_myt": "29 Dec, 13:18",
+      "title": "CXMT to leave Pentagon list",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/us-removes-cxmt-from-pentagon-s-list-of-chinese-military-companies"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "29 Dec, 12:15",
+      "title": "Anwar on election clarity for investors",
+      "url": "https://www.bernama.com/en/news.php?id=2652888"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "29 Dec, 11:17",
+      "title": "Zahid offered a new role",
+      "url": "https://www.channelnewsasia.com/asia/malaysia-anwar-zahid-dpm-umno-6740501"
+    },
+    {
+      "outlet": "Malay Mail",
+      "time_myt": "29 Dec, 09:24",
+      "title": "China's 2027 import tariff cuts",
+      "url": "https://www.malaymail.com/news/money/2026/12/29/china-rings-in-2027-with-lower-import-tariffs-on-hundreds-of-goods/248805"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "29 Dec",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "29 Dec",
+      "title": "Ringgit exchange rates, 5pm middle",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "29 Dec",
+      "title": "Benchmark MGS yields",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "28 Dec",
+      "title": "Overnight rate (MYOR) data",
+      "url": "https://data.bnm.gov.my/dataset/myor_daily.csv"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "27 Dec, 16:58",
+      "title": "Fed minutes are the week's focus",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "Scheduled",
+      "title": "Calendar",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    },
+    {
+      "outlet": "National Bureau of Statistics of China",
+      "time_myt": "Scheduled",
+      "title": "2026 release calendar",
+      "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
+    }
+  ],
+  "v": 1
+}

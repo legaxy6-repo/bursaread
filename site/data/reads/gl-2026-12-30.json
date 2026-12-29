@@ -1,0 +1,233 @@
+{
+  "area": "gl",
+  "calendar": [
+    {
+      "event": "FOMC minutes",
+      "region": "US",
+      "source": "Federal Reserve",
+      "time_myt": "Thu 31 Dec, 03:00",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
+      "why": "Signs that officials want to move again soon would back January hike bets and lift yields and the dollar."
+    },
+    {
+      "event": "US weekly jobless claims",
+      "region": "US",
+      "source": "AP (via The Business Times)",
+      "time_myt": "Thu 31 Dec, 21:30",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027",
+      "why": "A jump in layoffs would cut against the case for another quick hike."
+    }
+  ],
+  "corrections": [
+    {
+      "now": "The linked story reports China considering rare-earth curbs, but gives neither the 1 January date nor a fresh Chinese warning.",
+      "source": "",
+      "url": "",
+      "was": "The export law due on 1 January drew a fresh Chinese warning and talk of rare-earth curbs.",
+      "where": "Global read, 29 Dec"
+    }
+  ],
+  "covers": "All areas: US, Europe and Singapore Tue 29 Dec",
+  "date": "2026-12-30",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via FMT)",
+      "status": "new",
+      "text": "Trump's decision on Sunday to let the chip curbs become law was still hanging over the AI trade on Tuesday.",
+      "title": "US-China chip fight",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/30/us-stocks-end-lower-as-ai-worries-rising-yields-stir-caution"
+    },
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "status": "building",
+      "text": "Singapore Pools disclosed that data of almost half a million users was compromised.",
+      "title": "Cyber and AI security",
+      "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "building",
+      "text": "Tankers were attacked near the Strait of Hormuz and Iran set terms for talks, yet oil still settled lower.",
+      "title": "Middle East and oil",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-prices-dip-despite-gulf-tanker-attacks"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "status": "building",
+      "text": "The Fed minutes early on Thursday (MYT) are the next test of how soon another hike could come.",
+      "title": "Higher-for-longer US rates",
+      "url": null
+    }
+  ],
+  "for_malaysia": "The main channels are rates and tech: a US 10-year yield above 5% leaves little room for the ringgit and MGS, and AI and chip worries are the risk for Bursa technology. Firmer Singapore trade suggests regional sentiment held up.",
+  "gaps": [
+    "Gold price for Tuesday's session not confirmed"
+  ],
+  "headline": "AI worries pulled Wall Street lower while Singapore rallied and Europe inched up as fears of a wider Cuba conflict eased.",
+  "numbers": [
+    {
+      "as_of": "Tue 29 Dec close",
+      "chg": -25.57,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7393.4,
+      "pct": -0.34,
+      "source": "Reuters (via FMT)",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/30/us-stocks-end-lower-as-ai-worries-rising-yields-stir-caution"
+    },
+    {
+      "as_of": "Tue 29 Dec close",
+      "chg": 0.49,
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 662.01,
+      "pct": 0.1,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europe-stoxx-600-closes-flat-marks-longest-winning-streak-19-months"
+    },
+    {
+      "as_of": "Tue 29 Dec close",
+      "chg": 61.72,
+      "key": "sti",
+      "label": "Straits Times Index",
+      "level": 4889.53,
+      "pct": 1.3,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-continue-rally-sti-1-3"
+    },
+    {
+      "as_of": "Tue 29 Dec par yield curve, vs 5.04% on Mon 28 Dec",
+      "chg_bp": 3,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 5.07,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Tue 29 Dec, reported 19:29 MYT, intraday",
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 106.35,
+      "source": "Reuters (via FMT)",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/stocks-rise-as-markets-shrug-off-us-attack-on-cuba"
+    },
+    {
+      "as_of": "Tue 29 Dec settlement",
+      "chg": -0.78,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": 89.37,
+      "pct": -0.87,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-prices-dip-despite-gulf-tanker-attacks"
+    }
+  ],
+  "numbers_note": "Only Singapore's 1.3% gain passed the desk's filter among these; US stocks, yields and oil moved modestly.",
+  "points": [
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "Reuters (via FMT)",
+      "text": "US stocks closed lower as AI worries weighed on tech giants, with the S&P 500 down 0.34% and the Nasdaq 0.61%.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/30/us-stocks-end-lower-as-ai-worries-rising-yields-stir-caution"
+    },
+    {
+      "area": "sg",
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "Singapore's Straits Times Index rose 1.3% to 4,889.53, with none of its constituents lower.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-continue-rally-sti-1-3"
+    },
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "US Treasury",
+      "text": "The US 10-year Treasury yield ended at 5.07%, up 3 basis points.",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "area": "eu",
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "Europe's Stoxx 600 rose 0.1% for an eighth straight gain, led by energy.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europe-stoxx-600-closes-flat-marks-longest-winning-streak-19-months"
+    },
+    {
+      "area": "eu",
+      "kind": "reported",
+      "source": "CNA",
+      "text": "Britain and France refused to support the US strikes on Cuba at an emergency UN Security Council meeting.",
+      "url": "https://www.channelnewsasia.com/world/france-uk-make-rare-break-nato-ally-us-over-cuba-strikes-un-6741966"
+    }
+  ],
+  "published_at": "2026-12-30T06:50:10+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Wed 30 Dec, 06:41",
+      "title": "Oil eases despite Gulf tanker attacks",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-prices-dip-despite-gulf-tanker-attacks"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Wed 30 Dec, 06:09",
+      "title": "Stoxx 600 extends its winning run",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europe-stoxx-600-closes-flat-marks-longest-winning-streak-19-months"
+    },
+    {
+      "outlet": "FMT",
+      "time_myt": "Wed 30 Dec, 05:50",
+      "title": "Wall Street slips as AI worries and yields weigh",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/30/us-stocks-end-lower-as-ai-worries-rising-yields-stir-caution"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Wed 30 Dec, 04:24",
+      "title": "Britain and France break with US over Cuba at UN",
+      "url": "https://www.channelnewsasia.com/world/france-uk-make-rare-break-nato-ally-us-over-cuba-strikes-un-6741966"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Tue 29 Dec, 20:08",
+      "title": "Singapore Pools user data compromised",
+      "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Tue 29 Dec, 18:36",
+      "title": "STI rallies 1.3%",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-continue-rally-sti-1-3"
+    },
+    {
+      "outlet": "FMT",
+      "time_myt": "Tue 29 Dec, 19:29",
+      "title": "Stocks and the dollar as Cuba fears ease",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/stocks-rise-as-markets-shrug-off-us-attack-on-cuba"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Tue 29 Dec",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Mon 28 Dec, 00:58",
+      "title": "Fed minutes are the week's focus",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "",
+      "title": "Calendar",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    }
+  ],
+  "v": 1
+}

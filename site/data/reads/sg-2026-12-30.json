@@ -1,0 +1,139 @@
+{
+  "area": "sg",
+  "calendar": [],
+  "corrections": [],
+  "covers": "SGX Tue 29 Dec close; SORA latest is for Mon 28 Dec",
+  "date": "2026-12-30",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "status": "building",
+      "text": "Wealth platform Endowus told some customers their personal information was exposed in a breach at a third-party vendor.",
+      "title": "Cyberattack wave",
+      "url": "https://www.channelnewsasia.com/singapore/endowus-data-breach-personal-information-funds-6740586"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "status": "fading",
+      "text": "On Monday Megaspeed was charged over Nvidia-chip servers, and the case was adjourned to 22 February.",
+      "title": "Megaspeed chip case",
+      "url": "https://www.businesstimes.com.sg/singapore/megaspeed-charged-conspiring-illegally-transfer-nvidia-chip-servers"
+    }
+  ],
+  "for_malaysia": "Singapore's rally came alongside gains in Kuala Lumpur, a sign of firmer regional sentiment. The data breaches are a reminder of cyber-security costs for banks and financial firms, including Bursa-listed ones.",
+  "gaps": [],
+  "headline": "The STI jumped 1.3% with no blue chip lower as Cuba fears eased, while another large data breach added to a run of cyber incidents.",
+  "numbers": [
+    {
+      "as_of": "Tue 29 Dec close",
+      "chg": 61.72,
+      "key": "sti",
+      "label": "Straits Times Index",
+      "level": 4889.53,
+      "pct": 1.3,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-continue-rally-sti-1-3"
+    },
+    {
+      "as_of": "Worked out from ECB reference rates, Tue 29 Dec (EUR/SGD 1.3864 ÷ EUR/USD 1.0662)",
+      "chg": -0.0008,
+      "key": "usdsgd",
+      "label": "USD/SGD",
+      "level": 1.3003,
+      "pct": -0.06,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Rate for Mon 28 Dec, published Tue 29 Dec, vs 2.2954% for Thu 24 Dec",
+      "chg_bp": -33,
+      "key": "sora",
+      "label": "SORA",
+      "level": 1.966,
+      "source": "MAS",
+      "unit": "%",
+      "url": "https://eservices.mas.gov.sg/statistics/dir/DomesticInterestRates.aspx"
+    }
+  ],
+  "numbers_note": "The STI's 1.3% rise passed the desk's filter and SORA fell sharply; the Singapore dollar barely moved.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The Straits Times Index rose 1.3% to 4,889.53 with no constituent lower, and DBS, OCBC and UOB gained 1.2% to 1.4%; a market analyst said the Cuba confrontation turning political rather than military was an encouraging sign for markets.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-continue-rally-sti-1-3"
+    },
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "text": "Singapore Pools said personal data of almost half a million users was compromised, including names, identification numbers and addresses; those who verified with Singpass are not affected.",
+      "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
+    },
+    {
+      "kind": "reported",
+      "source": "MAS",
+      "text": "SORA, the overnight rate, was 1.9660% for Monday 28 December, down from 2.2954% for Thursday 24 December.",
+      "url": "https://eservices.mas.gov.sg/statistics/dir/DomesticInterestRates.aspx"
+    },
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "text": "Seatrium won a contract worth more than S$3 billion for the Amigo liquefied natural gas project in Mexico.",
+      "url": "https://www.straitstimes.com/business/companies-markets/seatrium-secures-3b-contract-for-mexicos-amigo-lng-project"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "text": "SORA giving back much of its jump suggests a short year-end cash squeeze rather than a policy shift, though no reporter has given a reason.",
+      "url": null
+    }
+  ],
+  "published_at": "2026-12-30T06:50:10+08:00",
+  "sources": [
+    {
+      "outlet": "CNA",
+      "time_myt": "Tue 29 Dec, 20:08",
+      "title": "Singapore Pools user data compromised",
+      "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Tue 29 Dec, 19:02",
+      "title": "Seatrium wins Mexico LNG contract",
+      "url": "https://www.straitstimes.com/business/companies-markets/seatrium-secures-3b-contract-for-mexicos-amigo-lng-project"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Tue 29 Dec, 18:36",
+      "title": "STI rallies 1.3%",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-continue-rally-sti-1-3"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Tue 29 Dec, 11:05",
+      "title": "Endowus customer data exposed",
+      "url": "https://www.channelnewsasia.com/singapore/endowus-data-breach-personal-information-funds-6740586"
+    },
+    {
+      "outlet": "MAS",
+      "time_myt": "Tue 29 Dec",
+      "title": "Domestic interest rates, SORA",
+      "url": "https://eservices.mas.gov.sg/statistics/dir/DomesticInterestRates.aspx"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Tue 29 Dec",
+      "title": "Euro reference rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Mon 28 Dec, 18:36",
+      "title": "Megaspeed charged over Nvidia-chip servers",
+      "url": "https://www.businesstimes.com.sg/singapore/megaspeed-charged-conspiring-illegally-transfer-nvidia-chip-servers"
+    }
+  ],
+  "v": 1
+}

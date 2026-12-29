@@ -1,0 +1,238 @@
+{
+  "area": "us",
+  "calendar": [
+    {
+      "event": "FOMC minutes",
+      "region": "US",
+      "source": "Federal Reserve",
+      "time_myt": "Thu 31 Dec, 03:00",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm",
+      "why": "Signs that officials want to move again soon would back January hike bets and lift yields and the dollar."
+    },
+    {
+      "event": "US weekly jobless claims",
+      "region": "US",
+      "source": "AP (via The Business Times)",
+      "time_myt": "Thu 31 Dec, 21:30",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027",
+      "why": "A jump in layoffs would cut against the case for another quick hike."
+    }
+  ],
+  "corrections": [],
+  "covers": "NYSE Tue 29 Dec close",
+  "date": "2026-12-30",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via FMT)",
+      "status": "new",
+      "text": "Google said a hacker stole code from two of its Gemini AI models, which experts called the first disclosed theft of AI technology from a major Silicon Valley firm.",
+      "title": "AI code theft at Google",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/30/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach"
+    },
+    {
+      "kind": "reported",
+      "source": "AFP (via FMT)",
+      "status": "building",
+      "text": "On Monday China repeated its threat of \"resolute countermeasures\" against the chip law, so any retaliation is the thing to watch.",
+      "title": "US chip export curbs on China",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/28/china-says-us-trade-policies-undermine-interests-of-own-allies"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "building",
+      "text": "Iran said it would not negotiate with the United States unless specific terms were met.",
+      "title": "US-Iran standoff and oil",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-prices-dip-despite-gulf-tanker-attacks"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "status": "building",
+      "text": "The minutes early on Thursday (MYT) are the next clue on whether another hike comes in January.",
+      "title": "Fed rate path",
+      "url": null
+    }
+  ],
+  "for_malaysia": "The channels are rates and tech sentiment: a 10-year US yield above 5% keeps pressure on the ringgit and MGS, while AI and chip worries matter for Bursa technology names. Lower oil is a commodity signal, but too small to change much.",
+  "gaps": [],
+  "headline": "US stocks fell for a second day as AI worries hit big tech and Treasury yields rose, though the losses were modest and trade was thin.",
+  "numbers": [
+    {
+      "as_of": "Tue 29 Dec close",
+      "chg": -25.57,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7393.4,
+      "pct": -0.34,
+      "source": "Reuters (via FMT)",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/30/us-stocks-end-lower-as-ai-worries-rising-yields-stir-caution"
+    },
+    {
+      "as_of": "Tue 29 Dec close",
+      "chg": -154.3,
+      "key": "nasdaq",
+      "label": "Nasdaq",
+      "level": 24936.33,
+      "pct": -0.61,
+      "source": "Reuters (via FMT)",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/30/us-stocks-end-lower-as-ai-worries-rising-yields-stir-caution"
+    },
+    {
+      "as_of": "Tue 29 Dec close",
+      "chg": -25.98,
+      "key": "dow",
+      "label": "Dow",
+      "level": 50455.94,
+      "pct": -0.05,
+      "source": "Reuters (via FMT)",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/30/us-stocks-end-lower-as-ai-worries-rising-yields-stir-caution"
+    },
+    {
+      "as_of": "Tue 29 Dec par yield curve, vs 4.85% on Mon 28 Dec",
+      "chg_bp": 0,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.85,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Tue 29 Dec par yield curve, vs 5.04% on Mon 28 Dec",
+      "chg_bp": 3,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 5.07,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Tue 29 Dec, reported 19:29 MYT, intraday",
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 106.35,
+      "source": "Reuters (via FMT)",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/stocks-rise-as-markets-shrug-off-us-attack-on-cuba"
+    },
+    {
+      "as_of": "Target range 4 to 4-1/4% since the 25bp hike on 9 Dec",
+      "chg_bp": 25,
+      "key": "fedfunds",
+      "label": "Fed funds target, upper bound",
+      "level": 4.25,
+      "source": "Federal Reserve",
+      "unit": "%",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "as_of": "Tue 29 Dec settlement",
+      "chg": -0.96,
+      "key": "wti",
+      "label": "WTI (US$/bbl)",
+      "level": 78.93,
+      "pct": -1.2,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-prices-dip-despite-gulf-tanker-attacks"
+    }
+  ],
+  "numbers_note": "No close passed the desk's filter: stock moves were under 1%, the 10-year rose 3bp and oil moved less than 3%, so this is a drift with a tech tilt, not a rout.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via FMT)",
+      "text": "The S&P 500 fell 0.34%, the Nasdaq 0.61% and the Dow 0.05% as AI worries weighed on tech giants, with rising yields and the Cuba strikes also holding stocks back; volume was 14.06 billion shares against a 20-day average of 18.3 billion.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/30/us-stocks-end-lower-as-ai-worries-rising-yields-stir-caution"
+    },
+    {
+      "kind": "reported",
+      "source": "US Treasury",
+      "text": "The 10-year Treasury yield ended 3 basis points higher at 5.07%, while the 2-year was unchanged at 4.85%.",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "Brent settled 0.87% lower at US$89.37 and WTI 1.2% lower at US$78.93 in thin trade, despite fresh attacks on shipping in and near the Strait of Hormuz.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-prices-dip-despite-gulf-tanker-attacks"
+    },
+    {
+      "kind": "reported",
+      "source": "AP (via The Business Times)",
+      "text": "The Fed releases the minutes of its December rate-hike meeting on Wednesday, US time, and Wall Street expects another hike in January.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027"
+    },
+    {
+      "kind": "reported",
+      "source": "FMT",
+      "text": "Congress will question the heads of OpenAI, Meta, Google, Anthropic and xAI on 9 February as Democrats prepare a push to regulate AI.",
+      "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/30/zuckerberg-musk-altman-to-face-us-congress-ai-hearing"
+    }
+  ],
+  "published_at": "2026-12-30T06:50:10+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Wed 30 Dec, 06:41",
+      "title": "Oil eases despite Gulf tanker attacks",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-prices-dip-despite-gulf-tanker-attacks"
+    },
+    {
+      "outlet": "FMT",
+      "time_myt": "Wed 30 Dec, 06:08",
+      "title": "Google says Gemini model code was stolen",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/30/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach"
+    },
+    {
+      "outlet": "FMT",
+      "time_myt": "Wed 30 Dec, 05:50",
+      "title": "Wall Street slips as AI worries and yields weigh",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/30/us-stocks-end-lower-as-ai-worries-rising-yields-stir-caution"
+    },
+    {
+      "outlet": "FMT",
+      "time_myt": "Wed 30 Dec, 05:07",
+      "title": "Tech bosses to face Congress on AI",
+      "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/30/zuckerberg-musk-altman-to-face-us-congress-ai-hearing"
+    },
+    {
+      "outlet": "FMT",
+      "time_myt": "Tue 29 Dec, 19:29",
+      "title": "Stocks and the dollar as Cuba fears ease",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/stocks-rise-as-markets-shrug-off-us-attack-on-cuba"
+    },
+    {
+      "outlet": "FMT",
+      "time_myt": "Mon 28 Dec, 19:12",
+      "title": "China hits back at US chip bill",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/28/china-says-us-trade-policies-undermine-interests-of-own-allies"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Tue 29 Dec",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Mon 28 Dec, 00:58",
+      "title": "Fed minutes are the week's focus",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "Wed 9 Dec",
+      "title": "FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "",
+      "title": "Calendar",
+      "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+    }
+  ],
+  "v": 1
+}

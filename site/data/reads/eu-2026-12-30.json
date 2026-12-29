@@ -1,0 +1,157 @@
+{
+  "area": "eu",
+  "calendar": [],
+  "corrections": [],
+  "covers": "Europe Tue 29 Dec close",
+  "date": "2026-12-30",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "building",
+      "text": "Tech shares rose 0.3% even as investors stayed cautious over possible Chinese retaliation against US chip restrictions.",
+      "title": "US chip curbs and Europe",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europe-stoxx-600-closes-flat-marks-longest-winning-streak-19-months"
+    }
+  ],
+  "for_malaysia": "Europe has little direct effect on Malaysia today. The link to watch is trade, since any Chinese retaliation over chips would run through a supply chain Malaysian technology firms sit in.",
+  "gaps": [
+    "DAX closing level not confirmed",
+    "FTSE 100 closing level not confirmed"
+  ],
+  "headline": "European shares edged up for an eighth straight session, helped by energy and banks, while German yields rose.",
+  "numbers": [
+    {
+      "as_of": "Tue 29 Dec close",
+      "chg": 0.49,
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 662.01,
+      "pct": 0.1,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europe-stoxx-600-closes-flat-marks-longest-winning-streak-19-months"
+    },
+    {
+      "as_of": "ECB reference rate, Tue 29 Dec",
+      "chg": -0.0015,
+      "key": "eurusd",
+      "label": "EUR/USD",
+      "level": 1.0662,
+      "pct": -0.14,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+    },
+    {
+      "as_of": "Tue 29 Dec, reported 17:51 MYT, intraday",
+      "key": "gbpusd",
+      "label": "GBP/USD",
+      "level": 1.2789,
+      "pct": 0.1,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/dollar-pauses-after-rally-investors-take-cuba-strike-in-stride-6740486"
+    },
+    {
+      "as_of": "Bundesbank daily yield, Tue 29 Dec (set about midday, not a close), vs 3.27% on Mon 28 Dec",
+      "chg_bp": 5,
+      "key": "bund10",
+      "label": "Bund 10Y",
+      "level": 3.32,
+      "source": "Bundesbank",
+      "unit": "%",
+      "url": "https://api.statistiken.bundesbank.de/rest/data/BBSSY/D.REN.EUR.A630.000000WT1010.A?format=csv&lang=en&lastNObservations=10"
+    },
+    {
+      "as_of": "ECB deposit facility rate, in force since 23 Dec 2026 (+25bp)",
+      "chg_bp": 25,
+      "key": "ecb",
+      "label": "ECB deposit rate",
+      "level": 2.75,
+      "source": "ECB",
+      "unit": "%",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Decision Thu 17 Dec, held",
+      "chg_bp": 0,
+      "key": "boe",
+      "label": "BoE Bank Rate",
+      "level": 4,
+      "source": "Bank of England",
+      "unit": "%",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+    }
+  ],
+  "numbers_note": "Only the 5bp rise in the German 10-year yield reached the desk's filter; shares and currencies were quiet.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The Stoxx 600 rose 0.1% to 662.01, its eighth gain in a row and longest winning streak since May 2025, as energy and bank stocks offset weaker defensive sectors.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europe-stoxx-600-closes-flat-marks-longest-winning-streak-19-months"
+    },
+    {
+      "kind": "reported",
+      "source": "Bundesbank",
+      "text": "The German 10-year yield was 3.32% on Tuesday, 5 basis points higher than Monday in a midday reading; no catalyst reported.",
+      "url": "https://api.statistiken.bundesbank.de/rest/data/BBSSY/D.REN.EUR.A630.000000WT1010.A?format=csv&lang=en&lastNObservations=10"
+    },
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "text": "Britain and France refused to support the US strikes on Cuba at an emergency UN Security Council meeting, a rare break with their NATO ally.",
+      "url": "https://www.channelnewsasia.com/world/france-uk-make-rare-break-nato-ally-us-over-cuba-strikes-un-6741966"
+    },
+    {
+      "kind": "reported",
+      "source": "ECB",
+      "text": "The euro's ECB reference rate slipped 0.14% to 1.0662 dollars.",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+    }
+  ],
+  "published_at": "2026-12-30T06:50:10+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Wed 30 Dec, 06:09",
+      "title": "Stoxx 600 extends its winning run",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europe-stoxx-600-closes-flat-marks-longest-winning-streak-19-months"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Wed 30 Dec, 04:24",
+      "title": "Britain and France break with US over Cuba at UN",
+      "url": "https://www.channelnewsasia.com/world/france-uk-make-rare-break-nato-ally-us-over-cuba-strikes-un-6741966"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Tue 29 Dec, 17:51",
+      "title": "Dollar pauses as Cuba fears ease",
+      "url": "https://www.channelnewsasia.com/business/dollar-pauses-after-rally-investors-take-cuba-strike-in-stride-6740486"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Tue 29 Dec",
+      "title": "EUR/USD reference rate",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+    },
+    {
+      "outlet": "Bundesbank",
+      "time_myt": "Tue 29 Dec",
+      "title": "10-year German government yield",
+      "url": "https://api.statistiken.bundesbank.de/rest/data/BBSSY/D.REN.EUR.A630.000000WT1010.A?format=csv&lang=en&lastNObservations=10"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Wed 23 Dec",
+      "title": "Key interest rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "outlet": "Bank of England",
+      "time_myt": "Thu 17 Dec",
+      "title": "Bank Rate held at 4%",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+    }
+  ],
+  "v": 1
+}
