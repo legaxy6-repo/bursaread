@@ -1,0 +1,140 @@
+{
+  "checked_at": "2026-12-10T23:58:00+08:00",
+  "date": "2026-12-10",
+  "docs": [
+    {
+      "doc": "reads/us-2026-12-10",
+      "errors": 1,
+      "items": 9,
+      "part": "us_open",
+      "published_at": "2026-12-10T22:47:00+08:00",
+      "status": "flagged",
+      "unverifiable": 6,
+      "verified": 2,
+      "warnings": 6
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": "https://www.devdiscourse.com/article/international/4019478-us-stocks-wall-st-set-to-open-lower-after-inflation-data-fuels-rate-hike-bets",
+      "detail": "Devdiscourse is not an allowed outlet: the page says it is auto-generated from a syndicated feed and not edited by its staff. Every figure and the Aberdeen quote do match the Reuters story it carries (CPI 3.7% y/y, -0.1% m/m; claims 193,000 vs 191,000; January hike odds 80% vs about 76%; S&P 500 E-minis -1.01% at 08:51 ET), so the line needs a Reuters copy on an allowed site.",
+      "doc": "reads/us-2026-12-10",
+      "item": "November CPI matched forecasts: +3.7% y/y and -0.1% m/m. Jobless claims rose to 193,000 against 191,000 expected...",
+      "part": "us_open",
+      "problem": "source_not_allowed",
+      "severity": "error",
+      "where": "us_open.drivers[1]"
+    },
+    {
+      "checked_url": null,
+      "detail": "An opening move, not a closing value, but the as_of does not say intraday.",
+      "doc": "reads/us-2026-12-10",
+      "item": "S&P 500 -0.8% (09:30 ET, start of trading)",
+      "key": "sp500",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[0]"
+    },
+    {
+      "checked_url": null,
+      "detail": "An opening move, not a closing value, but the as_of does not say intraday.",
+      "doc": "reads/us-2026-12-10",
+      "item": "Nasdaq -0.8% (09:30 ET, start of trading)",
+      "key": "nasdaq",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[1]"
+    },
+    {
+      "checked_url": null,
+      "detail": "An opening move, not a closing value, but the as_of does not say intraday.",
+      "doc": "reads/us-2026-12-10",
+      "item": "Dow -624 points (09:30 ET, start of trading)",
+      "key": "dow",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[2]"
+    },
+    {
+      "checked_url": null,
+      "detail": "A mid-session spot price, not a closing value, but the as_of does not say intraday.",
+      "doc": "reads/us-2026-12-10",
+      "item": "Gold US$3,770.05/oz (09:46 ET spot)",
+      "key": "gold",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[3]"
+    },
+    {
+      "checked_url": null,
+      "detail": "One outlet supplies more than half of the reported items (the S&P 500, Nasdaq and Dow rows and drivers[0]).",
+      "doc": "reads/us-2026-12-10",
+      "item": "AP (via YourErie) supplies 4 of the 7 reported items",
+      "part": "us_open",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    },
+    {
+      "checked_url": null,
+      "detail": "The AP copy and the BLS CPI release could not be opened for checking, so the opening index moves and the CPI breakdown rest on pages nobody could confirm here.",
+      "doc": "reads/us-2026-12-10",
+      "item": "5 of the 7 reported items could not be checked",
+      "part": "us_open",
+      "problem": "low_verifiability",
+      "severity": "warning",
+      "where": "read"
+    }
+  ],
+  "run": "us_open",
+  "summary": "US open read for 10 Dec: the Reuters and FMT figures match their pages, but one driver is sourced to a non-allowed aggregator copy of Reuters, the opening moves and gold lack an intraday label, and the AP and BLS pages could not be opened to check.",
+  "unverifiable": [
+    {
+      "doc": "reads/us-2026-12-10",
+      "item": "S&P 500 -0.8% at the start of trading",
+      "part": "us_open",
+      "reason": "The YourErie AP page requires a human check before it shows the story.",
+      "where": "us_open.board[0]"
+    },
+    {
+      "doc": "reads/us-2026-12-10",
+      "item": "Nasdaq -0.8% at the start of trading",
+      "part": "us_open",
+      "reason": "The YourErie AP page requires a human check before it shows the story.",
+      "where": "us_open.board[1]"
+    },
+    {
+      "doc": "reads/us-2026-12-10",
+      "item": "Dow -624 points at the start of trading",
+      "part": "us_open",
+      "reason": "The YourErie AP page requires a human check before it shows the story.",
+      "where": "us_open.board[2]"
+    },
+    {
+      "doc": "reads/us-2026-12-10",
+      "item": "Gold US$3,770.05/oz",
+      "part": "us_open",
+      "reason": "Live data feed, no page to check, and no reported page in the read gives the same figure.",
+      "where": "us_open.board[3]"
+    },
+    {
+      "doc": "reads/us-2026-12-10",
+      "item": "S&P 500 fell 0.8% at the start of trading, the Dow dropped 624 points and the Nasdaq sank 0.8%. Treasury yields rose...",
+      "part": "us_open",
+      "reason": "The YourErie AP page requires a human check before it shows the story.",
+      "where": "us_open.drivers[0]"
+    },
+    {
+      "doc": "reads/us-2026-12-10",
+      "item": "Gasoline -8.6% drove the headline decline; core CPI +0.2% m/m, 2.9% y/y; shelter +0.4%",
+      "part": "us_open",
+      "reason": "The BLS site blocks automated reading. The closing phrase 'so underlying inflation has not cooled' reads as Desk inference rather than something BLS states.",
+      "where": "us_open.drivers[2]"
+    }
+  ],
+  "v": 1
+}

@@ -1,0 +1,86 @@
+{
+  "checked_at": "2026-12-16T23:55:00+08:00",
+  "date": "2026-12-16",
+  "docs": [
+    {
+      "doc": "reads/us-2026-12-16",
+      "errors": 0,
+      "items": 12,
+      "part": "us_open",
+      "published_at": "2026-12-16T23:03:00+08:00",
+      "status": "flagged",
+      "unverifiable": 1,
+      "verified": 11,
+      "warnings": 5
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": null,
+      "detail": "The figure is a pre-open or opening print, not a closing value, but its as_of does not use the word 'intraday'.",
+      "doc": "reads/us-2026-12-16",
+      "item": "S&P 500 0.52% at 6,929.51 (09:30 ET (open))",
+      "key": "sp500",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[0]"
+    },
+    {
+      "checked_url": null,
+      "detail": "The figure is a pre-open or opening print, not a closing value, but its as_of does not use the word 'intraday'.",
+      "doc": "reads/us-2026-12-16",
+      "item": "Nasdaq +1.05% at 23,349.53 (09:30 ET (open))",
+      "key": "nasdaq",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[1]"
+    },
+    {
+      "checked_url": null,
+      "detail": "The figure is a pre-open or opening print, not a closing value, but its as_of does not use the word 'intraday'.",
+      "doc": "reads/us-2026-12-16",
+      "item": "Dow +0.11% at 47,767.64 (09:30 ET (open))",
+      "key": "dow",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[2]"
+    },
+    {
+      "checked_url": null,
+      "detail": "The figure is a pre-open or opening print, not a closing value, but its as_of does not use the word 'intraday'.",
+      "doc": "reads/us-2026-12-16",
+      "item": "Brent 85.52, +2.35, +2.8% (08:30 ET (before the open))",
+      "key": "brent",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[3]"
+    },
+    {
+      "checked_url": null,
+      "detail": "The figure is a pre-open or opening print, not a closing value, but its as_of does not use the word 'intraday'.",
+      "doc": "reads/us-2026-12-16",
+      "item": "Gold 3,645.45, -50.19, -1.36% (10:01 ET)",
+      "key": "gold",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[4]"
+    }
+  ],
+  "run": "us_open",
+  "summary": "The US open read matches its sources: index levels, Brent, the retail sales figures, the Fed's 9 December hike and the calendar times all agree with the pages; only the gold figure could not be checked, and five opening or pre-open prints are not labelled intraday.",
+  "unverifiable": [
+    {
+      "doc": "reads/us-2026-12-16",
+      "item": "Gold (US$/oz) 3,645.45, -50.19, -1.36%",
+      "part": "us_open",
+      "reason": "live data feed, no page to check",
+      "where": "us_open.board[4]"
+    }
+  ],
+  "v": 1
+}

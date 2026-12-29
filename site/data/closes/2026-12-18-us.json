@@ -1,0 +1,48 @@
+{
+  "checked_at": "2026-12-18T23:37:00+08:00",
+  "date": "2026-12-18",
+  "docs": [
+    {
+      "doc": "reads/us-2026-12-18",
+      "errors": 1,
+      "items": 7,
+      "part": "us_open",
+      "published_at": "2026-12-18T22:50:00+08:00",
+      "status": "flagged",
+      "unverifiable": 2,
+      "verified": 4,
+      "warnings": 0
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": "https://www.channelnewsasia.com/business/micron-slides-consumer-market-weakness-looming-data-center-regulations-cloud-outlook-6725541",
+      "detail": "The CNA/Reuters page now says Micron's shares fell 7.5 per cent on Friday; it does not mention a 6% premarket fall. The page was updated at 10:55pm MYT, after this read was published, so an earlier version may have carried the 6% figure. The revenue guidance ($68 billion, plus or minus $1.5 billion, vs LSEG estimates of $67.64 billion) and the reasons match the page.",
+      "doc": "reads/us-2026-12-18",
+      "item": "Micron fell 6% in premarket trading after warning that tighter data-center regulations and weaker consumer markets could pressure demand",
+      "part": "us_open",
+      "problem": "number_differs",
+      "severity": "error",
+      "where": "us_open.drivers[0]"
+    }
+  ],
+  "run": "us_open",
+  "summary": "The US open note mostly matches its sources: the 10-year Treasury yield and the Bank of Japan decision check out, but the current Reuters report puts Micron's fall at 7.5% rather than the 6% premarket drop quoted.",
+  "unverifiable": [
+    {
+      "doc": "reads/us-2026-12-18",
+      "item": "Gold (US$/oz) 3633.77",
+      "part": "us_open",
+      "reason": "live data feed, no page to check",
+      "where": "us_open.board[1]"
+    },
+    {
+      "doc": "reads/us-2026-12-18",
+      "item": "SPY, the S&P 500 ETF, closed at 719.14, up 3.30% from 696.15.",
+      "part": "us_open",
+      "reason": "live data feed, no page to check",
+      "where": "us_open.drivers[1]"
+    }
+  ],
+  "v": 1
+}

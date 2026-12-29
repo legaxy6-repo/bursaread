@@ -1,0 +1,41 @@
+{
+  "checked_at": "2026-12-09T23:49:37+08:00",
+  "date": "2026-12-09",
+  "docs": [
+    {
+      "doc": "reads/us-2026-12-09",
+      "errors": 1,
+      "items": 7,
+      "part": "us_open",
+      "published_at": "2026-12-09T22:50:00+08:00",
+      "status": "flagged",
+      "unverifiable": 1,
+      "verified": 5,
+      "warnings": 0
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": "https://www.thestar.com.my/business/business-news/2026/12/07/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound",
+      "detail": "The cited Reuters story on The Star is dated Monday 7 Dec 2026, two days before the 9 Dec session this read covers. Its content matches the line (near-certain 25bp hike, small chance of 50bp per CME FedWatch as of the previous Friday, 3.75%-4% held in October, Warsh press conference and projections the same day), but the odds quoted are as of 4 Dec, not today.",
+      "doc": "reads/us-2026-12-09",
+      "item": "The Fed is widely expected to raise rates by 25bp at today's meeting, with a small chance of 50bp. The rate was held at 3.75%-4% in October.",
+      "part": "us_open",
+      "problem": "wrong_date",
+      "severity": "error",
+      "where": "us_open.drivers[0]"
+    }
+  ],
+  "run": "us_open",
+  "summary": "US open: Treasury yields and the calendar times match their sources; the Fed-outlook line matches a Reuters story dated 7 Dec rather than today, and the Kenanga line could not be opened.",
+  "unverifiable": [
+    {
+      "doc": "reads/us-2026-12-09",
+      "item": "Markets price about a 95% chance of the 25bp hike and expect the projections to show roughly two more hikes in 2027 (Kenanga via Business Today).",
+      "part": "us_open",
+      "reason": "The Business Today page shows a bot check and could not be read; its address dates it 7 Dec 2026. The 95% figure and Kenanga's risks could not be confirmed. (The separate Reuters story on The Star does say investors expect the dot plot to show about two hikes next year.)",
+      "where": "us_open.drivers[1]"
+    }
+  ],
+  "v": 1
+}

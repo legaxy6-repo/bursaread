@@ -229,5 +229,125 @@
       "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
     }
   ],
+  "us_open": {
+    "as_of": "09:47 ET / 22:47 MYT",
+    "board": [
+      {
+        "as_of": "09:30 ET open, intraday",
+        "chg": -12.1,
+        "key": "sp500",
+        "label": "S&P 500",
+        "level": 7406.85,
+        "pct": -0.16,
+        "source": "Reuters (via The Standard)",
+        "url": "https://www.thestandard.com.hk/finance/article/352619/Wall-St-opens-lower-as-AI-trade-worries-rising-yields-hurt-risk-appetite"
+      },
+      {
+        "as_of": "09:30 ET open, intraday",
+        "chg": -34.1,
+        "key": "nasdaq",
+        "label": "Nasdaq",
+        "level": 25056.54,
+        "pct": -0.14,
+        "source": "Reuters (via The Standard)",
+        "url": "https://www.thestandard.com.hk/finance/article/352619/Wall-St-opens-lower-as-AI-trade-worries-rising-yields-hurt-risk-appetite"
+      },
+      {
+        "as_of": "09:30 ET open, intraday",
+        "chg": -25.8,
+        "key": "dow",
+        "label": "Dow",
+        "level": 50456.11,
+        "pct": -0.05,
+        "source": "Reuters (via The Standard)",
+        "url": "https://www.thestandard.com.hk/finance/article/352619/Wall-St-opens-lower-as-AI-trade-worries-rising-yields-hurt-risk-appetite"
+      },
+      {
+        "as_of": "Pre-market, reported 07:29 ET, intraday",
+        "chg_bp": 6,
+        "key": "ust10",
+        "label": "UST 10Y",
+        "level": 5.0989,
+        "source": "Reuters (via FMT)",
+        "unit": "%",
+        "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/stocks-rise-as-markets-shrug-off-us-attack-on-cuba"
+      },
+      {
+        "as_of": "Pre-market, reported 07:29 ET, intraday",
+        "key": "dxy",
+        "label": "Dollar index (DXY)",
+        "level": 106.35,
+        "source": "Reuters (via FMT)",
+        "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/stocks-rise-as-markets-shrug-off-us-attack-on-cuba"
+      },
+      {
+        "as_of": "08:20 ET pre-market, intraday",
+        "chg": -0.23,
+        "key": "brent",
+        "label": "Brent (US$/bbl)",
+        "level": 89.92,
+        "pct": -0.3,
+        "source": "Reuters (via CNA)",
+        "url": "https://www.channelnewsasia.com/business/oil-prices-steady-though-hormuz-tanker-attacks-revive-supply-concerns-6740511"
+      },
+      {
+        "as_of": "09:47 ET spot, intraday",
+        "key": "gold",
+        "label": "Gold (US$/oz)",
+        "level": 3578.2,
+        "source": "Alpha Vantage",
+        "url": null
+      }
+    ],
+    "drivers": [
+      {
+        "kind": "reported",
+        "source": "Reuters (via The Standard)",
+        "text": "Small gap down: at the open the S&P 500 fell 0.16%, the Nasdaq 0.14% and the Dow 0.05%, as looming chip export restrictions on China and rising Treasury yields weighed on risk appetite; tensions after the US strikes in Cuba lingered.",
+        "url": "https://www.thestandard.com.hk/finance/article/352619/Wall-St-opens-lower-as-AI-trade-worries-rising-yields-hurt-risk-appetite"
+      },
+      {
+        "kind": "reported",
+        "source": "Reuters (via FMT)",
+        "text": "Before the open, the 10-year Treasury yield had jumped 6 basis points to 5.0989%, its highest since 4 December.",
+        "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/stocks-rise-as-markets-shrug-off-us-attack-on-cuba"
+      },
+      {
+        "kind": "reported",
+        "source": "AP (via The Business Times)",
+        "text": "The backdrop is the Fed: its December rate hike was unanimous, officials signalled there could be more, and Wall Street expects another in January.",
+        "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027"
+      },
+      {
+        "kind": "inference",
+        "source": "Desk inference",
+        "text": "No confirmed read yet on whether the first 15 minutes extended or faded the gap. On its own, a move this small says little.",
+        "url": null
+      }
+    ],
+    "for_tomorrow": "Desk inference: the open itself is close to noise. If US yields stay above 5% and chip stocks stay under pressure into the close, expect a more cautious tone for Asian and Bursa tech names and some pressure on the ringgit tomorrow.",
+    "published_at": "2026-12-29T22:50:00+08:00",
+    "setup": "Wall Street opened slightly lower as looming chip export curbs on China and rising Treasury yields weighed on risk appetite.",
+    "watch": [
+      {
+        "event": "US Treasury 7-year note auction (US$44bn)",
+        "region": "US",
+        "time_myt": "Wed 30 Dec, 02:00",
+        "why": "Weak demand that pushes yields higher would reinforce the soft open; strong demand that pulls them back would ease the pressure."
+      },
+      {
+        "event": "FOMC minutes",
+        "region": "US",
+        "time_myt": "Thu 31 Dec, 03:00",
+        "why": "A lean towards a January hike would back the yield pressure; a more cautious tone would cut against it."
+      },
+      {
+        "event": "US weekly jobless claims",
+        "region": "US",
+        "time_myt": "Thu 31 Dec, 21:30",
+        "why": "A jump in layoffs would weaken the case for another quick hike."
+      }
+    ]
+  },
   "v": 1
 }

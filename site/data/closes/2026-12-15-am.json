@@ -1,0 +1,268 @@
+{
+  "checked_at": "2026-12-15T07:56:04+08:00",
+  "date": "2026-12-15",
+  "docs": [
+    {
+      "doc": "editions/2026-12-15",
+      "errors": 2,
+      "items": 46,
+      "part": "main",
+      "published_at": "2026-12-15T07:19:39+08:00",
+      "status": "flagged",
+      "unverifiable": 2,
+      "verified": 41,
+      "warnings": 1
+    },
+    {
+      "doc": "closes/2026-12-14",
+      "errors": 0,
+      "items": 21,
+      "part": "main",
+      "published_at": null,
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 21,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/us-2026-12-15",
+      "errors": 0,
+      "items": 18,
+      "part": "main",
+      "published_at": "2026-12-15T06:58:00+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 18,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/cn-2026-12-15",
+      "errors": 0,
+      "items": 11,
+      "part": "main",
+      "published_at": "2026-12-15T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 10,
+      "warnings": 2
+    },
+    {
+      "doc": "reads/jp-2026-12-15",
+      "errors": 3,
+      "items": 14,
+      "part": "main",
+      "published_at": "2026-12-15T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 10,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/sg-2026-12-15",
+      "errors": 0,
+      "items": 9,
+      "part": "main",
+      "published_at": "2026-12-15T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 7,
+      "warnings": 2
+    },
+    {
+      "doc": "reads/eu-2026-12-15",
+      "errors": 1,
+      "items": 13,
+      "part": "main",
+      "published_at": "2026-12-15T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 12,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/gl-2026-12-15",
+      "errors": 1,
+      "items": 16,
+      "part": "main",
+      "published_at": "2026-12-15T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 13,
+      "warnings": 2
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": "https://longbridge.com/en/news/308723342",
+      "detail": "The figures match the Reuters story, but the cited copy is on Longbridge, a brokerage platform, which is not an allowed outlet. The same Reuters story is on The Business Times (oracles-contracted-backlog-falls-despite-us42-billion-new-deals), which the US read cites.",
+      "doc": "editions/2026-12-15",
+      "item": "Oracle said its contracted backlog fell to US$638 billion from US$664 billion, with some contracts removed under a new US rule…",
+      "part": "main",
+      "problem": "source_not_allowed",
+      "severity": "error",
+      "where": "one_thing.steps[5]"
+    },
+    {
+      "checked_url": "https://longbridge.com/en/news/308723342",
+      "detail": "The wording matches the Reuters story, but the cited copy is on Longbridge, a brokerage platform, which is not an allowed outlet. The Business Times carries the same Reuters story.",
+      "doc": "editions/2026-12-15",
+      "item": "The US Commerce Department rule, issued in November, requires licences to supply advanced AI chips to overseas data centres…",
+      "part": "main",
+      "problem": "source_not_allowed",
+      "severity": "error",
+      "where": "sections[1].points[1]"
+    },
+    {
+      "checked_url": "https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/",
+      "detail": "The Japan Times confirms the meeting ends on Friday and a 98% chance of a rate increase, but does not give 1.50% or the size of the hike; it only says the rate is 1.25% now.",
+      "doc": "editions/2026-12-15",
+      "item": "Bank of Japan policy decision, Fri 18 Dec: A hike to 1.50% is priced at 98%",
+      "part": "main",
+      "problem": "calendar",
+      "severity": "warning",
+      "where": "calendar[6]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/update-1-european-shares-edge-lower-miners-defence-stocks-drag-puma-tumbles",
+      "detail": "The Business Times (Reuters) story gives 642.16 and a 0.2% fall, but no points change and no Friday close. The -1.51 and 643.67 are not on the page, though they fit a 0.2% fall.",
+      "doc": "reads/gl-2026-12-15",
+      "item": "Stoxx 600 642.16, -1.51, -0.23% (vs 643.67 on Fri 11 Dec)",
+      "key": "stoxx600",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "numbers[2]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/precious-gold-holds-steady-inflation-data-focus",
+      "detail": "The edition's gold row shows US$3,662.32 (live spot at 07:16 MYT on 15 Dec). The Global figure is earlier in the day; both are intraday and labelled so, but they differ.",
+      "doc": "reads/gl-2026-12-15",
+      "item": "Gold US$3,725.79 (Mon 14 Dec spot at 0119 GMT, intraday)",
+      "key": "gold",
+      "part": "main",
+      "problem": "owner_mismatch",
+      "severity": "warning",
+      "where": "numbers[4]"
+    },
+    {
+      "checked_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "detail": "The ECB page confirms 17 December for the ECB, but says nothing about the Bank of England. The Bank of England's own page (used by the Europe read) gives 17 December.",
+      "doc": "reads/gl-2026-12-15",
+      "item": "ECB and Bank of England rate decisions, Thu 17 Dec",
+      "part": "main",
+      "problem": "calendar",
+      "severity": "warning",
+      "where": "calendar[2]"
+    },
+    {
+      "checked_url": null,
+      "detail": "No reported item in the China read gives a 4% regional fall last week. The Business Times says the Nikkei lost almost 4% last week, which is Japan only.",
+      "doc": "reads/cn-2026-12-15",
+      "item": "A 0.5% Hang Seng gain after last week's roughly 4% regional drop is a partial bounce, not a recovery…",
+      "part": "main",
+      "problem": "inference_mislabelled",
+      "severity": "warning",
+      "where": "points[4]"
+    },
+    {
+      "checked_url": null,
+      "detail": "The line refers to 'this run'. Readers only need to know the 1-year LPR is not confirmed.",
+      "doc": "reads/cn-2026-12-15",
+      "item": "1-year LPR not confirmed this run",
+      "part": "main",
+      "problem": "gap_wording",
+      "severity": "warning",
+      "where": "gaps[2]"
+    },
+    {
+      "checked_url": "https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/",
+      "detail": "The Japan Times gives a 98% chance of a rate increase and the 1991 Tankan high, but not 1.50% or the size of the hike. It says the rate is 1.25% now.",
+      "doc": "reads/jp-2026-12-15",
+      "item": "A hike to 1.50% is priced at 98%, and the strongest Tankan since 1991 adds to the case.",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "developments[0]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-rally-amid-mixed-regional-showing-sti-closes-0-9",
+      "detail": "The cited Business Times STI report gives the Nikkei's 1.9% rise but not the almost-4% fall last week. That is in a different Business Times story (global-markets-asia-stocks-bounce-eyes-central-banks-and-nvidia).",
+      "doc": "reads/jp-2026-12-15",
+      "item": "The Nikkei rose 1.9% on Monday after losing almost 4% last week.",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "developments[3]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-rally-amid-mixed-regional-showing-sti-closes-0-9",
+      "detail": "The cited Business Times STI report gives the 1.9% rise but not the almost-4% fall last week, which is in the Business Times 'Asia stocks bounce' story. The Star's KLCI report also gives the close: 58,683.56, up 1.94%.",
+      "doc": "reads/jp-2026-12-15",
+      "item": "Japan's Nikkei 225 rose 1.9% on Monday, after falling almost 4% last week (closing level not confirmed).",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "points[0]"
+    },
+    {
+      "checked_url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger",
+      "detail": "The cited Straits Times (Reuters) Wall Street story covers the US fall and Oracle, but does not mention Tokyo or a Tuesday event. This is not a scheduled event.",
+      "doc": "reads/jp-2026-12-15",
+      "item": "Tokyo market reaction to Wall Street's 1% fall and Oracle results, Tue 15 Dec, early morning",
+      "part": "main",
+      "problem": "calendar",
+      "severity": "warning",
+      "where": "calendar[0]"
+    },
+    {
+      "checked_url": null,
+      "detail": "No reported item in the Singapore read gives Friday's 2.7% fall or the STI's level at the start of last week.",
+      "doc": "reads/sg-2026-12-15",
+      "item": "A 0.9% bounce after Friday's 2.7% fall leaves the STI below where it started last week…",
+      "part": "main",
+      "problem": "inference_mislabelled",
+      "severity": "warning",
+      "where": "points[2]"
+    },
+    {
+      "checked_url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger",
+      "detail": "The cited Straits Times (Reuters) Wall Street story does not mention Singapore or a Tuesday event. This is not a scheduled event.",
+      "doc": "reads/sg-2026-12-15",
+      "item": "Singapore opens after Wall Street's 1% fall, Tue 15 Dec, early morning",
+      "part": "main",
+      "problem": "calendar",
+      "severity": "warning",
+      "where": "calendar[0]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/update-1-european-shares-edge-lower-miners-defence-stocks-drag-puma-tumbles",
+      "detail": "The Business Times (Reuters) story gives 642.16 and a 0.2% fall, but no points change and no Friday close. The -1.51 and 643.67 are not on the page, though they fit a 0.2% fall.",
+      "doc": "reads/eu-2026-12-15",
+      "item": "Stoxx 600 642.16, -1.51, -0.23% (vs 643.67 on Fri 11 Dec)",
+      "key": "stoxx600",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "numbers[0]"
+    }
+  ],
+  "run": "am",
+  "summary": "Morning check: every ringgit rate, the OPR, MGS and Treasury yields, the index closes and the closes row match BNM, the US Treasury and the cited reports. 7 lines say more than their page or cite a site that is not an allowed outlet: two Oracle lines cite a brokerage copy, a Stoxx 600 points change the page doesn't give, a Nikkei 'almost 4%' fall and a BoJ '1.50%' that aren't on the cited pages. There are 8 smaller warnings, and 2 lines could not be checked.",
+  "unverifiable": [
+    {
+      "doc": "editions/2026-12-15",
+      "item": "The KLCI opened at 1,535.42, fell as low as 1,520.51 and closed 8.17 points down at 1,523.67, a 10th straight loss.",
+      "part": "main",
+      "reason": "Malay Mail's page asks for a human check before it shows the story, so it could not be read. The Star confirms the close, the 8.17 fall, the low and the 10th loss, but gives 1,535.42 as the day's high, not the opening level.",
+      "where": "one_thing.steps[0]"
+    },
+    {
+      "doc": "editions/2026-12-15",
+      "item": "Gold US$3,662.32, live spot 15 Dec 07:16 MYT (intraday)",
+      "part": "main",
+      "reason": "Live data feed, no page to check, and no reported page in the edition gives the same figure.",
+      "where": "markets[4]"
+    }
+  ],
+  "v": 1
+}

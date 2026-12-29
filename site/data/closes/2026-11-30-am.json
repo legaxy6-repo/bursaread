@@ -1,0 +1,238 @@
+{
+  "checked_at": "2026-11-30T07:54:45+08:00",
+  "date": "2026-11-30",
+  "docs": [
+    {
+      "doc": "editions/2026-11-30",
+      "errors": 2,
+      "items": 47,
+      "part": "main",
+      "published_at": "2026-11-30T07:23:24+08:00",
+      "status": "flagged",
+      "unverifiable": 1,
+      "verified": 43,
+      "warnings": 1
+    },
+    {
+      "doc": "closes/2026-11-27",
+      "errors": 1,
+      "items": 21,
+      "part": "main",
+      "published_at": null,
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 20,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/us-2026-11-30",
+      "errors": 0,
+      "items": 14,
+      "part": "main",
+      "published_at": "2026-11-30T06:54:34+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 14,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/cn-2026-11-30",
+      "errors": 1,
+      "items": 8,
+      "part": "main",
+      "published_at": "2026-11-30T06:54:34+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 6,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/jp-2026-11-30",
+      "errors": 1,
+      "items": 7,
+      "part": "main",
+      "published_at": "2026-11-30T06:54:34+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 6,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/sg-2026-11-30",
+      "errors": 0,
+      "items": 7,
+      "part": "main",
+      "published_at": "2026-11-30T06:54:34+08:00",
+      "status": "flagged",
+      "unverifiable": 1,
+      "verified": 6,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/eu-2026-11-30",
+      "errors": 1,
+      "items": 11,
+      "part": "main",
+      "published_at": "2026-11-30T06:54:34+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 9,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/gl-2026-11-30",
+      "errors": 1,
+      "items": 14,
+      "part": "main",
+      "published_at": "2026-11-30T06:54:34+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 12,
+      "warnings": 1
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611",
+      "detail": "The level of -115bp is right (3.79% minus 4.94%), but the prior gap was -107bp, not -109bp: BNM shows MGS 10Y at 3.78% on 26 Nov and the US Treasury shows the 10-year at 4.85% on 25 Nov. The edition's own correction says the same. So the gap widened by 8bp, not 6bp.",
+      "doc": "editions/2026-11-30",
+      "item": "MGS–UST 10Y spread -115bp, -6bp (prior: MGS 26 Nov vs UST 25 Nov, -109)",
+      "key": "spread_bp",
+      "part": "main",
+      "problem": "math",
+      "severity": "error",
+      "where": "rates[8]"
+    },
+    {
+      "checked_url": "https://data.bnm.gov.my/data-catalogue/benchmark_yields_daily",
+      "detail": "BNM's yield data confirms 3.79% and +1bp. The gap figures are not on this page: -115bp needs the US Treasury's 4.94%, and the -109bp starting point is the uncorrected figure. With the corrected 25 Nov Treasury yield (4.85%) the earlier gap was -107bp, so the widening was 8bp. The learn section repeats -109bp.",
+      "doc": "editions/2026-11-30",
+      "item": "MGS 10Y closed Friday at 3.79%, up 1bp, so the MGS–UST gap widened to -115bp from -109bp on Thursday's board",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "one_thing.steps[5]"
+    },
+    {
+      "checked_url": null,
+      "detail": "The closes row leaves gold blank, but the edition's markets board shows gold at US$3,653.96 (+86.24, +2.42%) for 27 Nov. They should agree: either the board figure goes into the closes row, or the board marks it as unconfirmed too.",
+      "doc": "closes/2026-11-27",
+      "item": "gold: null",
+      "key": "gold",
+      "part": "main",
+      "problem": "closes_mismatch",
+      "severity": "error",
+      "where": "closes.gold"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-continue-gains-thursday-sti-0-7",
+      "detail": "The Business Times page gives the Hang Seng's 2.1% rise only. The 1.9% figure is on the Reuters story on CNA (china-stocks-rally-beijing-stronger-market-support-6586971), not on this page.",
+      "doc": "reads/cn-2026-11-30",
+      "item": "Hong Kong's Hang Seng rose 2.1% (The Business Times) or 1.9% (Reuters via CNA).",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "points[1]"
+    },
+    {
+      "checked_url": "https://www.channelnewsasia.com/business/boj-likely-raise-rates-in-december-may-reach-225-next-year-maeda-says-6591256",
+      "detail": "The Reuters story on CNA carries Eiji Maeda's view that a December hike is likely, but it does not mention Friday's Tokyo CPI. That link is on The Japan Times (Bloomberg) Tokyo inflation story.",
+      "doc": "reads/jp-2026-11-30",
+      "item": "Friday's Tokyo CPI backed the case for a December hike, and a former BoJ executive now calls it likely barring a deeper market rout.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[0]"
+    },
+    {
+      "checked_url": "https://www.japantimes.co.jp/news/2026/11/29/world/politics/spain-eu-elections-far-right/",
+      "detail": "The Japan Times (Bloomberg) page supports the run of elections and France next May, but it says nothing about investors and public debt. That point is in the Reuters story on The Business Times (europe-shares-log-strong-weekly-gains...), which says investors are sensitive to the debt pile of developed economies.",
+      "doc": "reads/eu-2026-11-30",
+      "item": "Spain is the first of a run of elections, with France next spring, that could bring nationalist parties into government at a time when investors are sensitive to high public debt.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[0]"
+    },
+    {
+      "checked_url": "https://www.channelnewsasia.com/world/jensen-huang-nvidia-us-congress-scrutiny-6590496",
+      "detail": "The CNA story (an AFP report) confirms the questioning from Tuesday 1 Dec and the chip-diversion concerns, but it does not say AI and chip stocks led a global rebound; it only says markets are reeling from a recent tech rout. The rebound is on the Reuters stories on The Straits Times and FMT.",
+      "doc": "reads/gl-2026-11-30",
+      "item": "AI and chip stocks led a global rebound, but Nvidia's Jensen Huang faces US congressional questioning from Tuesday 1 Dec over chip diversion to China.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[1]"
+    },
+    {
+      "checked_url": "https://bernama.com/en/market/news.php?id=2636293",
+      "detail": "Bernama confirms the 8–9 Dec meeting. But 8 Dec in Washington starts on the evening of Tue 8 Dec in Malaysia, and the decision on 9 Dec (usually 2pm ET) lands about 03:00 on Thu 10 Dec MYT. So 'Tue 8 – Thu 10 Dec, decision about 03:00 Thu' would be accurate.",
+      "doc": "editions/2026-11-30",
+      "item": "FOMC meeting (8–9 Dec ET), Wed 9 – Thu 10 Dec MYT",
+      "part": "main",
+      "problem": "calendar",
+      "severity": "warning",
+      "where": "calendar[5]"
+    },
+    {
+      "checked_url": "https://www.channelnewsasia.com/business/oil-notches-first-weekly-gain-in-november-supply-fears-6586546",
+      "detail": "The level and change match the edition's Brent row, but the edition shows -1.17% (Reuters via The Star) against -1.2% here. Same Reuters figures, different rounding; the copies should match the Malaysia owner exactly.",
+      "doc": "reads/gl-2026-11-30",
+      "item": "Brent US$95.44, -1.13, -1.2% (Reuters via CNA)",
+      "key": "brent",
+      "part": "main",
+      "problem": "owner_mismatch",
+      "severity": "warning",
+      "where": "numbers[3]"
+    },
+    {
+      "checked_url": null,
+      "detail": "The Straits Times supplies 4 of the 7 reported items, all from the same weekly round-up.",
+      "doc": "reads/sg-2026-11-30",
+      "item": "Singapore read",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    },
+    {
+      "checked_url": null,
+      "detail": "No reported item in the China read says the market was at a 16-month low. The Reuters story on CNA does say it, so it could be added to a reported point.",
+      "doc": "reads/cn-2026-11-30",
+      "item": "A policy-driven jump from a 16-month low is a sentiment reset, not yet evidence that demand or earnings have turned.",
+      "part": "main",
+      "problem": "inference_mislabelled",
+      "severity": "warning",
+      "where": "points[3]"
+    },
+    {
+      "checked_url": null,
+      "detail": "No reported item in the Europe read mentions the tariffs. The Reuters story on The Business Times says investors shrugged off the proposal on Friday; nothing shown supports 'for a second day'.",
+      "doc": "reads/eu-2026-11-30",
+      "item": "Markets largely ignored the proposed US tariffs on EU goods for a second day.",
+      "part": "main",
+      "problem": "inference_mislabelled",
+      "severity": "warning",
+      "where": "developments[2]"
+    }
+  ],
+  "run": "am",
+  "summary": "116 of 129 items match their sources; 7 errors: the MGS–UST 10-year gap widened 8bp, not 6bp (the earlier gap was -107bp, as the edition's own correction says), the closes row leaves out the gold price shown on the board, and four lines in the China, Japan, Europe and Global reads cite a page for a figure or claim that is on a different page; 5 warnings and 2 items that could not be checked.",
+  "unverifiable": [
+    {
+      "doc": "editions/2026-11-30",
+      "item": "Gold US$3,653.96, +86.24, +2.42% (Alpha Vantage)",
+      "part": "main",
+      "reason": "live data feed, no page to check",
+      "where": "markets[4]"
+    },
+    {
+      "doc": "reads/sg-2026-11-30",
+      "item": "SORA 1.4628%, -17.8bp (value date 26 Nov)",
+      "part": "main",
+      "reason": "MAS's page shows only a query form, with no figures unless the form is submitted",
+      "where": "numbers[1]"
+    }
+  ],
+  "v": 1
+}

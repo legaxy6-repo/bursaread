@@ -1,0 +1,221 @@
+{
+  "checked_at": "2026-12-03T07:54:03+08:00",
+  "date": "2026-12-03",
+  "docs": [
+    {
+      "doc": "editions/2026-12-03",
+      "errors": 4,
+      "items": 42,
+      "part": "main",
+      "published_at": "2026-12-03T07:20:00+08:00",
+      "status": "flagged",
+      "unverifiable": 1,
+      "verified": 37,
+      "warnings": 0
+    },
+    {
+      "doc": "closes/2026-12-02",
+      "errors": 0,
+      "items": 13,
+      "part": "main",
+      "published_at": null,
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 13,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/us-2026-12-03",
+      "errors": 1,
+      "items": 14,
+      "part": "main",
+      "published_at": "2026-12-03T07:02:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 13,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/cn-2026-12-03",
+      "errors": 1,
+      "items": 12,
+      "part": "main",
+      "published_at": "2026-12-03T07:02:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 11,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/jp-2026-12-03",
+      "errors": 1,
+      "items": 10,
+      "part": "main",
+      "published_at": "2026-12-03T07:02:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 9,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/sg-2026-12-03",
+      "errors": 0,
+      "items": 10,
+      "part": "main",
+      "published_at": "2026-12-03T07:02:00+08:00",
+      "status": "clean",
+      "unverifiable": 1,
+      "verified": 9,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/eu-2026-12-03",
+      "errors": 0,
+      "items": 12,
+      "part": "main",
+      "published_at": "2026-12-03T07:02:00+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 12,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/gl-2026-12-03",
+      "errors": 1,
+      "items": 17,
+      "part": "main",
+      "published_at": "2026-12-03T07:02:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 16,
+      "warnings": 2
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": "https://www.bnm.gov.my/government-securities-yield",
+      "detail": "BNM's benchmark yield data was updated at 6:30pm on 2 Dec and already shows the 2 Dec close: MGS 10Y 3.82%, up 3bp. The 3.79% figure is correct for 1 Dec but is a day old, and the note that 2 Dec was not yet published is not right. With 3.82% and UST 10Y 5.07%, the MGS–UST 10Y spread for 2 Dec would be −125bp (rates[7] shows −127bp for 1 Dec).",
+      "doc": "editions/2026-12-03",
+      "item": "MGS 10Y 3.79% (−1bp), 1 Dec close (2 Dec not yet published)",
+      "key": "mgs10",
+      "part": "main",
+      "problem": "number_differs",
+      "severity": "error",
+      "where": "rates[4]"
+    },
+    {
+      "checked_url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv",
+      "detail": "BNM's data (updated 6:30pm on 2 Dec) shows the 2 Dec MGS 5Y close at 3.58%, up 1bp. 3.57% (−1bp) is the 1 Dec figure.",
+      "doc": "editions/2026-12-03",
+      "item": "MGS 5Y 3.57% (−1bp), 1 Dec close (2 Dec not yet published)",
+      "key": "mgs5",
+      "part": "main",
+      "problem": "number_differs",
+      "severity": "error",
+      "where": "rates[3]"
+    },
+    {
+      "checked_url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv",
+      "detail": "BNM's data (updated 6:30pm on 2 Dec) shows the 2 Dec MGS 3Y close at 3.37%, unchanged on the day (0bp). The level matches; the +1bp change belongs to 1 Dec.",
+      "doc": "editions/2026-12-03",
+      "item": "MGS 3Y 3.37% (+1bp), 1 Dec close (2 Dec not yet published)",
+      "key": "mgs3",
+      "part": "main",
+      "problem": "number_differs",
+      "severity": "error",
+      "where": "rates[2]"
+    },
+    {
+      "checked_url": "https://data.bnm.gov.my/dataset/myor_daily.csv",
+      "detail": "BNM's MYOR file already had the 1 Dec rate, published on 2 Dec: 2.75%, unchanged from 30 Nov (0bp). The level matches, but the latest change is 0bp, not −1bp (the −1bp was the move from 27 Nov's 2.76% to 30 Nov). The 2 Dec MYOR is not out yet.",
+      "doc": "editions/2026-12-03",
+      "item": "MYOR 2.75% (−1bp), 30 Nov (latest published)",
+      "key": "myor",
+      "part": "main",
+      "problem": "number_differs",
+      "severity": "error",
+      "where": "rates[1]"
+    },
+    {
+      "checked_url": "https://www.thestar.com.my/business/business-news/2026/12/02/huang-says-nvidia-chips-were-diverted-to-china-reversing-denials",
+      "detail": "The Bloomberg story on The Star supports the under-oath admission (Rep. Greg Meeks, Tuesday), but it does not mention the Senate Banking Committee or a Thursday hearing. That part is in the Reuters Wall Street close story on The Business Times (us-stocks-wall-street-ends-mixed-nvidia-weighs-nasdaq).",
+      "doc": "reads/us-2026-12-03",
+      "item": "Huang has now acknowledged under oath that some Nvidia chips were diverted to China; his public Senate Banking Committee hearing is on Thursday.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[1]"
+    },
+    {
+      "checked_url": "https://www.thestar.com.my/business/business-news/2026/12/02/huang-says-nvidia-chips-were-diverted-to-china-reversing-denials",
+      "detail": "The Bloomberg story on The Star supports the admission but says nothing about a Senate hearing on Thursday. The hearing is in the Reuters Wall Street close story on The Business Times, which this line does not cite.",
+      "doc": "reads/gl-2026-12-03",
+      "item": "Huang has acknowledged under oath that some Nvidia chips were diverted to China, and he faces a public Senate hearing on Thursday.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[1]"
+    },
+    {
+      "checked_url": "https://www.japantimes.co.jp/business/2026/12/02/markets/yen-weak-july-intervention-risk/",
+      "detail": "The Japan Times page gives about 95% (Totan ICAP, Wednesday morning) and says yen weakness adds pressure on the BoJ, but it gives no earlier figure, so it does not say pricing 'rose'. The roughly 93% figure is in the 1 Dec Bloomberg story on The Japan Times, and that came from overnight index swaps, a different measure.",
+      "doc": "reads/jp-2026-12-03",
+      "item": "Pricing for a hike at the 18 December meeting rose to about 95%, and the weak yen adds pressure on the BoJ to move.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[0]"
+    },
+    {
+      "checked_url": "https://www.thestandard.com.hk/finance/article/350241/BYD-NIO-and-other-tech-related-shares-suffer-the-most-losses-on-market-close",
+      "detail": "Every figure matches the page, but this is The Standard's own market report (by Gloria Leung), not a Reuters copy, and The Standard is not on the approved outlet list. The Hang Seng level and change are also on The Star page this read already cites.",
+      "doc": "reads/cn-2026-12-03",
+      "item": "Hong Kong's Hang Seng fell 0.6% and the Hang Seng Tech index 1.3%, led down by carmakers: BYD -6.93%, Geely -5.09% and Nio -8.5%...",
+      "part": "main",
+      "problem": "source_not_allowed",
+      "severity": "error",
+      "where": "points[0]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-extends-rally-mounting-attacks-gulf-shipping-raise-supply-concerns",
+      "detail": "The Reuters figure is right: Brent settled at US$95.43, up 0.6%. But the Malaysia edition (the owner) shows US$95.90, +1.17%, a Bernama figure from about 9:30pm MYT (intraday), and lists the settlement as not confirmed. The US read also uses 95.43. Readers see two Brent figures.",
+      "doc": "reads/gl-2026-12-03",
+      "item": "Brent US$95.43, +0.54 (+0.6%), 2 Dec settlement",
+      "key": "brent",
+      "part": "main",
+      "problem": "owner_mismatch",
+      "severity": "warning",
+      "where": "numbers[5]"
+    },
+    {
+      "checked_url": "https://www.straitstimes.com/business/asian-stocks-bounce-while-dollar-climbs-on-hawkish-fed-bets",
+      "detail": "Reuters (via The Straits Times) does say spot gold rose 0.5% to US$3,624, but the Malaysia edition (the owner) shows US$3,658.27 from a live feed at 11:16pm on 2 Dec. Both are intraday figures taken at different times.",
+      "doc": "reads/gl-2026-12-03",
+      "item": "Gold US$3,624 (+0.5%), 2 Dec spot (intraday)",
+      "key": "gold",
+      "part": "main",
+      "problem": "owner_mismatch",
+      "severity": "warning",
+      "where": "numbers[6]"
+    }
+  ],
+  "run": "am",
+  "summary": "120 of 130 items match their sources, including all seven ringgit rates against BNM's 5pm figures, the OPR, US Treasury yields and every ECB cross. 8 errors: the edition's MGS 3Y/5Y/10Y are 1 Dec figures although BNM had posted 2 Dec closes on 2 Dec (10Y 3.82%, not 3.79%), and its MYOR change (−1bp) is a day behind (1 Dec was 0bp). The US and Global reads date Huang's Senate hearing from a page that does not mention it, the Japan read says BoJ hike pricing 'rose' to 95% when its page gives no earlier figure, and the China read cites The Standard's own market report. Two warnings: the Global read's Brent and gold differ from the edition's. 2 items couldn't be checked.",
+  "unverifiable": [
+    {
+      "doc": "editions/2026-12-03",
+      "item": "Gold US$3,658.27, live spot 2 Dec 23:16 (intraday)",
+      "part": "main",
+      "reason": "live data feed, no page to check; no cited page gives the same figure",
+      "where": "markets[4]"
+    },
+    {
+      "doc": "reads/sg-2026-12-03",
+      "item": "SORA 1.3657% (−8.27bp), value date 1 Dec",
+      "part": "main",
+      "reason": "the MAS statistics page only shows figures after a date range is chosen, so the cited page shows no SORA values; the change is consistent with the stated prior value of 1.4484%",
+      "where": "numbers[2]"
+    }
+  ],
+  "v": 1
+}

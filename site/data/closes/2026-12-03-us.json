@@ -1,0 +1,59 @@
+{
+  "checked_at": "2026-12-03T23:58:00+08:00",
+  "date": "2026-12-03",
+  "docs": [
+    {
+      "doc": "reads/us-2026-12-03",
+      "errors": 1,
+      "items": 9,
+      "part": "us_open",
+      "published_at": "2026-12-03T22:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 2,
+      "verified": 6,
+      "warnings": 1
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": "https://www.dol.gov/ui/data.pdf",
+      "detail": "All the claims figures match the Labor Department release (181,000, down 10,000; prior week revised up to 191,000; continuing claims 1,730,000, up 44,000). But the release does not say the labour market is tight or link the data to next week's Fed decision; that last sentence should be labelled Desk inference.",
+      "doc": "reads/us-2026-12-03",
+      "item": "Initial jobless claims fell 10,000 to 181,000… The labour market is still tight, which supports next week's hike.",
+      "part": "us_open",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "us_open.drivers[2]"
+    },
+    {
+      "checked_url": null,
+      "detail": "This is a mid-session spot price, not a closing value, but its as-of label does not say \"intraday\".",
+      "doc": "reads/us-2026-12-03",
+      "item": "Gold (US$/oz) 3757.91, as of 09:48 ET (spot; change vs prior close not confirmed)",
+      "key": "gold",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[0]"
+    }
+  ],
+  "run": "us_open",
+  "summary": "In the US open read, the Reuters and Labor Department figures match their sources, but one line adds a view on the labour market that the release does not state; the AP pre-open figures can no longer be seen because AP has updated its story.",
+  "unverifiable": [
+    {
+      "doc": "reads/us-2026-12-03",
+      "item": "Gold (US$/oz) 3757.91",
+      "part": "us_open",
+      "reason": "Live data feed, no page to check, and no other source in this read gives the same figure.",
+      "where": "us_open.board[0]"
+    },
+    {
+      "doc": "reads/us-2026-12-03",
+      "item": "Opening shape: a gap down… S&P 500 futures were down 0.72%, Dow futures 0.73% and Nasdaq 100 futures 0.58%.",
+      "part": "us_open",
+      "reason": "AP has updated this story since: the current version (to 10:15 a.m. ET; S&P 500 -0.5%, Dow -327 pts or 0.6%, Nasdaq -0.4%) no longer shows the pre-open futures figures or the 'faltering' wording. The comparison with the 1.2% drop at 7:20 a.m. comes from the Reuters story, not this page.",
+      "where": "us_open.drivers[3]"
+    }
+  ],
+  "v": 1
+}

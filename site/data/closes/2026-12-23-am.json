@@ -1,0 +1,163 @@
+{
+  "checked_at": "2026-12-23T06:59:47+08:00",
+  "date": "2026-12-23",
+  "docs": [
+    {
+      "doc": "editions/2026-12-23",
+      "errors": 1,
+      "items": 42,
+      "part": "main",
+      "published_at": "2026-12-23T06:57:09+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 38,
+      "warnings": 0
+    },
+    {
+      "doc": "closes/2026-12-22",
+      "errors": 0,
+      "items": 18,
+      "part": "main",
+      "published_at": null,
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 18,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/us-2026-12-23",
+      "errors": 1,
+      "items": 19,
+      "part": "main",
+      "published_at": "2026-12-23T06:52:45+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 19,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/cn-2026-12-23",
+      "errors": 0,
+      "items": 8,
+      "part": "main",
+      "published_at": "2026-12-23T06:52:45+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 6,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/jp-2026-12-23",
+      "errors": 0,
+      "items": 10,
+      "part": "main",
+      "published_at": "2026-12-23T06:52:45+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 9,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/sg-2026-12-23",
+      "errors": 3,
+      "items": 7,
+      "part": "main",
+      "published_at": "2026-12-23T06:52:45+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 4,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/eu-2026-12-23",
+      "errors": 0,
+      "items": 12,
+      "part": "main",
+      "published_at": "2026-12-23T06:52:45+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 12,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/gl-2026-12-23",
+      "errors": 1,
+      "items": 18,
+      "part": "main",
+      "published_at": "2026-12-23T06:52:45+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 18,
+      "warnings": 0
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": null,
+      "detail": "pct is 3.6 but chg/(level-chg) gives 3.63",
+      "doc": "editions/2026-12-23",
+      "item": "Brent (US$/bbl) 93.9",
+      "key": "brent",
+      "part": "main",
+      "problem": "math",
+      "severity": "error",
+      "where": "markets[2]"
+    },
+    {
+      "checked_url": null,
+      "detail": "pct is 3.3 but chg/(level-chg) gives 3.27",
+      "doc": "reads/us-2026-12-23",
+      "item": "WTI (US$/bbl) 84.34",
+      "key": "wti",
+      "part": "main",
+      "problem": "math",
+      "severity": "error",
+      "where": "numbers[7]"
+    },
+    {
+      "checked_url": null,
+      "detail": "pct is 3.6 but chg/(level-chg) gives 3.63",
+      "doc": "reads/gl-2026-12-23",
+      "item": "Brent (US$/bbl) 93.9",
+      "key": "brent",
+      "part": "main",
+      "problem": "math",
+      "severity": "error",
+      "where": "numbers[4]"
+    },
+    {
+      "checked_url": "https://www.straitstimes.com/business/companies-markets/singapore-inflation-outlook-in-focus-banks-under-pressure",
+      "detail": "The content matches the page, but The Straits Times published it on Mon 21 Dec, the day before the Tue 22 Dec session this read covers, and the line does not say it is earlier news.",
+      "doc": "reads/sg-2026-12-23",
+      "item": "Singapore's inflation figures are due on 23 Dec; economists surveyed by MAS expect headline and core inflation to both average 1.9% in 2027.",
+      "part": "main",
+      "problem": "wrong_date",
+      "severity": "error",
+      "where": "points[1]"
+    },
+    {
+      "checked_url": "https://www.channelnewsasia.com/singapore/megaspeed-agc-shanmugam-inspector-chips-6725761",
+      "detail": "The content matches the page, but CNA published it on Mon 21 Dec, the day before the Tue 22 Dec session this read covers, and the line does not say so. The page also says an inspector, Nicky Tan, was already named on Sunday 20 Dec.",
+      "doc": "reads/sg-2026-12-23",
+      "item": "The government is appointing an inspector to examine Megaspeed and related chip-business companies, and Senior Minister K Shanmugam said ...",
+      "part": "main",
+      "problem": "wrong_date",
+      "severity": "error",
+      "where": "points[2]"
+    },
+    {
+      "checked_url": "https://www.channelnewsasia.com/singapore/megaspeed-agc-shanmugam-inspector-chips-6725761",
+      "detail": "The content matches the page, but CNA published it on Mon 21 Dec, the day before the Tue 22 Dec session this read covers, and the line does not say it is earlier news.",
+      "doc": "reads/sg-2026-12-23",
+      "item": "An inspector under the Companies Act will examine Megaspeed and related firms.",
+      "part": "main",
+      "problem": "wrong_date",
+      "severity": "error",
+      "where": "developments[0]"
+    }
+  ],
+  "run": "am",
+  "summary": "124 of 127 sourced items match their sources; three Singapore lines rest on stories from the day before the session, and the Brent and WTI percentages are Reuters' own rounded figures (3.6% and 3.3%), which differ slightly from the unrounded maths (3.63% and 3.27%).",
+  "unverifiable": [],
+  "v": 1
+}

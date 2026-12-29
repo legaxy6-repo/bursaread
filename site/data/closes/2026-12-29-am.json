@@ -1,0 +1,157 @@
+{
+  "checked_at": "2026-12-29T06:57:47+08:00",
+  "date": "2026-12-29",
+  "docs": [
+    {
+      "doc": "editions/2026-12-29",
+      "errors": 0,
+      "items": 37,
+      "part": "main",
+      "published_at": "2026-12-29T06:54:00+08:00",
+      "status": "clean",
+      "unverifiable": 1,
+      "verified": 33,
+      "warnings": 0
+    },
+    {
+      "doc": "closes/2026-12-28",
+      "errors": 0,
+      "items": 16,
+      "part": "main",
+      "published_at": null,
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 16,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/us-2026-12-29",
+      "errors": 0,
+      "items": 19,
+      "part": "main",
+      "published_at": "2026-12-29T06:47:53+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 18,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/sg-2026-12-29",
+      "errors": 0,
+      "items": 10,
+      "part": "main",
+      "published_at": "2026-12-29T06:47:53+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 9,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/eu-2026-12-29",
+      "errors": 0,
+      "items": 12,
+      "part": "main",
+      "published_at": "2026-12-29T06:47:53+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 11,
+      "warnings": 2
+    },
+    {
+      "doc": "reads/gl-2026-12-29",
+      "errors": 1,
+      "items": 18,
+      "part": "main",
+      "published_at": "2026-12-29T06:47:53+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 16,
+      "warnings": 3
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": "https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-as-cuba-attack-dampens-risk-appetite",
+      "detail": "The linked Straits Times story reports the rare-earth curbs China is considering, but gives neither the 1 January date nor a fresh Chinese warning. The warning is in the AFP story on FMT linked in points[1]; the date appeared in Monday's reads, from a different story.",
+      "doc": "reads/gl-2026-12-29",
+      "item": "The export law due on 1 January drew a fresh Chinese warning and talk of rare-earth curbs.",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "developments[0]"
+    },
+    {
+      "checked_url": null,
+      "detail": "Trump's attack on the Fed is a reported fact, but no reported line in the Global read covers it. It is correct: the US read reports it from AP (via CNA).",
+      "doc": "reads/gl-2026-12-29",
+      "item": "Trump renewed his attack on the Fed, and the minutes on Thursday (MYT) are the next test.",
+      "part": "main",
+      "problem": "inference_mislabelled",
+      "severity": "warning",
+      "where": "developments[2]"
+    },
+    {
+      "checked_url": null,
+      "detail": "The pause talk is a reported fact, but no reported line in the Europe read covers it. The Reuters stories linked elsewhere in the read do say an ECB policymaker spoke of a likely pause last week.",
+      "doc": "reads/eu-2026-12-29",
+      "item": "No fresh ECB signal; the talk of a pause dates from last week.",
+      "part": "main",
+      "problem": "inference_mislabelled",
+      "severity": "warning",
+      "where": "developments[1]"
+    },
+    {
+      "checked_url": null,
+      "detail": "level 3592.51 here, 3593.61 in editions/2026-12-29; pct -1.3 here, None in editions/2026-12-29; as_of Spot, 12:13 MYT Mon 28 Dec, intraday here, 06:49 MYT Tue 29 Dec, intraday spot in editions/2026-12-29",
+      "doc": "reads/gl-2026-12-29",
+      "item": "Gold (US$/oz) 3592.51",
+      "key": "gold",
+      "part": "main",
+      "problem": "owner_mismatch",
+      "severity": "warning",
+      "where": "numbers[6]"
+    },
+    {
+      "checked_url": null,
+      "detail": "More than half of this read's reported lines come from one outlet.",
+      "doc": "reads/us-2026-12-29",
+      "item": "Reuters: 5 of 8 reported lines",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    },
+    {
+      "checked_url": null,
+      "detail": "More than half of this read's reported lines come from one outlet.",
+      "doc": "reads/eu-2026-12-29",
+      "item": "Reuters: 3 of 5 reported lines",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    },
+    {
+      "checked_url": null,
+      "detail": "More than half of this read's reported lines come from one outlet.",
+      "doc": "reads/gl-2026-12-29",
+      "item": "Reuters: 5 of 8 reported lines",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    }
+  ],
+  "run": "am",
+  "summary": "103 of 105 sourced items match their sources; one line in the Global read gives a 1 January date and a Chinese warning that its linked story does not carry, and the Malaysia read's gold price comes from a live feed with no page to check.",
+  "unverifiable": [
+    {
+      "doc": "editions/2026-12-29",
+      "item": "Gold (US$/oz) 3593.61",
+      "part": "main",
+      "reason": "live data feed, no page to check",
+      "where": "markets[4]"
+    }
+  ],
+  "v": 1
+}

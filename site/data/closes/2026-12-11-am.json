@@ -1,0 +1,302 @@
+{
+  "checked_at": "2026-12-11T07:58:00+08:00",
+  "date": "2026-12-11",
+  "docs": [
+    {
+      "doc": "editions/2026-12-11",
+      "errors": 0,
+      "items": 41,
+      "part": "main",
+      "published_at": "2026-12-11T07:20:58+08:00",
+      "status": "clean",
+      "unverifiable": 7,
+      "verified": 34,
+      "warnings": 0
+    },
+    {
+      "doc": "closes/2026-12-10",
+      "errors": 0,
+      "items": 21,
+      "part": "main",
+      "published_at": null,
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 21,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/us-2026-12-11",
+      "errors": 2,
+      "items": 16,
+      "part": "main",
+      "published_at": "2026-12-11T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 14,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/cn-2026-12-11",
+      "errors": 2,
+      "items": 8,
+      "part": "main",
+      "published_at": "2026-12-11T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 6,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/jp-2026-12-11",
+      "errors": 1,
+      "items": 9,
+      "part": "main",
+      "published_at": "2026-12-11T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 8,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/sg-2026-12-11",
+      "errors": 0,
+      "items": 7,
+      "part": "main",
+      "published_at": "2026-12-11T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 7,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/eu-2026-12-11",
+      "errors": 1,
+      "items": 13,
+      "part": "main",
+      "published_at": "2026-12-11T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 12,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/gl-2026-12-11",
+      "errors": 5,
+      "items": 15,
+      "part": "main",
+      "published_at": "2026-12-11T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 10,
+      "warnings": 1
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-wall-st-tumbles-around-3-ai-fears-jolt-tech-more-rate-hikes-seen",
+      "detail": "The Business Times (Reuters) story confirms the brokerage forecasts, the quarter-point rise and the CPI detail, but does not give the 4.00–4.25% range. That range is in the Fed's 9 Dec statement (federalreserve.gov) and in the Business Times dollar story.",
+      "doc": "reads/us-2026-12-11",
+      "item": "Morgan Stanley and Barclays raised their 2027 forecasts to at least two hikes after the Fed's quarter-point rise to 4.00–4.25%; ...",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "developments[1]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/international/huang-vows-tighten-control-chips-fight-smuggling",
+      "detail": "The Business Times (Bloomberg) story covers the tighter controls and Huang's House committee appearance, but the article text does not mention possible material fines; they appear only as a related-story link. The fines are reported in the Japan Times story (2026/12/10/tech/nvidia-material-fines-taiwan-chip), cited in points[3].",
+      "doc": "reads/us-2026-12-11",
+      "item": "Nvidia is tightening control of its chips after the diversion allegations and has flagged possible material fines; Huang appeared before...",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[2]"
+    },
+    {
+      "checked_url": null,
+      "detail": "The Business Times supplies 11 of the 15 reported items (all four developments, the S&P 500, Nasdaq, Dow and dollar-index rows, and points[0] to points[2]), more than half.",
+      "doc": "reads/us-2026-12-11",
+      "item": "Reported items by outlet",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-wall-st-tumbles-around-3-ai-fears-jolt-tech-more-rate-hikes-seen",
+      "detail": "The cited Business Times (Reuters) Wall Street story confirms Nscale, Nvidia's partner warning and tech down 3.8%, but says nothing about Europe. The European link is in the separate Business Times Europe story (Aker fell 7.5% on its Nscale exposure).",
+      "doc": "reads/gl-2026-12-11",
+      "item": "Data-centre financing doubts (Nscale's pause, Nvidia's partner warning) pushed US tech down 3.8% and pulled Europe lower.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[0]"
+    },
+    {
+      "checked_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "detail": "The Fed's 9 Dec statement confirms the hike to 4–4.25% by a 12-0 vote, but contains no 2027 projections and nothing on the ECB or the BoJ. The 2027 path is in the Business Times dollar story (dot plot), the 97% ECB pricing in the Business Times Europe story and the BoJ 17–18 Dec poll in the CNA/Reuters poll story.",
+      "doc": "reads/gl-2026-12-11",
+      "item": "The Fed hiked to 4.00–4.25% and signalled two more hikes in 2027; the ECB is priced for a hike next week and the BoJ is expected to hike on ",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[1]"
+    },
+    {
+      "checked_url": "https://www.channelnewsasia.com/business/us-house-approves-chinese-car-ban-bill-fate-uncertain-in-senate-6660111",
+      "detail": "The CNA story covers only the US House car-ban bill. DiversifyEU is in the Japan Times (Bloomberg) story (2026/12/10/eu-china-us-trade-defense). Yesterday's check flagged the same pairing the other way round; the link now matches the car-ban half but not the EU half.",
+      "doc": "reads/gl-2026-12-11",
+      "item": "The US House passed a Chinese car ban and the EU proposed DiversifyEU retaliation and supply-chain powers.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[3]"
+    },
+    {
+      "checked_url": "https://www.channelnewsasia.com/business/us-house-approves-chinese-car-ban-bill-fate-uncertain-in-senate-6660111",
+      "detail": "The CNA story confirms the House ban and Beijing's 'protectionist' comment, but not DiversifyEU, which is in the Japan Times (Bloomberg) story (2026/12/10/eu-china-us-trade-defense).",
+      "doc": "reads/gl-2026-12-11",
+      "item": "The US House passed a ban on Chinese cars and the EU proposed DiversifyEU powers; Beijing called the US bill 'protectionist'.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "points[4]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-slides-lower-after-hawkish-fed-tech-chemicals-weigh",
+      "detail": "The Business Times (Reuters) story gives the close as 647.81, down 1.3%, but no points change. The -8.21 does not appear on the page. It is consistent with the 1.3% fall, but it can't be confirmed there. The same figure is in the Europe read.",
+      "doc": "reads/gl-2026-12-11",
+      "item": "Stoxx 600 647.81, -8.21, -1.3% (Thu 10 Dec close)",
+      "key": "stoxx600",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "numbers[3]"
+    },
+    {
+      "checked_url": null,
+      "detail": "The Business Times supplies 11 of the 15 reported items (developments[0] and [2], five of the six number rows, and points[0] to points[3]), more than half.",
+      "doc": "reads/gl-2026-12-11",
+      "item": "Reported items by outlet",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    },
+    {
+      "checked_url": "https://www.channelnewsasia.com/business/us-house-approves-chinese-car-ban-bill-fate-uncertain-in-senate-6660111",
+      "detail": "The cited CNA story covers only the House car-ban bill. The DiversifyEU part is named in the text as from the Japan Times, and that story does confirm it, but it is not on this page. Yesterday's check flagged the same two-story pairing under one link.",
+      "doc": "reads/cn-2026-12-11",
+      "item": "The US House passed a Chinese car ban (CNA) and, separately, the EU proposed DiversifyEU powers ... (Japan Times).",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[0]"
+    },
+    {
+      "checked_url": "https://www.channelnewsasia.com/business/us-house-approves-chinese-car-ban-bill-fate-uncertain-in-senate-6660111",
+      "detail": "CNA says the House passed the bill 'unanimously' on Wednesday. It does not say it was a voice vote. 'Protectionist' and the uncertain Senate outlook match.",
+      "doc": "reads/cn-2026-12-11",
+      "item": "Beijing slammed the US House's passage of a bill banning Chinese cars as 'protectionist'; the bill passed by voice vote and faces an uncerta",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "points[1]"
+    },
+    {
+      "checked_url": "https://www.japantimes.co.jp/business/2026/12/09/economy/yen-defense-playbook-rewrite/",
+      "detail": "The cited Japan Times (Bloomberg) story of 9 Dec confirms the record ¥27 trillion but gives no yen level and predates the slide to its weakest since July. Yesterday's check flagged a ¥161 yen level cited to this same story. The 10 Dec Japan Times yen story (2026/12/10/yen-slumps-july-level), cited in points[1], has the ¥161.68 low and weakest-since-July detail.",
+      "doc": "reads/jp-2026-12-11",
+      "item": "The yen hit its weakest since July at about ¥161 and Tokyo has spent a record ¥27 trillion defending it this year.",
+      "part": "main",
+      "problem": "repeated_error",
+      "severity": "error",
+      "where": "developments[1]"
+    },
+    {
+      "checked_url": null,
+      "detail": "The Business Times supplies 6 of the 7 reported items (both developments, the STI row and all three points). Only the USD/SGD row comes from elsewhere (ECB).",
+      "doc": "reads/sg-2026-12-11",
+      "item": "Reported items by outlet",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/european-shares-slides-lower-after-hawkish-fed-tech-chemicals-weigh",
+      "detail": "The Business Times (Reuters) story gives the close as 647.81, down 1.3%, but no points change. The -8.21 does not appear on the page, though it is consistent with a 1.3% fall.",
+      "doc": "reads/eu-2026-12-11",
+      "item": "Stoxx 600 647.81, -8.21, -1.3% (Thu 10 Dec close)",
+      "key": "stoxx600",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "numbers[0]"
+    },
+    {
+      "checked_url": null,
+      "detail": "The Business Times supplies 7 of the 13 reported items (developments[0] and [2], the Stoxx 600 row, and points[0], [1], [2] and [4]), more than half.",
+      "doc": "reads/eu-2026-12-11",
+      "item": "Reported items by outlet",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    }
+  ],
+  "run": "am",
+  "summary": "Morning check: every ringgit rate, MGS and Treasury yield, index close and the closes row match BNM, the US Treasury and the cited reports; 11 lines in the area reads cite a page that lacks part of what they say (mostly a detail from a different story, plus a Stoxx 600 points change not given by Reuters), and 7 edition lines could not be opened for checking.",
+  "unverifiable": [
+    {
+      "doc": "editions/2026-12-11",
+      "item": "The ringgit opened firmer at 4.1255/1350 at 8am from 4.1310/1350, as Bank Muamalat's Mohd Afzanizam said...",
+      "part": "main",
+      "reason": "Malay Mail's page asks for a human check before it shows the story, so it could not be read.",
+      "where": "one_thing.steps[1]"
+    },
+    {
+      "doc": "editions/2026-12-11",
+      "item": "By 6pm the ringgit had slipped to 4.1440/1495 after trading between 4.1243 and 4.1445...",
+      "part": "main",
+      "reason": "Malay Mail's page asks for a human check before it shows the story, so it could not be read.",
+      "where": "one_thing.steps[3]"
+    },
+    {
+      "doc": "editions/2026-12-11",
+      "item": "Bursa's plantation index rose 29.66 points to 8,331.87...",
+      "part": "main",
+      "reason": "Malay Mail's page asks for a human check before it shows the story, so it could not be read. The same figure appears in the Bernama report carried by FMT.",
+      "where": "sections[0].points[2]"
+    },
+    {
+      "doc": "editions/2026-12-11",
+      "item": "US CPI rose 3.7% from a year earlier in November and fell 0.1% on the month as petrol dropped 8.6%; core inflation was 2.9%.",
+      "part": "main",
+      "reason": "The BLS site blocks automated reading.",
+      "where": "sections[1].points[0]"
+    },
+    {
+      "doc": "editions/2026-12-11",
+      "item": "Bank Muamalat's Mohd Afzanizam said consensus expected 3.7% headline and 2.9% core, and that the Fed remained hawkish.",
+      "part": "main",
+      "reason": "Malay Mail's page asks for a human check before it shows the story, so it could not be read.",
+      "where": "sections[1].points[1]"
+    },
+    {
+      "doc": "editions/2026-12-11",
+      "item": "He also said the Fed is expected to hike again in 2027 and start cutting in 2028.",
+      "part": "main",
+      "reason": "Malay Mail's page asks for a human check before it shows the story, so it could not be read.",
+      "where": "sections[1].points[2]"
+    },
+    {
+      "doc": "editions/2026-12-11",
+      "item": "Gold US$3,684.12/oz (live spot, intraday)",
+      "part": "main",
+      "reason": "Live data feed, no page to check, and no reported page in the edition gives the same figure.",
+      "where": "markets[4]"
+    }
+  ],
+  "v": 1
+}

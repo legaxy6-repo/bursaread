@@ -1,0 +1,141 @@
+{
+  "checked_at": "2026-12-14T23:58:00+08:00",
+  "date": "2026-12-14",
+  "docs": [
+    {
+      "doc": "reads/us-2026-12-14",
+      "errors": 0,
+      "items": 13,
+      "part": "us_open",
+      "published_at": "2026-12-14T22:50:00+08:00",
+      "status": "flagged",
+      "unverifiable": 6,
+      "verified": 7,
+      "warnings": 7
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": "https://www.devdiscourse.com/article/international/4020899-us-stocks-snapshot-wall-st-opens-muted-as-ai-sector-seesaws-after-losses",
+      "detail": "An opening print, not a closing value, but its as_of does not say intraday. The figures match Reuters' opening snapshot.",
+      "doc": "reads/us-2026-12-14",
+      "item": "S&P 500 7,081.46, +15.3 (+0.22%), as of 'about 09:32 ET (opening print)'",
+      "key": "sp500",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[0]"
+    },
+    {
+      "checked_url": "https://www.devdiscourse.com/article/international/4020899-us-stocks-snapshot-wall-st-opens-muted-as-ai-sector-seesaws-after-losses",
+      "detail": "An opening print, not a closing value, but its as_of does not say intraday. The figures match Reuters' opening snapshot (23,623.198).",
+      "doc": "reads/us-2026-12-14",
+      "item": "Nasdaq 23,623.20, +35.2 (+0.15%), as of 'about 09:32 ET (opening print)'",
+      "key": "nasdaq",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[1]"
+    },
+    {
+      "checked_url": "https://www.devdiscourse.com/article/international/4020899-us-stocks-snapshot-wall-st-opens-muted-as-ai-sector-seesaws-after-losses",
+      "detail": "An opening print, not a closing value, but its as_of does not say intraday. The figures match Reuters' opening snapshot.",
+      "doc": "reads/us-2026-12-14",
+      "item": "Dow 49,018.96, +25.1 (+0.05%), as of 'about 09:32 ET (opening print)'",
+      "key": "dow",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[2]"
+    },
+    {
+      "checked_url": "https://www.brecorder.com/news/40453501/oil-rebounds-from-4-month-lows-on-continued-attacks-in-middle-east",
+      "detail": "A mid-session price, not a settlement, and its as_of does not say intraday.",
+      "doc": "reads/us-2026-12-14",
+      "item": "Brent US$85.95, +1.18 (+1.39%), as of '05:35 ET (pre-market)'",
+      "key": "brent",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[3]"
+    },
+    {
+      "checked_url": null,
+      "detail": "A mid-session spot price, not a closing value, and its as_of does not say intraday.",
+      "doc": "reads/us-2026-12-14",
+      "item": "Gold US$3,697.67/oz, as of '09:46 ET (spot; change not confirmed)'",
+      "key": "gold",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[4]"
+    },
+    {
+      "checked_url": null,
+      "detail": "More than half of this section's reported items come from one agency, Reuters.",
+      "doc": "reads/us-2026-12-14",
+      "item": "US open section: Reuters supplies 6 of the 8 reported items (three board rows and one driver via Devdiscourse, one row and one driver via Bu",
+      "part": "us_open",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    },
+    {
+      "checked_url": null,
+      "detail": "The Business Recorder and CNBC pages could not be read, and AP's page has since been rewritten with a later version of the story, so half of the reported items can't be confirmed by anyone.",
+      "doc": "reads/us-2026-12-14",
+      "item": "US open section: 4 of the 8 reported items could not be checked",
+      "part": "us_open",
+      "problem": "low_verifiability",
+      "severity": "warning",
+      "where": "read"
+    }
+  ],
+  "run": "us_open",
+  "summary": "The US open section's index figures match Reuters' opening snapshot, and its calendar times are right. Nothing was found to be wrong, but half of the reported lines (oil, the Fed comment and AP's pre-open note) can't be confirmed, because those pages couldn't be read or have since been rewritten.",
+  "unverifiable": [
+    {
+      "doc": "reads/us-2026-12-14",
+      "item": "Brent (US$/bbl) 85.95, +1.18 (+1.39%), 05:35 ET",
+      "part": "us_open",
+      "reason": "The Business Recorder page shows a bot check and could not be read. AP's later story has Brent at US$85.52 (+0.9%), a different time of day, so it neither confirms nor contradicts this figure.",
+      "where": "us_open.board[3]"
+    },
+    {
+      "doc": "reads/us-2026-12-14",
+      "item": "Gold (US$/oz) 3,697.67, 09:46 ET spot",
+      "part": "us_open",
+      "reason": "live data feed, no page to check",
+      "where": "us_open.board[4]"
+    },
+    {
+      "doc": "reads/us-2026-12-14",
+      "item": "Before the open, AP said the sharp losses in Nvidia and other AI-related stocks had halted or slowed for now, with Oracle and Micron due to report this week.",
+      "part": "us_open",
+      "reason": "AP updated the story at 10:44 ET, after this section was written, and the current version no longer has the pre-open wording about Nvidia. It does confirm Oracle reports after Monday's close and Micron on Thursday. No earlier copy could be found.",
+      "where": "us_open.drivers[1]"
+    },
+    {
+      "doc": "reads/us-2026-12-14",
+      "item": "St. Louis Fed President Alberto Musalem told CNBC he sees \"a few more\" rate hikes to control inflation, so the hawkish message has not softened.",
+      "part": "us_open",
+      "reason": "The CNBC page refuses automated reading. AP's story separately reports market expectations of 'at least a couple more' Fed hikes, but it doesn't mention Musalem.",
+      "where": "us_open.drivers[2]"
+    },
+    {
+      "doc": "reads/us-2026-12-14",
+      "item": "Brent up US$1.18 (+1.39%) at US$85.95 at 10:35 GMT, off Friday's four-month low, as Middle East attacks outweighed hopes of easing tensions.",
+      "part": "us_open",
+      "reason": "The Business Recorder page shows a bot check and could not be read. AP confirms Brent rose after briefly hitting a four-month low on Friday, but gives a later price and no reason.",
+      "where": "us_open.drivers[3]"
+    },
+    {
+      "doc": "reads/us-2026-12-14",
+      "item": "Trump-Xi dinner after the G20, Wed 16 Dec early morning MYT (Tue US evening)",
+      "part": "us_open",
+      "reason": "No source is given for this event. The time conversion is consistent.",
+      "where": "us_open.watch[2]"
+    }
+  ],
+  "v": 1
+}

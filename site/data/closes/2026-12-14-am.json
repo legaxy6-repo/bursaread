@@ -1,0 +1,209 @@
+{
+  "checked_at": "2026-12-14T07:56:28+08:00",
+  "date": "2026-12-14",
+  "docs": [
+    {
+      "doc": "editions/2026-12-14",
+      "errors": 0,
+      "items": 47,
+      "part": "main",
+      "published_at": "2026-12-14T07:20:48+08:00",
+      "status": "clean",
+      "unverifiable": 3,
+      "verified": 44,
+      "warnings": 0
+    },
+    {
+      "doc": "closes/2026-12-11",
+      "errors": 0,
+      "items": 21,
+      "part": "main",
+      "published_at": null,
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 21,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/us-2026-12-14",
+      "errors": 2,
+      "items": 18,
+      "part": "main",
+      "published_at": "2026-12-14T06:55:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 16,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/cn-2026-12-14",
+      "errors": 1,
+      "items": 9,
+      "part": "main",
+      "published_at": "2026-12-14T06:55:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 8,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/jp-2026-12-14",
+      "errors": 0,
+      "items": 12,
+      "part": "main",
+      "published_at": "2026-12-14T06:55:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 12,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/sg-2026-12-14",
+      "errors": 0,
+      "items": 8,
+      "part": "main",
+      "published_at": "2026-12-14T06:55:00+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 8,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/eu-2026-12-14",
+      "errors": 0,
+      "items": 12,
+      "part": "main",
+      "published_at": "2026-12-14T06:55:00+08:00",
+      "status": "flagged",
+      "unverifiable": 1,
+      "verified": 11,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/gl-2026-12-14",
+      "errors": 0,
+      "items": 20,
+      "part": "main",
+      "published_at": "2026-12-14T06:55:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 20,
+      "warnings": 1
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-holds-decline-stubborn-us-inflation-fuels-rate-hike-bets",
+      "detail": "The cited Business Times (Bloomberg) gold story, published Fri 11 Dec 08:38 before Friday's US session, confirms the 50bp median and the eight of 18 at 75bp, but does not mention Waller or Cook. Their Friday comments are in the Business Times (Reuters) Wall Street story (us-nasdaq-sp-500-end-higher-pause-tech-selling-decline-oil).",
+      "doc": "reads/us-2026-12-14",
+      "item": "Fed officials pencilled in a further 50bp of hikes for 2027 (median), and eight of 18 policymakers saw 75bp; Waller and Cook repeated that on Friday.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[1]"
+    },
+    {
+      "checked_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+      "detail": "The Treasury par yield table confirms 4.88% (4.93% on 10 Dec) and 4.74% (4.78%), and both are the week's lowest. The Treasury page says nothing about stocks; the stock bounce is in the Business Times (Reuters) Wall Street story. That part belongs in a separate line or in Desk inference.",
+      "doc": "reads/us-2026-12-14",
+      "item": "The 10-year Treasury par yield fell to 4.88% (-5bp) and the 2-year to 4.74% (-4bp), the lowest closes of the week, as yields kept falling even while stocks bounced.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "points[1]"
+    },
+    {
+      "checked_url": null,
+      "detail": "The Business Times supplies 9 of the 14 reported items (all three developments, the S&P 500, Nasdaq, Dow, dollar-index and WTI rows, and points[0]), more than half.",
+      "doc": "reads/us-2026-12-14",
+      "item": "Reported items by outlet",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    },
+    {
+      "checked_url": "https://www.straitstimes.com/asia/east-asia/jobs-incomes-and-ai-chinas-economic-priorities-for-2027-reflect-mounting-pressures",
+      "detail": "The Straits Times confirms the conference put jobs first and addressed AI's effect on employment, but the 17% youth unemployment figure is cited by analysts, not by the conference. The moderate-stimulus and 2028 property points match.",
+      "doc": "reads/cn-2026-12-14",
+      "item": "Beijing's annual Central Economic Work Conference (9-10 Dec) put jobs first, citing AI's threat to employment and youth unemployment of 17%; ...",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "points[2]"
+    },
+    {
+      "checked_url": null,
+      "detail": "The Business Times supplies 6 of the 8 reported items (developments[0] and [2], the Hang Seng row, and points[0], [1] and [3]), more than half.",
+      "doc": "reads/cn-2026-12-14",
+      "item": "Reported items by outlet",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    },
+    {
+      "checked_url": null,
+      "detail": "The Japan Times supplies 7 of the 11 reported items (all three developments, the Nikkei row, and points[0] to points[3]), more than half.",
+      "doc": "reads/jp-2026-12-14",
+      "item": "Reported items by outlet",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    },
+    {
+      "checked_url": null,
+      "detail": "The Business Times supplies 7 of the 11 reported items (both developments, the Stoxx 600 row and all four points), more than half.",
+      "doc": "reads/eu-2026-12-14",
+      "item": "Reported items by outlet",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    },
+    {
+      "checked_url": null,
+      "detail": "The Business Times supplies 12 of the 16 reported items (developments[0], [1] and [3], five of the seven number rows, and points[0], [2], [3] and [4]), more than half.",
+      "doc": "reads/gl-2026-12-14",
+      "item": "Reported items by outlet",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    }
+  ],
+  "run": "am",
+  "summary": "Morning check: every ringgit rate, the OPR, MGS and Treasury yields, index closes and the closes row match BNM, the US Treasury and the cited reports; 3 lines in the US and China reads say a little more than their cited page (two take a detail from another story, one credits analysts' 17% youth jobless figure to Beijing), and 4 lines could not be opened for checking.",
+  "unverifiable": [
+    {
+      "doc": "editions/2026-12-14",
+      "item": "The KLCI opened at 1,525.70, down 10.78 points, hit 1,520.82, then pared the loss to close 4.64 points lower at 1,531.84 ...",
+      "part": "main",
+      "reason": "Business Today's page asks for a human check before it shows the story, so it could not be read. The close (1,531.84, down 4.64) matches The Star's report; the open, low and the reason could not be confirmed.",
+      "where": "one_thing.steps[0]"
+    },
+    {
+      "doc": "editions/2026-12-14",
+      "item": "FBM KLCI 1,531.84, -4.64, -0.30% (11 Dec close, range 1,520.82–1,534.09)",
+      "part": "main",
+      "reason": "Business Today's page asks for a human check before it shows the story, so it could not be read. The close, change and percentage match The Star's report in the same edition; the day's range could not be confirmed.",
+      "where": "markets[0]"
+    },
+    {
+      "doc": "editions/2026-12-14",
+      "item": "Gold (US$/oz) 3,728.67, live spot",
+      "part": "main",
+      "reason": "Live data feed, no page to check, and no reported page in the edition gives the same figure.",
+      "where": "markets[4]"
+    },
+    {
+      "doc": "reads/eu-2026-12-14",
+      "item": "BoE Bank Rate 4% (since 5 Nov 2026)",
+      "part": "main",
+      "reason": "The Bank of England's rate page does not show its table to automated reading and blocks it in a browser, so it could not be read.",
+      "where": "numbers[4]"
+    }
+  ],
+  "v": 1
+}

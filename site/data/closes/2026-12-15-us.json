@@ -1,0 +1,131 @@
+{
+  "checked_at": "2026-12-15T23:52:07+08:00",
+  "date": "2026-12-15",
+  "docs": [
+    {
+      "doc": "reads/us-2026-12-15",
+      "errors": 0,
+      "items": 13,
+      "part": "us_open",
+      "published_at": "2026-12-15T22:50:00+08:00",
+      "status": "flagged",
+      "unverifiable": 6,
+      "verified": 3,
+      "warnings": 6
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": null,
+      "detail": "An opening-minutes figure, not a close, but the as_of does not say intraday.",
+      "doc": "reads/us-2026-12-15",
+      "item": "S&P 500 +0.5% (~09:31 ET)",
+      "key": "sp500",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[0]"
+    },
+    {
+      "checked_url": null,
+      "detail": "An opening-minutes figure, not a close, but the as_of does not say intraday.",
+      "doc": "reads/us-2026-12-15",
+      "item": "Nasdaq +0.9% (~09:31 ET)",
+      "key": "nasdaq",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[1]"
+    },
+    {
+      "checked_url": null,
+      "detail": "An opening-minutes figure, not a close, but the as_of does not say intraday.",
+      "doc": "reads/us-2026-12-15",
+      "item": "Dow +113 (+0.2%) (~09:31 ET)",
+      "key": "dow",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[2]"
+    },
+    {
+      "checked_url": null,
+      "detail": "The figure matches AP (83.94, down 84 cents), but it is a pre-market price, not a settle, and the as_of does not say intraday.",
+      "doc": "reads/us-2026-12-15",
+      "item": "Brent 83.94, -0.84 (-0.99%) at 08:15 ET",
+      "key": "brent",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[3]"
+    },
+    {
+      "checked_url": null,
+      "detail": "A spot price during trading, not a close, but the as_of does not say intraday.",
+      "doc": "reads/us-2026-12-15",
+      "item": "Gold 3,687.37 (09:47 ET spot)",
+      "key": "gold",
+      "part": "us_open",
+      "problem": "intraday_unlabelled",
+      "severity": "warning",
+      "where": "us_open.board[4]"
+    },
+    {
+      "checked_url": null,
+      "detail": "The CNBC live page (three board rows and the opening driver) and the BLS release (producer prices driver) could not be read, so more than a third of this section cannot be checked against its sources.",
+      "doc": "reads/us-2026-12-15",
+      "item": "US open: 5 of 8 sourced items could not be checked",
+      "part": "us_open",
+      "problem": "low_verifiability",
+      "severity": "warning",
+      "where": "read"
+    }
+  ],
+  "run": "us_open",
+  "summary": "US open: nothing contradicts its sources. Brent matches AP, and Oracle, chipmakers and Nvidia match Reuters. Five board figures taken during trading are not labelled intraday, and the CNBC and BLS pages could not be opened, so 6 of 13 items are unchecked.",
+  "unverifiable": [
+    {
+      "doc": "reads/us-2026-12-15",
+      "item": "S&P 500 +0.5% (~09:31 ET, vs Mon close 6,984.58)",
+      "part": "us_open",
+      "reason": "The CNBC page blocks automated reading. The prior close matches the US read and Reuters' page.",
+      "where": "us_open.board[0]"
+    },
+    {
+      "doc": "reads/us-2026-12-15",
+      "item": "Nasdaq +0.9% (~09:31 ET, vs Mon close 23,308.75)",
+      "part": "us_open",
+      "reason": "The CNBC page blocks automated reading.",
+      "where": "us_open.board[1]"
+    },
+    {
+      "doc": "reads/us-2026-12-15",
+      "item": "Dow +113 pts, +0.2% (~09:31 ET, vs Mon close 48,499.55)",
+      "part": "us_open",
+      "reason": "The CNBC page blocks automated reading. The change and percentage agree with each other.",
+      "where": "us_open.board[2]"
+    },
+    {
+      "doc": "reads/us-2026-12-15",
+      "item": "Gold 3,687.37 US$/oz spot",
+      "part": "us_open",
+      "reason": "Live data feed, no page to check.",
+      "where": "us_open.board[4]"
+    },
+    {
+      "doc": "reads/us-2026-12-15",
+      "item": "Gap up: Nasdaq +0.9%, S&P 500 +0.5%, Dow +113 (0.2%) shortly after 9:30am ET, a bounce after Monday's 1%+ drops",
+      "part": "us_open",
+      "reason": "The CNBC page blocks automated reading.",
+      "where": "us_open.drivers[0]"
+    },
+    {
+      "doc": "reads/us-2026-12-15",
+      "item": "Nov PPI final demand -0.1% m/m, +5.7% y/y; gasoline -15.6%; core +0.4% m/m (4.9% y/y)",
+      "part": "us_open",
+      "reason": "The BLS site blocks automated reading. Note: the closing sentence ('underlying pipeline inflation is still hot') reads as the desk's own view, not wording a BLS release would use.",
+      "where": "us_open.drivers[2]"
+    }
+  ],
+  "v": 1
+}

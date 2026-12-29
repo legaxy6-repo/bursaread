@@ -1,0 +1,126 @@
+{
+  "checked_at": "2026-12-24T06:57:00+08:00",
+  "date": "2026-12-24",
+  "docs": [
+    {
+      "doc": "editions/2026-12-24",
+      "errors": 0,
+      "items": 42,
+      "part": "main",
+      "published_at": "2026-12-24T06:52:13+08:00",
+      "status": "clean",
+      "unverifiable": 1,
+      "verified": 37,
+      "warnings": 0
+    },
+    {
+      "doc": "closes/2026-12-23",
+      "errors": 0,
+      "items": 18,
+      "part": "main",
+      "published_at": null,
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 18,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/us-2026-12-24",
+      "errors": 0,
+      "items": 18,
+      "part": "main",
+      "published_at": "2026-12-24T06:48:20+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 18,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/sg-2026-12-24",
+      "errors": 0,
+      "items": 6,
+      "part": "main",
+      "published_at": "2026-12-24T06:48:20+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 6,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/eu-2026-12-24",
+      "errors": 1,
+      "items": 11,
+      "part": "main",
+      "published_at": "2026-12-24T06:48:20+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 10,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/gl-2026-12-24",
+      "errors": 1,
+      "items": 19,
+      "part": "main",
+      "published_at": "2026-12-24T06:48:20+08:00",
+      "status": "flagged",
+      "unverifiable": 1,
+      "verified": 17,
+      "warnings": 1
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": null,
+      "detail": "as_of Spot, about 06:46 MYT Thu 24 Dec, intraday here, 06:50 MYT Thu 24 Dec, intraday spot in editions/2026-12-24",
+      "doc": "reads/gl-2026-12-24",
+      "item": "Gold (US$/oz) 3625.82",
+      "key": "gold",
+      "part": "main",
+      "problem": "owner_mismatch",
+      "severity": "warning",
+      "where": "numbers[6]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/europe-shares-extend-winning-run-defence-sector-leads-broad-based-gains",
+      "detail": "The Business Times (Reuters) story gives the close as 657.07, up 1%, but no points change. The +6.53 is not on the page, though it fits a 1% rise and Tuesday's reported close of 650.54.",
+      "doc": "reads/eu-2026-12-24",
+      "item": "Stoxx 600 657.07, +6.53, +1% (Wed 23 Dec close)",
+      "key": "stoxx600",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "numbers[0]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/europe-shares-extend-winning-run-defence-sector-leads-broad-based-gains",
+      "detail": "Same as the Europe read: the page gives 657.07 and a 1% rise, but not the +6.53 points change, though it fits Tuesday's reported close of 650.54.",
+      "doc": "reads/gl-2026-12-24",
+      "item": "Stoxx 600 657.07, +6.53, +1% (Wed 23 Dec close)",
+      "key": "stoxx600",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "numbers[1]"
+    }
+  ],
+  "run": "am",
+  "summary": "106 of 110 sourced items match their sources; the Stoxx 600's points change (+6.53), shown in the Europe and Global reads, is not in the linked story although it fits the reported closes, and the gold price comes from a live feed with no page to check.",
+  "unverifiable": [
+    {
+      "doc": "editions/2026-12-24",
+      "item": "Gold (US$/oz) 3625.82",
+      "part": "main",
+      "reason": "live data feed, no page to check",
+      "where": "markets[4]"
+    },
+    {
+      "doc": "reads/gl-2026-12-24",
+      "item": "Gold (US$/oz) 3625.82",
+      "part": "main",
+      "reason": "live data feed, no page to check",
+      "where": "numbers[6]"
+    }
+  ],
+  "v": 1
+}

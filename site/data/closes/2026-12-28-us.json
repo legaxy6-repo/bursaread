@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-12-28T22:49:30+08:00",
+  "date": "2026-12-28",
+  "docs": [
+    {
+      "doc": "reads/us-2026-12-28",
+      "errors": 0,
+      "items": 13,
+      "part": "us_open",
+      "published_at": "2026-12-28T22:49:00+08:00",
+      "status": "clean",
+      "unverifiable": 1,
+      "verified": 12,
+      "warnings": 0
+    }
+  ],
+  "flags": [],
+  "run": "us_open",
+  "summary": "All 12 checkable items in the US open read match their sources, including the three opening index levels; the gold price comes from a live data feed with no page to check.",
+  "unverifiable": [
+    {
+      "doc": "reads/us-2026-12-28",
+      "item": "Gold (US$/oz) 3586.86",
+      "part": "us_open",
+      "reason": "live data feed, no page to check",
+      "where": "us_open.board[6]"
+    }
+  ],
+  "v": 1
+}

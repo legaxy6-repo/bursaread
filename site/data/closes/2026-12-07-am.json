@@ -1,0 +1,183 @@
+{
+  "checked_at": "2026-12-07T07:52:35+08:00",
+  "date": "2026-12-07",
+  "docs": [
+    {
+      "doc": "editions/2026-12-07",
+      "errors": 1,
+      "items": 42,
+      "part": "main",
+      "published_at": "2026-12-07T07:22:00+08:00",
+      "status": "flagged",
+      "unverifiable": 1,
+      "verified": 38,
+      "warnings": 0
+    },
+    {
+      "doc": "closes/2026-12-04",
+      "errors": 0,
+      "items": 16,
+      "part": "main",
+      "published_at": null,
+      "status": "clean",
+      "unverifiable": 1,
+      "verified": 15,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/us-2026-12-07",
+      "errors": 1,
+      "items": 16,
+      "part": "main",
+      "published_at": "2026-12-07T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 14,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/cn-2026-12-07",
+      "errors": 0,
+      "items": 8,
+      "part": "main",
+      "published_at": "2026-12-07T06:58:00+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 7,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/jp-2026-12-07",
+      "errors": 0,
+      "items": 11,
+      "part": "main",
+      "published_at": "2026-12-07T06:58:00+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 10,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/sg-2026-12-07",
+      "errors": 0,
+      "items": 11,
+      "part": "main",
+      "published_at": "2026-12-07T06:58:00+08:00",
+      "status": "clean",
+      "unverifiable": 1,
+      "verified": 10,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/eu-2026-12-07",
+      "errors": 2,
+      "items": 11,
+      "part": "main",
+      "published_at": "2026-12-07T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 8,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/gl-2026-12-07",
+      "errors": 0,
+      "items": 19,
+      "part": "main",
+      "published_at": "2026-12-07T06:58:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 19,
+      "warnings": 1
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": "https://www.channelnewsasia.com/world/christine-ladarde-world-economic-forum-6606351",
+      "detail": "The AP story (5 Dec) says the ECB announced in October that Lagarde would leave 'in February', nine months early. It gives no day, so '7 Feb 2027' is not on this page. The rest of the line matches.",
+      "doc": "reads/eu-2026-12-07",
+      "item": "The WEF offered Lagarde its top job from around late March… The ECB has said she will step down on 7 Feb 2027.",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "points[1]"
+    },
+    {
+      "checked_url": "https://www.channelnewsasia.com/world/christine-ladarde-world-economic-forum-6606351",
+      "detail": "The AP story says only that she will leave the ECB 'in February'. The date 7 Feb is not on the page. The WEF offer and the nine months match.",
+      "doc": "reads/eu-2026-12-07",
+      "item": "Lagarde, stepping down on 7 Feb 2027, is set to lead the World Economic Forum, nine months before her term was due to end.",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "developments[0]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/international/gold-gains-traders-mull-fed-rate-path-after-weak-jobs-data",
+      "detail": "The Bloomberg gold story supports bitcoin falling as much as 6.8% and gold moving in lockstep with equities. It says the crypto collapse was triggered by 'calls for an overhaul of encryption systems due to threats from AI' and does not say who made those calls. The warning from 'major tech companies' and US security officials is in The Straits Times column (singapore-mortgage-rates-may-have-further-to-rise…).",
+      "doc": "reads/us-2026-12-07",
+      "item": "Crypto kept falling after big tech's call for stronger encryption: bitcoin fell as much as 6.8% on Friday…",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[3]"
+    },
+    {
+      "checked_url": "https://www.nst.com.my/amp/news/nation/2026/12/1590011/data-centres-can-continue-operate-chips-outside-scope-us-restrictions",
+      "detail": "The content matches the Bernama story on NST, but the story was published on 1 Dec 2026 (a Dewan Rakyat reply), three days before the Fri 4 Dec session this edition covers. The line does not say it is earlier news.",
+      "doc": "editions/2026-12-07",
+      "item": "Investment minister Johari said data centres can keep operating with chips outside the US curbs; Malaysia has asked the US for a list of importers…",
+      "part": "main",
+      "problem": "wrong_date",
+      "severity": "error",
+      "where": "sections[1].points[2]"
+    },
+    {
+      "checked_url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-jobs-nvidia-ai-6606081",
+      "detail": "'More S&P 500 stocks rose than fell' is a reported fact (advancers beat decliners 1.3 to 1 in the Reuters story on CNA), but no reported line in this read states it, so it appears only under Desk inference.",
+      "doc": "reads/us-2026-12-07",
+      "item": "Desk inference: losses came from the biggest AI names while more S&P 500 stocks rose than fell, so this is an AI-concentration problem…",
+      "part": "main",
+      "problem": "inference_mislabelled",
+      "severity": "warning",
+      "where": "points[3]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/international/gold-gains-traders-mull-fed-rate-path-after-weak-jobs-data",
+      "detail": "The figure matches its Bloomberg page, but the edition's gold row (owned by Malaysia) shows US$3,795.10, +1.78%, the Fri 4 Dec daily price. The Global read was gathered earlier.",
+      "doc": "reads/gl-2026-12-07",
+      "item": "Gold US$3,768/oz, +0.9%, intraday 12:19pm New York, Fri 4 Dec",
+      "key": "gold",
+      "part": "main",
+      "problem": "owner_mismatch",
+      "severity": "warning",
+      "where": "numbers[5]"
+    }
+  ],
+  "run": "am",
+  "summary": "121 of 134 items match their sources, including all seven ringgit rates against BNM's 5pm figures, the OPR, MGS 3Y/5Y/10Y, MYOR, Treasury yields, the KLCI and every ECB cross. There are 4 errors: the Europe read twice gives Lagarde's ECB exit as 7 Feb 2027 where AP says only 'February'; the US read credits the encryption call to big tech, which its Bloomberg page does not say; and the edition presents a 1 Dec Johari statement as current news. There are 2 warnings, and 3 items couldn't be checked.",
+  "unverifiable": [
+    {
+      "doc": "editions/2026-12-07",
+      "item": "Gold US$3,795.10, +66.40 (+1.78%), Fri 4 Dec daily price",
+      "part": "main",
+      "reason": "Live data feed with no page to check, and no cited page in this read gives the same figure.",
+      "where": "markets[4]"
+    },
+    {
+      "doc": "closes/2026-12-04",
+      "item": "gold 3795.1",
+      "part": "main",
+      "reason": "Live data feed with no page to check. It matches the edition's gold row.",
+      "where": "closes.gold"
+    },
+    {
+      "doc": "reads/sg-2026-12-07",
+      "item": "SORA 1.4287%, value date 3 Dec, +2.79bp",
+      "part": "main",
+      "reason": "The MAS statistics page shows figures only after a date range is chosen, so the value could not be read from the cited page.",
+      "where": "numbers[2]"
+    }
+  ],
+  "v": 1
+}

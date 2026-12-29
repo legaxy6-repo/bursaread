@@ -1,0 +1,395 @@
+{
+  "checked_at": "2026-12-16T07:57:08+08:00",
+  "date": "2026-12-16",
+  "docs": [
+    {
+      "doc": "editions/2026-12-16",
+      "errors": 4,
+      "items": 44,
+      "part": "main",
+      "published_at": "2026-12-16T07:19:01+08:00",
+      "status": "flagged",
+      "unverifiable": 6,
+      "verified": 33,
+      "warnings": 1
+    },
+    {
+      "doc": "closes/2026-12-15",
+      "errors": 0,
+      "items": 21,
+      "part": "main",
+      "published_at": null,
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 21,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/us-2026-12-16",
+      "errors": 5,
+      "items": 18,
+      "part": "main",
+      "published_at": "2026-12-16T07:05:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 13,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/cn-2026-12-16",
+      "errors": 2,
+      "items": 11,
+      "part": "main",
+      "published_at": "2026-12-16T07:05:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 8,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/jp-2026-12-16",
+      "errors": 2,
+      "items": 14,
+      "part": "main",
+      "published_at": "2026-12-16T07:05:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 12,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/sg-2026-12-16",
+      "errors": 1,
+      "items": 12,
+      "part": "main",
+      "published_at": "2026-12-16T07:05:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 11,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/eu-2026-12-16",
+      "errors": 0,
+      "items": 15,
+      "part": "main",
+      "published_at": "2026-12-16T07:05:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 15,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/gl-2026-12-16",
+      "errors": 5,
+      "items": 19,
+      "part": "main",
+      "published_at": "2026-12-16T07:05:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 13,
+      "warnings": 2
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": "https://www.devdiscourse.com/article/international/4021602-europes-stoxx-600-drop-over-1-on-bank-sector-losses-weak-data",
+      "detail": "The wording and figures match the Reuters story, but the cited copy is on Devdiscourse, an auto-generated feed site that is not an allowed outlet. The same Reuters story is on The Business Times (europes-stoxx-600-drop-over-1-bank-sector-losses-weak-data).",
+      "doc": "editions/2026-12-16",
+      "item": "The Stoxx 600 closed down 1.2% at 634.71, its lowest close in almost three weeks, with banks down 2.6%…",
+      "part": "main",
+      "problem": "source_not_allowed",
+      "severity": "error",
+      "where": "one_thing.steps[1]"
+    },
+    {
+      "checked_url": "https://whdh.com/news/stocks-fall-again-on-wall-street-as-big-tech-remains-unsteady/",
+      "detail": "The AP story gives the US$83.17 settle and the 1.9% fall, but not the US$1.61 fall or a 14 Dec close of 84.78. The Business Times (Reuters) oil story gives the US$1.61 fall; neither page gives 84.78.",
+      "doc": "editions/2026-12-16",
+      "item": "Brent 83.17, -1.61 (-1.9%), change vs 14 Dec close of 84.78",
+      "key": "brent",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "markets[2]"
+    },
+    {
+      "checked_url": "https://www.ksat.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/",
+      "detail": "The AP story at this address has since been replaced by its later Wall Street version, which does not mention China's data. The 8.9% and 0.5% figures are in The Straits Times (Reuters) story chinas-economy-limps-towards-year-end-as-trade-risks-mount.",
+      "doc": "editions/2026-12-16",
+      "item": "China's November data mostly missed forecasts: fixed-asset investment fell 8.9% year on year in January–November and November retail sales r",
+      "part": "main",
+      "problem": "link_broken",
+      "severity": "error",
+      "where": "sections[1].points[0]"
+    },
+    {
+      "checked_url": "https://www.ksat.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/",
+      "detail": "The AP story at this address now carries the later Wall Street version and gives no Hang Seng or Shanghai figures. The Business Times STI report gives a 0.9% Hang Seng fall but no levels; no allowed page found gives 22,113.63 or 3,627.67.",
+      "doc": "editions/2026-12-16",
+      "item": "The Hang Seng fell 1% to 22,113.63 on Tuesday while the Shanghai Composite rose 0.1% to 3,627.67.",
+      "part": "main",
+      "problem": "link_broken",
+      "severity": "error",
+      "where": "sections[1].points[1]"
+    },
+    {
+      "checked_url": null,
+      "detail": "No reported item in the edition gives the Fed funds range; the 4.25% upper bound is in the US read (Federal Reserve page), not in this read.",
+      "doc": "editions/2026-12-16",
+      "item": "The top of the Fed range (4.25%) is 150bp above the 2.75% OPR…",
+      "part": "main",
+      "problem": "inference_mislabelled",
+      "severity": "warning",
+      "where": "sections[0].points[2]"
+    },
+    {
+      "checked_url": "https://www.channelnewsasia.com/east-asia/nvidia-halts-china-ai-chip-shipments-us-export-rulres-6716871",
+      "detail": "The CNA (Reuters) story confirms the halted shipments but does not give the 50.2% fall from the record; that figure is in The Business Times (Reuters) market report (oracle-jumps-us-stocks-decline-oil-weighs).",
+      "doc": "reads/us-2026-12-16",
+      "item": "Nvidia halted shipments of several AI chips to China… its shares are now 50.2% below their early-October record close.",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "points[1]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/oracle-jumps-us-stocks-decline-oil-weighs",
+      "detail": "The page says producer prices 'eased' in November and gives 5.7% and 6.3%, Williams and the 82.7% odds, but no 0.1% monthly fall.",
+      "doc": "reads/us-2026-12-16",
+      "item": "Producer prices fell 0.1% in November and rose 5.7% from a year earlier (6.3% in October), but services costs rose…",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "points[3]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/oracle-jumps-us-stocks-decline-oil-weighs",
+      "detail": "The page covers Oracle, Nvidia's 50.2% fall and the paused shipments, but not Lutnick's testimony. That is in the CNA (Reuters) Nvidia story and The Business Times 'Asia stocks hit 3-week low' story.",
+      "doc": "reads/us-2026-12-16",
+      "item": "Oracle's forecast did not stop a broad fall, Nvidia is down 50.2% from its record and has paused some China shipments; Lutnick testifies on ",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[0]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/oracle-jumps-us-stocks-decline-oil-weighs",
+      "detail": "The page gives 82.7% and Williams's comment, but says only that producer prices 'eased' in November; no 0.1% figure.",
+      "doc": "reads/us-2026-12-16",
+      "item": "Markets now price an 82.7% chance of a January hike; Williams said… even as November producer prices fell 0.1% on the month.",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "developments[1]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/update-6-oil-prices-fall-four-month-low-demand-worries-outweigh-shipping-threats",
+      "detail": "The oil story confirms WTI at US$76.08, the lowest close since 5 Aug and the expected inventory build, but not the energy sector's 2.4% fall, which is in The Business Times (Reuters) market report (oracle-jumps-us-stocks-decline-oil-weighs).",
+      "doc": "reads/us-2026-12-16",
+      "item": "WTI settled at US$76.08, its lowest close since 5 Aug, as analysts expect inventories to build in 2027; energy was the worst S&P sector, dow",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "developments[3]"
+    },
+    {
+      "checked_url": null,
+      "detail": "The Business Times supplies 10 of the 17 reported items in the US read, more than half.",
+      "doc": "reads/us-2026-12-16",
+      "item": "Reported items by outlet",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-retreat-regional-indices-end-red-sti-falls-1-3",
+      "detail": "The cited STI report gives the Hang Seng's 0.9%, the Nikkei's 0.8% and the Kospi's 2.4% falls, but not the CSI 300 0.4%, Hang Seng 1.4% or MSCI 2% figures. Those are in The Business Times (Reuters) story asia-stocks-hit-3-week-low-oracle-fails-soothe-ai-worries.",
+      "doc": "reads/cn-2026-12-16",
+      "item": "Earlier in the day the CSI 300 was down 0.4% and the Hang Seng 1.4%, and MSCI's Asia ex-Japan index was down 2% to its lowest since 25 Nov…",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "points[1]"
+    },
+    {
+      "checked_url": "https://www.straitstimes.com/asia/trump-xi-take-centre-stage-at-g20-as-trade-truce-nears-expiry",
+      "detail": "The Straits Times story says Xi called for addressing trade imbalances through cooperation, not new restrictions; it does not say protectionism hurts jobs. That wording is in The Business Times (Reuters) 'Asia stocks hit 3-week low' story. The 10 Jan deadline is confirmed.",
+      "doc": "reads/cn-2026-12-16",
+      "item": "The Trump-Xi meeting follows a Xi warning that protectionism hurts jobs; the truce lapses on 10 Jan unless extended.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[0]"
+    },
+    {
+      "checked_url": null,
+      "detail": "No reported item in the China read mentions last week's policy meeting or the absence of stimulus. The Straits Times (Reuters) story cited in points[0] does say so, but the read's items do not.",
+      "doc": "reads/cn-2026-12-16",
+      "item": "…with no stimulus signalled at last week's policy meeting, the trade truce matters more to China's 2027 growth…",
+      "part": "main",
+      "problem": "inference_mislabelled",
+      "severity": "warning",
+      "where": "points[4]"
+    },
+    {
+      "checked_url": "https://www.straitstimes.com/asia/japan-passes-two-year-food-tax-cut-in-win-for-pm-takaichi",
+      "detail": "The Straits Times (Reuters) story says parliament passed the cut on Monday 14 December, this week, not last week.",
+      "doc": "reads/jp-2026-12-16",
+      "item": "Parliament passed the two-year food tax cut last week; no new news on bond issuance.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[2]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/singapore-stocks-retreat-regional-indices-end-red-sti-falls-1-3",
+      "detail": "The cited STI report gives the Nikkei's 0.8% fall on Tuesday, but not Monday's rebound or the Asian tech selling as the reason.",
+      "doc": "reads/jp-2026-12-16",
+      "item": "The Nikkei rebound on Monday gave way to a 0.8% fall as Asian tech slid again after Wall Street.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[3]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asia-stocks-hit-3-week-low-oracle-fails-soothe-ai-worries",
+      "detail": "The cited Reuters story says the Kospi weakened 3.7% in trade (Taiwan down 2.2%). The 2.4% close is in The Business Times STI report.",
+      "doc": "reads/sg-2026-12-16",
+      "item": "Asian tech and chip stocks fell again, with Kospi down 2.4% and Taiwan lower, after Oracle failed to calm AI financing worries.",
+      "part": "main",
+      "problem": "number_differs",
+      "severity": "error",
+      "where": "developments[1]"
+    },
+    {
+      "checked_url": null,
+      "detail": "The Business Times supplies 8 of the 14 reported items in the Europe read, more than half.",
+      "doc": "reads/eu-2026-12-16",
+      "item": "Reported items by outlet",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/oracle-jumps-us-stocks-decline-oil-weighs",
+      "detail": "The page is about Wall Street; it does not mention Asian tech stocks falling. That is in The Business Times (Reuters) 'Asia stocks hit 3-week low' story.",
+      "doc": "reads/gl-2026-12-16",
+      "item": "Oracle's upbeat forecast did not lift AI stocks; Nvidia is 50.2% below its record and Asian tech fell again.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[0]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/oracle-jumps-us-stocks-decline-oil-weighs",
+      "detail": "The page gives the 82.7% January odds, but not last week's Fed hike or the ECB, BoE and BoJ meetings. Those are in The Business Times (Reuters) dollar story (us-dollar-rises-slew-central-bank-meetings).",
+      "doc": "reads/gl-2026-12-16",
+      "item": "The Fed hiked last week, markets price a January hike at 82.7%, and the ECB, BoE and BoJ all decide this week.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[1]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-dollar-rises-slew-central-bank-meetings",
+      "detail": "The dollar story gives the dollar index at its highest since March 2025, but nothing on oil. The four-month lows are in The Business Times (Reuters) oil story.",
+      "doc": "reads/gl-2026-12-16",
+      "item": "The dollar index hit its highest since March 2025 intraday while Brent and WTI fell to four-month lows.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "developments[3]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europes-stoxx-600-drop-over-1-bank-sector-losses-weak-data",
+      "detail": "The Stoxx 600 story gives the 1.2% and 2.6% falls but does not mention the euro. The euro's low since March 2025 is in The Business Times (Reuters) dollar story.",
+      "doc": "reads/gl-2026-12-16",
+      "item": "European shares fell 1.2% to a near three-week low as banks dropped 2.6%, and the euro hit its lowest since March 2025.",
+      "part": "main",
+      "problem": "claim_not_on_page",
+      "severity": "error",
+      "where": "points[1]"
+    },
+    {
+      "checked_url": "https://www.straitstimes.com/asia/east-asia/chinas-economy-limps-towards-year-end-as-trade-risks-mount",
+      "detail": "The Straits Times (Reuters) story confirms 0.5% and 4.6% below forecasts, but not the Hang Seng's 0.9% fall, which is in The Business Times STI report.",
+      "doc": "reads/gl-2026-12-16",
+      "item": "China's November retail sales rose 0.5% and industrial output 4.6%, both below forecasts, and Hong Kong's Hang Seng fell 0.9%.",
+      "part": "main",
+      "problem": "number_not_on_page",
+      "severity": "error",
+      "where": "points[2]"
+    },
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-pares-gains-inflation-fears-keep-fed-hike-bets-alive",
+      "detail": "The figure matches its Reuters page, but the edition's gold row shows US$3,699.56 (live spot at 07:14 MYT on 16 Dec). Both are intraday and labelled so, but they differ.",
+      "doc": "reads/gl-2026-12-16",
+      "item": "Gold US$3,680.07 (Tue 15 Dec spot at 2.13pm GMT, intraday)",
+      "key": "gold",
+      "part": "main",
+      "problem": "owner_mismatch",
+      "severity": "warning",
+      "where": "numbers[4]"
+    },
+    {
+      "checked_url": null,
+      "detail": "The Business Times supplies 11 of the 19 reported items in the Global read, more than half.",
+      "doc": "reads/gl-2026-12-16",
+      "item": "Reported items by outlet",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    }
+  ],
+  "run": "am",
+  "summary": "Morning check: every ringgit rate, the OPR, MGS and Treasury yields, the index closes and the closes row match BNM, the US Treasury, the ECB and the cited reports, but 19 lines say more than their page: mostly figures that sit on a different Business Times or Reuters page than the one cited, two China lines whose AP link now shows a different story, a Stoxx line cited to a site that is not an allowed outlet, and a Brent change the AP page doesn't give; 6 smaller warnings, and 6 lines could not be checked.",
+  "unverifiable": [
+    {
+      "doc": "editions/2026-12-16",
+      "item": "SPY traded as high as 710.56… before finishing at 688.57, down 1.27%",
+      "part": "main",
+      "reason": "live data feed, no page to check",
+      "where": "one_thing.steps[3]"
+    },
+    {
+      "doc": "editions/2026-12-16",
+      "item": "Gold US$3,699.56 (live spot, 16 Dec 07:14 MYT, intraday)",
+      "part": "main",
+      "reason": "live data feed, no page to check",
+      "where": "markets[4]"
+    },
+    {
+      "doc": "editions/2026-12-16",
+      "item": "St. Louis Fed president Alberto Musalem said financial conditions are not restrictive…",
+      "part": "main",
+      "reason": "the site blocks automated reading; the same Bernama quote appears in the FMT copy cited in the next point",
+      "where": "sections[0].points[0]"
+    },
+    {
+      "doc": "editions/2026-12-16",
+      "item": "Read-outs from the Trump–Xi talks and dinner, Wed 16 Dec",
+      "part": "main",
+      "reason": "the site blocks automated reading",
+      "where": "calendar[1]"
+    },
+    {
+      "doc": "editions/2026-12-16",
+      "item": "Malaysia November CPI and merchandise trade, Fri 18 Dec",
+      "part": "main",
+      "reason": "the BNM data page blocks automated reading",
+      "where": "calendar[5]"
+    },
+    {
+      "doc": "editions/2026-12-16",
+      "item": "BNM official reserve assets as at 15 Dec, Tue 22 Dec",
+      "part": "main",
+      "reason": "the BNM data page blocks automated reading",
+      "where": "calendar[7]"
+    }
+  ],
+  "v": 1
+}
