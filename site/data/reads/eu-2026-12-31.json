@@ -1,0 +1,145 @@
+{
+  "area": "eu",
+  "calendar": [],
+  "corrections": [],
+  "covers": "Europe Wed 30 Dec close",
+  "date": "2026-12-31",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "status": "new",
+      "text": "Europe's limited tech exposure has cushioned it from the AI sell-off, and one broker's research director named the rotation out of US tech as a main driver of the move to record-high territory.",
+      "title": "Rotation out of US tech",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europe-shares-poised-strongest-monthly-gain-april"
+    }
+  ],
+  "for_malaysia": "Europe has little direct effect on Malaysia today. The currency channel is the one to note: a weaker euro is part of the broad dollar strength that also weighs on Asian currencies.",
+  "gaps": [
+    "DAX closing level not confirmed",
+    "FTSE 100 closing level not confirmed"
+  ],
+  "headline": "European shares rose for a ninth straight session as cheaper oil lifted travel stocks, and the euro weakened against the dollar.",
+  "numbers": [
+    {
+      "as_of": "Wed 30 Dec close",
+      "chg": 1.03,
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 663.04,
+      "pct": 0.2,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europe-shares-poised-strongest-monthly-gain-april"
+    },
+    {
+      "as_of": "ECB reference rate, Wed 30 Dec",
+      "chg": -0.0065,
+      "key": "eurusd",
+      "label": "EUR/USD",
+      "level": 1.0597,
+      "pct": -0.61,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+    },
+    {
+      "as_of": "Wed 30 Dec, after Fed minutes, intraday",
+      "key": "gbpusd",
+      "label": "GBP/USD",
+      "level": 1.2703,
+      "pct": -0.18,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/dollar-holds-gains-after-fed-meeting-minutes-6743421"
+    },
+    {
+      "as_of": "Bundesbank daily yield, Wed 30 Dec (set about midday, not a close), vs 3.32% on Tue 29 Dec",
+      "chg_bp": -2,
+      "key": "bund10",
+      "label": "Bund 10Y",
+      "level": 3.3,
+      "source": "Bundesbank",
+      "unit": "%",
+      "url": "https://api.statistiken.bundesbank.de/rest/data/BBSSY/D.REN.EUR.A630.000000WT1010.A?format=csv&lang=en&lastNObservations=10"
+    },
+    {
+      "as_of": "ECB deposit facility rate, in force since 23 Dec 2026 (+25bp)",
+      "chg_bp": 25,
+      "key": "ecb",
+      "label": "ECB deposit rate",
+      "level": 2.75,
+      "source": "ECB",
+      "unit": "%",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Decision Thu 17 Dec, held",
+      "chg_bp": 0,
+      "key": "boe",
+      "label": "BoE Bank Rate",
+      "level": 4,
+      "source": "Bank of England",
+      "unit": "%",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+    }
+  ],
+  "numbers_note": "Only the euro's 0.6% fall passed the desk's filter; shares and German yields were quiet.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The Stoxx 600 rose 0.2% to 663.04, its ninth gain in a row and near record closing levels, with travel and leisure shares up 0.7% as oil prices fell.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europe-shares-poised-strongest-monthly-gain-april"
+    },
+    {
+      "kind": "reported",
+      "source": "ECB",
+      "text": "The euro's ECB reference rate fell 0.61% to 1.0597 dollars.",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+    },
+    {
+      "kind": "reported",
+      "source": "Bundesbank",
+      "text": "The German 10-year yield was 3.30% on Wednesday, 2 basis points lower than Tuesday in a midday reading.",
+      "url": "https://api.statistiken.bundesbank.de/rest/data/BBSSY/D.REN.EUR.A630.000000WT1010.A?format=csv&lang=en&lastNObservations=10"
+    }
+  ],
+  "published_at": "2026-12-31T06:52:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 31 Dec, 06:07",
+      "title": "Stoxx 600 extends winning run",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europe-shares-poised-strongest-monthly-gain-april"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Thu 31 Dec",
+      "title": "Dollar holds gains after Fed minutes",
+      "url": "https://www.channelnewsasia.com/business/dollar-holds-gains-after-fed-meeting-minutes-6743421"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Wed 30 Dec",
+      "title": "EUR/USD reference rate",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+    },
+    {
+      "outlet": "Bundesbank",
+      "time_myt": "Wed 30 Dec",
+      "title": "10-year German government yield",
+      "url": "https://api.statistiken.bundesbank.de/rest/data/BBSSY/D.REN.EUR.A630.000000WT1010.A?format=csv&lang=en&lastNObservations=10"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Wed 23 Dec",
+      "title": "Key interest rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "outlet": "Bank of England",
+      "time_myt": "Thu 17 Dec",
+      "title": "Bank Rate held at 4%",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+    }
+  ],
+  "v": 1
+}

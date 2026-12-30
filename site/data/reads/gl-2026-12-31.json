@@ -1,0 +1,232 @@
+{
+  "area": "gl",
+  "calendar": [
+    {
+      "event": "US weekly jobless claims",
+      "region": "US",
+      "source": "AP (via The Business Times)",
+      "time_myt": "Thu 31 Dec, 21:30",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027",
+      "why": "A jump in layoffs would cut against the case for another quick hike."
+    },
+    {
+      "event": "ISM manufacturing survey (December)",
+      "region": "US",
+      "source": "ISM",
+      "time_myt": "Mon 4 Jan, 23:00",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/",
+      "why": "Strong activity or rising prices would back a January hike."
+    },
+    {
+      "event": "ISM services survey (December)",
+      "region": "US",
+      "source": "ISM",
+      "time_myt": "Wed 6 Jan, 23:00",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/",
+      "why": "A sharp slowdown in services would weaken the case for faster hikes."
+    }
+  ],
+  "corrections": [],
+  "covers": "All areas: US, Europe and Singapore Wed 30 Dec",
+  "date": "2026-12-31",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "AFP (via FMT)",
+      "status": "building",
+      "text": "The Fed's December projections signalled at least two more hikes in 2027.",
+      "title": "Higher-for-longer US rates",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/31/most-fed-policymakers-see-progress-on-us-inflation-as-stalled"
+    },
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "status": "building",
+      "text": "Singapore authorities said weaknesses in Maybank Singapore's authentication process let an attacker make unauthorised transfers.",
+      "title": "Cyber attacks on banks and public services",
+      "url": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "status": "building",
+      "text": "The AI worry is hitting the US harder than Europe, which has less technology in its main index.",
+      "title": "Doubts over the AI trade",
+      "url": null
+    }
+  ],
+  "for_malaysia": "The pull for Malaysia is from US rates and the dollar, which keep pressure on the ringgit and MGS. For Bursa, watch technology names on AI doubts, energy names on cheaper oil and banks on the cyber-security and compliance stories from Singapore.",
+  "gaps": [],
+  "headline": "Wall Street fell for a third day on AI doubts with Fed minutes pointing to inflation worries, oil dropped, Singapore slipped and Europe edged higher.",
+  "numbers": [
+    {
+      "as_of": "Wed 30 Dec close",
+      "chg": -61.96,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7331.44,
+      "pct": -0.8,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-drop-ai-uncertainty-mounts"
+    },
+    {
+      "as_of": "Wed 30 Dec close",
+      "chg": 1.03,
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 663.04,
+      "pct": 0.2,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europe-shares-poised-strongest-monthly-gain-april"
+    },
+    {
+      "as_of": "Wed 30 Dec close",
+      "chg": -31.51,
+      "key": "sti",
+      "label": "Straits Times Index",
+      "level": 4858.02,
+      "pct": -0.6,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-fall-sti-down-0-6-uncertainty-follows-us-strike-cuba"
+    },
+    {
+      "as_of": "Wed 30 Dec par yield curve, vs 5.07% on Tue 29 Dec",
+      "chg_bp": -1,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 5.06,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Wed 30 Dec, after Fed minutes, intraday",
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 106.92,
+      "pct": 0.13,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/dollar-holds-gains-after-fed-meeting-minutes-6743421"
+    },
+    {
+      "as_of": "Wed 30 Dec settlement",
+      "chg": -2.34,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": 87.03,
+      "pct": -2.62,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/oil-down-3-us-inventories-rise-prices-still-up-sharply-year-6742266"
+    },
+    {
+      "as_of": "Spot at 06:47 MYT Thu 31 Dec, intraday",
+      "key": "gold",
+      "label": "Gold (US$/oz)",
+      "level": 3525.82,
+      "source": "Alpha Vantage",
+      "url": null
+    }
+  ],
+  "numbers_note": "Oil and the Dow moved enough to notice; yields and the dollar index barely changed.",
+  "points": [
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The Dow fell 1% and the S&P 500 and Nasdaq each lost 0.8%, as AI doubts grew and investors digested the Fed minutes.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-drop-ai-uncertainty-mounts"
+    },
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "AFP (via FMT)",
+      "text": "Fed minutes show most participants judged that progress on lowering long-term inflation had \"stalled\" when they unanimously raised rates on 9 December.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/31/most-fed-policymakers-see-progress-on-us-inflation-as-stalled"
+    },
+    {
+      "area": "us",
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "Brent settled 2.62% lower at US$87.03 and WTI 3.26% lower at US$76.36 after an unexpected rise in US crude stocks.",
+      "url": "https://www.channelnewsasia.com/business/oil-down-3-us-inventories-rise-prices-still-up-sharply-year-6742266"
+    },
+    {
+      "area": "eu",
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The Stoxx 600 rose 0.2% for a ninth straight gain, with travel and leisure shares helped by falling oil prices.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europe-shares-poised-strongest-monthly-gain-april"
+    },
+    {
+      "area": "sg",
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "Singapore's STI fell 0.6% to 4,858.02, with all three local banks lower.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-fall-sti-down-0-6-uncertainty-follows-us-strike-cuba"
+    }
+  ],
+  "published_at": "2026-12-31T06:52:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 31 Dec, 06:07",
+      "title": "Stoxx 600 extends winning run",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europe-shares-poised-strongest-monthly-gain-april"
+    },
+    {
+      "outlet": "FMT",
+      "time_myt": "Thu 31 Dec, 06:06",
+      "title": "Fed minutes show inflation progress seen as stalled",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/31/most-fed-policymakers-see-progress-on-us-inflation-as-stalled"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 31 Dec, 05:54",
+      "title": "Wall Street drops as AI doubts grow",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-drop-ai-uncertainty-mounts"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Thu 31 Dec",
+      "title": "Dollar holds gains after Fed minutes",
+      "url": "https://www.channelnewsasia.com/business/dollar-holds-gains-after-fed-meeting-minutes-6743421"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Thu 31 Dec",
+      "title": "Oil falls as US stockpiles rise",
+      "url": "https://www.channelnewsasia.com/business/oil-down-3-us-inventories-rise-prices-still-up-sharply-year-6742266"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Wed 30 Dec, 23:25",
+      "title": "How the Maybank Singapore hack happened",
+      "url": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Wed 30 Dec, 18:20",
+      "title": "STI falls 0.6%",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-fall-sti-down-0-6-uncertainty-follows-us-strike-cuba"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Wed 30 Dec",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Sun 27 Dec, 16:58",
+      "title": "Week ahead for Wall Street",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027"
+    },
+    {
+      "outlet": "ISM",
+      "time_myt": "",
+      "title": "Report release schedule",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/"
+    }
+  ],
+  "v": 1
+}

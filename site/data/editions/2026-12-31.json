@@ -1,0 +1,557 @@
+{
+  "bursa_date": "2026-12-30",
+  "calendar": [
+    {
+      "event": "China PMI for December",
+      "region": "CN",
+      "source": "National Bureau of Statistics of China",
+      "time_myt": "Thu 31 Dec, 09:30",
+      "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html",
+      "why": "A weak reading would raise doubts about demand in a major market for Malaysian goods and could weigh on the yuan and the ringgit."
+    },
+    {
+      "event": "US weekly jobless claims",
+      "region": "US",
+      "source": "AP (via The Business Times)",
+      "time_myt": "Thu 31 Dec, 21:30",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027",
+      "why": "A jump in layoffs would cut against the case for another quick hike."
+    },
+    {
+      "event": "ISM manufacturing survey (December)",
+      "region": "US",
+      "source": "ISM",
+      "time_myt": "Mon 4 Jan, 23:00",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/",
+      "why": "Strong activity or rising prices would back a January hike."
+    },
+    {
+      "event": "ISM services survey (December)",
+      "region": "US",
+      "source": "ISM",
+      "time_myt": "Wed 6 Jan, 23:00",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/",
+      "why": "A sharp slowdown in services would weaken the case for faster hikes."
+    }
+  ],
+  "corrections": [],
+  "covers": "Bursa Wed 30 Dec close · Europe Wed 30 Dec · US Wed 30 Dec close · Today Thu 31 Dec MYT",
+  "date": "2026-12-31",
+  "desk": {
+    "check": [
+      "The bank's own selling rate for the currency and its spread over the middle rate",
+      "Where the US dollar is trading this morning after the Fed minutes",
+      "Thin year-end liquidity and holiday closures that can widen quotes",
+      "The date the customer actually needs the money"
+    ],
+    "explain": "Those pairs are priced through the US dollar. USD/MYR rose 0.19% to 4.168, but the euro, pound and Australian dollar each fell by more than that against the US dollar, about 0.6% to 0.7% on the BNM rates. So the ringgit bought more of them: EUR/MYR fell 0.46% to 4.4218, GBP/MYR 0.48% to 5.2982 and AUD/MYR 0.45% to 2.7023. A firmer US dollar after hawkish signals from the Fed is the common thread. This explains what moved, not where it goes next.",
+    "question": "Why are the pound, euro and Aussie cheaper in ringgit today when the ringgit lost ground to the US dollar?"
+  },
+  "fx": [
+    {
+      "as_of": "30 Dec, BNM 5pm middle",
+      "chg": 0.008,
+      "key": "usdmyr",
+      "label": "USD/MYR",
+      "level": 4.168,
+      "pct": 0.19,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "30 Dec, BNM 5pm middle",
+      "chg": 0.0013,
+      "key": "sgdmyr",
+      "label": "SGD/MYR",
+      "level": 3.2031,
+      "pct": 0.04,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "30 Dec, BNM 5pm middle",
+      "chg": 0.0021,
+      "key": "cnymyr",
+      "label": "CNY/MYR",
+      "level": 0.6256,
+      "pct": 0.34,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "30 Dec, BNM 5pm middle",
+      "chg": -0.0121,
+      "key": "audmyr",
+      "label": "AUD/MYR",
+      "level": 2.7023,
+      "pct": -0.45,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "30 Dec, BNM 5pm middle",
+      "chg": -0.0205,
+      "key": "eurmyr",
+      "label": "EUR/MYR",
+      "level": 4.4218,
+      "pct": -0.46,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "30 Dec, BNM 5pm middle",
+      "chg": -0.0256,
+      "key": "gbpmyr",
+      "label": "GBP/MYR",
+      "level": 5.2982,
+      "pct": -0.48,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "30 Dec, BNM 5pm middle",
+      "chg": 0.0068,
+      "key": "jpymyr100",
+      "label": "JPY/MYR (per 100)",
+      "level": 2.5649,
+      "pct": 0.27,
+      "source": "BNM",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "as_of": "Wed 30 Dec, after Fed minutes, intraday",
+      "chg": null,
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 106.92,
+      "pct": 0.13,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/dollar-holds-gains-after-fed-meeting-minutes-6743421"
+    }
+  ],
+  "gaps": [
+    "MGS 5Y had no 30 December close",
+    "MYOR for 30 December not yet published",
+    "Weekly foreign fund flows not found",
+    "Dollar index official close not confirmed",
+    "No reported gold close; live spot price shown"
+  ],
+  "headline": "Bursa closed at its high for a sixth straight gain, the ringgit eased before Fed minutes that point to more hikes, and Wall Street fell on AI doubts.",
+  "learn": {
+    "answer": "From 1,572.58 to 1,582.98 is 10.40 points. That is the 3.91-point opening drop recovered plus the 6.49-point gain on the day.",
+    "body": "A closing number hides the path. On Wednesday the KLCI opened 3.91 points lower at 1,572.58, traded as low as 1,570.37 and then closed at its high of 1,582.98. Wall Street went the other way: the S&P 500 opened up 0.05% at 7,397.32 and closed down 0.8% at 7,331.44. A close near the high means buyers were still active at the end, while a fade from a higher open means early optimism did not hold. In thin year-end trade, a few orders can shape that path, so treat it as a clue and not a signal.",
+    "concept": "Intraday reversals: where a market closes against where it opened",
+    "question": "The KLCI fell at the open and closed up 6.49 points. How far did it rise from its opening level?"
+  },
+  "markets": [
+    {
+      "as_of": "Wed 30 Dec close (5pm)",
+      "chg": 6.49,
+      "key": "klci",
+      "label": "FBM KLCI",
+      "level": 1582.98,
+      "pct": 0.41,
+      "source": "Bernama",
+      "url": "https://www.bernama.com/en/market/news.php?id=2653313"
+    },
+    {
+      "as_of": "Wed 30 Dec close",
+      "chg": -61.96,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7331.44,
+      "pct": -0.8,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-drop-ai-uncertainty-mounts"
+    },
+    {
+      "as_of": "Wed 30 Dec settlement",
+      "chg": -2.34,
+      "key": "brent",
+      "label": "Brent (US$/bbl)",
+      "level": 87.03,
+      "pct": -2.62,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/oil-down-3-us-inventories-rise-prices-still-up-sharply-year-6742266"
+    },
+    {
+      "as_of": "Wed 30 Dec close, March 2027 contract",
+      "chg": 7,
+      "key": "cpo_3m",
+      "label": "CPO 3rd month (RM/t)",
+      "level": 4780,
+      "pct": 0.15,
+      "source": "Bernama",
+      "url": "https://www.bernama.com/en/market/news.php?id=2653406"
+    },
+    {
+      "as_of": "Spot at 06:47 MYT Thu 31 Dec, intraday",
+      "chg": null,
+      "key": "gold",
+      "label": "Gold (US$/oz)",
+      "level": 3525.82,
+      "pct": null,
+      "source": "Alpha Vantage",
+      "url": null
+    }
+  ],
+  "numbers_note": "Nothing decisive passed the desk's move filter for Malaysia (USD/MYR +0.19%, KLCI +0.41%, MGS 10Y flat, UST 10Y -1bp, CPO +0.15%, Brent -2.62%), so read it as a quiet year-end session with a hawkish Fed in the background.",
+  "one_thing": {
+    "steps": [
+      {
+        "fact": "Japan's Nikkei rose 0.5% to 61,060.46, a record year-end close, in its final session of 2026; Japanese markets are shut Thursday and Friday.",
+        "kind": "reported",
+        "node": "Asia Wed",
+        "source": "Reuters (via The Business Times)",
+        "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/japans-nikkei-completes-20-annual-surge-yen-jgbs-tumble"
+      },
+      {
+        "fact": "The FBM KLCI opened lower but closed 6.49 points up at its intraday high of 1,582.98, with 476 gainers against 429 losers.",
+        "kind": "reported",
+        "node": "Bursa Wed",
+        "source": "Bernama",
+        "url": "https://www.bernama.com/en/market/news.php?id=2653313"
+      },
+      {
+        "fact": "At 6pm the ringgit had eased to 4.1695/1730 per US dollar from 4.1575/1610, as the market stayed cautious ahead of the Fed minutes.",
+        "kind": "reported",
+        "node": "Ringgit Wed",
+        "source": "Bernama",
+        "url": "https://www.bernama.com/en/market/news.php?id=2653345"
+      },
+      {
+        "fact": "The Stoxx 600 rose 0.2% to 663.04, a ninth straight gain, as falling oil prices lifted travel and leisure shares.",
+        "kind": "reported",
+        "node": "Europe Wed",
+        "source": "Reuters (via The Business Times)",
+        "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europe-shares-poised-strongest-monthly-gain-april"
+      },
+      {
+        "fact": "Most participants judged that progress in getting long-term inflation down to 2% had \"stalled\" when the Fed raised rates this month.",
+        "kind": "reported",
+        "node": "Fed minutes",
+        "source": "AFP (via FMT)",
+        "url": "https://www.freemalaysiatoday.com/category/business/2026/12/31/most-fed-policymakers-see-progress-on-us-inflation-as-stalled"
+      },
+      {
+        "fact": "The S&P 500 fell 0.8% to 7,331.44 as doubts about the AI trade grew and investors digested the minutes.",
+        "kind": "reported",
+        "node": "US Wed",
+        "source": "Reuters (via The Business Times)",
+        "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-drop-ai-uncertainty-mounts"
+      },
+      {
+        "fact": "Bursa's strength was set before the minutes and before Wall Street fell, so today tests it; the Fed message supports the dollar, but small moves in thin year-end trade are not a trend.",
+        "kind": "inference",
+        "node": "So what",
+        "source": "Desk inference",
+        "url": null
+      }
+    ],
+    "title": "Local strength, hawkish Fed"
+  },
+  "published_at": "2026-12-31T06:57:00+08:00",
+  "rates": [
+    {
+      "as_of": "MPC 5 Nov 2026 (held)",
+      "chg_bp": 0,
+      "key": "opr",
+      "label": "OPR",
+      "level": 2.75,
+      "source": "BNM",
+      "unit": "%",
+      "url": null
+    },
+    {
+      "as_of": "29 Dec (latest published; BNM posts MYOR the next business day)",
+      "chg_bp": 0,
+      "key": "myor",
+      "label": "MYOR (overnight)",
+      "level": 2.75,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/myor_daily.csv"
+    },
+    {
+      "as_of": "30 Dec close, vs 3.36% on 29 Dec",
+      "chg_bp": 0,
+      "key": "mgs3",
+      "label": "MGS 3Y",
+      "level": 3.36,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "No 30 Dec close; last 3.56% on 29 Dec",
+      "chg_bp": null,
+      "key": "mgs5",
+      "label": "MGS 5Y",
+      "level": null,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "30 Dec close, vs 3.87% on 29 Dec",
+      "chg_bp": 0,
+      "key": "mgs10",
+      "label": "MGS 10Y",
+      "level": 3.87,
+      "source": "BNM",
+      "unit": "%",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "as_of": "Wed 30 Dec par yield curve, vs 4.85% on Tue 29 Dec",
+      "chg_bp": -2,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.83,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Wed 30 Dec par yield curve, vs 5.07% on Tue 29 Dec",
+      "chg_bp": -1,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 5.06,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "30 Dec MGS close less 30 Dec UST par yield, vs -120bp on 29 Dec",
+      "chg_bp": 1,
+      "key": "spread_bp",
+      "label": "MGS–UST 10Y spread",
+      "level": -119,
+      "source": "Desk calc",
+      "unit": "bp",
+      "url": null
+    }
+  ],
+  "sections": [
+    {
+      "headline": "Fed minutes point to more hikes, but Treasury yields barely moved and MGS 10Y was flat.",
+      "key": "rates_ringgit",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "Reuters (via CNA)",
+          "text": "A solid majority of Fed policymakers saw the need for further rate hikes in 2027, and the dollar traded at a 22-month high against the euro.",
+          "url": "https://www.channelnewsasia.com/business/dollar-holds-gains-after-fed-meeting-minutes-6743421"
+        },
+        {
+          "kind": "reported",
+          "source": "US Treasury",
+          "text": "The US 10-year yield ended 1 basis point lower at 5.06% and the 2-year 2 basis points lower at 4.83%.",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "Quiet yields suggest much of the hawkish message was already priced; the bigger pressure on the ringgit remains the level of the US rate gap, with MGS 10Y at 3.87% and the spread at -119bp.",
+          "url": null
+        }
+      ],
+      "title": "Fed & BNM",
+      "trigger": "FOMC minutes released"
+    },
+    {
+      "headline": "Umno pushed its Cabinet decision to 9 January, and the government moved to steady nerves over cyber incidents.",
+      "key": "policy",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "CNA",
+          "text": "Umno will decide on 9 January whether its ministers and deputy ministers stay in the Cabinet, despite Anwar's 31 December deadline.",
+          "url": "https://www.channelnewsasia.com/asia/umno-zahid-hamidi-anwar-cabinet-reshuffle-malaysia-6742451"
+        },
+        {
+          "kind": "reported",
+          "source": "Bernama",
+          "text": "Finance Minister Johan Mahmood Merican said the capital market continues to operate in an orderly manner, with no systemic disruption to trading systems or market infrastructure despite heightened cyber activity.",
+          "url": "https://www.bernama.com/en/news.php?id=2653366"
+        },
+        {
+          "kind": "reported",
+          "source": "The Star",
+          "text": "EPF will raise the threshold for its withdrawal facility from RM1.1 million to RM1.2 million next year, and to RM1.3 million in 2028.",
+          "url": "https://www.thestar.com.my/news/nation/2026/12/30/epf-withdrawal-facility-threshold-to-rise-to-rm12mil-in-2027"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "The political question is not closed: it now runs to 9 January, so headline risk for the ringgit and Bursa carries into the new year.",
+          "url": null
+        }
+      ],
+      "title": "Policy & budget",
+      "trigger": "Umno decision deferred; official statement on market cyber incidents"
+    },
+    {
+      "headline": "AI doubts hit chip and US tech shares again, even as SK Hynix lines up heavy equipment spending.",
+      "key": "chips_dc",
+      "points": [
+        {
+          "kind": "reported",
+          "source": "Bloomberg (via FMT)",
+          "text": "Samsung shares fell more than 2% and SK Hynix more than 3% in Wednesday trade, the last trading day of the year in Seoul.",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/30/samsung-shares-poised-for-worst-quarter-in-26-years-on-ai-doubts"
+        },
+        {
+          "kind": "reported",
+          "source": "Bloomberg (via The Business Times)",
+          "text": "SK Hynix will spend about US$7 billion on ASML lithography equipment as it expands output.",
+          "url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/sk-hynix-plans-spend-us7-billion-asml-chipmaking-gear"
+        },
+        {
+          "kind": "inference",
+          "source": "Desk inference",
+          "text": "For Bursa technology names, share prices are reacting to doubts about AI while chipmakers' spending plans are still going ahead; watch both, not one day's move.",
+          "url": null
+        }
+      ],
+      "title": "Chips & data centres",
+      "trigger": "SK Hynix down more than 3% on Wednesday; US$7 billion AI chip equipment plan"
+    }
+  ],
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "31 Dec, 06:07",
+      "title": "Stoxx 600 extends its winning run",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europe-shares-poised-strongest-monthly-gain-april"
+    },
+    {
+      "outlet": "FMT",
+      "time_myt": "31 Dec, 06:06",
+      "title": "Fed minutes: inflation progress seen as stalled",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/31/most-fed-policymakers-see-progress-on-us-inflation-as-stalled"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "31 Dec, 05:54",
+      "title": "Wall Street drops as AI doubts grow",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-drop-ai-uncertainty-mounts"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "31 Dec, 00:41",
+      "title": "Umno defers Cabinet decision to 9 January",
+      "url": "https://www.channelnewsasia.com/asia/umno-zahid-hamidi-anwar-cabinet-reshuffle-malaysia-6742451"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "30 Dec, 23:18",
+      "title": "S&P 500 and Nasdaq open higher",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/sp-500-nasdaq-open-higher-ai-stocks-recover-fed-minutes"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "30 Dec, 23:14",
+      "title": "Dollar holds gains after Fed minutes",
+      "url": "https://www.channelnewsasia.com/business/dollar-holds-gains-after-fed-meeting-minutes-6743421"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "30 Dec, 21:41",
+      "title": "Palm oil futures end mostly higher",
+      "url": "https://www.bernama.com/en/market/news.php?id=2653406"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "30 Dec, 20:07",
+      "title": "SK Hynix equipment spending plan",
+      "url": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/sk-hynix-plans-spend-us7-billion-asml-chipmaking-gear"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "30 Dec, 19:32",
+      "title": "Capital market orderly despite cyber incidents",
+      "url": "https://www.bernama.com/en/news.php?id=2653366"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "30 Dec, 18:42",
+      "title": "Ringgit mostly higher, lower against US dollar",
+      "url": "https://www.bernama.com/en/market/news.php?id=2653345"
+    },
+    {
+      "outlet": "The Star",
+      "time_myt": "30 Dec, 18:12",
+      "title": "EPF withdrawal threshold to rise",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/30/epf-withdrawal-facility-threshold-to-rise-to-rm12mil-in-2027"
+    },
+    {
+      "outlet": "Bernama",
+      "time_myt": "30 Dec, 18:09",
+      "title": "Bursa rises a sixth day",
+      "url": "https://www.bernama.com/en/market/news.php?id=2653313"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "30 Dec, 18:04",
+      "title": "Nikkei ends 2026 up as yen and JGBs fall",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/japans-nikkei-completes-20-annual-surge-yen-jgbs-tumble"
+    },
+    {
+      "outlet": "FMT",
+      "time_myt": "30 Dec, 11:49",
+      "title": "Samsung heads for worst quarter in 26 years",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/30/samsung-shares-poised-for-worst-quarter-in-26-years-on-ai-doubts"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "30 Dec, 10:01",
+      "title": "Oil falls as US stockpiles rise",
+      "url": "https://www.channelnewsasia.com/business/oil-down-3-us-inventories-rise-prices-still-up-sharply-year-6742266"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "30 Dec",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "30 Dec",
+      "title": "Ringgit exchange rates, 5pm middle",
+      "url": "https://www.bnm.gov.my/exchange-rates"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "30 Dec",
+      "title": "Benchmark MGS yields",
+      "url": "https://data.bnm.gov.my/dataset/benchmark_yields_daily.csv"
+    },
+    {
+      "outlet": "BNM",
+      "time_myt": "29 Dec",
+      "title": "Overnight rate (MYOR) data",
+      "url": "https://data.bnm.gov.my/dataset/myor_daily.csv"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "27 Dec, 16:58",
+      "title": "Fed minutes and jobless claims week ahead",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027"
+    },
+    {
+      "outlet": "National Bureau of Statistics of China",
+      "time_myt": "Scheduled",
+      "title": "2026 release calendar",
+      "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
+    },
+    {
+      "outlet": "ISM",
+      "time_myt": "Scheduled",
+      "title": "Report release schedule",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/"
+    }
+  ],
+  "v": 1
+}

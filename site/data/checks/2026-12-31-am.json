@@ -1,0 +1,103 @@
+{
+  "checked_at": "2026-12-31T06:58:18+08:00",
+  "date": "2026-12-31",
+  "docs": [
+    {
+      "doc": "editions/2026-12-31",
+      "errors": 0,
+      "items": 42,
+      "part": "main",
+      "published_at": "2026-12-31T06:57:00+08:00",
+      "status": "clean",
+      "unverifiable": 1,
+      "verified": 37,
+      "warnings": 0
+    },
+    {
+      "doc": "closes/2026-12-30",
+      "errors": 0,
+      "items": 17,
+      "part": "main",
+      "published_at": null,
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 17,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/us-2026-12-31",
+      "errors": 0,
+      "items": 18,
+      "part": "main",
+      "published_at": "2026-12-31T06:52:00+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 17,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/sg-2026-12-31",
+      "errors": 0,
+      "items": 8,
+      "part": "main",
+      "published_at": "2026-12-31T06:52:00+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 8,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/eu-2026-12-31",
+      "errors": 0,
+      "items": 10,
+      "part": "main",
+      "published_at": "2026-12-31T06:52:00+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 10,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/gl-2026-12-31",
+      "errors": 0,
+      "items": 18,
+      "part": "main",
+      "published_at": "2026-12-31T06:52:00+08:00",
+      "status": "flagged",
+      "unverifiable": 1,
+      "verified": 16,
+      "warnings": 1
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/europe-shares-poised-strongest-monthly-gain-april",
+      "detail": "Europe's smaller technology share is a reported fact, but no reported line in the Global read covers it. It is correct: the Reuters story on The Business Times, linked elsewhere in this read, says the Stoxx 600 has relatively limited tech exposure.",
+      "doc": "reads/gl-2026-12-31",
+      "item": "The AI worry is hitting the US harder than Europe, which has less technology in its main index.",
+      "part": "main",
+      "problem": "inference_mislabelled",
+      "severity": "warning",
+      "where": "developments[2]"
+    }
+  ],
+  "run": "am",
+  "summary": "105 of 107 sourced items match their sources and no errors were found; the gold price, shown in two reads, comes from a live feed with no page to check, and one wording point is noted in the Global read.",
+  "unverifiable": [
+    {
+      "doc": "editions/2026-12-31",
+      "item": "Gold (US$/oz) 3525.82",
+      "part": "main",
+      "reason": "live data feed, no page to check",
+      "where": "markets[4]"
+    },
+    {
+      "doc": "reads/gl-2026-12-31",
+      "item": "Gold (US$/oz) 3525.82",
+      "part": "main",
+      "reason": "live data feed, no page to check",
+      "where": "numbers[6]"
+    }
+  ],
+  "v": 1
+}

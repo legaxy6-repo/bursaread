@@ -1,0 +1,119 @@
+{
+  "area": "sg",
+  "calendar": [],
+  "corrections": [],
+  "covers": "SGX Wed 30 Dec close; SORA latest is for Tue 29 Dec",
+  "date": "2026-12-31",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "status": "building",
+      "text": "Police said the personal information of more than 200 people was accessed after two of their e-services were hit, blaming a system vendor's misconfiguration.",
+      "title": "Cyberattack wave",
+      "url": "https://www.channelnewsasia.com/singapore/spf-e-services-cybersecurity-incident-personal-information-6743491"
+    }
+  ],
+  "for_malaysia": "Both bank stories touch Bursa-listed lenders: the Maybank hack and the CIMB fine are reputation and compliance-cost questions rather than market-wide ones, and cyber spending is a theme for the whole banking sector.",
+  "gaps": [],
+  "headline": "The STI slipped 0.6% with all three local banks lower, while authorities explained how the Maybank Singapore hack happened.",
+  "numbers": [
+    {
+      "as_of": "Wed 30 Dec close",
+      "chg": -31.51,
+      "key": "sti",
+      "label": "Straits Times Index",
+      "level": 4858.02,
+      "pct": -0.6,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-fall-sti-down-0-6-uncertainty-follows-us-strike-cuba"
+    },
+    {
+      "as_of": "Worked out from ECB reference rates, Wed 30 Dec (EUR/SGD 1.3800 ÷ EUR/USD 1.0597)",
+      "chg": 0.002,
+      "key": "usdsgd",
+      "label": "USD/SGD",
+      "level": 1.3023,
+      "pct": 0.15,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Rate for Tue 29 Dec, published Wed 30 Dec, vs 1.9660% for Mon 28 Dec",
+      "chg_bp": 9,
+      "key": "sora",
+      "label": "SORA",
+      "level": 2.0554,
+      "source": "MAS",
+      "unit": "%",
+      "url": "https://eservices.mas.gov.sg/statistics/dir/DomesticInterestRates.aspx"
+    }
+  ],
+  "numbers_note": "Nothing passed the desk's filter on shares or the currency; the STI gave back about half of Tuesday's 1.3% jump.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The Straits Times Index fell 0.6% to 4,858.02, with DBS down 0.7%, OCBC 1.2% and UOB 0.8%; Seatrium led gainers, up 9.8%.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-fall-sti-down-0-6-uncertainty-follows-us-strike-cuba"
+    },
+    {
+      "kind": "reported",
+      "source": "CNA",
+      "text": "MAS and the Cyber Security Agency said weaknesses in the authentication process of Maybank Singapore's internet banking app let an attacker make unauthorised transfers; the bank has since addressed them.",
+      "url": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "MAS fined the Singapore branch of CIMB S$2.2 million for anti-money-laundering breaches between November 2019 and March 2023, part of S$5.5 million in penalties on three firms.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/mas-fines-cimb-cgsi-raffles-family-office-regulatory-breaches-penalties-total-s5-5-million"
+    },
+    {
+      "kind": "reported",
+      "source": "MAS",
+      "text": "SORA, the overnight rate, was 2.0554% for Tuesday 29 December, up from 1.9660% for Monday 28 December.",
+      "url": "https://eservices.mas.gov.sg/statistics/dir/DomesticInterestRates.aspx"
+    }
+  ],
+  "published_at": "2026-12-31T06:52:00+08:00",
+  "sources": [
+    {
+      "outlet": "CNA",
+      "time_myt": "Wed 30 Dec, 23:57",
+      "title": "Police e-services breach",
+      "url": "https://www.channelnewsasia.com/singapore/spf-e-services-cybersecurity-incident-personal-information-6743491"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Wed 30 Dec, 23:25",
+      "title": "How the Maybank Singapore hack happened",
+      "url": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Wed 30 Dec, 23:01",
+      "title": "MAS fines CIMB and two other firms",
+      "url": "https://www.businesstimes.com.sg/companies-markets/mas-fines-cimb-cgsi-raffles-family-office-regulatory-breaches-penalties-total-s5-5-million"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Wed 30 Dec, 18:20",
+      "title": "STI falls 0.6%",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-fall-sti-down-0-6-uncertainty-follows-us-strike-cuba"
+    },
+    {
+      "outlet": "MAS",
+      "time_myt": "Wed 30 Dec",
+      "title": "Domestic interest rates, SORA",
+      "url": "https://eservices.mas.gov.sg/statistics/dir/DomesticInterestRates.aspx"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Wed 30 Dec",
+      "title": "Euro reference rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    }
+  ],
+  "v": 1
+}

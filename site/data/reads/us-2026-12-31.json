@@ -1,0 +1,227 @@
+{
+  "area": "us",
+  "calendar": [
+    {
+      "event": "US weekly jobless claims",
+      "region": "US",
+      "source": "AP (via The Business Times)",
+      "time_myt": "Thu 31 Dec, 21:30",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027",
+      "why": "A jump in layoffs would cut against the case for another quick hike."
+    },
+    {
+      "event": "ISM manufacturing survey (December)",
+      "region": "US",
+      "source": "ISM",
+      "time_myt": "Mon 4 Jan, 23:00",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/",
+      "why": "Strong activity or rising prices would back a January hike."
+    },
+    {
+      "event": "ISM services survey (December)",
+      "region": "US",
+      "source": "ISM",
+      "time_myt": "Wed 6 Jan, 23:00",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/",
+      "why": "A sharp slowdown in services would weaken the case for faster hikes."
+    }
+  ],
+  "corrections": [],
+  "covers": "NYSE Wed 30 Dec close",
+  "date": "2026-12-31",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "AFP (via FMT)",
+      "status": "building",
+      "text": "Beyond the minutes, the Fed's own projections released with the December decision signalled at least two more hikes in 2027.",
+      "title": "Fed rate path",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/31/most-fed-policymakers-see-progress-on-us-inflation-as-stalled"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via FMT)",
+      "status": "building",
+      "text": "Anthropic detected and foiled break-in attempts similar to those Google disclosed, a person familiar with the matter said, and cybersecurity shares such as CrowdStrike and Palo Alto Networks rose.",
+      "title": "AI security scare",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/31/stocks-drop-as-ai-uncertainty-mounts"
+    },
+    {
+      "kind": "inference",
+      "source": "Desk inference",
+      "status": "fading",
+      "text": "No new step on the chip law stood out in this session; it remains a background worry for chip stocks rather than a fresh driver.",
+      "title": "US chip curbs on China",
+      "url": null
+    }
+  ],
+  "for_malaysia": "The channels are rates, sentiment and commodities: a Fed leaning to more hikes and a firm dollar keep pressure on the ringgit and MGS, AI doubts matter for Bursa technology names, and cheaper oil trims a support for Malaysia's energy earnings.",
+  "gaps": [],
+  "headline": "US stocks fell for a third day on AI doubts as investors digested hawkish Fed minutes, and oil dropped about 3%.",
+  "numbers": [
+    {
+      "as_of": "Wed 30 Dec close",
+      "chg": -61.96,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7331.44,
+      "pct": -0.8,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-drop-ai-uncertainty-mounts"
+    },
+    {
+      "as_of": "Wed 30 Dec close",
+      "chg": -206.51,
+      "key": "nasdaq",
+      "label": "Nasdaq",
+      "level": 24729.82,
+      "pct": -0.8,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-drop-ai-uncertainty-mounts"
+    },
+    {
+      "as_of": "Wed 30 Dec close",
+      "chg": -493.43,
+      "key": "dow",
+      "label": "Dow",
+      "level": 49962.51,
+      "pct": -1,
+      "source": "Reuters (via The Business Times)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-drop-ai-uncertainty-mounts"
+    },
+    {
+      "as_of": "Wed 30 Dec par yield curve, vs 4.85% on Tue 29 Dec",
+      "chg_bp": -2,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.83,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Wed 30 Dec par yield curve, vs 5.07% on Tue 29 Dec",
+      "chg_bp": -1,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 5.06,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Wed 30 Dec, after Fed minutes, intraday",
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 106.92,
+      "pct": 0.13,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/dollar-holds-gains-after-fed-meeting-minutes-6743421"
+    },
+    {
+      "as_of": "Target range 4 to 4-1/4% since the 25bp hike on 9 Dec",
+      "chg_bp": 25,
+      "key": "fedfunds",
+      "label": "Fed funds target, upper bound",
+      "level": 4.25,
+      "source": "Federal Reserve",
+      "unit": "%",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "as_of": "Wed 30 Dec settlement",
+      "chg": -2.57,
+      "key": "wti",
+      "label": "WTI (US$/bbl)",
+      "level": 76.36,
+      "pct": -3.26,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/oil-down-3-us-inventories-rise-prices-still-up-sharply-year-6742266"
+    }
+  ],
+  "numbers_note": "WTI's 3% drop passed the desk's filter and the Dow's fall was right at about 1%; yields barely moved, so the stock slide was more about AI doubts than rates.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Business Times)",
+      "text": "The Dow fell 1% to 49,962.51 and the S&P 500 and Nasdaq each lost 0.8%, as doubts about the AI trade grew after a report that SpaceX engineers covertly used Anthropic's models and investors digested the Fed minutes.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-drop-ai-uncertainty-mounts"
+    },
+    {
+      "kind": "reported",
+      "source": "AFP (via FMT)",
+      "text": "Minutes of the 8-9 December meeting show the Fed's 25bp hike was unanimous, and most participants judged that progress in getting long-term inflation down to 2% had \"stalled\".",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/31/most-fed-policymakers-see-progress-on-us-inflation-as-stalled"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "WTI settled 3.26% lower at US$76.36 and Brent 2.62% lower at US$87.03 as an unexpected rise in US crude stocks offset fresh Houthi strikes in Saudi Arabia and the US attack on Cuba.",
+      "url": "https://www.channelnewsasia.com/business/oil-down-3-us-inventories-rise-prices-still-up-sharply-year-6742266"
+    },
+    {
+      "kind": "reported",
+      "source": "US Treasury",
+      "text": "Treasury yields edged down: the 10-year ended 1 basis point lower at 5.06% and the 2-year 2 basis points lower at 4.83%.",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    }
+  ],
+  "published_at": "2026-12-31T06:52:00+08:00",
+  "sources": [
+    {
+      "outlet": "FMT",
+      "time_myt": "Thu 31 Dec, 06:06",
+      "title": "Fed minutes show inflation progress seen as stalled",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/31/most-fed-policymakers-see-progress-on-us-inflation-as-stalled"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 31 Dec, 05:54",
+      "title": "Wall Street drops as AI doubts grow",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-stocks-drop-ai-uncertainty-mounts"
+    },
+    {
+      "outlet": "FMT",
+      "time_myt": "Thu 31 Dec, 05:43",
+      "title": "US stocks fall on AI uncertainty",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/31/stocks-drop-as-ai-uncertainty-mounts"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Thu 31 Dec",
+      "title": "Dollar holds gains after Fed minutes",
+      "url": "https://www.channelnewsasia.com/business/dollar-holds-gains-after-fed-meeting-minutes-6743421"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Thu 31 Dec",
+      "title": "Oil falls as US stockpiles rise",
+      "url": "https://www.channelnewsasia.com/business/oil-down-3-us-inventories-rise-prices-still-up-sharply-year-6742266"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Wed 30 Dec",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Sun 27 Dec, 16:58",
+      "title": "Week ahead for Wall Street",
+      "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "Wed 9 Dec",
+      "title": "FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "outlet": "ISM",
+      "time_myt": "",
+      "title": "Report release schedule",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/"
+    }
+  ],
+  "v": 1
+}
