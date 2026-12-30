@@ -234,5 +234,123 @@
       "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
     }
   ],
+  "us_open": {
+    "as_of": "09:30 ET open / 22:30 MYT; first 15 minutes' direction not confirmed",
+    "board": [
+      {
+        "as_of": "09:30 ET open, intraday",
+        "chg": 3.9,
+        "key": "sp500",
+        "label": "S&P 500",
+        "level": 7397.32,
+        "pct": 0.05,
+        "source": "Reuters (via Devdiscourse)",
+        "url": "https://www.devdiscourse.com/article/international/4027144-us-stocks-snapshot-sp-500-nasdaq-open-higher-as-ai-stocks-recover-before-fed-minutes"
+      },
+      {
+        "as_of": "09:30 ET open, intraday",
+        "chg": 36.7,
+        "key": "nasdaq",
+        "label": "Nasdaq",
+        "level": 24973.02,
+        "pct": 0.15,
+        "source": "Reuters (via Devdiscourse)",
+        "url": "https://www.devdiscourse.com/article/international/4027144-us-stocks-snapshot-sp-500-nasdaq-open-higher-as-ai-stocks-recover-before-fed-minutes"
+      },
+      {
+        "as_of": "09:30 ET open, intraday",
+        "chg": -7.3,
+        "key": "dow",
+        "label": "Dow",
+        "level": 50448.66,
+        "pct": -0.01,
+        "source": "Reuters (via Devdiscourse)",
+        "url": "https://www.devdiscourse.com/article/international/4027144-us-stocks-snapshot-sp-500-nasdaq-open-higher-as-ai-stocks-recover-before-fed-minutes"
+      },
+      {
+        "as_of": "Wed early trade, pre-market, intraday",
+        "chg_bp": null,
+        "key": "ust10",
+        "label": "UST 10Y",
+        "level": 5.085,
+        "source": "AP (via CP24)",
+        "unit": "%",
+        "url": "https://www.cp24.com/news/money/2026/12/30/world-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-street-lower/"
+      },
+      {
+        "as_of": "about 07:49 ET pre-market, intraday",
+        "chg": null,
+        "key": "dxy",
+        "label": "Dollar index (DXY)",
+        "level": 106.92,
+        "pct": 0.13,
+        "source": "Reuters (via The Business Times)",
+        "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/stronger-dollar-hovers-near-22-month-high-ahead-fed-minutes-while-yen-firms"
+      },
+      {
+        "as_of": "08:27 ET pre-market, intraday (AP quotes US$85.16, down 2.3%)",
+        "chg": -1.94,
+        "key": "brent",
+        "label": "Brent (US$/bbl)",
+        "level": 87.43,
+        "pct": -2.2,
+        "source": "Reuters (via CNA)",
+        "url": "https://www.channelnewsasia.com/business/oil-falls-more-2-rising-us-inventories-6742266"
+      },
+      {
+        "as_of": "09:47 ET spot, intraday",
+        "chg": null,
+        "key": "gold",
+        "label": "Gold (US$/oz)",
+        "level": 3549.28,
+        "pct": null,
+        "source": "Alpha Vantage",
+        "url": null
+      }
+    ],
+    "drivers": [
+      {
+        "kind": "reported",
+        "source": "Reuters (via Devdiscourse)",
+        "text": "Flat open: the S&P 500 rose 0.05% to 7,397.32, the Nasdaq 0.15% to 24,973.02 and the Dow slipped 0.01% to 50,448.66. The AI trade regained footing, but doubts over its sustainability and geopolitical tensions kept investors cautious before the Fed minutes.",
+        "url": "https://www.devdiscourse.com/article/international/4027144-us-stocks-snapshot-sp-500-nasdaq-open-higher-as-ai-stocks-recover-before-fed-minutes"
+      },
+      {
+        "kind": "reported",
+        "source": "AP (via CP24)",
+        "text": "Before the bell, tech stocks were recovering after two days of selling: Nasdaq futures were up 0.6% and S&P 500 futures 0.2%, in low-volume trade.",
+        "url": "https://www.cp24.com/news/money/2026/12/30/world-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-street-lower/"
+      },
+      {
+        "kind": "reported",
+        "source": "AP (via CP24)",
+        "text": "Longer-term yields rose early, with the 10-year Treasury at 5.085% and the 30-year at 5.475% ahead of minutes from the meeting where the Fed raised rates.",
+        "url": "https://www.cp24.com/news/money/2026/12/30/world-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-street-lower/"
+      },
+      {
+        "kind": "reported",
+        "source": "Reuters (via CNA)",
+        "text": "Oil fell, with Brent down 2.2% at US$87.43 by 13:27 GMT, as an unexpected rise in US crude stocks reported by industry sources offset fresh Houthi strikes in Saudi Arabia and the US attack on Cuba.",
+        "url": "https://www.channelnewsasia.com/business/oil-falls-more-2-rising-us-inventories-6742266"
+      }
+    ],
+    "for_tomorrow": "Desk view: a flat open is noise and gives Asia and Bursa little lead; the Fed minutes at 03:00 MYT are more likely to set the tone. A 10-year yield above 5% and a firm dollar, if they hold, keep pressure on the ringgit.",
+    "published_at": "2026-12-30T22:52:00+08:00",
+    "setup": "US stocks opened almost flat, with the Nasdaq slightly ahead as AI shares steadied, but doubts about the AI trade, geopolitical tensions and the coming Fed minutes kept investors cautious.",
+    "watch": [
+      {
+        "event": "FOMC minutes",
+        "region": "US",
+        "time_myt": "Thu 31 Dec, 03:00",
+        "why": "Broad support for more hikes would lift yields and the dollar and could turn the flat open lower; signs of division or worry about over-tightening would support stocks."
+      },
+      {
+        "event": "US weekly jobless claims",
+        "region": "US",
+        "time_myt": "Thu 31 Dec, 21:30",
+        "why": "Falls after this session closes; low layoffs would keep the case for another hike, a jump would weaken it."
+      }
+    ]
+  },
   "v": 1
 }
