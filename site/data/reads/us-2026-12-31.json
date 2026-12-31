@@ -223,5 +223,107 @@
       "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/"
     }
   ],
+  "us_open": {
+    "as_of": "about 10:00 ET / 23:00 MYT (early trade)",
+    "board": [
+      {
+        "as_of": "early trade, intraday",
+        "key": "sp500",
+        "label": "S&P 500",
+        "level": null,
+        "pct": -0.3,
+        "source": "AP (via AOL)",
+        "url": "https://www.aol.com/articles/tokyo-other-asian-markets-closed-021045000.html"
+      },
+      {
+        "as_of": "early trade, intraday",
+        "key": "nasdaq",
+        "label": "Nasdaq",
+        "level": null,
+        "pct": -0.4,
+        "source": "AP (via AOL)",
+        "url": "https://www.aol.com/articles/tokyo-other-asian-markets-closed-021045000.html"
+      },
+      {
+        "as_of": "early trade, intraday",
+        "chg": -217,
+        "key": "dow",
+        "label": "Dow",
+        "level": null,
+        "pct": -0.4,
+        "source": "AP (via AOL)",
+        "url": "https://www.aol.com/articles/tokyo-other-asian-markets-closed-021045000.html"
+      },
+      {
+        "as_of": "about 09:36 ET, intraday",
+        "key": "dxy",
+        "label": "Dollar index (DXY)",
+        "level": 107.1,
+        "pct": 0.11,
+        "source": "Reuters (via CNA)",
+        "url": "https://www.channelnewsasia.com/business/dollar-heads-best-year-2015-6744981"
+      },
+      {
+        "as_of": "Thu 31 Dec, early US trade, intraday",
+        "key": "brent",
+        "label": "Brent (US$/bbl)",
+        "level": 89.21,
+        "pct": 5.8,
+        "source": "AP (via AOL)",
+        "url": "https://www.aol.com/articles/tokyo-other-asian-markets-closed-021045000.html"
+      },
+      {
+        "as_of": "09:47 ET spot, intraday",
+        "key": "gold",
+        "label": "Gold (US$/oz)",
+        "level": 3585.27,
+        "source": "Alpha Vantage",
+        "url": null
+      }
+    ],
+    "drivers": [
+      {
+        "kind": "reported",
+        "source": "Reuters (via The Edge)",
+        "text": "Before the bell, a report that President Trump was weighing a fresh round of attacks on Iran sent Brent crude futures up 6% to over US$89 a barrel and dented risk appetite, while US stock index futures inched lower.",
+        "url": "https://theedgemalaysia.com/node/831644"
+      },
+      {
+        "kind": "reported",
+        "source": "AP (via AOL)",
+        "text": "In early trade the S&P 500 was 0.3% lower, the Dow down 217 points (0.4%) and the Nasdaq 0.4% lower, a fourth straight day of losses; Treasury yields rose.",
+        "url": "https://www.aol.com/articles/tokyo-other-asian-markets-closed-021045000.html"
+      },
+      {
+        "kind": "reported",
+        "source": "Reuters (via The Edge)",
+        "text": "Weekly jobless claims rose 6,000 to 188,000 (economists polled by Reuters expected 190,000), but cyberattacks on several states' unemployment insurance systems have muddled the picture.",
+        "url": "https://theedgemalaysia.com/node/831658"
+      },
+      {
+        "kind": "reported",
+        "source": "Reuters (via CNA)",
+        "text": "The rate backdrop stays hawkish: Wednesday's Fed minutes showed a solid majority of policymakers saw the need for further hikes in 2027.",
+        "url": "https://www.channelnewsasia.com/business/dollar-heads-best-year-2015-6744981"
+      }
+    ],
+    "for_tomorrow": "Bursa is shut on Fri 1 Jan for New Year's Day, so the next test is Mon 4 Jan: if oil holds this jump and US yields stay up, expect a cautious Asian open and pressure on the ringgit, with dearer crude only a partial cushion for Malaysia. One thin year-end open on an unconfirmed strike report could easily be stale by then.",
+    "gaps": [
+      "Opening index levels not confirmed",
+      "Whether the first 15 minutes extended or faded the lower open is not confirmed",
+      "Early US 10-year Treasury yield not confirmed",
+      "Gold's change from the prior close not confirmed"
+    ],
+    "published_at": "2026-12-31T23:08:00+08:00",
+    "setup": "US stocks opened lower for a fourth day, with the S&P 500 down 0.3% in early trade, as a report that Trump is weighing new strikes on Iran sent oil surging.",
+    "watch": [
+      {
+        "event": "ISM manufacturing survey (December)",
+        "region": "US",
+        "time_myt": "Mon 4 Jan, 23:00",
+        "why": "Strong activity or rising prices would back the hike worry behind higher yields; a soft, cooler reading would ease it."
+      }
+    ]
+  },
   "v": 1
 }
