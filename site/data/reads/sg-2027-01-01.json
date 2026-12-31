@@ -1,0 +1,134 @@
+{
+  "area": "sg",
+  "calendar": [
+    {
+      "event": "Singapore advance GDP estimate, Q4 and full-year 2026",
+      "region": "SG",
+      "source": "SingStat",
+      "time_myt": "Mon 4 Jan, 08:00",
+      "url": "https://www.singstat.gov.sg/news/release-of-advance-gdp-estimates-4q2026",
+      "why": "A figure well off the roughly 6% full-year forecast would change the growth story."
+    }
+  ],
+  "corrections": [],
+  "covers": "SGX Thu 31 Dec half-day close; SORA latest is for Wed 30 Dec",
+  "date": "2027-01-01",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "status": "building",
+      "text": "On Wednesday the Association of Banks in Singapore said banks will compensate customers for losses from breaches of their own or their service providers' cyber defences.",
+      "title": "Cyberattack fallout",
+      "url": "https://www.straitstimes.com/business/singapore-banks-to-compensate-customers-for-losses-arising-from-cyber-security-breaches-abs"
+    }
+  ],
+  "for_malaysia": "The trade and sentiment channels matter most: Monday's Singapore GDP estimate is an early read on a major trading partner, and the banks' cyber compensation pledge sets a marker Malaysian lenders may be compared against.",
+  "gaps": [],
+  "headline": "A quiet half-day: the STI slipped 0.2% to end 2026 at 4,846.56, up 4.3% on the year.",
+  "numbers": [
+    {
+      "as_of": "Thu 31 Dec close (half-day)",
+      "chg": -11.46,
+      "key": "sti",
+      "label": "Straits Times Index",
+      "level": 4846.56,
+      "pct": -0.2,
+      "source": "The Business Times",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-drop-new-year-break-sti-down-0-2"
+    },
+    {
+      "as_of": "Worked out from ECB reference rates, Thu 31 Dec (EUR/SGD 1.3794 ÷ EUR/USD 1.0585)",
+      "chg": 0.0009,
+      "key": "usdsgd",
+      "label": "USD/SGD",
+      "level": 1.3032,
+      "pct": 0.07,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Rate for Wed 30 Dec, published Thu 31 Dec, vs 2.0554% for Tue 29 Dec",
+      "chg_bp": 4,
+      "key": "sora",
+      "label": "SORA",
+      "level": 2.0935,
+      "source": "MAS",
+      "unit": "%",
+      "url": "https://eservices.mas.gov.sg/statistics/dir/DomesticInterestRates.aspx"
+    }
+  ],
+  "numbers_note": "Nothing passed the desk's filter on shares or the currency; treat the day's dip as noise.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "The Straits Times Index lost 0.2% to 4,846.56 in a half-day session, with DBS down 0.1%, UOB down 0.4% and OCBC up 0.1%.",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-drop-new-year-break-sti-down-0-2"
+    },
+    {
+      "kind": "reported",
+      "source": "The Straits Times",
+      "text": "The index finished 2026 4.3% higher, well off its 4 September record of 5,828.50; analysts told The Straits Times the first half of 2027 will likely stay choppy.",
+      "url": "https://www.straitstimes.com/business/singapore-stocks-face-choppy-start-to-2027-after-roller-coaster-ride-in-2026"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "text": "Prime Minister Lawrence Wong said growth was 5% or more a year from 2024 to 2026, but Singapore should not expect to sustain that pace indefinitely.",
+      "url": "https://www.businesstimes.com.sg/singapore/singapores-economy-has-performed-better-expected-pace-may-not-continue-indefinitely-pm-wong"
+    },
+    {
+      "kind": "reported",
+      "source": "MAS",
+      "text": "SORA, the overnight rate, was 2.0935% for Wednesday 30 December, up from 2.0554% for Tuesday.",
+      "url": "https://eservices.mas.gov.sg/statistics/dir/DomesticInterestRates.aspx"
+    }
+  ],
+  "published_at": "2027-01-01T06:52:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 31 Dec, 18:00",
+      "title": "PM Wong's New Year message",
+      "url": "https://www.businesstimes.com.sg/singapore/singapores-economy-has-performed-better-expected-pace-may-not-continue-indefinitely-pm-wong"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 31 Dec, 13:55",
+      "title": "STI's last session of 2026",
+      "url": "https://www.businesstimes.com.sg/companies-markets/singapore-shares-drop-new-year-break-sti-down-0-2"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Thu 31 Dec, 12:45",
+      "title": "Outlook for Singapore stocks",
+      "url": "https://www.straitstimes.com/business/singapore-stocks-face-choppy-start-to-2027-after-roller-coaster-ride-in-2026"
+    },
+    {
+      "outlet": "MAS",
+      "time_myt": "Thu 31 Dec",
+      "title": "Domestic interest rates, SORA",
+      "url": "https://eservices.mas.gov.sg/statistics/dir/DomesticInterestRates.aspx"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Thu 31 Dec",
+      "title": "Euro reference rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Wed 30 Dec, 15:17",
+      "title": "Banks to compensate cyber losses",
+      "url": "https://www.straitstimes.com/business/singapore-banks-to-compensate-customers-for-losses-arising-from-cyber-security-breaches-abs"
+    },
+    {
+      "outlet": "SingStat",
+      "time_myt": "Mon 28 Dec",
+      "title": "Advance GDP release date",
+      "url": "https://www.singstat.gov.sg/news/release-of-advance-gdp-estimates-4q2026"
+    }
+  ],
+  "v": 1
+}

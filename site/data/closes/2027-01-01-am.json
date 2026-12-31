@@ -1,0 +1,128 @@
+{
+  "checked_at": "2027-01-01T06:55:00+08:00",
+  "date": "2027-01-01",
+  "docs": [
+    {
+      "doc": "editions/2027-01-01",
+      "errors": 0,
+      "items": 0,
+      "part": "main",
+      "published_at": null,
+      "status": "missing",
+      "unverifiable": 0,
+      "verified": 0,
+      "warnings": 0
+    },
+    {
+      "doc": "closes/2026-12-31",
+      "errors": 0,
+      "items": 0,
+      "part": "main",
+      "published_at": null,
+      "status": "missing",
+      "unverifiable": 0,
+      "verified": 0,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/us-2027-01-01",
+      "errors": 0,
+      "items": 19,
+      "part": "main",
+      "published_at": "2027-01-01T06:52:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 17,
+      "warnings": 2
+    },
+    {
+      "doc": "reads/sg-2027-01-01",
+      "errors": 0,
+      "items": 9,
+      "part": "main",
+      "published_at": "2027-01-01T06:52:00+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 9,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/eu-2027-01-01",
+      "errors": 0,
+      "items": 12,
+      "part": "main",
+      "published_at": "2027-01-01T06:52:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 12,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/gl-2027-01-01",
+      "errors": 0,
+      "items": 20,
+      "part": "main",
+      "published_at": "2027-01-01T06:52:00+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 18,
+      "warnings": 2
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": null,
+      "detail": "More than half of this read's reported lines come from one outlet.",
+      "doc": "reads/eu-2027-01-01",
+      "item": "Reuters: 3 of 5 reported lines",
+      "part": "main",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    },
+    {
+      "checked_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "detail": "ISM's 2027 release calendar gives Tuesday 5 January for this report, moved because of the New Year holiday. At 10:00 New York time that is Tue 5 Jan, 23:00 in Malaysia, a day later than shown.",
+      "doc": "reads/us-2027-01-01",
+      "item": "ISM manufacturing survey (December); Mon 4 Jan, 23:00",
+      "part": "main",
+      "problem": "calendar",
+      "severity": "warning",
+      "where": "calendar[0]"
+    },
+    {
+      "checked_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "detail": "ISM's 2027 release calendar gives Thursday 7 January for this report. At 10:00 New York time that is Thu 7 Jan, 23:00 in Malaysia, a day later than shown.",
+      "doc": "reads/us-2027-01-01",
+      "item": "ISM services survey (December); Wed 6 Jan, 23:00",
+      "part": "main",
+      "problem": "calendar",
+      "severity": "warning",
+      "where": "calendar[1]"
+    },
+    {
+      "checked_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "detail": "ISM's 2027 release calendar gives Tuesday 5 January for this report, moved because of the New Year holiday. At 10:00 New York time that is Tue 5 Jan, 23:00 in Malaysia, a day later than shown.",
+      "doc": "reads/gl-2027-01-01",
+      "item": "ISM manufacturing survey (December); Mon 4 Jan, 23:00",
+      "part": "main",
+      "problem": "calendar",
+      "severity": "warning",
+      "where": "calendar[1]"
+    },
+    {
+      "checked_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "detail": "ISM's 2027 release calendar gives Thursday 7 January for this report. At 10:00 New York time that is Thu 7 Jan, 23:00 in Malaysia, a day later than shown.",
+      "doc": "reads/gl-2027-01-01",
+      "item": "ISM services survey (December); Wed 6 Jan, 23:00",
+      "part": "main",
+      "problem": "calendar",
+      "severity": "warning",
+      "where": "calendar[2]"
+    }
+  ],
+  "run": "am",
+  "summary": "56 of 60 items in the US, Singapore, Europe and Global reads match their sources; the other four are the two ISM survey dates, shown in two reads, which ISM's own calendar puts a day later (Tue 5 and Thu 7 January). The Malaysia read and Thursday's closes were not there to check.",
+  "unverifiable": [],
+  "v": 1
+}

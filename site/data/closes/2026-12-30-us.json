@@ -1,0 +1,95 @@
+{
+  "checked_at": "2026-12-30T22:52:30+08:00",
+  "date": "2026-12-30",
+  "docs": [
+    {
+      "doc": "reads/us-2026-12-30",
+      "errors": 4,
+      "items": 13,
+      "part": "us_open",
+      "published_at": "2026-12-30T22:52:00+08:00",
+      "status": "flagged",
+      "unverifiable": 4,
+      "verified": 5,
+      "warnings": 0
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": "https://www.devdiscourse.com/article/international/4027144-us-stocks-snapshot-sp-500-nasdaq-open-higher-as-ai-stocks-recover-before-fed-minutes",
+      "detail": "The figures match the Reuters story, but the cited copy is on Devdiscourse, an auto-generated feed site that is not an allowed outlet. The row needs a Reuters copy on an allowed site.",
+      "doc": "reads/us-2026-12-30",
+      "item": "S&P 500 7,397.32, +3.9 (+0.05%), 09:30 ET open, intraday",
+      "key": "sp500",
+      "part": "us_open",
+      "problem": "source_not_allowed",
+      "severity": "error",
+      "where": "us_open.board[0]"
+    },
+    {
+      "checked_url": "https://www.devdiscourse.com/article/international/4027144-us-stocks-snapshot-sp-500-nasdaq-open-higher-as-ai-stocks-recover-before-fed-minutes",
+      "detail": "The figures match the Reuters story, but the cited copy is on Devdiscourse, an auto-generated feed site that is not an allowed outlet. The row needs a Reuters copy on an allowed site.",
+      "doc": "reads/us-2026-12-30",
+      "item": "Nasdaq 24,973.02, +36.7 (+0.15%), 09:30 ET open, intraday",
+      "key": "nasdaq",
+      "part": "us_open",
+      "problem": "source_not_allowed",
+      "severity": "error",
+      "where": "us_open.board[1]"
+    },
+    {
+      "checked_url": "https://www.devdiscourse.com/article/international/4027144-us-stocks-snapshot-sp-500-nasdaq-open-higher-as-ai-stocks-recover-before-fed-minutes",
+      "detail": "The figures match the Reuters story, but the cited copy is on Devdiscourse, an auto-generated feed site that is not an allowed outlet. The row needs a Reuters copy on an allowed site.",
+      "doc": "reads/us-2026-12-30",
+      "item": "Dow 50,448.66, -7.3 (-0.01%), 09:30 ET open, intraday",
+      "key": "dow",
+      "part": "us_open",
+      "problem": "source_not_allowed",
+      "severity": "error",
+      "where": "us_open.board[2]"
+    },
+    {
+      "checked_url": "https://www.devdiscourse.com/article/international/4027144-us-stocks-snapshot-sp-500-nasdaq-open-higher-as-ai-stocks-recover-before-fed-minutes",
+      "detail": "The figures and the reasons given all match the Reuters story, but the cited copy is on Devdiscourse, which says the story is auto-generated from a syndicated feed and not edited by its staff. It is not an allowed outlet, so the line needs a Reuters copy on an allowed site.",
+      "doc": "reads/us-2026-12-30",
+      "item": "Flat open: the S&P 500 rose 0.05%, the Nasdaq 0.15% and the Dow slipped 0.01%; the AI trade regained footing but investors stayed cautious",
+      "part": "us_open",
+      "problem": "source_not_allowed",
+      "severity": "error",
+      "where": "us_open.drivers[0]"
+    }
+  ],
+  "run": "us_open",
+  "summary": "No wrong figures were found in the US open read, but the opening index moves are cited to a copy of the Reuters story on a site that is not an allowed outlet, and the pre-market yields and futures moves can't be confirmed because AP has since rewritten its page.",
+  "unverifiable": [
+    {
+      "doc": "reads/us-2026-12-30",
+      "item": "UST 10Y 5.085%, Wed early trade, pre-market",
+      "part": "us_open",
+      "reason": "AP's page was updated at 09:50 New York time with a shorter story that no longer gives this yield and says only that Treasury yields were mixed. The earlier version could not be found.",
+      "where": "us_open.board[3]"
+    },
+    {
+      "doc": "reads/us-2026-12-30",
+      "item": "Gold (US$/oz) 3549.28",
+      "part": "us_open",
+      "reason": "live data feed, no page to check",
+      "where": "us_open.board[6]"
+    },
+    {
+      "doc": "reads/us-2026-12-30",
+      "item": "Tech stocks recovering before the bell; Nasdaq futures up 0.6% and S&P 500 futures 0.2%, in low-volume trade",
+      "part": "us_open",
+      "reason": "AP's page was updated at 09:50 New York time with a shorter story. It still mentions low trading volume but no longer gives the futures moves or the tech recovery, and the earlier version could not be found.",
+      "where": "us_open.drivers[1]"
+    },
+    {
+      "doc": "reads/us-2026-12-30",
+      "item": "Longer-term yields rose early, 10-year at 5.085% and 30-year at 5.475%",
+      "part": "us_open",
+      "reason": "AP's page was updated at 09:50 New York time with a shorter story that no longer gives these yields and says only that Treasury yields were mixed. The earlier version could not be found.",
+      "where": "us_open.drivers[2]"
+    }
+  ],
+  "v": 1
+}

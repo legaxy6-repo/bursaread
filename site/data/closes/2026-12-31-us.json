@@ -1,0 +1,41 @@
+{
+  "checked_at": "2026-12-31T23:08:42+08:00",
+  "date": "2026-12-31",
+  "docs": [
+    {
+      "doc": "reads/us-2026-12-31",
+      "errors": 0,
+      "items": 10,
+      "part": "us_open",
+      "published_at": "2026-12-31T23:08:00+08:00",
+      "status": "flagged",
+      "unverifiable": 1,
+      "verified": 9,
+      "warnings": 1
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": null,
+      "detail": "More than half of this read's reported lines come from one outlet.",
+      "doc": "reads/us-2026-12-31",
+      "item": "Reuters: 3 of 4 reported lines",
+      "part": "us_open",
+      "problem": "source_spread",
+      "severity": "warning",
+      "where": "read"
+    }
+  ],
+  "run": "us_open",
+  "summary": "Nine of the 10 items in the US open read match their sources; the gold price has no page to check against, and three of the four reported lines come from Reuters.",
+  "unverifiable": [
+    {
+      "doc": "reads/us-2026-12-31",
+      "item": "Gold (US$/oz) 3585.27",
+      "part": "us_open",
+      "reason": "live data feed, no page to check",
+      "where": "us_open.board[5]"
+    }
+  ],
+  "v": 1
+}

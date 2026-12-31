@@ -1,0 +1,106 @@
+{
+  "checked_at": "2026-12-30T07:00:32+08:00",
+  "date": "2026-12-30",
+  "docs": [
+    {
+      "doc": "editions/2026-12-30",
+      "errors": 0,
+      "items": 40,
+      "part": "main",
+      "published_at": "2026-12-30T06:55:00+08:00",
+      "status": "clean",
+      "unverifiable": 1,
+      "verified": 35,
+      "warnings": 0
+    },
+    {
+      "doc": "closes/2026-12-29",
+      "errors": 0,
+      "items": 18,
+      "part": "main",
+      "published_at": null,
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 18,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/us-2026-12-30",
+      "errors": 0,
+      "items": 19,
+      "part": "main",
+      "published_at": "2026-12-30T06:50:10+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 18,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/sg-2026-12-30",
+      "errors": 0,
+      "items": 10,
+      "part": "main",
+      "published_at": "2026-12-30T06:50:10+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 9,
+      "warnings": 1
+    },
+    {
+      "doc": "reads/eu-2026-12-30",
+      "errors": 0,
+      "items": 11,
+      "part": "main",
+      "published_at": "2026-12-30T06:50:10+08:00",
+      "status": "clean",
+      "unverifiable": 0,
+      "verified": 11,
+      "warnings": 0
+    },
+    {
+      "doc": "reads/gl-2026-12-30",
+      "errors": 0,
+      "items": 17,
+      "part": "main",
+      "published_at": "2026-12-30T06:50:10+08:00",
+      "status": "flagged",
+      "unverifiable": 0,
+      "verified": 16,
+      "warnings": 1
+    }
+  ],
+  "flags": [
+    {
+      "checked_url": null,
+      "detail": "Gaps lines say what is missing, not why a tool failed.",
+      "doc": "reads/gl-2026-12-30",
+      "item": "Gold price for Tuesday's session not confirmed",
+      "part": "main",
+      "problem": "gap_wording",
+      "severity": "warning",
+      "where": "gaps[0]"
+    },
+    {
+      "checked_url": "https://eservices.mas.gov.sg/statistics/dir/DomesticInterestRates.aspx",
+      "detail": "The earlier jump is a reported fact, but no reported line in today's Singapore read covers it. It is correct: MAS shows SORA rising from 1.7994% for 23 December to 2.2954% for 24 December, before falling to 1.9660% for 28 December.",
+      "doc": "reads/sg-2026-12-30",
+      "item": "SORA giving back much of its jump suggests a short year-end cash squeeze rather than a policy shift…",
+      "part": "main",
+      "problem": "inference_mislabelled",
+      "severity": "warning",
+      "where": "points[4]"
+    }
+  ],
+  "run": "am",
+  "summary": "107 of 108 sourced items match their sources and no errors were found; the Malaysia read's gold price comes from a live feed with no page to check, and two wording points are noted in the Singapore and Global reads.",
+  "unverifiable": [
+    {
+      "doc": "editions/2026-12-30",
+      "item": "Gold (US$/oz) 3542.85",
+      "part": "main",
+      "reason": "live data feed, no page to check",
+      "where": "markets[4]"
+    }
+  ],
+  "v": 1
+}

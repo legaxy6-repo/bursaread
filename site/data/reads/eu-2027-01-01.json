@@ -1,0 +1,165 @@
+{
+  "area": "eu",
+  "calendar": [],
+  "corrections": [],
+  "covers": "Europe Thu 31 Dec, shortened year-end session; German market shut, German yield is Wed 30 Dec",
+  "date": "2027-01-01",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via KELO)",
+      "status": "new",
+      "text": "Basic resources led European sectors with a 2.2% rise as copper surged after Trump announced a tariff on refined copper imports.",
+      "title": "Copper tariff lifts miners",
+      "url": "https://kelo.com/2026/12/31/european-stocks-muted-in-year-end-trade-set-for-yearly-gain/"
+    }
+  ],
+  "for_malaysia": "Europe has little direct pull on Malaysia today; the channel to watch is commodities, as energy drove much of Europe's 2026 gains and oil is rising again.",
+  "gaps": [
+    "DAX closing level not confirmed"
+  ],
+  "headline": "Europe ended 2026 flat on the day but strong on the year: the Stoxx 600 gained 11.9% and the FTSE 100 10.3%.",
+  "numbers": [
+    {
+      "as_of": "Thu 31 Dec close",
+      "chg": -0.31,
+      "key": "stoxx600",
+      "label": "Stoxx 600",
+      "level": 662.73,
+      "pct": -0.05,
+      "source": "Reuters (via KELO)",
+      "url": "https://kelo.com/2026/12/31/european-stocks-muted-in-year-end-trade-set-for-yearly-gain/"
+    },
+    {
+      "as_of": "Thu 31 Dec close",
+      "key": "ftse",
+      "label": "FTSE 100",
+      "level": 10954.1,
+      "pct": 0.05,
+      "source": "Reuters (via Devdiscourse)",
+      "url": "https://www.devdiscourse.com/article/international/4027579-londons-ftse-100-ends-2026-over-10-up-setting-longest-win-streak-in-37-years"
+    },
+    {
+      "as_of": "ECB reference rate, Thu 31 Dec",
+      "chg": -0.0012,
+      "key": "eurusd",
+      "label": "EUR/USD",
+      "level": 1.0585,
+      "pct": -0.11,
+      "source": "ECB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+    },
+    {
+      "as_of": "Thu 31 Dec, latest in CNA report, intraday",
+      "key": "gbpusd",
+      "label": "GBP/USD",
+      "level": 1.2671,
+      "pct": -0.24,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/dollar-posts-best-year-in-decade-6744981"
+    },
+    {
+      "as_of": "Bundesbank daily yield, Wed 30 Dec (set about midday, not a close), vs 3.32% on Tue 29 Dec",
+      "chg_bp": -2,
+      "key": "bund10",
+      "label": "Bund 10Y",
+      "level": 3.3,
+      "source": "Bundesbank",
+      "unit": "%",
+      "url": "https://api.statistiken.bundesbank.de/rest/data/BBSSY/D.REN.EUR.A630.000000WT1010.A?format=csv&lang=en&lastNObservations=10"
+    },
+    {
+      "as_of": "ECB deposit facility rate, in force since 23 Dec 2026 (+25bp)",
+      "chg_bp": 25,
+      "key": "ecb",
+      "label": "ECB deposit rate",
+      "level": 2.75,
+      "source": "ECB",
+      "unit": "%",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "as_of": "Decision Thu 17 Dec, held",
+      "chg_bp": 0,
+      "key": "boe",
+      "label": "BoE Bank Rate",
+      "level": 4,
+      "source": "Bank of England",
+      "unit": "%",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+    }
+  ],
+  "numbers_note": "Nothing passed the desk's filter; it was a quiet year-end session.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via KELO)",
+      "text": "The Stoxx 600 slipped 0.05% to 662.73 on the last day but gained 11.9% in 2026, beating the S&P 500 for a second year running.",
+      "url": "https://kelo.com/2026/12/31/european-stocks-muted-in-year-end-trade-set-for-yearly-gain/"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via Devdiscourse)",
+      "text": "Britain's FTSE 100 was little changed at 10,954.1, up 10.3% for the year, with limited tech exposure and higher energy prices helping.",
+      "url": "https://www.devdiscourse.com/article/international/4027579-londons-ftse-100-ends-2026-over-10-up-setting-longest-win-streak-in-37-years"
+    },
+    {
+      "kind": "reported",
+      "source": "ECB",
+      "text": "The euro's ECB reference rate eased 0.11% to 1.0585 dollars.",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+    },
+    {
+      "kind": "reported",
+      "source": "Bundesbank",
+      "text": "The German 10-year yield was 3.30% on Wednesday 30 December, 2 basis points lower in a midday reading.",
+      "url": "https://api.statistiken.bundesbank.de/rest/data/BBSSY/D.REN.EUR.A630.000000WT1010.A?format=csv&lang=en&lastNObservations=10"
+    }
+  ],
+  "published_at": "2027-01-01T06:52:00+08:00",
+  "sources": [
+    {
+      "outlet": "CNA",
+      "time_myt": "Thu 31 Dec, 22:36",
+      "title": "Dollar's best year in a decade",
+      "url": "https://www.channelnewsasia.com/business/dollar-posts-best-year-in-decade-6744981"
+    },
+    {
+      "outlet": "Devdiscourse",
+      "time_myt": "Thu 31 Dec, 21:46",
+      "title": "FTSE 100 ends 2026 over 10% up",
+      "url": "https://www.devdiscourse.com/article/international/4027579-londons-ftse-100-ends-2026-over-10-up-setting-longest-win-streak-in-37-years"
+    },
+    {
+      "outlet": "KELO",
+      "time_myt": "Thu 31 Dec",
+      "title": "European shares end 2026",
+      "url": "https://kelo.com/2026/12/31/european-stocks-muted-in-year-end-trade-set-for-yearly-gain/"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Thu 31 Dec",
+      "title": "EUR/USD reference rate",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+    },
+    {
+      "outlet": "Bundesbank",
+      "time_myt": "Wed 30 Dec",
+      "title": "10-year German government yield",
+      "url": "https://api.statistiken.bundesbank.de/rest/data/BBSSY/D.REN.EUR.A630.000000WT1010.A?format=csv&lang=en&lastNObservations=10"
+    },
+    {
+      "outlet": "ECB",
+      "time_myt": "Wed 23 Dec",
+      "title": "Key interest rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "outlet": "Bank of England",
+      "time_myt": "Thu 17 Dec",
+      "title": "Bank Rate held at 4%",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+    }
+  ],
+  "v": 1
+}

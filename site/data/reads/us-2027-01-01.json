@@ -1,0 +1,245 @@
+{
+  "area": "us",
+  "calendar": [
+    {
+      "event": "ISM manufacturing survey (December)",
+      "region": "US",
+      "source": "ISM",
+      "time_myt": "Mon 4 Jan, 23:00",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/",
+      "why": "Strong activity or rising prices would back a January Fed hike."
+    },
+    {
+      "event": "ISM services survey (December)",
+      "region": "US",
+      "source": "ISM",
+      "time_myt": "Wed 6 Jan, 23:00",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/",
+      "why": "A sharp slowdown in services would weaken the case for faster hikes."
+    },
+    {
+      "event": "US jobs report (December)",
+      "region": "US",
+      "source": "Reuters (via The Edge)",
+      "time_myt": "Fri 8 Jan, 21:30",
+      "url": "https://theedgemalaysia.com/node/831658",
+      "why": "Weak hiring would cut against further hikes; a firm report would back them."
+    }
+  ],
+  "corrections": [],
+  "covers": "NYSE Thu 31 Dec close (US markets shut Fri 1 Jan)",
+  "date": "2027-01-01",
+  "developments": [
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "status": "new",
+      "text": "Trump is seriously weighing a return to major strikes on Iran but has not made a final decision.",
+      "title": "Iran strike talk",
+      "url": "https://www.businesstimes.com.sg/international/global/trump-weighs-new-round-major-strikes-against-iran"
+    },
+    {
+      "kind": "reported",
+      "source": "The Business Times",
+      "status": "building",
+      "text": "UOB expects two more Fed hikes, in January and March, then no change for the rest of 2027.",
+      "title": "Fed rate path",
+      "url": "https://www.businesstimes.com.sg/singapore/economy-policy/uob-sees-2-fed-rate-hikes-first-quarter-2027-pause-second-half"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "status": "building",
+      "text": "Virginia became the fifth US state this month to declare a state of emergency over cyber threats, amid a wave of AI-assisted incidents.",
+      "title": "AI-linked cyberattacks",
+      "url": "https://www.channelnewsasia.com/business/virginia-governor-declares-state-emergency-in-response-escalating-cyber-threats-and-attacks-6745256"
+    }
+  ],
+  "for_malaysia": "The channels are rates, currency and commodities: higher US yields and a firmer dollar press on the ringgit and MGS when Malaysian trading resumes, while dearer oil gives only a partial cushion through energy earnings.",
+  "gaps": [],
+  "headline": "US stocks fell for a fourth day to end 2026, as reports of possible new Iran strikes sent oil surging and the 10-year yield jumped 15bp to 5.21%.",
+  "numbers": [
+    {
+      "as_of": "Thu 31 Dec close",
+      "chg": -65.83,
+      "key": "sp500",
+      "label": "S&P 500",
+      "level": 7265.61,
+      "pct": -0.9,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-stumble-to-end-2026-down-for-fourth-straight-day"
+    },
+    {
+      "as_of": "Thu 31 Dec close",
+      "chg": -236.65,
+      "key": "nasdaq",
+      "label": "Nasdaq",
+      "level": 24493.17,
+      "pct": -0.96,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-stumble-to-end-2026-down-for-fourth-straight-day"
+    },
+    {
+      "as_of": "Thu 31 Dec close",
+      "chg": -441.73,
+      "key": "dow",
+      "label": "Dow",
+      "level": 49520.78,
+      "pct": -0.88,
+      "source": "Reuters (via The Straits Times)",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-stumble-to-end-2026-down-for-fourth-straight-day"
+    },
+    {
+      "as_of": "Thu 31 Dec par yield curve, vs 4.83% on Wed 30 Dec",
+      "chg_bp": 15,
+      "key": "ust2",
+      "label": "UST 2Y",
+      "level": 4.98,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Thu 31 Dec par yield curve, vs 5.06% on Wed 30 Dec",
+      "chg_bp": 15,
+      "key": "ust10",
+      "label": "UST 10Y",
+      "level": 5.21,
+      "source": "US Treasury",
+      "unit": "%",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "as_of": "Thu 31 Dec, latest in CNA report, intraday",
+      "key": "dxy",
+      "label": "Dollar index (DXY)",
+      "level": 107.46,
+      "pct": 0.43,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/dollar-posts-best-year-in-decade-6744981"
+    },
+    {
+      "as_of": "Target range 4 to 4-1/4% since the 25bp hike on 9 Dec",
+      "chg_bp": 25,
+      "key": "fedfunds",
+      "label": "Fed funds target, upper bound",
+      "level": 4.25,
+      "source": "Federal Reserve",
+      "unit": "%",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "as_of": "Thu 31 Dec close",
+      "chg": 4.51,
+      "key": "wti",
+      "label": "WTI (US$/bbl)",
+      "level": 80.87,
+      "pct": 5.9,
+      "source": "Reuters (via CNA)",
+      "url": "https://www.channelnewsasia.com/business/oil-surges-7-trump-weighs-resuming-iran-strikes-6744011"
+    }
+  ],
+  "numbers_note": "The 15bp jump in yields and the oil surge passed the filter by a wide margin; stock falls of just under 1% did not, and came on year-end volume below average.",
+  "points": [
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Straits Times)",
+      "text": "The S&P 500 fell 0.9% to 7,265.61, the Nasdaq 0.96% and the Dow 0.88%; reports that Trump was weighing fresh attacks on Iran sent oil surging and sharply lifted Treasury yields.",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-stumble-to-end-2026-down-for-fourth-straight-day"
+    },
+    {
+      "kind": "reported",
+      "source": "US Treasury",
+      "text": "The 10-year Treasury yield jumped 15 basis points to 5.21% and the 2-year also rose 15, to 4.98%.",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via CNA)",
+      "text": "Brent rose US$6.01 (7.1%) to US$90.33 and WTI US$4.51 (5.9%) to US$80.87 after Trump's top security officials met on next steps in the Iran war.",
+      "url": "https://www.channelnewsasia.com/business/oil-surges-7-trump-weighs-resuming-iran-strikes-6744011"
+    },
+    {
+      "kind": "reported",
+      "source": "FMT",
+      "text": "On Wednesday Trump imposed a 15% tariff on refined copper imports from 1 January, rising to 30% a year later; London copper surged as much as 9.02%.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/31/trump-imposes-15-import-duty-on-refined-copper-from-jan-1"
+    },
+    {
+      "kind": "reported",
+      "source": "Reuters (via The Edge)",
+      "text": "Weekly jobless claims rose 6,000 to 188,000, below the 190,000 economists expected, though cyberattacks on state systems have muddied the count.",
+      "url": "https://theedgemalaysia.com/node/831658"
+    }
+  ],
+  "published_at": "2027-01-01T06:52:00+08:00",
+  "sources": [
+    {
+      "outlet": "The Straits Times",
+      "time_myt": "Fri 1 Jan, 05:54",
+      "title": "Wall Street ends 2026 lower",
+      "url": "https://www.straitstimes.com/business/companies-markets/us-stocks-stumble-to-end-2026-down-for-fourth-straight-day"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Fri 1 Jan, 03:53",
+      "title": "Virginia declares cyber emergency",
+      "url": "https://www.channelnewsasia.com/business/virginia-governor-declares-state-emergency-in-response-escalating-cyber-threats-and-attacks-6745256"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Thu 31 Dec, 22:36",
+      "title": "Dollar's best year in a decade",
+      "url": "https://www.channelnewsasia.com/business/dollar-posts-best-year-in-decade-6744981"
+    },
+    {
+      "outlet": "The Edge",
+      "time_myt": "Thu 31 Dec, 21:39",
+      "title": "US weekly jobless claims",
+      "url": "https://theedgemalaysia.com/node/831658"
+    },
+    {
+      "outlet": "FMT",
+      "time_myt": "Thu 31 Dec, 16:10",
+      "title": "US tariff on refined copper",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/31/trump-imposes-15-import-duty-on-refined-copper-from-jan-1"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 31 Dec, 12:56",
+      "title": "UOB's Fed rate forecast",
+      "url": "https://www.businesstimes.com.sg/singapore/economy-policy/uob-sees-2-fed-rate-hikes-first-quarter-2027-pause-second-half"
+    },
+    {
+      "outlet": "CNA",
+      "time_myt": "Thu 31 Dec, 09:53",
+      "title": "Oil jumps on Iran strike talk",
+      "url": "https://www.channelnewsasia.com/business/oil-surges-7-trump-weighs-resuming-iran-strikes-6744011"
+    },
+    {
+      "outlet": "The Business Times",
+      "time_myt": "Thu 31 Dec, 08:41",
+      "title": "Trump weighs new Iran strikes",
+      "url": "https://www.businesstimes.com.sg/international/global/trump-weighs-new-round-major-strikes-against-iran"
+    },
+    {
+      "outlet": "US Treasury",
+      "time_myt": "Thu 31 Dec",
+      "title": "Daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "outlet": "Federal Reserve",
+      "time_myt": "Wed 9 Dec",
+      "title": "FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "outlet": "ISM",
+      "time_myt": "",
+      "title": "Report release schedule",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/"
+    }
+  ],
+  "v": 1
+}
